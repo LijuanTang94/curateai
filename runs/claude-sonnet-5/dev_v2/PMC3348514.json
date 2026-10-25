@@ -1,0 +1,62 @@
+{
+ "pmcid": "PMC3348514",
+ "fed_pmcid": "PMC3348514",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 36027,
+ "truncated": false,
+ "prompt_tokens": 83388,
+ "seconds": 80.7,
+ "output_tokens": 8660,
+ "cost_usd": 0.2432122,
+ "json_complete": true,
+ "n_rows_raw": 4,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Wild type (background compared against skn-1 mutant; exact strain designation not given in main text)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results: SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition] \\\"Rapamycin increased oxidative stress (TBHP) resistance dependent upon skn-1 but not daf-16, and increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\\\" No numeric percent change is given in the main text; quantitative data would be in Figure 6A/Table S5, which is not included here.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"skn-1 mutant (allele not specified in main text)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results: SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition] \\\"Rapamycin increased oxidative stress (TBHP) resistance dependent upon skn-1 but not daf-16, and increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\\\" This indicates rapamycin's lifespan-extending effect requires skn-1 (i.e., is abolished/reduced in the skn-1 mutant), but no percent value is given in the main text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mgDf47)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results: SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition] \\\"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86). Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5).\\\" No numeric percent change is given in the main text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results: SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition] \\\"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86). Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5).\\\" No numeric percent change is given in the main text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild type (background compared against skn-1 mutant; exact strain designation not given in main text)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results: SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition] \"Rapamycin increased oxidative stress (TBHP) resistance dependent upon skn-1 but not daf-16, and increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\" No numeric percent change is given in the main text; quantitative data would be in Figure 6A/Table S5, which is not included here.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1 mutant (allele not specified in main text)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results: SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition] \"Rapamycin increased oxidative stress (TBHP) resistance dependent upon skn-1 but not daf-16, and increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\" This indicates rapamycin's lifespan-extending effect requires skn-1 (i.e., is abolished/reduced in the skn-1 mutant), but no percent value is given in the main text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf47)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results: SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition] \"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86). Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5).\" No numeric percent change is given in the main text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results: SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition] \"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86). Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5).\" No numeric percent change is given in the main text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

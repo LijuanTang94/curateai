@@ -1,0 +1,39 @@
+{
+ "pmcid": "PMC9095792",
+ "fed_pmcid": "PMC9095792",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 45125,
+ "truncated": false,
+ "prompt_tokens": 34429,
+ "seconds": 14.6,
+ "output_tokens": 1419,
+ "cost_usd": 0.1313858,
+ "json_complete": true,
+ "n_rows_raw": 1,
+ "verification": {
+  "rows_checked": 1,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Chloroquine (CQ)\", \"species\": \"Rattus norvegicus\", \"strain\": \"Sprague Dawley (SD)\", \"dosage\": \"0.1 mg/kg\", \"sex\": \"Male\", \"condition\": \"24-month-old rats at start of treatment, treated twice per week orally via drinking water until death (lifespan cohort, O-Ctrl n=13, O-CQ n=9)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"6\", \"average_lifespan_evidence\": \"[Main text] \\\"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\\\" Mean lifespan value not given.\", \"maximum_lifespan_change_percent\": \"13\", \"maximum_lifespan_evidence\": \"[Main text, Fig. 1F] \\\"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\\\" Figure 1F legend: \\\"Survival curves for O-Ctrl (n = 13 rats) and O-CQ (n = 9 rats) rats (Log-rank test).\\\"\"}]}",
+ "experiments": [
+  {
+   "compound": "Chloroquine (CQ)",
+   "species": "Rattus norvegicus",
+   "strain": "Sprague Dawley (SD)",
+   "dosage": "0.1 mg/kg",
+   "sex": "Male",
+   "condition": "24-month-old rats at start of treatment, treated twice per week orally via drinking water until death (lifespan cohort, O-Ctrl n=13, O-CQ n=9)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "6",
+   "average_lifespan_evidence": "[Main text] \"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\" Mean lifespan value not given.",
+   "maximum_lifespan_change_percent": "13",
+   "maximum_lifespan_evidence": "[Main text, Fig. 1F] \"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\" Figure 1F legend: \"Survival curves for O-Ctrl (n = 13 rats) and O-CQ (n = 9 rats) rats (Log-rank test).\""
+  }
+ ]
+}

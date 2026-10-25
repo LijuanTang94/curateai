@@ -1,0 +1,86 @@
+{
+ "pmcid": "PMC6270785",
+ "model": "qwen3:8b",
+ "chars": 22791,
+ "truncated": false,
+ "prompt_tokens": 5960,
+ "seconds": 49.9,
+ "output_tokens": 678,
+ "json_complete": true,
+ "n_rows_raw": 8,
+ "raw": "{\n  \"experiments\": [\n    {\n      \"compound\": \"glyceollin I\",\n      \"species\": \"Saccharomyces cerevisiae\",\n      \"strain\": \"BY4742\",\n      \"dosage\": \"5 nM\",\n      \"sex\": \"Unknown\",\n      \"average_lifespan_change_percent\": \"14.2\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"glyceollin I\",\n      \"species\": \"Saccharomyces cerevisiae\",\n      \"strain\": \"BY4742\",\n      \"dosage\": \"12.5 nM\",\n      \"sex\": \"Unknown\",\n      \"average_lifespan_change_percent\": \"40\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"glyceollin I\",\n      \"species\": \"Saccharomyces cerevisiae\",\n      \"strain\": \"BY4742\",\n      \"dosage\": \"1.25 µM\",\n      \"sex\": \"Unknown\",\n      \"average_lifespan_change_percent\": \"14.2\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"glyceollin I\",\n      \"species\": \"Saccharomyces cerevisiae\",\n      \"strain\": \"BY4742\",\n      \"dosage\": \"5 µM\",\n      \"sex\": \"Unknown\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"glyceollin I\",\n      \"species\": \"Saccharomyces cerevisiae\",\n      \"strain\": \"BY4742\",\n      \"dosage\": \"10 µM\",\n      \"sex\": \"Unknown\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"glyceollin I\",\n      \"species\": \"Saccharomyces cerevisiae\",\n      \"strain\": \"BY4742\",\n      \"dosage\": \"100 µM\",\n      \"sex\": \"Unknown\",\n      \"average_lifespan_change_percent\": \"-31\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"glyceollin II\",\n      \"species\": \"Saccharomyces cerevisiae\",\n      \"strain\": \"BY4742\",\n      \"dosage\": \"not reported\",\n      \"sex\": \"Unknown\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"glyceollin III\",\n      \"species\": \"Saccharomyces cerevisiae\",\n      \"strain\": \"BY4742\",\n      \"dosage\": \"not reported\",\n      \"sex\": \"Unknown\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    }\n  ]\n}",
+ "experiments": [
+  {
+   "compound": "glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "5 nM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "14.2",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "12.5 nM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "40",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "1.25 µM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "14.2",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "5 µM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "10 µM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "-31",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "glyceollin II",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "glyceollin III",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

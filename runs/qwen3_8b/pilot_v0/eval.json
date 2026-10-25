@@ -1,0 +1,174 @@
+[
+ {
+  "pmid": "24399048",
+  "compound": "Glyceollin I",
+  "n_pred": 8,
+  "aligned": true,
+  "compound_ok": true,
+  "species": true,
+  "strain": false,
+  "dosage": false,
+  "sex": true,
+  "avg": "unsupported_value",
+  "max": "abstain_ok",
+  "pred": {
+   "compound": "glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742",
+   "dosage": "5 nM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "14.2",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ },
+ {
+  "pmid": "29579097",
+  "compound": "S-allylmercapto-N-acetylcysteine",
+  "n_pred": 5,
+  "aligned": true,
+  "compound_ok": true,
+  "species": true,
+  "strain": true,
+  "dosage": false,
+  "sex": true,
+  "avg": "missed",
+  "max": "missed",
+  "pred": {
+   "compound": "S-allylmercapto-N-acetylcysteine (ASSNAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512",
+   "dosage": "2 mM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ },
+ {
+  "pmid": "26620638",
+  "compound": "L-Valine",
+  "n_pred": 2,
+  "aligned": false
+ },
+ {
+  "pmid": "33008901",
+  "compound": "Memantine Hydrochloride",
+  "n_pred": 34,
+  "aligned": false
+ },
+ {
+  "pmid": "27549339",
+  "compound": "Rapamycin",
+  "n_pred": 7,
+  "aligned": true,
+  "compound_ok": true,
+  "species": true,
+  "strain": false,
+  "dosage": false,
+  "sex": true,
+  "avg": "correct",
+  "max": "abstain_ok",
+  "pred": {
+   "compound": "rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "8 mg/kg/day",
+   "sex": "Male",
+   "average_lifespan_change_percent": "14",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ },
+ {
+  "pmid": "25628774",
+  "compound": "Chrysanthemum extract",
+  "n_pred": 17,
+  "aligned": false
+ },
+ {
+  "pmid": "27312235",
+  "compound": "Protandim",
+  "n_pred": 8,
+  "aligned": true,
+  "compound_ok": true,
+  "species": true,
+  "strain": true,
+  "dosage": true,
+  "sex": false,
+  "avg": "wrong",
+  "max": "missed",
+  "pred": {
+   "compound": "Protandim",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "600 ppm",
+   "sex": "Male",
+   "average_lifespan_change_percent": "7",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ },
+ {
+  "pmid": "31474368",
+  "compound": "Metformin",
+  "n_pred": 2,
+  "aligned": true,
+  "compound_ok": true,
+  "species": false,
+  "strain": false,
+  "dosage": true,
+  "sex": false,
+  "avg": "missed",
+  "max": "abstain_ok",
+  "pred": {
+   "compound": "metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "50 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ },
+ {
+  "pmid": "24764514",
+  "compound": "Caffeine",
+  "n_pred": 16,
+  "aligned": true,
+  "compound_ok": true,
+  "species": true,
+  "strain": false,
+  "dosage": false,
+  "sex": true,
+  "avg": "wrong",
+  "max": "abstain_ok",
+  "pred": {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "14.4",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ },
+ {
+  "pmid": "19883616",
+  "compound": "Glucose",
+  "n_pred": 4,
+  "aligned": true,
+  "compound_ok": true,
+  "species": true,
+  "strain": true,
+  "dosage": true,
+  "sex": true,
+  "avg": "wrong",
+  "max": "abstain_ok",
+  "pred": {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "2%",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "20",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ }
+]

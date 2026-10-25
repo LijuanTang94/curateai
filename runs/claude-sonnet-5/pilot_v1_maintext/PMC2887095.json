@@ -1,0 +1,249 @@
+{
+ "pmcid": "PMC2887095",
+ "model": "claude-sonnet-5",
+ "chars": 46855,
+ "truncated": false,
+ "prompt_tokens": 41686,
+ "seconds": 121.1,
+ "output_tokens": 13079,
+ "cost_usd": 0.26519200000000004,
+ "json_complete": true,
+ "n_rows_raw": 26,
+ "raw": "{\"experiments\": [{\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2% (w/v), fed from day 1 of adulthood\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-20\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2% (fed only during larval development, until day 1 of adulthood)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2% (fed from day 1 of adulthood, adult-only)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"L-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-sorbitol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"0.1% (5.6 mM)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(RNAi)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"hsf-1(sy441, RNAi)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"hsf-1 overexpression (hsf-1 OE) transgenic\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"sir-2.1(ok434)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"aak-2(ok524)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"aak-1(RNAi)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"aak-1(RNAi); aak-2(ok524)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"nhr-49(gk405)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-12(rh61rh411)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-2(e1370)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-2(e1368)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86); daf-2(-) double mutant\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"ins-7(RNAi)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"aqp-1(tm339)\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"D-glucose\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"aqp-1(tm339); aqp-1::GFP rescue transgene\", \"dosage\": \"2%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Glycerol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"1%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-23 to -36\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Glycerol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86)\", \"dosage\": \"1%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Glycerol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"hsf-1(sy441)\", \"dosage\": \"1%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-11\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Glycerol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"aqp-1(tm339)\", \"dosage\": \"1%\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}]}",
+ "experiments": [
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2% (w/v), fed from day 1 of adulthood",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-20",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2% (fed only during larval development, until day 1 of adulthood)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2% (fed from day 1 of adulthood, adult-only)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "L-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-sorbitol",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "0.1% (5.6 mM)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(RNAi)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "hsf-1(sy441, RNAi)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "hsf-1 overexpression (hsf-1 OE) transgenic",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "sir-2.1(ok434)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "aak-2(ok524)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "aak-1(RNAi)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "aak-1(RNAi); aak-2(ok524)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "nhr-49(gk405)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-12(rh61rh411)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-2(e1370)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-2(e1368)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86); daf-2(-) double mutant",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "ins-7(RNAi)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "aqp-1(tm339)",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "D-glucose",
+   "species": "Caenorhabditis elegans",
+   "strain": "aqp-1(tm339); aqp-1::GFP rescue transgene",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Glycerol",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-23 to -36",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Glycerol",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "1%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Glycerol",
+   "species": "Caenorhabditis elegans",
+   "strain": "hsf-1(sy441)",
+   "dosage": "1%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-11",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Glycerol",
+   "species": "Caenorhabditis elegans",
+   "strain": "aqp-1(tm339)",
+   "dosage": "1%",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

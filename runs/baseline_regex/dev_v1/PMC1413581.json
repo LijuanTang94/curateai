@@ -1,0 +1,32 @@
+{
+ "pmcid": "PMC1413581",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Vaccinium angustifolium extract",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "28%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "28",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "On media containing either crude BB extract (Vaccinium angustifolium) or a C18 column fraction containing their bulk polyphenols, mean lifespan of wild-type animals was lengthened by 28% (Fig.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Vaccinium angustifolium extract",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "28%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "28",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "On media containing either crude BB extract (Vaccinium angustifolium) or a C18 column fraction containing their bulk polyphenols, mean lifespan of wild-type animals was lengthened by 28% (Fig.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

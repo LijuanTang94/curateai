@@ -1,0 +1,546 @@
+{
+ "pmcid": "PMC6736778",
+ "model": "claude-sonnet-5",
+ "chars": 137860,
+ "truncated": false,
+ "prompt_tokens": 176887,
+ "seconds": 233.6,
+ "output_tokens": 29879,
+ "cost_usd": 0.6812666,
+ "json_complete": true,
+ "n_rows_raw": 59,
+ "raw": "{\"experiments\": [{\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type) on E. coli OP50\", \"dosage\": \"6.25 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type) on E. coli OP50\", \"dosage\": \"12.5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type) on E. coli OP50\", \"dosage\": \"25 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type) on E. coli OP50\", \"dosage\": \"50 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type) on E. coli OP50\", \"dosage\": \"100 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50-MR (metformin-resistant)\", \"dosage\": \"50 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394cra\", \"dosage\": \"6.25 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394cra\", \"dosage\": \"50 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394crp\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394argR\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 + 0.2% glucose\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394ptsH\\u0394ptsI\\u0394crr\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394crr\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394cyaA\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 + 0.2% glycerol\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394glpK + 0.2% glycerol\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 + 0.2% D-ribose\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394rbsK + 0.2% D-ribose\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 + L-serine\", \"dosage\": \"50 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 + adenosine\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394adiA\\u0394speA (agmatine-deficient)\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394astA\\u0394speB (agmatine-overaccumulating)\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"STE68 nhr-49(nr2041) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 with acs-1 RNAi knockdown (OP50(xu363))\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"VC1785 acox-1.1(ok2257) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"RB1985 acox-1.5(ok2619) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 + perhexiline (2.5 mM) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"MH5239 prx-5(ku517) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 + acetoacetate on E. coli OP50\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 + acetoacetate on E. coli OP50\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 + acetoacetate on E. coli OP50\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 + acetoacetate on E. coli OP50\", \"dosage\": \"20 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CU5991 fzo-1(tm1133) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"DA631 eat-3(ad426) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CU6372 drp-1(tm1108) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CW152 gas-1(fc21) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"LB54 nuo-1(ua1) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"MQ887 isp-1(qm150) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 with cco-1 RNAi knockdown (OP50(xu363))\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50\", \"dosage\": \"25 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50\", \"dosage\": \"50 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394speB (cannot metabolize agmatine)\", \"dosage\": \"10, 25, 50 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394adiA\\u0394astA\\u0394speA\\u0394speB (cannot metabolize agmatine)\", \"dosage\": \"10, 25, 50 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"STE68 nhr-49(nr2041) on E. coli OP50\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Isopropyl-\\u03b2-D-thiogalactoside (IPTG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394crp pCrp (Crp overexpression)\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Isopropyl-\\u03b2-D-thiogalactoside (IPTG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394crp pCrp (Crp overexpression)\", \"dosage\": \"25 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Isopropyl-\\u03b2-D-thiogalactoside (IPTG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394crp pCrp (Crp overexpression)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Isopropyl-\\u03b2-D-thiogalactoside (IPTG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 (no Crp overexpression plasmid, control)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Isopropyl-\\u03b2-D-thiogalactoside (IPTG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394cyaA pCrp + 1 mM cAMP\", \"dosage\": \"25 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Adenosine 3\\u2032,5\\u2032-cyclic monophosphate (cAMP)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 on E. coli OP50 \\u0394cyaA pCrp + 25 \\u03bcM IPTG\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"white Dahomey (wDah), colonized with E. coli OP50, chemically defined medium\", \"dosage\": \"not reported (dose-dependent)\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"white Dahomey (wDah), colonized with E. coli OP50 \\u0394crp, chemically defined medium\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"white Dahomey (wDah), germ-free, chemically defined medium\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Isopropyl-\\u03b2-D-thiogalactoside (IPTG)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"white Dahomey (wDah), colonized with E. coli OP50 overexpressing Crp, holidic medium\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Drosophila melanogaster\", \"strain\": \"white Dahomey (wDah), SYA medium\", \"dosage\": \"1 mM\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Drosophila melanogaster\", \"strain\": \"white Dahomey (wDah), SYA medium\", \"dosage\": \"2.5 mM\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Drosophila melanogaster\", \"strain\": \"white Dahomey (wDah), SYA medium\", \"dosage\": \"10 mM\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Agmatine\", \"species\": \"Drosophila melanogaster\", \"strain\": \"white Dahomey (wDah), SYA medium\", \"dosage\": \"25 mM\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}]}",
+ "experiments": [
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type) on E. coli OP50",
+   "dosage": "6.25 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type) on E. coli OP50",
+   "dosage": "12.5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type) on E. coli OP50",
+   "dosage": "25 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type) on E. coli OP50",
+   "dosage": "50 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type) on E. coli OP50",
+   "dosage": "100 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50-MR (metformin-resistant)",
+   "dosage": "50 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 Δcra",
+   "dosage": "6.25 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 Δcra",
+   "dosage": "50 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 Δcrp",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔargR",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 + 0.2% glucose",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔptsHΔptsIΔcrr",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 Δcrr",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔcyaA",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 + 0.2% glycerol",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔglpK + 0.2% glycerol",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 + 0.2% D-ribose",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔrbsK + 0.2% D-ribose",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 + L-serine",
+   "dosage": "50 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 + adenosine",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔadiAΔspeA (agmatine-deficient)",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔastAΔspeB (agmatine-overaccumulating)",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "STE68 nhr-49(nr2041) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 with acs-1 RNAi knockdown (OP50(xu363))",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC1785 acox-1.1(ok2257) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "RB1985 acox-1.5(ok2619) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 + perhexiline (2.5 mM) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "MH5239 prx-5(ku517) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 + acetoacetate on E. coli OP50",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 + acetoacetate on E. coli OP50",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 + acetoacetate on E. coli OP50",
+   "dosage": "10 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 + acetoacetate on E. coli OP50",
+   "dosage": "20 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "CU5991 fzo-1(tm1133) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "DA631 eat-3(ad426) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "CU6372 drp-1(tm1108) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "CW152 gas-1(fc21) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "LB54 nuo-1(ua1) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "MQ887 isp-1(qm150) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 with cco-1 RNAi knockdown (OP50(xu363))",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50",
+   "dosage": "10 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50",
+   "dosage": "25 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50",
+   "dosage": "50 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔspeB (cannot metabolize agmatine)",
+   "dosage": "10, 25, 50 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔadiAΔastAΔspeAΔspeB (cannot metabolize agmatine)",
+   "dosage": "10, 25, 50 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Caenorhabditis elegans",
+   "strain": "STE68 nhr-49(nr2041) on E. coli OP50",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Isopropyl-β-D-thiogalactoside (IPTG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 Δcrp pCrp (Crp overexpression)",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Isopropyl-β-D-thiogalactoside (IPTG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 Δcrp pCrp (Crp overexpression)",
+   "dosage": "25 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Isopropyl-β-D-thiogalactoside (IPTG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 Δcrp pCrp (Crp overexpression)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Isopropyl-β-D-thiogalactoside (IPTG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 (no Crp overexpression plasmid, control)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Isopropyl-β-D-thiogalactoside (IPTG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔcyaA pCrp + 1 mM cAMP",
+   "dosage": "25 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Adenosine 3′,5′-cyclic monophosphate (cAMP)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 on E. coli OP50 ΔcyaA pCrp + 25 μM IPTG",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "white Dahomey (wDah), colonized with E. coli OP50, chemically defined medium",
+   "dosage": "not reported (dose-dependent)",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "white Dahomey (wDah), colonized with E. coli OP50 Δcrp, chemically defined medium",
+   "dosage": "not reported",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "white Dahomey (wDah), germ-free, chemically defined medium",
+   "dosage": "not reported",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Isopropyl-β-D-thiogalactoside (IPTG)",
+   "species": "Drosophila melanogaster",
+   "strain": "white Dahomey (wDah), colonized with E. coli OP50 overexpressing Crp, holidic medium",
+   "dosage": "50 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Drosophila melanogaster",
+   "strain": "white Dahomey (wDah), SYA medium",
+   "dosage": "1 mM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Drosophila melanogaster",
+   "strain": "white Dahomey (wDah), SYA medium",
+   "dosage": "2.5 mM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Drosophila melanogaster",
+   "strain": "white Dahomey (wDah), SYA medium",
+   "dosage": "10 mM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Agmatine",
+   "species": "Drosophila melanogaster",
+   "strain": "white Dahomey (wDah), SYA medium",
+   "dosage": "25 mM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

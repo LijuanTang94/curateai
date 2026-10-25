@@ -1,0 +1,71 @@
+{
+ "pmcid": "PMC6270785",
+ "fed_pmcid": "PMC6270785",
+ "model": "claude-sonnet-5",
+ "chars": 23591,
+ "truncated": false,
+ "prompt_tokens": 75174,
+ "seconds": 104.0,
+ "output_tokens": 10942,
+ "cost_usd": 0.2865358,
+ "json_complete": true,
+ "n_rows_raw": 5,
+ "raw": "{\"experiments\": [{\"compound\": \"Glyceollin I\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4742 (MAT\\u03b1 his3\\u03941 leu2\\u03940 lys2\\u03940 ura3\\u03940)\", \"dosage\": \"12.5 nM\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"40\", \"average_lifespan_evidence\": \"[Section 2.2, Results and Discussion] \\\"under normal condition (2% glucose), glyceollin I in the range of 5 nM to 1.25 \\u00b5M can extend life span (p < 0.05). The optimum concentration is at 12.5 nM, affording a maximum life span extension by 40% relative to the control.\\\" (also reiterated in Section 2.3: \\\"glyceollin I had the maximum CLS extension of only 40% relative to the control\\\")\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Glyceollin I\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4742 (MAT\\u03b1 his3\\u03941 leu2\\u03940 lys2\\u03940 ura3\\u03940)\", \"dosage\": \"12.5 nM (under CR condition, 0.5% glucose medium)\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Glyceollin I\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4742 (MAT\\u03b1 his3\\u03941 leu2\\u03940 lys2\\u03940 ura3\\u03940)\", \"dosage\": \"1.25 \\u00b5M to 100 \\u00b5M (normal condition, 2% glucose)\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Glyceollin II\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4742 (MAT\\u03b1 his3\\u03941 leu2\\u03940 lys2\\u03940 ura3\\u03940)\", \"dosage\": \"5 nM to 150 \\u00b5M (normal condition, 2% glucose)\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Glyceollin III\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4742 (MAT\\u03b1 his3\\u03941 leu2\\u03940 lys2\\u03940 ura3\\u03940)\", \"dosage\": \"5 nM to 150 \\u00b5M (normal condition, 2% glucose)\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 (MATα his3Δ1 leu2Δ0 lys2Δ0 ura3Δ0)",
+   "dosage": "12.5 nM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "40",
+   "average_lifespan_evidence": "[Section 2.2, Results and Discussion] \"under normal condition (2% glucose), glyceollin I in the range of 5 nM to 1.25 µM can extend life span (p < 0.05). The optimum concentration is at 12.5 nM, affording a maximum life span extension by 40% relative to the control.\" (also reiterated in Section 2.3: \"glyceollin I had the maximum CLS extension of only 40% relative to the control\")",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 (MATα his3Δ1 leu2Δ0 lys2Δ0 ura3Δ0)",
+   "dosage": "12.5 nM (under CR condition, 0.5% glucose medium)",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Glyceollin I",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 (MATα his3Δ1 leu2Δ0 lys2Δ0 ura3Δ0)",
+   "dosage": "1.25 µM to 100 µM (normal condition, 2% glucose)",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Glyceollin II",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 (MATα his3Δ1 leu2Δ0 lys2Δ0 ura3Δ0)",
+   "dosage": "5 nM to 150 µM (normal condition, 2% glucose)",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Glyceollin III",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 (MATα his3Δ1 leu2Δ0 lys2Δ0 ura3Δ0)",
+   "dosage": "5 nM to 150 µM (normal condition, 2% glucose)",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

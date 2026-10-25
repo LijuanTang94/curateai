@@ -1,0 +1,202 @@
+{
+ "pmcid": "PMC5741975",
+ "fed_pmcid": "PMC5741975",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v3",
+ "chars": 79696,
+ "truncated": false,
+ "prompt_tokens": 163173,
+ "seconds": 742.8,
+ "output_tokens": 42056,
+ "cost_usd": 0.8016086,
+ "json_complete": true,
+ "n_rows_raw": 11,
+ "verification": {
+  "rows_checked": 11,
+  "rows_failed": 6,
+  "problems": [
+   [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper"
+   ],
+   [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "median_lifespan_change_percent: value not in quote and not computable from it",
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.7675088000000001,
+  "retry_rows_returned": 6,
+  "rows_still_failing": 0
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"0.5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (arbutin added to OP50 food from birth, 20\\u00b0C NGM plates, normal lifespan assay)\", \"mean_lifespan_change_percent\": \"2.54\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: computed mean survival days from individual-worm data: control (0 mM) mean=15.91 days (n=147, sum=2339), 0.5 mM mean=16.31 days (n=123, sum=2006); median: control=17 days, 0.5 mM=17 days. Text states low doses extended lifespan 'in a dose-dependent manner' but gives no exact number for 0.5 mM.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: longest-surviving worm = 22 days in both control and 0.5 mM groups.\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"2.5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (arbutin added to OP50 food from birth, 20\\u00b0C NGM plates, normal lifespan assay)\", \"mean_lifespan_change_percent\": \"9.12\", \"median_lifespan_change_percent\": \"5.88\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: computed mean survival days from individual-worm data: control (0 mM) mean=15.91 days (n=147), 2.5 mM mean=17.36 days (n=152, sum=2638); median: control=17 days, 2.5 mM=18 days. Text: 'Low concentrations of arbutin showed dose-related lifespan-extending effects' but no exact number given for 2.5 mM in text.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: longest-surviving worm = 22 days in both control and 2.5 mM groups.\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (arbutin added to OP50 food from birth, 20\\u00b0C NGM plates, normal lifespan assay)\", \"mean_lifespan_change_percent\": \"11.89\", \"median_lifespan_change_percent\": \"5.88\", \"average_lifespan_evidence\": \"[Results] 'with the maximum effect observed at 5 mM (extending worm average lifespan by 11.89%)'. Cross-check from [Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1 individual survival-day data: control mean=15.91 days (n=147), 5 mM mean=17.81 days (n=159), giving ~11.9% increase; median: control=17 days, 5 mM=18 days (not stated in text, computed from raw data).\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: longest-surviving worm = 22 days in both control and 5 mM groups.\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (arbutin added to OP50 food from birth, 20\\u00b0C NGM plates, normal lifespan assay)\", \"mean_lifespan_change_percent\": \"-8.16\", \"median_lifespan_change_percent\": \"-11.76\", \"average_lifespan_evidence\": \"[Results/Discussion] 'worms treated with 10 mM and 20 mM arbutin died earlier than controls, indicating that 10 mM and 20 mM arbutin exhibited toxic effects'. Computed from [Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: control mean=15.91 days (n=147), 10 mM mean=14.61 days (n=186, sum=2717); median: control=17 days, 10 mM=15 days.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: longest-surviving worm = 22 days in both control and 10 mM groups.\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"20 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (arbutin added to OP50 food from birth, 20\\u00b0C NGM plates, normal lifespan assay)\", \"mean_lifespan_change_percent\": \"-12.97\", \"median_lifespan_change_percent\": \"-17.65\", \"average_lifespan_evidence\": \"[Results/Discussion] '10 mM and 20 mM arbutin exhibited toxicity'/'exhibited toxic effects on worms'. Computed from [Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: control mean=15.91 days (n=147), 20 mM mean=13.84 days (n=159, sum=2201); median: control=17 days, 20 mM=14 days.\", \"maximum_lifespan_change_percent\": \"-4.55\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: longest-surviving worm = 22 days (control) vs 21 days (20 mM).\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"heat shock stress (worms pretreated with arbutin from birth to 120 h at 20\\u00b0C, then transferred to 35\\u00b0C, survival hours recorded)\", \"mean_lifespan_change_percent\": \"12.43\", \"median_lifespan_change_percent\": \"25\", \"average_lifespan_evidence\": \"[Fig. 2A / Results] 'The survival rate of animals pretreated with 5 mM arbutin...had significantly increased relative to the control under 35\\u00b0C stress' (p<0.05). Computed from [Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: control mean=6.63 h (n=84, sum=557), 5 mM mean=7.45 h (n=66, sum=492); median: control=6 h, 5 mM=7.5 h.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: longest surviving worm after heat shock = 11 h in both control and 5 mM groups.\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"oxidative stress (200 \\u00b5M juglone, worms pretreated with arbutin from birth to 120 h, exposed from second day of adulthood)\", \"mean_lifespan_change_percent\": \"34.22\", \"median_lifespan_change_percent\": \"60\", \"average_lifespan_evidence\": \"[Fig. 2B / Results] '5 mM arbutin pretreatment also enhanced survival rate compared to untreated worms under oxidative stress conditions induced by juglone' (p<0.0001). Computed from [Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: control mean=5.88 h (n=90, sum=529), 5 mM mean=7.89 h (n=90, sum=710); median: control=5 h, 5 mM=8 h.\", \"maximum_lifespan_change_percent\": \"8.33\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: longest surviving worm after juglone = 12 h (control) vs 13 h (5 mM).\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"UV irradiation stress (254 nm UVC, 1,000 J/m2 for 8 min 40 s, worms pretreated with arbutin from birth to 120 h)\", \"mean_lifespan_change_percent\": \"25.26\", \"median_lifespan_change_percent\": \"16.67\", \"average_lifespan_evidence\": \"[Fig. 2C / Results] '5 mM arbutin pretreatment significantly improved animals' resistance to UV-irradiation relative to the control' (p<0.0001). Computed from [Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: control mean=63.27 h (n=66, sum=4176), 5 mM mean=79.25 h (n=96, sum=7608); median: control=72 h, 5 mM=84 h.\", \"maximum_lifespan_change_percent\": \"12.5\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: longest surviving worm after UV = 96 h (control) vs 108 h (5 mM).\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 daf-16(mu86)I\", \"sex\": \"Hermaphrodite\", \"dosage\": \"5 mM\", \"condition\": \"heat shock stress (35\\u00b0C), same pretreatment protocol as N2, daf-16 mutant background\", \"mean_lifespan_change_percent\": \"-8.23\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Fig. 4A / Results] 'There was no survival significance between worms pretreated with and without arbutin after 35\\u00b0C heat shock (N=74 animals, p=0.6719)'. Computed from [Supplementary file peerj-05-4170-s004.xls] sheet Fig. 4: control mean=5.92 h (n=74, sum=438), 5 mM mean=5.43 h (n=74, sum=402); median: control=6 h, 5 mM=6 h.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls] sheet Fig. 4: longest surviving mutant worm after heat shock = 8 h in both control and 5 mM groups.\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 daf-16(mu86)I\", \"sex\": \"Hermaphrodite\", \"dosage\": \"5 mM\", \"condition\": \"oxidative stress (200 \\u00b5M juglone), same pretreatment protocol as N2, daf-16 mutant background\", \"mean_lifespan_change_percent\": \"0.16\", \"median_lifespan_change_percent\": \"8.33\", \"average_lifespan_evidence\": \"[Fig. 4B / Results] 'There was no survival significance between worms pretreated with and without arbutin after...exposure to 200 \\u00b5M juglone (N=96 animals, p=0.7941)'. Computed from [Supplementary file peerj-05-4170-s004.xls] sheet Fig. 4: control mean=6.36 h (n=96, sum=611), 5 mM mean=6.38 h (n=96, sum=612); median: control=6 h, 5 mM=6.5 h.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls] sheet Fig. 4: longest surviving mutant worm after juglone = 9 h in both control and 5 mM groups.\"}, {\"compound\": \"Arbutin (p-hydroxyphenyl-\\u03b2-D-glucopyranoside)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 daf-16(mu86)I\", \"sex\": \"Hermaphrodite\", \"dosage\": \"5 mM\", \"condition\": \"UV irradiation stress (1,000 J/m2), same pretreatment protocol as N2, daf-16 mutant background\", \"mean_lifespan_change_percent\": \"3.32\", \"median_lifespan_change_percent\": \"-14.29\", \"average_lifespan_evidence\": \"[Fig. 4C / Results] 'There was no survival significance between worms pretreated with and without arbutin after...UV irradiation at 1,000 J/m2 (N=85\\u201388 animals, p=0.1605)'. Computed from [Supplementary file peerj-05-4170-s004.xls] sheet Fig. 4: control mean=69.82 h (n=88, sum=6144), 5 mM mean=72.14 h (n=88, sum=6348); median: control=84 h, 5 mM=72 h.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls] sheet Fig. 4: longest surviving mutant worm after UV = 120 h in both control and 5 mM groups.\"}]}",
+ "experiments": [
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "0.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (arbutin added to OP50 food from birth, 20°C NGM plates, normal lifespan assay)",
+   "mean_lifespan_change_percent": "2.54",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: computed mean survival days from individual-worm data: control (0 mM) mean=15.91 days (n=147, sum=2339), 0.5 mM mean=16.31 days (n=123, sum=2006); median: control=17 days, 0.5 mM=17 days. Text states low doses extended lifespan 'in a dose-dependent manner' but gives no exact number for 0.5 mM.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: longest-surviving worm = 22 days in both control and 0.5 mM groups."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (arbutin added to OP50 food from birth, 20°C NGM plates, normal lifespan assay)",
+   "mean_lifespan_change_percent": "9.07",
+   "median_lifespan_change_percent": "5.88",
+   "average_lifespan_evidence": "[Results] 'Low concentrations of arbutin showed dose-related lifespan-extending effects, with the maximum effect observed at 5 mM (extending worm average lifespan by 11.89%), whereas 10 mM and 20 mM arbutin exhibited toxicity.' [Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] individual-worm survival-day data: control (0 mM) column sums to 2339 days over n=147 worms (mean=15.91 d); 2.5 mM column sums to 2638 days over n=152 worms (mean=17.36 d); median: control=17 days, 2.5 mM=18 days.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] longest-surviving worm = 22 days in both the control (0 mM) and 2.5 mM columns.",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (arbutin added to OP50 food from birth, 20°C NGM plates, normal lifespan assay)",
+   "mean_lifespan_change_percent": "11.89",
+   "median_lifespan_change_percent": "5.88",
+   "average_lifespan_evidence": "[Results] 'with the maximum effect observed at 5 mM (extending worm average lifespan by 11.89%)'. Cross-check from [Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1 individual survival-day data: control mean=15.91 days (n=147), 5 mM mean=17.81 days (n=159), giving ~11.9% increase; median: control=17 days, 5 mM=18 days (not stated in text, computed from raw data).",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: longest-surviving worm = 22 days in both control and 5 mM groups."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (arbutin added to OP50 food from birth, 20°C NGM plates, normal lifespan assay)",
+   "mean_lifespan_change_percent": "-8.16",
+   "median_lifespan_change_percent": "-11.76",
+   "average_lifespan_evidence": "[Results/Discussion] 'worms treated with 10 mM and 20 mM arbutin died earlier than controls, indicating that 10 mM and 20 mM arbutin exhibited toxic effects'. Computed from [Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: control mean=15.91 days (n=147), 10 mM mean=14.61 days (n=186, sum=2717); median: control=17 days, 10 mM=15 days.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls] sheet Fig. 1: longest-surviving worm = 22 days in both control and 10 mM groups."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "20 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (arbutin added to OP50 food from birth, 20°C NGM plates, normal lifespan assay)",
+   "mean_lifespan_change_percent": "-13.00",
+   "median_lifespan_change_percent": "-17.65",
+   "average_lifespan_evidence": "[Discussion] 'Conversely, worms treated with 10 mM and 20 mM arbutin died earlier than controls, indicating that 10 mM and 20 mM arbutin exhibited toxic effects on worms.' [Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] individual-worm survival-day data: control (0 mM) column sums to 2339 days over n=147 worms (mean=15.91 d); 20 mM column sums to 2201 days over n=159 worms (mean=13.84 d); median: control=17 days, 20 mM=14 days.",
+   "maximum_lifespan_change_percent": "-4.55",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] longest-surviving worm = 22 days (control, 0 mM) vs 21 days (20 mM).",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "heat shock stress (worms pretreated with arbutin from birth to 120 h at 20°C, then transferred to 35°C, survival hours recorded)",
+   "mean_lifespan_change_percent": "12.17",
+   "median_lifespan_change_percent": "16.67",
+   "average_lifespan_evidence": "[Figure 2 caption / Results] 'Worms pretreated with arbutin survived significantly longer than control after (A) 35 °C heat shock (N = 66–84 animals, p < 0.05).' [Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] individual-worm survival-hour data after heat shock: control (0 mM) column sums to 556 h over n=84 worms (mean=6.62 h); 5 mM column sums to 490 h over n=66 worms (mean=7.42 h); median: control=6 h, 5 mM=7 h.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] longest-surviving worm after heat shock = 11 h in both the control (0 mM) and 5 mM columns.",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "oxidative stress (200 µM juglone, worms pretreated with arbutin from birth to 120 h, exposed from second day of adulthood)",
+   "mean_lifespan_change_percent": "34.22",
+   "median_lifespan_change_percent": "60",
+   "average_lifespan_evidence": "[Fig. 2B / Results] '5 mM arbutin pretreatment also enhanced survival rate compared to untreated worms under oxidative stress conditions induced by juglone' (p<0.0001). Computed from [Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: control mean=5.88 h (n=90, sum=529), 5 mM mean=7.89 h (n=90, sum=710); median: control=5 h, 5 mM=8 h.",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: longest surviving worm after juglone = 12 h (control) vs 13 h (5 mM)."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "UV irradiation stress (254 nm UVC, 1,000 J/m2 for 8 min 40 s, worms pretreated with arbutin from birth to 120 h)",
+   "mean_lifespan_change_percent": "25.26",
+   "median_lifespan_change_percent": "16.67",
+   "average_lifespan_evidence": "[Fig. 2C / Results] '5 mM arbutin pretreatment significantly improved animals' resistance to UV-irradiation relative to the control' (p<0.0001). Computed from [Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: control mean=63.27 h (n=66, sum=4176), 5 mM mean=79.25 h (n=96, sum=7608); median: control=72 h, 5 mM=84 h.",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls] sheet Fig. 2: longest surviving worm after UV = 96 h (control) vs 108 h (5 mM)."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 daf-16(mu86)I",
+   "sex": "Hermaphrodite",
+   "dosage": "5 mM",
+   "condition": "heat shock stress (35°C), same pretreatment protocol as N2, daf-16 mutant background",
+   "mean_lifespan_change_percent": "-7.57",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Figure 4 caption] 'There was no survival significance between worms pretreated with and without arbutin after (A) 35 °C heat shock (N = 74 animals, p = 0.6719).' [Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] individual mutant-worm survival-hour data after heat shock: control (0 mM) column sums to 436 h over n=74 worms (mean=5.89 h); 5 mM column sums to 403 h over n=74 worms (mean=5.45 h); median = 6 h in both groups.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] longest-surviving mutant worm after heat shock = 8 h in both the control (0 mM) and 5 mM columns.",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 daf-16(mu86)I",
+   "sex": "Hermaphrodite",
+   "dosage": "5 mM",
+   "condition": "oxidative stress (200 µM juglone), same pretreatment protocol as N2, daf-16 mutant background",
+   "mean_lifespan_change_percent": "0.99",
+   "median_lifespan_change_percent": "8.33",
+   "average_lifespan_evidence": "[Figure 4 caption] 'There was no survival significance between worms pretreated with and without arbutin after ... (B) exposure to 200 µM juglone (N = 96 animals, p = 0.7941).' [Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] individual mutant-worm survival-hour data after juglone exposure: control (0 mM) column sums to 604 h over n=96 worms (mean=6.29 h); 5 mM column sums to 610 h over n=96 worms (mean=6.35 h); median: control=6 h, 5 mM=6.5 h.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] longest-surviving mutant worm after juglone = 9 h in both the control (0 mM) and 5 mM columns.",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 daf-16(mu86)I",
+   "sex": "Hermaphrodite",
+   "dosage": "5 mM",
+   "condition": "UV irradiation stress (1,000 J/m2), same pretreatment protocol as N2, daf-16 mutant background",
+   "mean_lifespan_change_percent": "7.70",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Figure 4 caption] 'There was no survival significance between worms pretreated with and without arbutin after ... (C) UV irradiation at 1,000 J/m2 (N = 85–88 animals, p = 0.1605).' [Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] individual mutant-worm survival-hour data after UV irradiation: control (0 mM) column has non-blank entries for only n=85 worms, summing to 5844 h (mean=68.75 h); 5 mM column has n=88 worms, summing to 6516 h (mean=74.05 h); median = 72 h in both groups.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] longest-surviving mutant worm after UV = 120 h in both the control (0 mM) and 5 mM columns.",
+   "_retried": true,
+   "_failed_check": []
+  }
+ ]
+}

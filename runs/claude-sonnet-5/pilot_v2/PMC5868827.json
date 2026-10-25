@@ -1,0 +1,49 @@
+{
+ "pmcid": "PMC5868827",
+ "fed_pmcid": "PMC5868827",
+ "model": "claude-sonnet-5",
+ "chars": 24034,
+ "truncated": false,
+ "prompt_tokens": 33345,
+ "seconds": 16.0,
+ "output_tokens": 1730,
+ "cost_usd": 0.118072,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "raw": "{\"experiments\": [{\"compound\": \"ASSNAC (S-allylmercapto-N-acetylcysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II; fem-1(hc17) IV)\", \"dosage\": \"0.5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"8.4\", \"average_lifespan_evidence\": \"[Table 1] \\\"Phosphate buffer 22.90 \\u00b1 0.59 ... ASSNAC 0.5 mM 24.82 \\u00b1 0.63, Change of Mean Lifespan 1.08, p<0.0290\\\"; computed as (24.82-22.90)/22.90*100 = 8.4%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"ASSNAC (S-allylmercapto-N-acetylcysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II; fem-1(hc17) IV)\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"15.5\", \"average_lifespan_evidence\": \"[Abstract]/[Results > ASSNAC effect on C. elegans lifespan]/[Table 1] \\\"Mean lifespan was increased in treated cultures to 26.45 \\u00b1 0.64 days compared to 22.90 \\u00b1 0.59 days in control; log-rank p \\u2264 0.001\\\"; computed as (26.45-22.90)/22.90*100 = 15.5%\", \"maximum_lifespan_change_percent\": \"11.1\", \"maximum_lifespan_evidence\": \"[Abstract]/[Results > ASSNAC effect on C. elegans lifespan] \\\"with maximal lifespan of 40 versus 36 days, respectively\\\"; computed as (40-36)/36*100 = 11.1%\"}, {\"compound\": \"ASSNAC (S-allylmercapto-N-acetylcysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II; fem-1(hc17) IV)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"14.2\", \"average_lifespan_evidence\": \"[Table 1] \\\"ASSNAC 5 mM 26.16 \\u00b1 0.63, Change of Mean Lifespan 1.14, p<0.0002\\\"; computed as (26.16-22.90)/22.90*100 = 14.2%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "ASSNAC (S-allylmercapto-N-acetylcysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II; fem-1(hc17) IV)",
+   "dosage": "0.5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "8.4",
+   "average_lifespan_evidence": "[Table 1] \"Phosphate buffer 22.90 ± 0.59 ... ASSNAC 0.5 mM 24.82 ± 0.63, Change of Mean Lifespan 1.08, p<0.0290\"; computed as (24.82-22.90)/22.90*100 = 8.4%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "ASSNAC (S-allylmercapto-N-acetylcysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II; fem-1(hc17) IV)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "15.5",
+   "average_lifespan_evidence": "[Abstract]/[Results > ASSNAC effect on C. elegans lifespan]/[Table 1] \"Mean lifespan was increased in treated cultures to 26.45 ± 0.64 days compared to 22.90 ± 0.59 days in control; log-rank p ≤ 0.001\"; computed as (26.45-22.90)/22.90*100 = 15.5%",
+   "maximum_lifespan_change_percent": "11.1",
+   "maximum_lifespan_evidence": "[Abstract]/[Results > ASSNAC effect on C. elegans lifespan] \"with maximal lifespan of 40 versus 36 days, respectively\"; computed as (40-36)/36*100 = 11.1%"
+  },
+  {
+   "compound": "ASSNAC (S-allylmercapto-N-acetylcysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II; fem-1(hc17) IV)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "14.2",
+   "average_lifespan_evidence": "[Table 1] \"ASSNAC 5 mM 26.16 ± 0.63, Change of Mean Lifespan 1.14, p<0.0002\"; computed as (26.16-22.90)/22.90*100 = 14.2%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

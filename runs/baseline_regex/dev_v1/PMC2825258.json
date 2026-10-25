@@ -1,0 +1,71 @@
+{
+ "pmcid": "PMC2825258",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "SQDB",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "11.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegans fed with SQDB (100 µg/ml in food), mean life span of the worms was significantly prolonged by 11.7% (mean life span 22.3 days, n = 3 independent experiments, total 555 worms, p = 0.0004, Table",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "SQDB",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "10 µg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "11.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegans fed with SQDB (100 µg/ml in food), mean life span of the worms was significantly prolonged by 11.7% (mean life span 22.3 days, n = 3 independent experiments, total 555 worms, p = 0.0004, Table",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "SQDB",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "11.7%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "11.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegans fed with SQDB (100 µg/ml in food), mean life span of the worms was significantly prolonged by 11.7% (mean life span 22.3 days, n = 3 independent experiments, total 555 worms, p = 0.0004, Table",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "SQDB",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0.1%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "11.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegans fed with SQDB (100 µg/ml in food), mean life span of the worms was significantly prolonged by 11.7% (mean life span 22.3 days, n = 3 independent experiments, total 555 worms, p = 0.0004, Table",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "SQDB",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "11.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegans fed with SQDB (100 µg/ml in food), mean life span of the worms was significantly prolonged by 11.7% (mean life span 22.3 days, n = 3 independent experiments, total 555 worms, p = 0.0004, Table",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

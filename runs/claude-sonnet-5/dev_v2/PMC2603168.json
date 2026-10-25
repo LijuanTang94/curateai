@@ -1,0 +1,84 @@
+{
+ "pmcid": "PMC2603168",
+ "fed_pmcid": "PMC2603168",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 28863,
+ "truncated": false,
+ "prompt_tokens": 34412,
+ "seconds": 54.2,
+ "output_tokens": 6223,
+ "cost_usd": 0.16726999999999997,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"\\u03b1-lipoic acid (LA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II]\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"21\", \"average_lifespan_evidence\": \"[3. Results > 3.2. Antioxidants that enhance lifespan] \\\"\\u03b1-lipoic acid increased survival in five of six trials at a concentration of 1mM (log rank test; p \\u22640.0043). Median lifespan was increased by on average 21%.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[3. Results > 3.2. Antioxidants that enhance lifespan] \\\"Interestingly, there appears to be little effect on maximum survival leading to a \\u201csquaring\\u201d of the survival curve.\\\" (no numeric value given)\"}, {\"compound\": \"Propyl gallate (PG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II]\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"12\", \"average_lifespan_evidence\": \"[3. Results > 3.2. Antioxidants that enhance lifespan] \\\"A similar trend was apparent for worms treated with PG which increased lifespan in two of three trails at 1mM (p<0.003) and at 50\\u03bcM in one trial (p = 0.018). Where significant, PG-treatment increased median lifespan by 12%.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Propyl gallate (PG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II]\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"12\", \"average_lifespan_evidence\": \"[3. Results > 3.2. Antioxidants that enhance lifespan] \\\"A similar trend was apparent for worms treated with PG which increased lifespan in two of three trails at 1mM (p<0.003) and at 50\\u03bcM in one trial (p = 0.018). Where significant, PG-treatment increased median lifespan by 12%.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Trolox\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II]\", \"dosage\": \"0.6 mM to 3 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"31\", \"average_lifespan_evidence\": \"[3. Results > 3.2. Antioxidants that enhance lifespan] \\\"Trolox increased median lifespan on average by 31% in all four trials at concentrations from 0.6mM to 3mM (p<0.0001).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[3. Results > 3.2. Antioxidants that enhance lifespan] \\\"Maximum lifespan was also significantly increased (Figure 2; Table 3).\\\" (increase confirmed but no numeric percent given in text)\"}, {\"compound\": \"Taxifolin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II]\", \"dosage\": \"820 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"51\", \"average_lifespan_evidence\": \"[3. Results > 3.2. Antioxidants that enhance lifespan] \\\"Taxifolin at 820 \\u03bcM increased median lifespan on average by 51% in all three trails (p<0.0001)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taxifolin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II]\", \"dosage\": \"lower concentrations than 820 \\u03bcM (exact value not specified)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[3. Results > 3.2. Antioxidants that enhance lifespan] \\\"...and also increased median lifespan in two other trials at lower concentrations (p\\u22640.032) (Figure 2; Table 3).\\\" (magnitude not given)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "α-lipoic acid (LA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II]",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "21",
+   "average_lifespan_evidence": "[3. Results > 3.2. Antioxidants that enhance lifespan] \"α-lipoic acid increased survival in five of six trials at a concentration of 1mM (log rank test; p ≤0.0043). Median lifespan was increased by on average 21%.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[3. Results > 3.2. Antioxidants that enhance lifespan] \"Interestingly, there appears to be little effect on maximum survival leading to a “squaring” of the survival curve.\" (no numeric value given)"
+  },
+  {
+   "compound": "Propyl gallate (PG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II]",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "12",
+   "average_lifespan_evidence": "[3. Results > 3.2. Antioxidants that enhance lifespan] \"A similar trend was apparent for worms treated with PG which increased lifespan in two of three trails at 1mM (p<0.003) and at 50μM in one trial (p = 0.018). Where significant, PG-treatment increased median lifespan by 12%.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Propyl gallate (PG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II]",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "12",
+   "average_lifespan_evidence": "[3. Results > 3.2. Antioxidants that enhance lifespan] \"A similar trend was apparent for worms treated with PG which increased lifespan in two of three trails at 1mM (p<0.003) and at 50μM in one trial (p = 0.018). Where significant, PG-treatment increased median lifespan by 12%.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Trolox",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II]",
+   "dosage": "0.6 mM to 3 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "31",
+   "average_lifespan_evidence": "[3. Results > 3.2. Antioxidants that enhance lifespan] \"Trolox increased median lifespan on average by 31% in all four trials at concentrations from 0.6mM to 3mM (p<0.0001).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[3. Results > 3.2. Antioxidants that enhance lifespan] \"Maximum lifespan was also significantly increased (Figure 2; Table 3).\" (increase confirmed but no numeric percent given in text)"
+  },
+  {
+   "compound": "Taxifolin",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II]",
+   "dosage": "820 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "51",
+   "average_lifespan_evidence": "[3. Results > 3.2. Antioxidants that enhance lifespan] \"Taxifolin at 820 μM increased median lifespan on average by 51% in all three trails (p<0.0001)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taxifolin",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II]",
+   "dosage": "lower concentrations than 820 μM (exact value not specified)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[3. Results > 3.2. Antioxidants that enhance lifespan] \"...and also increased median lifespan in two other trials at lower concentrations (p≤0.032) (Figure 2; Table 3).\" (magnitude not given)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

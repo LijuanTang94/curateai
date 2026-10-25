@@ -1,0 +1,139 @@
+{
+ "pmcid": "PMC5741975",
+ "fed_pmcid": "PMC5741975",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 79696,
+ "truncated": false,
+ "prompt_tokens": 172032,
+ "seconds": 348.7,
+ "output_tokens": 51499,
+ "cost_usd": 0.9331351999999999,
+ "json_complete": true,
+ "n_rows_raw": 11,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"0.5 mM (in E. coli OP50 food, from birth)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"2.5\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual worm survival-day data: mean whole survival days = 16.31 (n=123, 0.5 mM group) vs control mean = 15.91 (n=147, 0 mM group); (16.31-15.91)/15.91*100 = 2.5%.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 22.0 (0.5 mM group) vs 22.0 (0 mM control group); (22-22)/22*100 = 0%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"2.5 mM (in E. coli OP50 food, from birth)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"9.08\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual worm survival-day data: mean whole survival days = 17.36 (n=152, 2.5 mM group) vs control mean = 15.91 (n=147, 0 mM group); (17.36-15.91)/15.91*100 = 9.08%.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 22.0 (2.5 mM group) vs 22.0 (0 mM control group); (22-22)/22*100 = 0%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"5 mM (in E. coli OP50 food, from birth)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"11.89\", \"average_lifespan_evidence\": \"[Results > Arbutin extends lifespan of C. elegans under normal culture conditions] \\\"Low concentrations of arbutin showed dose-related lifespan-extending effects, with the maximum effect observed at 5 mM (extending worm average lifespan by 11.89%)\\\". Cross-check via [Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1]: computed mean = 17.81 days (n=159, 5 mM) vs control mean = 15.91 days (n=147), giving ~11.90%, consistent with the reported figure.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 22.0 (5 mM group) vs 22.0 (0 mM control group); (22-22)/22*100 = 0%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"10 mM (in E. coli OP50 food, from birth)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-8.19\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual worm survival-day data: mean whole survival days = 14.61 (n=186, 10 mM group) vs control mean = 15.91 (n=147, 0 mM group); (14.61-15.91)/15.91*100 = -8.19%. Consistent with text: \\\"10 mM and 20 mM arbutin exhibited toxicity\\\" and \\\"worms treated with 10 mM and 20 mM arbutin died earlier than controls\\\".\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 22.0 (10 mM group) vs 22.0 (0 mM control group); (22-22)/22*100 = 0%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"20 mM (in E. coli OP50 food, from birth)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-13.00\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual worm survival-day data: mean whole survival days = 13.84 (n=159, 20 mM group) vs control mean = 15.91 (n=147, 0 mM group); (13.84-15.91)/15.91*100 = -13.00%. Consistent with text: \\\"10 mM and 20 mM arbutin exhibited toxicity\\\".\", \"maximum_lifespan_change_percent\": \"-4.55\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 21.0 (20 mM group) vs 22.0 (0 mM control group); (21-22)/22*100 = -4.55%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"5 mM, pretreatment from birth to 120 h, then 35 \\u00b0C heat-shock survival assay\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"11.97\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data after heat shock: mean survival = 7.42 h (n=66, 5 mM) vs control mean = 6.63 h (n=84, 0 mM); (7.42-6.63)/6.63*100 = 11.97%. Text: \\\"Worms pretreated with arbutin survived significantly longer than control after (A) 35 \\u00b0C heat shock (N = 66\\u201384 animals, p < 0.05)\\\".\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed: maximum survival hours after heat shock = 11.0 (5 mM) vs 11.0 (0 mM control); (11-11)/11*100 = 0%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"5 mM, pretreatment from birth to 120 h, then 200 \\u00b5M juglone oxidative-stress survival assay\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"34.72\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data after juglone exposure: mean survival = 7.93 h (n=90, 5 mM) vs control mean = 5.89 h (n=90, 0 mM); (7.93-5.89)/5.89*100 = 34.72%. Text: \\\"5 mM arbutin pretreatment also enhanced survival rate compared to untreated worms under oxidative stress conditions induced by juglone\\\" (Fig. 2B, p<0.0001).\", \"maximum_lifespan_change_percent\": \"8.33\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed: maximum survival hours after juglone = 13.0 (5 mM) vs 12.0 (0 mM control); (13-12)/12*100 = 8.33%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"5 mM, pretreatment from birth to 120 h, then UV irradiation (1,000 J/m2) survival assay\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"23.37\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data after UV irradiation: mean survival = 79.25 h (n=96, 5 mM) vs control mean = 64.24 h (n=68, 0 mM); (79.25-64.24)/64.24*100 = 23.37%. Text: \\\"5 mM arbutin pretreatment significantly improved animals\\u2019 resistance to UV-irradiation relative to the control\\\" (Fig. 2C, p<0.0001).\", \"maximum_lifespan_change_percent\": \"12.5\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed: maximum survival hours after UV irradiation = 108.0 (5 mM) vs 96.0 (0 mM control); (108-96)/96*100 = 12.5%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 (daf-16(mu86)I)\", \"dosage\": \"5 mM, pretreatment from birth to 120 h, then 35 \\u00b0C heat-shock survival assay\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-7.57\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data after heat shock: mean survival = 5.45 h (n=74, 5 mM) vs control mean = 5.89 h (n=74, 0 mM); (5.45-5.89)/5.89*100 = -7.57%. Text: \\\"There was no survival significance between worms pretreated with and without arbutin after (A) 35 \\u00b0C heat shock (N = 74 animals, p = 0.6719)\\\".\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed: maximum survival hours after heat shock = 8.0 (5 mM) vs 8.0 (0 mM control); (8-8)/8*100 = 0%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 (daf-16(mu86)I)\", \"dosage\": \"5 mM, pretreatment from birth to 120 h, then 200 \\u00b5M juglone oxidative-stress survival assay\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"0.99\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data after juglone exposure: mean survival = 6.375 h (n=96, 5 mM) vs control mean = 6.31 h (n=96, 0 mM); (6.375-6.31)/6.31*100 = 0.99%. Text: \\\"there was no difference between lifespan of 5 mM arbutin treated and untreated mutant CF1038 under three kinds of stressors\\\"; Fig. 4B p = 0.7941.\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed: maximum survival hours after juglone = 9.0 (5 mM) vs 9.0 (0 mM control); (9-9)/9*100 = 0%.\"}, {\"compound\": \"Arbutin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 (daf-16(mu86)I)\", \"dosage\": \"5 mM, pretreatment from birth to 120 h, then UV irradiation (1,000 J/m2) survival assay\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"7.44\", \"average_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data after UV irradiation: mean survival = 71.59 h (n=88, 5 mM) vs control mean = 66.64 h (n=85, 0 mM); (71.59-66.64)/66.64*100 = 7.44%. Text: \\\"There was no survival significance between worms pretreated with and without arbutin after ... (C) UV irradiation at 1,000 J/m2 (N = 85\\u201388 animals, p = 0.1605)\\\".\", \"maximum_lifespan_change_percent\": \"11.11\", \"maximum_lifespan_evidence\": \"[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed: maximum survival hours after UV irradiation = 120.0 (5 mM) vs 108.0 (0 mM control); (120-108)/108*100 = 11.11%.\"}]}",
+ "experiments": [
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "0.5 mM (in E. coli OP50 food, from birth)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "2.5",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual worm survival-day data: mean whole survival days = 16.31 (n=123, 0.5 mM group) vs control mean = 15.91 (n=147, 0 mM group); (16.31-15.91)/15.91*100 = 2.5%.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 22.0 (0.5 mM group) vs 22.0 (0 mM control group); (22-22)/22*100 = 0%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2.5 mM (in E. coli OP50 food, from birth)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "9.08",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual worm survival-day data: mean whole survival days = 17.36 (n=152, 2.5 mM group) vs control mean = 15.91 (n=147, 0 mM group); (17.36-15.91)/15.91*100 = 9.08%.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 22.0 (2.5 mM group) vs 22.0 (0 mM control group); (22-22)/22*100 = 0%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM (in E. coli OP50 food, from birth)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "11.89",
+   "average_lifespan_evidence": "[Results > Arbutin extends lifespan of C. elegans under normal culture conditions] \"Low concentrations of arbutin showed dose-related lifespan-extending effects, with the maximum effect observed at 5 mM (extending worm average lifespan by 11.89%)\". Cross-check via [Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1]: computed mean = 17.81 days (n=159, 5 mM) vs control mean = 15.91 days (n=147), giving ~11.90%, consistent with the reported figure.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 22.0 (5 mM group) vs 22.0 (0 mM control group); (22-22)/22*100 = 0%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 mM (in E. coli OP50 food, from birth)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-8.19",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual worm survival-day data: mean whole survival days = 14.61 (n=186, 10 mM group) vs control mean = 15.91 (n=147, 0 mM group); (14.61-15.91)/15.91*100 = -8.19%. Consistent with text: \"10 mM and 20 mM arbutin exhibited toxicity\" and \"worms treated with 10 mM and 20 mM arbutin died earlier than controls\".",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 22.0 (10 mM group) vs 22.0 (0 mM control group); (22-22)/22*100 = 0%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "20 mM (in E. coli OP50 food, from birth)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-13.00",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual worm survival-day data: mean whole survival days = 13.84 (n=159, 20 mM group) vs control mean = 15.91 (n=147, 0 mM group); (13.84-15.91)/15.91*100 = -13.00%. Consistent with text: \"10 mM and 20 mM arbutin exhibited toxicity\".",
+   "maximum_lifespan_change_percent": "-4.55",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed: maximum whole survival days = 21.0 (20 mM group) vs 22.0 (0 mM control group); (21-22)/22*100 = -4.55%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM, pretreatment from birth to 120 h, then 35 °C heat-shock survival assay",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "11.97",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data after heat shock: mean survival = 7.42 h (n=66, 5 mM) vs control mean = 6.63 h (n=84, 0 mM); (7.42-6.63)/6.63*100 = 11.97%. Text: \"Worms pretreated with arbutin survived significantly longer than control after (A) 35 °C heat shock (N = 66–84 animals, p < 0.05)\".",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed: maximum survival hours after heat shock = 11.0 (5 mM) vs 11.0 (0 mM control); (11-11)/11*100 = 0%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM, pretreatment from birth to 120 h, then 200 µM juglone oxidative-stress survival assay",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "34.72",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data after juglone exposure: mean survival = 7.93 h (n=90, 5 mM) vs control mean = 5.89 h (n=90, 0 mM); (7.93-5.89)/5.89*100 = 34.72%. Text: \"5 mM arbutin pretreatment also enhanced survival rate compared to untreated worms under oxidative stress conditions induced by juglone\" (Fig. 2B, p<0.0001).",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed: maximum survival hours after juglone = 13.0 (5 mM) vs 12.0 (0 mM control); (13-12)/12*100 = 8.33%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM, pretreatment from birth to 120 h, then UV irradiation (1,000 J/m2) survival assay",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "23.37",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data after UV irradiation: mean survival = 79.25 h (n=96, 5 mM) vs control mean = 64.24 h (n=68, 0 mM); (79.25-64.24)/64.24*100 = 23.37%. Text: \"5 mM arbutin pretreatment significantly improved animals’ resistance to UV-irradiation relative to the control\" (Fig. 2C, p<0.0001).",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed: maximum survival hours after UV irradiation = 108.0 (5 mM) vs 96.0 (0 mM control); (108-96)/96*100 = 12.5%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I)",
+   "dosage": "5 mM, pretreatment from birth to 120 h, then 35 °C heat-shock survival assay",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-7.57",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data after heat shock: mean survival = 5.45 h (n=74, 5 mM) vs control mean = 5.89 h (n=74, 0 mM); (5.45-5.89)/5.89*100 = -7.57%. Text: \"There was no survival significance between worms pretreated with and without arbutin after (A) 35 °C heat shock (N = 74 animals, p = 0.6719)\".",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed: maximum survival hours after heat shock = 8.0 (5 mM) vs 8.0 (0 mM control); (8-8)/8*100 = 0%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I)",
+   "dosage": "5 mM, pretreatment from birth to 120 h, then 200 µM juglone oxidative-stress survival assay",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "0.99",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data after juglone exposure: mean survival = 6.375 h (n=96, 5 mM) vs control mean = 6.31 h (n=96, 0 mM); (6.375-6.31)/6.31*100 = 0.99%. Text: \"there was no difference between lifespan of 5 mM arbutin treated and untreated mutant CF1038 under three kinds of stressors\"; Fig. 4B p = 0.7941.",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed: maximum survival hours after juglone = 9.0 (5 mM) vs 9.0 (0 mM control); (9-9)/9*100 = 0%."
+  },
+  {
+   "compound": "Arbutin",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I)",
+   "dosage": "5 mM, pretreatment from birth to 120 h, then UV irradiation (1,000 J/m2) survival assay",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "7.44",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data after UV irradiation: mean survival = 71.59 h (n=88, 5 mM) vs control mean = 66.64 h (n=85, 0 mM); (71.59-66.64)/66.64*100 = 7.44%. Text: \"There was no survival significance between worms pretreated with and without arbutin after ... (C) UV irradiation at 1,000 J/m2 (N = 85–88 animals, p = 0.1605)\".",
+   "maximum_lifespan_change_percent": "11.11",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed: maximum survival hours after UV irradiation = 120.0 (5 mM) vs 108.0 (0 mM control); (120-108)/108*100 = 11.11%."
+  }
+ ]
+}

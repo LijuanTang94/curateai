@@ -1,0 +1,60 @@
+{
+ "pmcid": "PMC4686672",
+ "model": "claude-sonnet-5",
+ "chars": 50485,
+ "truncated": false,
+ "prompt_tokens": 43182,
+ "seconds": 30.9,
+ "output_tokens": 3270,
+ "cost_usd": 0.173086,
+ "json_complete": true,
+ "n_rows_raw": 5,
+ "raw": "{\"experiments\": [{\"compound\": \"L-leucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"L-alanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"L-isoleucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"L-valine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}]}",
+ "experiments": [
+  {
+   "compound": "L-leucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "L-alanine",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "L-isoleucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "L-valine",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

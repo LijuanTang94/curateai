@@ -1,0 +1,69 @@
+{
+ "pmcid": "PMC4996648",
+ "model": "claude-sonnet-5",
+ "chars": 66514,
+ "truncated": false,
+ "prompt_tokens": 47769,
+ "seconds": 46.2,
+ "output_tokens": 5394,
+ "cost_usd": 0.212674,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "raw": "{\"experiments\": [{\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"8 mg/kg/day, daily i.p. injection for 90 days\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"13\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"8 mg/kg/day, daily i.p. injection for 90 days\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"-1\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"126 ppm encapsulated rapamycin (eRapa) in diet for 90 days\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"8\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"126 ppm encapsulated rapamycin (eRapa) in diet for 90 days\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"8\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"8 mg/kg/day, daily i.p. injection for 90 days\", \"sex\": \"Mixed\", \"average_lifespan_change_percent\": \"5\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"126 ppm encapsulated rapamycin (eRapa) in diet for 90 days\", \"sex\": \"Mixed\", \"average_lifespan_change_percent\": \"8\", \"maximum_lifespan_change_percent\": \"not reported\"}]}",
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "8 mg/kg/day, daily i.p. injection for 90 days",
+   "sex": "Male",
+   "average_lifespan_change_percent": "13",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "8 mg/kg/day, daily i.p. injection for 90 days",
+   "sex": "Female",
+   "average_lifespan_change_percent": "-1",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "126 ppm encapsulated rapamycin (eRapa) in diet for 90 days",
+   "sex": "Male",
+   "average_lifespan_change_percent": "8",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "126 ppm encapsulated rapamycin (eRapa) in diet for 90 days",
+   "sex": "Female",
+   "average_lifespan_change_percent": "8",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "8 mg/kg/day, daily i.p. injection for 90 days",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "5",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "126 ppm encapsulated rapamycin (eRapa) in diet for 90 days",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "8",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

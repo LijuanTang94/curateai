@@ -1,0 +1,231 @@
+{
+ "pmcid": "PMC5013015",
+ "model": "claude-sonnet-5",
+ "chars": 57557,
+ "truncated": false,
+ "prompt_tokens": 94578,
+ "seconds": 64.3,
+ "output_tokens": 8363,
+ "cost_usd": 0.2612104,
+ "json_complete": true,
+ "n_rows_raw": 24,
+ "raw": "{\"experiments\": [{\"compound\": \"17-\\u03b1-estradiol (17aE2)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"14.4 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"19\", \"maximum_lifespan_change_percent\": \"12\"}, {\"compound\": \"17-\\u03b1-estradiol (17aE2)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"14.4 ppm in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"1\", \"maximum_lifespan_change_percent\": \"0\"}, {\"compound\": \"Protandim (Prot)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"600 ppm (10-17 months) then 1200 ppm (17+ months)\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"7\", \"maximum_lifespan_change_percent\": \"6\"}, {\"compound\": \"Protandim (Prot)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"600 ppm (10-17 months) then 1200 ppm (17+ months)\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"3\", \"maximum_lifespan_change_percent\": \"6\"}, {\"compound\": \"Metformin (Met)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"1000 ppm (0.1%) in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"7\", \"maximum_lifespan_change_percent\": \"-2\"}, {\"compound\": \"Metformin (Met)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"1000 ppm (0.1%) in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"0\", \"maximum_lifespan_change_percent\": \"0\"}, {\"compound\": \"Metformin + Rapamycin (Met/Rapa)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"Met 1000 ppm + Rapamycin 14 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"23\", \"maximum_lifespan_change_percent\": \"10\"}, {\"compound\": \"Metformin + Rapamycin (Met/Rapa)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"Met 1000 ppm + Rapamycin 14 ppm in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"23\", \"maximum_lifespan_change_percent\": \"17\"}, {\"compound\": \"Ursodeoxycholic acid (UDCA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"5000 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"7\", \"maximum_lifespan_change_percent\": \"0\"}, {\"compound\": \"Ursodeoxycholic acid (UDCA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"5000 ppm in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"-1\", \"maximum_lifespan_change_percent\": \"1\"}, {\"compound\": \"Fish oil (FO)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"50000 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"-2\", \"maximum_lifespan_change_percent\": \"-4\"}, {\"compound\": \"Fish oil (FO)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"15000 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"7\", \"maximum_lifespan_change_percent\": \"0\"}, {\"compound\": \"Fish oil (FO)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"50000 ppm in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"2\", \"maximum_lifespan_change_percent\": \"-2\"}, {\"compound\": \"Fish oil (FO)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"15000 ppm in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"-5\", \"maximum_lifespan_change_percent\": \"-2\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"5000 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"9\", \"maximum_lifespan_change_percent\": \"2\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"2500 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"10\", \"maximum_lifespan_change_percent\": \"0\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"800 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"6\", \"maximum_lifespan_change_percent\": \"2\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"5000 ppm in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"-3\", \"maximum_lifespan_change_percent\": \"-3\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"1000 ppm in diet, started at 16 months of age\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"6\", \"maximum_lifespan_change_percent\": \"12\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"1000 ppm in diet, started at 16 months of age\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"2\", \"maximum_lifespan_change_percent\": \"6\"}, {\"compound\": \"Rapamycin (historical C2006 cohort)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"14 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"10\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin (historical C2009 cohort)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"14 ppm in diet\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"13\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin (historical C2006 cohort)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"14 ppm in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"18\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Rapamycin (historical C2009 cohort)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"14 ppm in diet\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"21\", \"maximum_lifespan_change_percent\": \"not reported\"}]}",
+ "experiments": [
+  {
+   "compound": "17-α-estradiol (17aE2)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "14.4 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "19",
+   "maximum_lifespan_change_percent": "12"
+  },
+  {
+   "compound": "17-α-estradiol (17aE2)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "14.4 ppm in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "1",
+   "maximum_lifespan_change_percent": "0"
+  },
+  {
+   "compound": "Protandim (Prot)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "600 ppm (10-17 months) then 1200 ppm (17+ months)",
+   "sex": "Male",
+   "average_lifespan_change_percent": "7",
+   "maximum_lifespan_change_percent": "6"
+  },
+  {
+   "compound": "Protandim (Prot)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "600 ppm (10-17 months) then 1200 ppm (17+ months)",
+   "sex": "Female",
+   "average_lifespan_change_percent": "3",
+   "maximum_lifespan_change_percent": "6"
+  },
+  {
+   "compound": "Metformin (Met)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "1000 ppm (0.1%) in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "7",
+   "maximum_lifespan_change_percent": "-2"
+  },
+  {
+   "compound": "Metformin (Met)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "1000 ppm (0.1%) in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "0",
+   "maximum_lifespan_change_percent": "0"
+  },
+  {
+   "compound": "Metformin + Rapamycin (Met/Rapa)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "Met 1000 ppm + Rapamycin 14 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "23",
+   "maximum_lifespan_change_percent": "10"
+  },
+  {
+   "compound": "Metformin + Rapamycin (Met/Rapa)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "Met 1000 ppm + Rapamycin 14 ppm in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "23",
+   "maximum_lifespan_change_percent": "17"
+  },
+  {
+   "compound": "Ursodeoxycholic acid (UDCA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "5000 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "7",
+   "maximum_lifespan_change_percent": "0"
+  },
+  {
+   "compound": "Ursodeoxycholic acid (UDCA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "5000 ppm in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "-1",
+   "maximum_lifespan_change_percent": "1"
+  },
+  {
+   "compound": "Fish oil (FO)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "50000 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "-2",
+   "maximum_lifespan_change_percent": "-4"
+  },
+  {
+   "compound": "Fish oil (FO)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "15000 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "7",
+   "maximum_lifespan_change_percent": "0"
+  },
+  {
+   "compound": "Fish oil (FO)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "50000 ppm in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "2",
+   "maximum_lifespan_change_percent": "-2"
+  },
+  {
+   "compound": "Fish oil (FO)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "15000 ppm in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "-5",
+   "maximum_lifespan_change_percent": "-2"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "5000 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "9",
+   "maximum_lifespan_change_percent": "2"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "2500 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "10",
+   "maximum_lifespan_change_percent": "0"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "800 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "6",
+   "maximum_lifespan_change_percent": "2"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "5000 ppm in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "-3",
+   "maximum_lifespan_change_percent": "-3"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "1000 ppm in diet, started at 16 months of age",
+   "sex": "Male",
+   "average_lifespan_change_percent": "6",
+   "maximum_lifespan_change_percent": "12"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "1000 ppm in diet, started at 16 months of age",
+   "sex": "Female",
+   "average_lifespan_change_percent": "2",
+   "maximum_lifespan_change_percent": "6"
+  },
+  {
+   "compound": "Rapamycin (historical C2006 cohort)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "14 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "10",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin (historical C2009 cohort)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "14 ppm in diet",
+   "sex": "Male",
+   "average_lifespan_change_percent": "13",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin (historical C2006 cohort)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "14 ppm in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "18",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Rapamycin (historical C2009 cohort)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "14 ppm in diet",
+   "sex": "Female",
+   "average_lifespan_change_percent": "21",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

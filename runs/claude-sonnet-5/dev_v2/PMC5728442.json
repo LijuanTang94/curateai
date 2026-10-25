@@ -1,0 +1,73 @@
+{
+ "pmcid": "PMC5728442",
+ "fed_pmcid": "PMC5728442",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 25881,
+ "truncated": false,
+ "prompt_tokens": 32816,
+ "seconds": 63.0,
+ "output_tokens": 6487,
+ "cost_usd": 0.163526,
+ "json_complete": true,
+ "n_rows_raw": 5,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Ibuprofen\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4741 (Mother Enrichment Program background, TransOMIC TKY0002/UCC8773-derived)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4741 (Mother Enrichment Program background, TransOMIC TKY0002/UCC8773-derived)\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Terreic acid\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4741\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"15\", \"average_lifespan_evidence\": \"[RESULTS > A High-Life Screen Identifies Lifespan Extending Compounds] \\\"However, terreic acid and mycophenolic acid exhibited 15% and 20% extension of mean replicative lifespan, respectively, compared to untreated cells (Fig. 5).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Mycophenolic acid\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4741\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"20\", \"average_lifespan_evidence\": \"[RESULTS > A High-Life Screen Identifies Lifespan Extending Compounds] \\\"However, terreic acid and mycophenolic acid exhibited 15% and 20% extension of mean replicative lifespan, respectively, compared to untreated cells (Fig. 5).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"8-Hydroxy-5-nitroquinoline\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4741\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Ibuprofen",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 (Mother Enrichment Program background, TransOMIC TKY0002/UCC8773-derived)",
+   "dosage": "100 μM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 (Mother Enrichment Program background, TransOMIC TKY0002/UCC8773-derived)",
+   "dosage": "10 μM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741",
+   "dosage": "10 μM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "15",
+   "average_lifespan_evidence": "[RESULTS > A High-Life Screen Identifies Lifespan Extending Compounds] \"However, terreic acid and mycophenolic acid exhibited 15% and 20% extension of mean replicative lifespan, respectively, compared to untreated cells (Fig. 5).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Mycophenolic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741",
+   "dosage": "10 μM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "20",
+   "average_lifespan_evidence": "[RESULTS > A High-Life Screen Identifies Lifespan Extending Compounds] \"However, terreic acid and mycophenolic acid exhibited 15% and 20% extension of mean replicative lifespan, respectively, compared to untreated cells (Fig. 5).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "8-Hydroxy-5-nitroquinoline",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741",
+   "dosage": "10 μM",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

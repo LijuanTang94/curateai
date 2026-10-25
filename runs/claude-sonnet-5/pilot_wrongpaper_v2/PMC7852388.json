@@ -1,0 +1,82 @@
+{
+ "pmcid": "PMC7852388",
+ "fed_pmcid": "PMC4996648",
+ "model": "claude-sonnet-5",
+ "chars": 39177,
+ "truncated": false,
+ "prompt_tokens": 38942,
+ "seconds": 67.0,
+ "output_tokens": 7595,
+ "cost_usd": 0.19911,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "raw": "{\"experiments\": [{\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL6/JNia\", \"dosage\": \"8 mg/kg/day, i.p. injection, daily for 3 months\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"13\", \"average_lifespan_evidence\": \"[Table 2] 'Vehicle M | 925 |  | 929 |' and 'Rapamycin (8mg/kg/day) M | 1054 | 14 | 1050 | 13' (Mean lifespan (days): Vehicle M 929, Rapamycin M 1050, Percent mean lifespan increase 13)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL6/JNia\", \"dosage\": \"8 mg/kg/day, i.p. injection, daily for 3 months\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"-1\", \"average_lifespan_evidence\": \"[Table 2] 'Vehicle F | 847 |  | 858 |' and 'Rapamycin (8mg/kg/day) F | 847 | 0 | 853 | -1' (Mean lifespan (days): Vehicle F 858, Rapamycin F 853, Percent mean lifespan increase -1)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin (encapsulated rapamycin, eRapa)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL6/JNia\", \"dosage\": \"126 ppm in diet for 3 months\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Table 2] 'Eudragit M | 914 |  | 912 |' and 'Rapamycin (126 ppm) M | 1037 | 14 | 984 | 8' (Mean lifespan (days): Eudragit M 912, Rapamycin(126ppm) M 984, Percent mean lifespan increase 8)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin (encapsulated rapamycin, eRapa)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL6/JNia\", \"dosage\": \"126 ppm in diet for 3 months\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Table 2] 'Eudragit F | 879 |  | 883 |' and 'Rapamycin (126 ppm) F | 960 | 9 | 951 | 8' (Mean lifespan (days): Eudragit F 883, Rapamycin(126ppm) F 951, Percent mean lifespan increase 8)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL6/JNia\", \"dosage\": \"8 mg/kg/day, i.p. injection, daily for 3 months (sex-pooled)\", \"sex\": \"Mixed\", \"average_lifespan_change_percent\": \"5\", \"average_lifespan_evidence\": \"[Table 4] 'Vehicle | 874 |  | 892 |' and 'Rapamycin (8mg/kg/day) | 922 | 5 | 944 | 5' (Mean lifespan (days): Vehicle 892, Rapamycin 944, Percent mean lifespan increase 5)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin (encapsulated rapamycin, eRapa)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL6/JNia\", \"dosage\": \"126 ppm in diet for 3 months (sex-pooled)\", \"sex\": \"Mixed\", \"average_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Table 4] 'Eudragit | 885 |  | 899 |' and 'Rapamycin (126 ppm) | 996 | 13 | 968 | 8' (Mean lifespan (days): Eudragit 899, Rapamycin(126ppm) 968, Percent mean lifespan increase 8)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "8 mg/kg/day, i.p. injection, daily for 3 months",
+   "sex": "Male",
+   "average_lifespan_change_percent": "13",
+   "average_lifespan_evidence": "[Table 2] 'Vehicle M | 925 |  | 929 |' and 'Rapamycin (8mg/kg/day) M | 1054 | 14 | 1050 | 13' (Mean lifespan (days): Vehicle M 929, Rapamycin M 1050, Percent mean lifespan increase 13)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "8 mg/kg/day, i.p. injection, daily for 3 months",
+   "sex": "Female",
+   "average_lifespan_change_percent": "-1",
+   "average_lifespan_evidence": "[Table 2] 'Vehicle F | 847 |  | 858 |' and 'Rapamycin (8mg/kg/day) F | 847 | 0 | 853 | -1' (Mean lifespan (days): Vehicle F 858, Rapamycin F 853, Percent mean lifespan increase -1)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin (encapsulated rapamycin, eRapa)",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "126 ppm in diet for 3 months",
+   "sex": "Male",
+   "average_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Table 2] 'Eudragit M | 914 |  | 912 |' and 'Rapamycin (126 ppm) M | 1037 | 14 | 984 | 8' (Mean lifespan (days): Eudragit M 912, Rapamycin(126ppm) M 984, Percent mean lifespan increase 8)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin (encapsulated rapamycin, eRapa)",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "126 ppm in diet for 3 months",
+   "sex": "Female",
+   "average_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Table 2] 'Eudragit F | 879 |  | 883 |' and 'Rapamycin (126 ppm) F | 960 | 9 | 951 | 8' (Mean lifespan (days): Eudragit F 883, Rapamycin(126ppm) F 951, Percent mean lifespan increase 8)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "8 mg/kg/day, i.p. injection, daily for 3 months (sex-pooled)",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "5",
+   "average_lifespan_evidence": "[Table 4] 'Vehicle | 874 |  | 892 |' and 'Rapamycin (8mg/kg/day) | 922 | 5 | 944 | 5' (Mean lifespan (days): Vehicle 892, Rapamycin 944, Percent mean lifespan increase 5)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin (encapsulated rapamycin, eRapa)",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "126 ppm in diet for 3 months (sex-pooled)",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Table 4] 'Eudragit | 885 |  | 899 |' and 'Rapamycin (126 ppm) | 996 | 13 | 968 | 8' (Mean lifespan (days): Eudragit 899, Rapamycin(126ppm) 968, Percent mean lifespan increase 8)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

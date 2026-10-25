@@ -1,0 +1,372 @@
+{
+ "pmcid": "PMC4672644",
+ "fed_pmcid": "PMC4672644",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 30851,
+ "truncated": false,
+ "prompt_tokens": 66130,
+ "seconds": 193.6,
+ "output_tokens": 15730,
+ "cost_usd": 0.2961422,
+ "json_complete": true,
+ "n_rows_raw": 19,
+ "verification": {
+  "rows_checked": 19,
+  "rows_failed": 19,
+  "problems": [
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  ],
+  "retry_cost_usd": 0.22332580000000002,
+  "retry_rows_returned": 19,
+  "rows_still_failing": 0
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1 stage, standard NGM/OP50, 20\\u00b0C (Table 1 cohort)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"80\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] Wild-type control (\\u2013) median lifespan = 15 days (189/33); 5 mM caffeine median lifespan = 27 days (189/22), P<0.0001 vs. control; computed (27-15)/15*100=80%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"15 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1 stage, standard NGM/OP50, 20\\u00b0C (Table 1 cohort)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"106.67\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] Wild-type control (\\u2013) median lifespan = 15 days (189/33); 15 mM caffeine median lifespan = 31 days (194/87), P<0.0001 vs. control; computed (31-15)/15*100=106.67%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"30 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1 stage, standard NGM/OP50, 20\\u00b0C (Table 1 cohort)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-33.33\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] Wild-type control (\\u2013) median lifespan = 15 days (189/33); 30 mM caffeine median lifespan = 10 days (176/14), P<0.0001 vs. control; computed (10-15)/15*100=-33.33%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"45 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1 stage, standard NGM/OP50, 20\\u00b0C (Table 1 cohort)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-86.67\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] Wild-type control (\\u2013) median lifespan = 15 days (189/33); 45 mM caffeine median lifespan = 2 days (178/0), P<0.0001 vs. control; computed (2-15)/15*100=-86.67%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"60 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1 stage, standard NGM/OP50, 20\\u00b0C (Table 1 cohort)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-93.33\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] Wild-type control (\\u2013) median lifespan = 15 days (189/33); 60 mM caffeine median lifespan = 1 day (181/0), P<0.0001 vs. control; computed (1-15)/15*100=-93.33%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Entire lifetime exposure (from L1 until death), Table 2 cohort\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"35\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 2] Wild-type control (0 mM) median lifespan = 20 days (220/78); 5 mM caffeine, Entire lifetime, median lifespan = 27 days (227/22), P<0.0001; computed (27-20)/20*100=35%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Exposure only during adulthood (from adult stage until death), Table 2 cohort\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 2] Wild-type control (0 mM) median lifespan = 20 days (220/78); 5 mM caffeine, Adult, median lifespan = 20 days (228/41), P=0.9157; computed (20-20)/20*100=0%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Exposure only during larval development, L1 to L4 stage, Table 2 cohort\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 2] Wild-type control (0 mM) median lifespan = 20 days (220/78); 5 mM caffeine, L1\\u2013L4, median lifespan = 20 days (224/48), P=0.0885; computed (20-20)/20*100=0%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, cohort run alongside daf-2 (e1370) mutant assay, Table 3\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"64.71\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 3] Wild-type control (\\u2013) median lifespan = 17 days (189/39); 5 mM caffeine median lifespan = 28 days (180/64), P<0.0001; computed (28-17)/17*100=64.71%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-2 (e1370)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, loss-of-function daf-2 mutant, Table 3\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 3] daf-2 (e1370) control (\\u2013) median lifespan = 53 days (121/18); 5 mM caffeine median lifespan = 53 days (206/58), P=0.0005; computed (53-53)/53*100=0%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, cohort run alongside daf-16 (mu86) mutant assay, Table 3\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"35\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 3] Wild-type control (\\u2013) median lifespan = 20 days (216/18); 5 mM caffeine median lifespan = 27 days (193/7), P<0.0001; computed (27-20)/20*100=35%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16 (mu86)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, loss-of-function daf-16 mutant (outcrossed 12x), Table 3\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"35.29\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 3] daf-16 (mu86) control (\\u2013) median lifespan = 17 days (227/7); 5 mM caffeine median lifespan = 23 days (243/10), P<0.0001; computed (23-17)/17*100=35.29%\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, caffeine alone, cohort of caffeine/adenosine co-treatment experiment, Table 4\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"55\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 4] Wild-type control (\\u2013/\\u2013) median lifespan = 20 days (163/26); 5 mM caffeine/0 mM adenosine median lifespan = 31 days (174/17), P<0.0001; computed (31-20)/20*100=55%\"}, {\"compound\": \"Adenosine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, adenosine alone, Table 4\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 4] Wild-type control (\\u2013/\\u2013) median lifespan = 20 days (163/26); 0 mM caffeine/1 mM adenosine median lifespan = 22 days (174/40), P=0.5304; computed (22-20)/20*100=10%\"}, {\"compound\": \"Adenosine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, adenosine alone, Table 4\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 4] Wild-type control (\\u2013/\\u2013) median lifespan = 20 days (163/26); 0 mM caffeine/5 mM adenosine median lifespan = 22 days (136/10), P=0.0847; computed (22-20)/20*100=10%\"}, {\"compound\": \"Adenosine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, adenosine alone, Table 4\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-25\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 4] Wild-type control (\\u2013/\\u2013) median lifespan = 20 days (163/26); 0 mM caffeine/10 mM adenosine median lifespan = 15 days (195/10), P<0.0001; computed (15-20)/20*100=-25%\"}, {\"compound\": \"Caffeine and Adenosine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM caffeine + 1 mM adenosine\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, co-treatment, Table 4\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"45\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 4] Wild-type control (\\u2013/\\u2013) median lifespan = 20 days (163/26); 5 mM caffeine/1 mM adenosine median lifespan = 29 days (162/15), P<0.0001 vs control, P=0.8621 vs 5C, P<0.0001 vs Adenosine; computed (29-20)/20*100=45%\"}, {\"compound\": \"Caffeine and Adenosine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM caffeine + 5 mM adenosine\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, co-treatment, Table 4\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"35\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 4] Wild-type control (\\u2013/\\u2013) median lifespan = 20 days (163/26); 5 mM caffeine/5 mM adenosine median lifespan = 27 days (187/25), P<0.0001 vs control, P=0.0001 vs 5C, P<0.0001 vs Adenosine; computed (27-20)/20*100=35%\"}, {\"compound\": \"Caffeine and Adenosine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM caffeine + 10 mM adenosine\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L1, co-treatment, Table 4\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 4] Wild-type control (\\u2013/\\u2013) median lifespan = 20 days (163/26); 5 mM caffeine/10 mM adenosine median lifespan = 20 days (163/42), P=0.3993 vs control, P<0.0001 vs 5C, P<0.0001 vs Adenosine; computed (20-20)/20*100=0%\"}]}",
+ "experiments": [
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1 stage, standard NGM/OP50, 20°C (Table 1 cohort)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "80",
+   "average_lifespan_evidence": "[Table 1] \"| Wild-type | – | 15 | 189/33 |  |\" ... \"|  | 5 | 27 | 189/22 | <0.0001 |\"; computed (27-15)/15*100=80%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "15 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1 stage, standard NGM/OP50, 20°C (Table 1 cohort)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "106.67",
+   "average_lifespan_evidence": "[Table 1] \"| Wild-type | – | 15 | 189/33 |  |\" ... \"|  | 15 | 31 | 194/87 | <0.0001 |\"; computed (31-15)/15*100=106.67%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "30 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1 stage, standard NGM/OP50, 20°C (Table 1 cohort)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-33.33",
+   "average_lifespan_evidence": "[Table 1] \"| Wild-type | – | 15 | 189/33 |  |\" ... \"|  | 30 | 10 | 176/14 | <0.0001 |\"; computed (10-15)/15*100=-33.33%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "45 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1 stage, standard NGM/OP50, 20°C (Table 1 cohort)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-86.67",
+   "average_lifespan_evidence": "[Table 1] \"| Wild-type | – | 15 | 189/33 |  |\" ... \"|  | 45 | 2 | 178/0 | <0.0001 |\"; computed (2-15)/15*100=-86.67%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "60 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1 stage, standard NGM/OP50, 20°C (Table 1 cohort)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-93.33",
+   "average_lifespan_evidence": "[Table 1] \"| Wild-type | – | 15 | 189/33 |  |\" ... \"|  | 60 | 1 | 181/0 | <0.0001 |\"; computed (1-15)/15*100=-93.33%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Entire lifetime exposure (from L1 until death), Table 2 cohort",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "35",
+   "average_lifespan_evidence": "[Table 2] \"| Wild-type | 0 | – | 20 | 220/78 |  |\" ... \"|  | 5 | Entire lifetime | 27 | 227/22 | <0.0001 |\"; computed (27-20)/20*100=35%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Exposure only during adulthood (from adult stage until death), Table 2 cohort",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 2] \"| Wild-type | 0 | – | 20 | 220/78 |  |\" ... \"|  | 5 | Adult | 20 | 228/41 | 0.9157 |\"; computed (20-20)/20*100=0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Exposure only during larval development, L1 to L4 stage, Table 2 cohort",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 2] \"| Wild-type | 0 | – | 20 | 220/78 |  |\" ... \"|  | 5 | L1–L4 | 20 | 224/48 | 0.0885 |\"; computed (20-20)/20*100=0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, cohort run alongside daf-2 (e1370) mutant assay, Table 3",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "64.71",
+   "average_lifespan_evidence": "[Table 3] \"| Wild-type | – | 17 | 189/39 |  |\" ... \"|  | 5 | 28 | 180/64 | <0.0001 |\"; computed (28-17)/17*100=64.71%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-2 (e1370)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, loss-of-function daf-2 mutant, Table 3",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 3] \"| daf-2 (e1370) | – | 53 | 121/18 |  |\" ... \"|  | 5 | 53 | 206/58 | 0.0005 |\"; computed (53-53)/53*100=0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, cohort run alongside daf-16 (mu86) mutant assay, Table 3",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "35",
+   "average_lifespan_evidence": "[Table 3] \"| Wild-type | – | 20 | 216/18 |  |\" ... \"|  | 5 | 27 | 193/7 | <0.0001 |\"; computed (27-20)/20*100=35%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16 (mu86)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, loss-of-function daf-16 mutant (outcrossed 12x), Table 3",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "35.29",
+   "average_lifespan_evidence": "[Table 3] \"| daf-16 (mu86) | – | 17 | 227/7 |  |\" ... \"|  | 5 | 23 | 243/10 | <0.0001 |\"; computed (23-17)/17*100=35.29%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, caffeine alone, cohort of caffeine/adenosine co-treatment experiment, Table 4",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "55",
+   "average_lifespan_evidence": "[Table 4] \"| Wild-type | – | – | 20 | 163/26 |  |  |  |\" ... \"|  | 5 | – | 31 | 174/17 | <0.0001 |  |  |\"; computed (31-20)/20*100=55%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Adenosine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, adenosine alone, Table 4",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10",
+   "average_lifespan_evidence": "[Table 4] \"| Wild-type | – | – | 20 | 163/26 |  |  |  |\" ... \"|  | – | 1 | 22 | 174/40 | 0.5304 |  |  |\"; computed (22-20)/20*100=10%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Adenosine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, adenosine alone, Table 4",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10",
+   "average_lifespan_evidence": "[Table 4] \"| Wild-type | – | – | 20 | 163/26 |  |  |  |\" ... \"|  | – | 5 | 22 | 136/10 | 0.0847 |  |  |\"; computed (22-20)/20*100=10%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Adenosine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "10 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, adenosine alone, Table 4",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-25",
+   "average_lifespan_evidence": "[Table 4] \"| Wild-type | – | – | 20 | 163/26 |  |  |  |\" ... \"|  | – | 10 | 15 | 195/10 | <0.0001 |  |  |\"; computed (15-20)/20*100=-25%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine and Adenosine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM caffeine + 1 mM adenosine",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, co-treatment, Table 4",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "45",
+   "average_lifespan_evidence": "[Table 4] \"| Wild-type | – | – | 20 | 163/26 |  |  |  |\" ... \"|  | 5 | 1 | 29 | 162/15 | <0.0001 | 0.8621 | <0.0001 |\"; computed (29-20)/20*100=45%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine and Adenosine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM caffeine + 5 mM adenosine",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, co-treatment, Table 4",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "35",
+   "average_lifespan_evidence": "[Table 4] \"| Wild-type | – | – | 20 | 163/26 |  |  |  |\" ... \"|  | 5 | 5 | 27 | 187/25 | <0.0001 | 0.0001 | <0.0001 |\"; computed (27-20)/20*100=35%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Caffeine and Adenosine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM caffeine + 10 mM adenosine",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L1, co-treatment, Table 4",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 4] \"| Wild-type | – | – | 20 | 163/26 |  |  |  |\" ... \"|  | 5 | 10 | 20 | 163/42 | 0.3993 | <0.0001 | <0.0001 |\"; computed (20-20)/20*100=0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  }
+ ]
+}

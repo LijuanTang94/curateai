@@ -1,0 +1,151 @@
+compound_name,species,strain,dosage,age_at_initiation,treatment_duration,avg_lifespan_change_percent,avg_lifespan_significance,max_lifespan_change_percent,max_lifespan_significance,gender,weight_change_percent,weight_change_significance,ITP,pubmed_id,row_id,pmcid
+Resveratrol,Caenorhabditis elegans,N2,100 ug/ml,,,11,NA,11.5,NA,Unknown,,NA,No,21364612,1117,PMC3032517
+Glutamate,Caenorhabditis elegans,N2,10 mM,,,-8,S,,NA,Unknown,,NA,No,25643626,1794,PMC4328591
+Rapamycin,Mus musculus,UM-HET3,14 ppm food (2.24 ppm/day bodyweight),20 months,until death,13,S,14,S,Female,,NA,Yes,19587680,984,PMC2786175
+Naphthazarin,Caenorhabditis elegans,N2,500 µM,,,14,S,8,NA,Unknown,,NA,No,21765926,1181,PMC3135594
+MitoQ,Mus musculus,UM-HET3,100 ppm food,7 months,unti death,2,NS,2,NS,Male,,NA,Yes,33145977,3256,PMC7681050
+Paraquat,Drosophila melanogaster,Dahomey,1 mM,,,-41.4,S,,NA,Unknown,,NA,No,27076081,2015,PMC4835580
+Beta-santalol,Caenorhabditis elegans,N2,64 µM,,,4.64,S,8.33,NA,Unknown,,NA,No,30319772,2445,PMC6171454
+17‐alpha‐estradiol,Mus musculus,UM-HET3,4.8 ppm food,10 months,until death,12,S,5,NS,Male,-11,NA,Yes,24245565,1531,PMC3954939
+Astaxanthin,Mus musculus,UM-HET3,4000 ppm food,12 months,until death,3,NS,-1,NS,Female,-6,S,Yes,38041783,3399,PMC10828146
+Salicylamine,Caenorhabditis elegans,N2,500 µM,,,56,S,,NA,Unknown,,NA,No,27514077,2086,PMC5032694
+Hydralazine,Brachionus manjavacas,,1 µM,,,9.01,S,0,NA,Unknown,,NA,No,27484416,2084,PMC5065615
+Plumbagin,Caenorhabditis elegans,N2,150 µM,,,-23,S,,NA,Unknown,,NA,No,21765926,1153,PMC3135594
+Quercetin,Drosophila melanogaster,Canton S,0.5 µM,,,-12,S,-13.84,NA,Unknown,,NA,No,28066251,2173,PMC5179547
+Genistein,Aedes aegypti,Liverpool,100 µM,,,61.5,S,-15.64,NA,Male,,NA,No,27732590,2110,PMC5061323
+KC03,Caenorhabditis elegans,N2,25 µM,,,-7,NS,,NA,Unknown,,NA,No,30911178,2539,PMC6548519
+JJH322,Caenorhabditis elegans,N2,50 µM,,,1,NS,,NA,Unknown,,NA,No,30911178,2542,PMC6548519
+Quercetin,Aedes albopictus,,100 ppm,,,20.88,S,,NA,Female,,NA,No,34188892,3343,PMC8216986
+Canagliflozin,Mus musculus,UM-HET3,180 ppm food (30 ppm bodyweight),7 months,until death,14,S,9,S,Male,-8,S,Yes,32990681,2797,PMC7710304
+Caffeic acid phenethylester,Caenorhabditis elegans,,,,,9,S,17,NA,Unknown,,NA,No,24964141,1634,PMC4070918
+Plumbagin,Caenorhabditis elegans,N2,2.5 µM,,,3,NS,5,NA,Unknown,,NA,No,21765926,1170,PMC3135594
+4-phenyl-3-furoxancarbonitrile,Caenorhabditis elegans,,88 µM,,,30,S,,NA,Unknown,,NA,No,24134630,1518,PMC3955372
+Diallyl trisulfide,Caenorhabditis elegans,TJ1060,10 µM,,,13,S,,NA,Unknown,,NA,No,21296648,1112,PMC3104016
+NP1,Caenorhabditis elegans,JU775,50 μM,,,34.4,S,,NA,Unknown,,NA,No,31820364,2707,PMC6925072
+Epigallocatechin-3-gallate,Drosophila melanogaster,,10 mg/ml,,,15.7,S,,NA,Unknown,,NA,No,26375250,1933,PMC4741552
+Monorden,Caenorhabditis elegans,N2,50 µM,,,24.55,S,,NA,Unknown,,NA,No,30970250,2612,PMC6459000
+Sodium butyrate,Drosophila melanogaster,Ra,10 mM,,,14.6,S,9.1,NA,Female,,NA,No,26136617,1899,PMC4463769
+Cyclic adenosine monophosphate,Philodina acuticornis,,100 μM,,,-1,NS,,NA,Unknown,,NA,No,31185582,2623,PMC6600480
+"6,7-Dihydroxyflavone",Caenorhabditis elegans,N2,50 µM,,,-1.29,NS,,NA,Unknown,,NA,No,33809299,3315,PMC8001597
+Chlorprothixene hydrochloride,Caenorhabditis elegans,,13 µM,,,33,S,,NA,Unknown,,NA,No,24134630,1511,PMC3955372
+N-(3-(aminomethyl)benzyl)acetamidine,Drosophila melanogaster,Canton S,0.03 µM,,,3,S,13,NA,Male,,NA,No,24096697,1454,PMC3824538
+Metformin,Drosophila melanogaster,Dahomey,2.5 mM,,,0,NS,,NA,Female,,NA,No,23077661,1365,PMC3473082
+Aspirin,Drosophila melanogaster,Ca,1 μM,,,32.7,S,,NA,Female,,NA,No,26305987,1928,PMC4637296
+Naringin,Caenorhabditis elegans,N2,50 µM,,,23,S,,NA,Unknown,,NA,No,32832002,2770,PMC7422489
+Pyrrolidine dithiocarbamate,Drosophila melanogaster,Canton S,125 µM,,,10,S,,NA,Male,,NA,No,24096697,1457,PMC3824538
+Acivicin,Caenorhabditis elegans,N2,75 μM,,,1.46,NS,,NA,Unknown,,NA,No,34267196,3354,PMC8282788
+N-acetyl-L-cysteine,Caenorhabditis elegans,N2,6 mM,,,12.53,S,12,NA,Unknown,,NA,No,27683245,2101,PMC5242296
+Ibuprofen,Caenorhabditis elegans,N2,0.1 mM,,,10.51,S,,NA,Hermaphrodite,,NA,No,25521617,1688,PMC4270464
+Phosphatidylinositol ether lipid analogue 6,Caenorhabditis elegans,N2,1 µM,,,10,S,,NA,Unknown,,NA,No,23543623,1411,PMC3610087
+Leucine,Caenorhabditis elegans,N2,5 mM,,,6,S,,NA,Unknown,,NA,No,25643626,1774,PMC4328591
+Quercetin,Caenorhabditis elegans,N2,200 µM,,,10,S,,NA,Unknown,,NA,No,22493606,1291,PMC3319906
+Cysteine,Caenorhabditis elegans,N2,5 mM,,,16,S,,NA,Unknown,,NA,No,25643626,1815,PMC4328591
+Inositol,Caenorhabditis elegans,N2,600 mM,,,26,S,20,NA,Unknown,,NA,No,32901024,2786,PMC7479145
+3-methylxanthine,Caenorhabditis elegans,N2,50 µg/mL,,,0.93,NS,,NA,Unknown,,NA,No,30061824,2383,PMC6054938
+Doxycycline,Caenorhabditis elegans,N2,6 µg/ml,,,17.6,S,,NA,Unknown,,NA,No,23698443,1426,PMC3663447
+Taurine,Mus musculus,C57BL/6J,1000 ppm/day bodyweight gavage,14 months,until death,10,S,,NA,Male,,NA,No,37289866,3382,PMC10630957
+6-Hydroxyflavone,Caenorhabditis elegans,N2,25 µM,,,0.57,NS,,NA,Unknown,,NA,No,33809299,3313,PMC8001597
+Baicalein,Caenorhabditis elegans,N2,100 µM,,,4.4,S,,NA,Unknown,,NA,No,33809299,3323,PMC8001597
+GYY4137,Caenorhabditis elegans,N2,100 µM,,,20.9,S,,NA,Unknown,,NA,No,24260346,1532,PMC3832670
+5-octanoyl salicylic acid,Caenorhabditis elegans,N2,100 µM,,,18.3,S,11.53,NA,Unknown,,NA,No,30192051,2390,PMC6260907
+INT-767d (FXR/TGR5 agonist),Mus musculus,UM-HET3,180 ppm food,10 months,until death,-3,NS,-4,NS,Male,,NA,Yes,30688027,2502,PMC6413665
+Luteolin,Caenorhabditis elegans,N2,100 µM,,,17.65,S,14.82,NA,Unknown,,NA,No,29375370,2328,PMC5770640
+Sorbitol,Caenorhabditis elegans,N2,2.50%,,,32.7,S,,NA,Unknown,,NA,No,26579191,1950,PMC4621483
+SB203580,Drosophila melanogaster,Oregon R,300 µM,,,30.3,S,,NA,Unknown,,NA,No,22363408,1250,PMC3282711
+MitoQ,Mus musculus,UM-HET3,100 ppm food,7 months,unti death,-2,NS,1,NS,Female,,NA,Yes,33145977,3255,PMC7681050
+Xanthine,Caenorhabditis elegans,N2,50 µg/mL,,,0.82,NS,,NA,Unknown,,NA,No,30061824,2385,PMC6054938
+17‐alpha‐estradiol,Mus musculus,UM-HET3,4.8 ppm food,10 months,until death,0,NS,0,NS,Female,-7,NA,Yes,24245565,1530,PMC3954939
+Obeticholic acid,Caenorhabditis tropicalis,JU1373 ,50 µM,,,5.49,S,,NA,Unknown,,NA,No,32550518,2745,PMC7253371
+Colanic acid,Caenorhabditis elegans,N2,,,,6,S,,NA,Unknown,,NA,No,28622510,2215,PMC5635830
+Glucose,Caenorhabditis elegans,N2,2%,,,-5.88,S,12.5,NA,Unknown,,NA,No,26764305,1985,PMC4761713
+Resveratrol,Anastrepha ludens,,100 µM,,,-0.5,NS,3.7,NA,Male,,NA,No,19264118,965,PMC3044489
+HuminFeed,Caenorhabditis elegans,N2,400 µM,,,12.5,S,,NA,Unknown,,NA,No,22529848,1304,PMC3328794
+Tannic acid,Caenorhabditis elegans,N2,100 µM,,,18,S,,NA,Unknown,,NA,No,22493606,1290,PMC3319906
+Sulforaphane,Caenorhabditis elegans,N2,200 μM,,,13.31,S,,NA,Unknown,,NA,No,33471780,3280,PMC7880325
+Doxycycline,Caenorhabditis elegans,SJ4101,60 µg/ml,,,23.7,S,,NA,Unknown,,NA,No,23698443,1428,PMC3663447
+Paraquat,Caenorhabditis elegans,N2,100 µM,,,23.73,S,30.77,NA,Unknown,,NA,No,27683245,2097,PMC5242296
+Ethosuximide,Caenorhabditis elegans,N2,4 mg/mL,,,21.11,S,,NA,Unknown,,NA,No,18949032,927,PMC2565500
+JW1039,Caenorhabditis elegans,N2,50 µM,,,6,NS,,NA,Unknown,,NA,No,30911178,2583,PMC6548519
+Rhodiola rosea extract,Drosophila melanogaster,IF,30 mg/ml,,,-11.9,S,-16.4,NA,Male,,NA,No,24472572,1580,PMC3922952
+17-dimethylaminoethylamino-17-demethoxygeldanamycin hydrochloride,Mus musculus,UM-HET3,30 ppm food,6 months,unti death,-4,NS,-2,NS,Female,,NA,Yes,33145977,3261,PMC7681050
+Colanic acid,Drosophila melanogaster,OreR,35 µg/ml,,,20,S,,NA,Male,,NA,No,28622510,2226,PMC5635830
+SG1002 (hydrogen sulfide donor),Mus musculus,UM-HET3,240 ppm food,16 months,until death,1,NS,4,NS,Female,-1,NS,Yes,38041783,3385,PMC10828146
+Thapsigargin,Caenorhabditis elegans,N2,10 nM,,,9.6,S,,NA,Unknown,,NA,No,29988547,2369,PMC6026643
+"3,4-dihydroxybenzaldehyde",Drosophila melanogaster,yw (y1w67c23),1 mM,,,23,S,,NA,Female,,NA,No,22809229,1312,PMC3551771
+Vinpocetine,Caenorhabditis elegans,,33 µM,,,15,S,,NA,Unknown,,NA,No,24134630,1466,PMC3955372
+Resveratrol,Anastrepha ludens,,100 µM,,,-5.6,NS,10.2,NA,Female,,NA,No,19264118,948,PMC3044489
+Selenocysteine,Caenorhabditis elegans,N2,5 mM,,,6.93,S,,NA,Unknown,,NA,No,30365103,2463,PMC6236260
+Resveratrol,Daphnia pulex,,0.3 µM,,,-6.5,NS,,NA,Unknown,,NA,No,24133070,1462,PMC4103430
+Chlorophyll,Caenorhabditis elegans,N2,100 µg/ml,,,11.18,S,,NA,Unknown,,NA,No,27077003,2017,PMC4830245
+Chlorophytum borivilianum  extract,Saccharomyces cerevisiae,FY631,1 ng/ml,,,23,NA,,NA,Unknown,,NA,No,28727758,2234,PMC5519035
+Paraquat,Caenorhabditis elegans,N2,0.1 mM,,,58,S,48,NA,Unknown,,NA,No,21151885,1108,PMC2998438
+Rifampicin,Caenorhabditis elegans,N2,1 µM,,,34.8,S,,NA,Unknown,,NA,No,25720500,1855,PMC4406675
+Potassium Chloride,Caenorhabditis elegans,N2,250 mM,,,23.23,S,31.58,NA,Unknown,,NA,No,26854551,1994,PMC4789167
+Erbstatin analog,Drosophila melanogaster,Oregon R,5 mM,,,18,S,,NA,Unknown,,NA,No,22363408,1260,PMC3282711
+Bezafibrate,Caenorhabditis elegans,N2,10 µM,,,13,S,,NA,Unknown,,NA,No,23603800,1418,PMC3651519
+Pomegrenate juice,Drosophila melanogaster,Canton S,0.1,,,18,S,,NA,Male,,NA,No,25566518,1695,PMC4267107
+D-glucosamine,Mus musculus,C57BL/6NRj,10000 ppm,23 months,until death,0,NS,,NA,Male,0,NS,No,24714520,1593,PMC3988823
+Anisomycin,Caenorhabditis elegans,N2,10 µM,,,-4.7,NS,-3.2,NA,Unknown,,NA,No,31089188,2614,PMC6517414
+Ferric ammonium citrate,Caenorhabditis elegans,N2,25 mM,,,-23.16,S,,NA,Unknown,,NA,No,22445852,1266,PMC3449239
+Epigallocatechin-3-gallate,Caenorhabditis elegans,N2,200 µM,,,16.6,S,3.14,NA,Unknown,,NA,No,28992589,2274,PMC5635249
+Cynomorium songaricum extract,Drosophila melanogaster,Canton S,10 mg/ml,,,15.3,S,,NA,Female,,NA,No,22844336,1321,PMC3403692
+Beta-guanidinopropionic acid,Caenorhabditis briggsae,AF16,300 mM,,,-16.82,S,,NA,Unknown,,NA,No,31998863,2717,PMC6988715
+Quercetin,Caenorhabditis elegans,N2,250 µM,,,-7,S,,NA,Unknown,,NA,No,22493606,1299,PMC3319906
+Minocycline,Drosophila melanogaster,w1118,0.36mM,,,15.6,S,,NA,Female,,NA,No,29152127,2281,PMC5675679
+Inulin,Mus musculus,UM-HET3,600 ppm food,11 months,until death,1,NS,1,NS,Female,0,NS,Yes,30916479,2600,PMC6516426
+Sodium Chloride,Caenorhabditis elegans,N2,350 mM,,,40.53,S,44.44,NA,Unknown,,NA,No,26854551,1995,PMC4789167
+Cordyceps sinensis oral liquid,Drosophila melanogaster,Oregon-K,0.20 mg/ml ,,,32,S,15.4,NA,Male,,NA,No,26239097,1924,PMC4564082
+Resveratrol,Anastrepha ludens,,100 µM,,,-25.3,S,-9.5,NA,Female,,NA,No,19264118,971,PMC3044489
+Minocycline,Caenorhabditis elegans,N2,100 µM,,,33,S,,NA,Unknown,,NA,No,30479271,2481,PMC6257811
+N-acetyl-L-cysteine,Drosophila virilis,,100 µM,,,31,S,7.6,NA,Male,,NA,No,30243020,2404,PMC6188487
+Colanic acid,Caenorhabditis elegans,N2,,,,24,S,,NA,Unknown,,NA,No,28622510,2223,PMC5635830
+Thioflavin T,Caenorhabditis elegans,MY16,50 μM,,,75,S,,NA,Unknown,,NA,No,31820364,2689,PMC6925072
+Glucose,Caenorhabditis elegans,N2,4%,,,37.5,S,7.14,NA,Unknown,,NA,No,26764305,1981,PMC4761713
+Naproxen,Brachionus manjavacas,,1 µM,,,13.93,S,5.56,NA,Unknown,,NA,No,27484416,2083,PMC5065615
+Tert-butyl hydroperoxide,Drosophila melanogaster,w iso31,1.25 mM,,,18.3,S,,NA,Male,,NA,No,29515102,2350,PMC5841413
+Sandalwood oil,Caenorhabditis elegans,N2,24 µ/mL,,,26.36,S,34.78,NA,Unknown,,NA,No,30319772,2458,PMC6171454
+Quercetin dihydrate,Drosophila melanogaster,Oregon R,1 mM,,,23,S,,NA,Unknown,,NA,No,22363408,1252,PMC3282711
+Metformin,Drosophila melanogaster,Dahomey,50 mM,,,-22,S,,NA,Female,,NA,No,23077661,1377,PMC3473082
+Chlorophyll,Caenorhabditis elegans,N2,80 µg/ml,,,13.9,S,,NA,Unknown,,NA,No,27077003,2018,PMC4830245
+Cinnamon extract,Drosophila melanogaster,w1118,75 mg/ml,,,37,S,,NA,Female,,NA,No,25456850,1679,PMC4309393
+Naringin,Caenorhabditis elegans,N2,0.5 µM,,,6.95,S,-0.68,NA,Unknown,,NA,No,29375370,2336,PMC5770640
+Alpha-ketoglutarate,Mus musculus,C57BL/6J,20000 ppm food,18 months,until death,6,S,9,S,Female,0,NS,No,32877690,2778,PMC8508957
+Syringaresinol,Mus musculus,UM-HET3,300 ppm food,5 months,until death,-2,NS,-1,NS,Female,-5,NS,Yes,36179270,3365,PMC9741502
+Meclizine,Mus musculus,UM-HET3,800 ppm food,12 months,until death,3,S,1,NS,Female,-12,S,Yes,38041783,3389,PMC10828146
+Rapamycin,Mus musculus,UM-HET3,14 ppm food,9 months,until death,13,S,8,S,Male,-11,NA,Yes,24341993,1555,PMC4032600
+Cucurbitacin B,Saccharomyces cerevisiae,K6001,1 µM,,,38.13,S,,NA,Unknown,,NA,No,31281576,2640,PMC6589324
+N-acetyl-L-cysteine,Caenorhabditis elegans,N2,3 mM,,,9.07,S,20,NA,Unknown,,NA,No,27683245,2102,PMC5242296
+D-glucosamine,Mus musculus,C57BL/6NRj,10000 ppm,23 months,until death,,S,,NA,Female,0,NS,No,24714520,1592,PMC3988823
+Cynomorium songaricum extract,Drosophila melanogaster,Canton S,30 mg/ml,,,3.7,NS,,NA,Male,,NA,No,22844336,1323,PMC3403692
+N-acetyl-L-cysteine,Drosophila melanogaster,Canton-S,1 mM,,,3.7,S,1.6,NA,Male,,NA,No,30243020,2394,PMC6188487
+Pravastatin,Brachionus manjavacas,Russian,0.5 μM,,,7.5,S,,NA,Unknown,,NA,No,29340835,2322,PMC5834582
+IP6,Caenorhabditis elegans,N2,10 mM,,,10,S,12,NA,Unknown,,NA,No,32901024,2787,PMC7479145
+Resveratrol,Caenorhabditis elegans,N2,100 μM,,,5.36,S,,NA,Unknown,,NA,No,31820364,2692,PMC6925072
+N-acetyl-L-cysteine,Caenorhabditis elegans,N2 CGCb strain,1 mM,,,6.1,NS,9.5,NA,Unknown,,NA,No,26039957,1891,PMC4449467
+Eicosapentaenoic acid,Caenorhabditis elegans,N2,40 μM,,,-20.37,S,,NA,Unknown,,NA,No,21386131,1118,PMC3082008
+Procyanidin C1,Mus musculus,C57BL/6J,20 ppm bodyweight oral gavage for 3 days every 2 weeks,24-27 months,until death,9,S,,NA,Pooled,0,NS,No,34873338,3358,PMC8688144
+Vitexin,Caenorhabditis elegans,N2,50 µM,,,8,S,5.3,NA,Unknown,,NA,No,26535084,1942,PMC4624075
+Torin 1,Drosophila melanogaster,Dahomey,10 µM,,,59.09,S,0,NA,Unknown,,NA,No,29329306,2318,PMC5766080
+Rosa damascena extract,Drosophila melanogaster,B,,,,31.7,S,13,NA,Female,,NA,No,21928072,1221,PMC3288696
+Lithium Chloride,Drosophila melanogaster,Dahomey,25 mM,,,23,S,13.5,NA,Unknown,,NA,No,27068460,2011,PMC4850359
+Fisetin,Mus musculus,f1 C57BL/6:FVB,500 ppm food,21 months,until death,10,S,6,NA,Pooled,,NA,No,30279143,2443,PMC6197652
+FW1256,Caenorhabditis elegans,N2,150 µM,,,16.94,S,,NA,Unknown,,NA,No,32566245,2748,PMC7287109
+Sorbitol,Caenorhabditis elegans,N2,1%,,,17.9,S,,NA,Unknown,,NA,No,26579191,1951,PMC4621483
+Cynomorium songaricum extract,Drosophila melanogaster,Canton S,20 mg/ml,,,2.2,NS,,NA,Male,,NA,No,22844336,1324,PMC3403692
+Selenocysteine,Caenorhabditis elegans,N2,5 mM,,,24.34,S,10.52,NA,Unknown,,NA,No,28954009,2262,PMC5579318
+"(R/S)-1,3-butanediol",Mus musculus,UM-HET3,100000 ppm food,6 months,until death,1,S,4,NS,Female,-7,NS,Yes,36179270,3375,PMC9741502
+Berberine,Mus musculus,C57BL/6J,50 ppm bodyweight orally in saline,18 months,4 months,16,S,,NA,Male,0,NS,No,31773901,2673,PMC6974710
+Rapamycin,Mus musculus,UM-HET3,42 ppm food,9 months,until death,26,S,11,S,Female,-20,NA,Yes,24341993,1552,PMC4032600
+Phosphatidylinositol ether lipid analogue 24 ,Caenorhabditis elegans,N2,1 µM,,,14,S,,NA,Unknown,,NA,No,23543623,1410,PMC3610087
+L2-Cmu (IGF-1R antagonist),Mus musculus,CB6F1,20 ppm/weekly i.p. injection,18 months,until death,9,S,0,NS,Female,-13,NS,No,29921922,2363,PMC6008442
+X203 (anti-IL-11),Mus musculus,C57BL/6 J,40 ppm bodyweight monthly intraperitoneal injection,17.2 months,until death,22,S,,NA,Male,,NA,No,39020175,3422,PMC11291288
+N-acetyl-L-cysteine,Drosophila melanogaster,Canton-S,10 nM,,,5.6,S,4.7,NA,Male,,NA,No,30243020,2400,PMC6188487
+Lithium Chloride,Drosophila melanogaster,Dahomey,25 mM,,,18,S,18,NA,Unknown,,NA,No,27068460,2013,PMC4850359
+Alpha-santalol,Caenorhabditis elegans,N2,16 µM,,,4.33,NS,0,NA,Unknown,,NA,No,30319772,2453,PMC6171454
+Rapamycin,Caenorhabditis elegans,N2,1 nM,,,20.6,S,,NA,Unknown,,NA,No,23698443,1423,PMC3663447
+Epicatechin,Drosophila melanogaster,Canton S,1 µM,,,-3.78,S,-4.48,NA,Unknown,,NA,No,28066251,2166,PMC5179547
+Acarbose,Mus musculus,UM-HET3,400 ppm food,8 months,until death,11,S,11,S,Male,-3,NS,Yes,30688027,2508,PMC6413665
+Rifampicin,Caenorhabditis elegans,N2,50 µM,,,37.9,S,,NA,Unknown,,NA,No,25720500,1854,PMC4406675
+Nordihydroguaiaretic acid,Mus musculus,B6C3F1,3500 ppm food (3.71 ppm/day bodyweight),12 months,until death,12,S,0,NS,Male,-24,S,No,25380600,1664,PMC4631105
+Fish oil,Caenorhabditis elegans,N2,1 mg/plate,,,9.6,S,,NA,Unknown,,NA,No,23526170,1405,PMC3593131
+Fluvastatin,Caenorhabditis elegans,N2,20 μM,,,14,S,,NA,Unknown,,NA,No,24923838,1628,PMC4055904

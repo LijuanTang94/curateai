@@ -1,0 +1,158 @@
+{
+ "pmcid": "PMC3922918",
+ "model": "qwen3:8b",
+ "chars": 33430,
+ "truncated": false,
+ "prompt_tokens": 7234,
+ "seconds": 183.9,
+ "output_tokens": 4096,
+ "json_complete": false,
+ "n_rows_raw": 51,
+ "raw": "{\n  \"experiments\": [\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"14.4\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"16.9\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"36.7\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"sir-2.1(ok434)\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"sir-2.1(ok434)\",\n      \"dosage\": \"10 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hif-1(ia4)\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hif-1(ia4)\",\n      \"dosage\": \"10 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"ceph-1(gk138)\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"ceph-1(gk138)\",\n      \"dosage\": \"10 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not, reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"daf-16(mu86)\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"daf-16(mu86)\",\n      \"dosage\": \"10 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"daf-16(RNAi)\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"daf-16(RNAi)\",\n      \"dosage\": \"10 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"daf-2(RNAi)\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"daf-2(RNAi)\",\n      \"dosage\": \"10 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dosage\": \"5 mM\",\n      \"sex\": \"Mixed\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"caffeine\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"Q35::YFP\",\n      \"dos",
+ "experiments": [
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "14.4",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "16.9",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "36.7",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "sir-2.1(ok434)",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "sir-2.1(ok434)",
+   "dosage": "10 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "hif-1(ia4)",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "hif-1(ia4)",
+   "dosage": "10 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "ceph-1(gk138)",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "ceph-1(gk138)",
+   "dosage": "10 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not, reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "10 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(RNAi)",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(RNAi)",
+   "dosage": "10 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-2(RNAi)",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-2(RNAi)",
+   "dosage": "10 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "Q35::YFP",
+   "dosage": "5 mM",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

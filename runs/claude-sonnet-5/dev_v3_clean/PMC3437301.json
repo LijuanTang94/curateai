@@ -1,0 +1,128 @@
+{
+ "pmcid": "PMC3437301",
+ "fed_pmcid": "PMC3437301",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 28963,
+ "truncated": false,
+ "prompt_tokens": 62354,
+ "seconds": 110.8,
+ "output_tokens": 11926,
+ "cost_usd": 0.2480864,
+ "json_complete": true,
+ "n_rows_raw": 7,
+ "verification": {
+  "rows_checked": 7,
+  "rows_failed": 1,
+  "problems": [
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.09062379999999999,
+  "retry_rows_returned": 1,
+  "rows_still_failing": 1
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Whole apple extract (raw acetone/water extract of whole fruit, cortex+skin)\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"Kllsm4\\u03941 (MCY4/Kllsm4::kanMX4, premature-aging mutant)\", \"dosage\": \"~26 mg/mL (extract added after ten-fold dilution)\", \"sex\": \"Unknown\", \"condition\": \"Chronological lifespan assay in SD synthetic medium at 28\\u00b0C, stationary phase, viability followed for 21 days, control = 7% acetone\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"110\", \"maximum_lifespan_evidence\": \"[Results 2.1] \\\"in the presence of the whole apple extract viability ceased after twenty-one days, with an extension of more than 100% compared to control cultures\\\"; computed from treated=21 days vs control=10 days ((21-10)/10*100=110%).\"}, {\"compound\": \"Apple skin (peel) extract\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"Kllsm4\\u03941 (MCY4/Kllsm4::kanMX4, premature-aging mutant)\", \"dosage\": \"~26 mg/mL (extract added after ten-fold dilution)\", \"sex\": \"Unknown\", \"condition\": \"Chronological lifespan assay in SD synthetic medium at 28\\u00b0C, stationary phase, viability followed for 21 days, control = 7% acetone\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"40\", \"maximum_lifespan_evidence\": \"[Results 2.1] \\\"cultures containing the extracts from flesh and peel completely lost viability after 11 and 14 days, respectively\\\"; [Discussion] \\\"skin increased life span by 40%\\\". Computed from treated=14 days vs control=10 days ((14-10)/10*100=40%), matching stated value.\"}, {\"compound\": \"Apple flesh (cortex) extract\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"Kllsm4\\u03941 (MCY4/Kllsm4::kanMX4, premature-aging mutant)\", \"dosage\": \"~26 mg/mL (extract added after ten-fold dilution)\", \"sex\": \"Unknown\", \"condition\": \"Chronological lifespan assay in SD synthetic medium at 28\\u00b0C, stationary phase, viability followed for 21 days, control = 7% acetone\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"10\", \"maximum_lifespan_evidence\": \"[Results 2.1] \\\"cultures containing the extracts from flesh and peel completely lost viability after 11 and 14 days, respectively\\\"; computed from treated=11 days vs control=10 days ((11-10)/10*100=10%). No explicit percent given by the authors for flesh alone (described as 'modest effect' in Discussion).\"}, {\"compound\": \"Apple polyphenols extract (partially purified polyphenol fraction)\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"Kllsm4\\u03941 (MCY4/Kllsm4::kanMX4, premature-aging mutant)\", \"dosage\": \"~26 mg/mL (extract added after ten-fold dilution)\", \"sex\": \"Unknown\", \"condition\": \"Chronological lifespan assay in SD synthetic medium at 28\\u00b0C, stationary phase, viability followed for 21 days, control = 7% acetone\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"60\", \"maximum_lifespan_evidence\": \"[Results 2.1] \\\"Also polyphenols extracts exerted a marked effect in prolonging lifespan, conferring an extension of viability of 60%\\\"; [Discussion] \\\"the 60% increase of viability observed with cultures treated with purified polyphenol fractions\\\".\"}, {\"compound\": \"Whole apple homogenate in ointment (cream formulation)\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"Kllsm4\\u03941 (MCY4/Kllsm4::kanMX4, premature-aging mutant)\", \"dosage\": \"1 g of ointment formulation added to 10 mL yeast culture\", \"sex\": \"Unknown\", \"condition\": \"Chronological lifespan assay in YPD+G418 medium at 28\\u00b0C using apple solution incorporated into ointment base Essex; control = ointment base alone\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"78.5\", \"maximum_lifespan_evidence\": \"[Results 2.1]/[Figure 4(a)] \\\"The most striking result was obtained with the whole apple homogenate that extended cell viability of about 78,5%.\\\"\"}, {\"compound\": \"Apple flesh solution in ointment (cream formulation)\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"Kllsm4\\u03941 (MCY4/Kllsm4::kanMX4, premature-aging mutant)\", \"dosage\": \"1 g of ointment formulation added to 10 mL yeast culture\", \"sex\": \"Unknown\", \"condition\": \"Chronological lifespan assay in YPD+G418 medium at 28\\u00b0C using apple solution incorporated into ointment base Essex; control = ointment base alone\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"7\", \"maximum_lifespan_evidence\": \"[Results 2.1]/[Figure 4(a)] \\\"compared to the control, flesh and peel creams extended lifespan of about 7% and 28,5%, respectively.\\\" (flesh = 7%)\"}, {\"compound\": \"Apple skin (peel) solution in ointment (cream formulation)\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"Kllsm4\\u03941 (MCY4/Kllsm4::kanMX4, premature-aging mutant)\", \"dosage\": \"1 g of ointment formulation added to 10 mL yeast culture\", \"sex\": \"Unknown\", \"condition\": \"Chronological lifespan assay in YPD+G418 medium at 28\\u00b0C using apple solution incorporated into ointment base Essex; control = ointment base alone\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"28.5\", \"maximum_lifespan_evidence\": \"[Results 2.1]/[Figure 4(a)] \\\"compared to the control, flesh and peel creams extended lifespan of about 7% and 28,5%, respectively.\\\" (peel/skin = 28.5%)\"}]}",
+ "experiments": [
+  {
+   "compound": "Whole apple extract (raw acetone/water extract of whole fruit, cortex+skin)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Kllsm4Δ1 (MCY4/Kllsm4::kanMX4, premature-aging mutant)",
+   "dosage": "~26 mg/mL (extract added after ten-fold dilution)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in SD synthetic medium at 28°C, stationary phase, viability followed for 21 days, control = 7% acetone",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "110",
+   "maximum_lifespan_evidence": "[Results 2.1] \"in the presence of the whole apple extract viability ceased after twenty-one days, with an extension of more than 100% compared to control cultures\"; computed from treated=21 days vs control=10 days ((21-10)/10*100=110%)."
+  },
+  {
+   "compound": "Apple skin (peel) extract",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Kllsm4Δ1 (MCY4/Kllsm4::kanMX4, premature-aging mutant)",
+   "dosage": "~26 mg/mL (extract added after ten-fold dilution)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in SD synthetic medium at 28°C, stationary phase, viability followed for 21 days, control = 7% acetone",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "40",
+   "maximum_lifespan_evidence": "[Results 2.1] \"cultures containing the extracts from flesh and peel completely lost viability after 11 and 14 days, respectively\"; [Discussion] \"skin increased life span by 40%\". Computed from treated=14 days vs control=10 days ((14-10)/10*100=40%), matching stated value."
+  },
+  {
+   "compound": "Apple flesh (cortex) extract",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Kllsm4Δ1 (MCY4/Kllsm4::kanMX4, premature-aging mutant)",
+   "dosage": "~26 mg/mL (extract added after ten-fold dilution)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in SD synthetic medium at 28°C, stationary phase, viability followed for 21 days, control = 7% acetone",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "10",
+   "maximum_lifespan_evidence": "[Results 2.1] \"cultures containing the extracts from flesh and peel completely lost viability after 11 and 14 days, respectively\"; computed from treated=11 days vs control=10 days ((11-10)/10*100=10%). No explicit percent given by the authors for flesh alone (described as 'modest effect' in Discussion)."
+  },
+  {
+   "compound": "Apple polyphenols extract (partially purified polyphenol fraction)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Kllsm4Δ1 (MCY4/Kllsm4::kanMX4, premature-aging mutant)",
+   "dosage": "~26 mg/mL (extract added after ten-fold dilution)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in SD synthetic medium at 28°C, stationary phase, viability followed for 21 days, control = 7% acetone",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "60",
+   "maximum_lifespan_evidence": "[Results 2.1] \"Also polyphenols extracts exerted a marked effect in prolonging lifespan, conferring an extension of viability of 60%\"; [Discussion] \"the 60% increase of viability observed with cultures treated with purified polyphenol fractions\"."
+  },
+  {
+   "compound": "Whole apple homogenate in ointment (cream formulation)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Kllsm4Δ1 (MCY4/Kllsm4::kanMX4, premature-aging mutant)",
+   "dosage": "1 g of ointment formulation added to 10 mL yeast culture",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in YPD+G418 medium at 28°C using apple solution incorporated into ointment base Essex; control = ointment base alone",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "78.5",
+   "maximum_lifespan_evidence": "\"The most striking result was obtained with the whole apple homogenate that extended cell viability of about 78,5%.\"",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Apple flesh solution in ointment (cream formulation)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Kllsm4Δ1 (MCY4/Kllsm4::kanMX4, premature-aging mutant)",
+   "dosage": "1 g of ointment formulation added to 10 mL yeast culture",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in YPD+G418 medium at 28°C using apple solution incorporated into ointment base Essex; control = ointment base alone",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "7",
+   "maximum_lifespan_evidence": "[Results 2.1]/[Figure 4(a)] \"compared to the control, flesh and peel creams extended lifespan of about 7% and 28,5%, respectively.\" (flesh = 7%)"
+  },
+  {
+   "compound": "Apple skin (peel) solution in ointment (cream formulation)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Kllsm4Δ1 (MCY4/Kllsm4::kanMX4, premature-aging mutant)",
+   "dosage": "1 g of ointment formulation added to 10 mL yeast culture",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in YPD+G418 medium at 28°C using apple solution incorporated into ointment base Essex; control = ointment base alone",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "28.5",
+   "maximum_lifespan_evidence": "[Results 2.1]/[Figure 4(a)] \"compared to the control, flesh and peel creams extended lifespan of about 7% and 28,5%, respectively.\" (peel/skin = 28.5%)"
+  }
+ ]
+}

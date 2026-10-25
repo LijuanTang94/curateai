@@ -1,0 +1,137 @@
+{
+ "pmcid": "PMC5868827",
+ "fed_pmcid": "PMC4686672",
+ "model": "claude-sonnet-5",
+ "chars": 332942,
+ "truncated": false,
+ "prompt_tokens": 389240,
+ "seconds": 139.4,
+ "output_tokens": 18459,
+ "cost_usd": 0.9957654,
+ "json_complete": true,
+ "n_rows_raw": 11,
+ "raw": "{\"experiments\": [{\"compound\": \"L-Leucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 wild-type\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"6.84\", \"average_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype '-' H2O: MeanLS 25.30\\u00b10.21 (n=292); N2 wildtype '-' L-Leucine[5mM]: p vs H2O <0.0001, MeanLS 27.03\\u00b10.29 (n=306). (27.03-25.30)/25.30*100=6.84%. Main text: 'we then exposed wild-type N2 nematodes to the BCAA L-leucine at a concentration of 5 mM...L-leucine did promote longevity (Fig. 8a, Supplementary Table 4...)'\", \"maximum_lifespan_change_percent\": \"7.33\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype H2O: Max LS(75%) 27.3 (n=292); L-Leucine[5mM]: Max LS(75%) 29.3 (n=306). (29.3-27.3)/27.3*100=7.33%\"}, {\"compound\": \"L-Alanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 wild-type\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"1.54\", \"average_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype '-' H2O: MeanLS 25.30\\u00b10.21 (n=292); N2 wildtype '-' L-Alanine[5mM]: p vs H2O=0.243 (not significant), MeanLS 25.69\\u00b10.25 (n=228). (25.69-25.30)/25.30*100=1.54%. Main text: 'While L-alanine had no effect on C. elegans lifespan, L-leucine did promote longevity'\", \"maximum_lifespan_change_percent\": \"-1.10\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype H2O: Max LS(75%) 27.3 (n=292); L-Alanine[5mM]: Max LS(75%) 27 (n=228). (27-27.3)/27.3*100=-1.10%\"}, {\"compound\": \"L-Isoleucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 wild-type\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"9.50\", \"average_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype '-' H2O: MeanLS 27.37\\u00b10.23 (n=372); N2 wildtype '-' L-isoleucine: p vs H2O<0.0001, MeanLS 29.97\\u00b10.18 (n=421). (29.97-27.37)/27.37*100=9.50%. Supplementary Fig. 2 legend: 'lifespan effect of...5 mM L-isoleucine (dark green) (p<0.0001, log-rank test, n=3)...vs. control (black) in N2 wildtype worms'\", \"maximum_lifespan_change_percent\": \"6.45\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype H2O: Max LS(75%) 31 (n=372); L-isoleucine: Max LS(75%) 33 (n=421). (33-31)/31*100=6.45%\"}, {\"compound\": \"L-Valine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 wild-type\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"4.46\", \"average_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype '-' H2O: MeanLS 27.37\\u00b10.23 (n=372); N2 wildtype '-' L-valine: p vs H2O<0.01, MeanLS 28.59\\u00b10.19 (n=421). (28.59-27.37)/27.37*100=4.46%. Supplementary Fig. 2 legend: 'lifespan effect of 5 mM L-isoleucine...and L-valine (bright green) (p<0.001, log-rank test, n=3) vs. control (black) in N2 wildtype worms'\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype H2O: Max LS(75%) 31 (n=372); L-valine: Max LS(75%) 31 (n=421). (31-31)/31*100=0%\"}, {\"compound\": \"L-Leucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CX3596 kyIs128[str-3::GFP]; lin-15B(n765), ASI neurons laser-ablated\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-0.11\", \"average_lifespan_evidence\": \"[Supplementary Table 4] CX3596(str-3::gfp) ablated ASI neuron +H2O: MeanLS 27.15\\u00b10.75 (n=40); ablated ASI neuron +L-leu[5mM]: p vs H2O=0.9577, MeanLS 27.12\\u00b10.65 (n=51). (27.12-27.15)/27.15*100=-0.11%. Main text: 'we laser-ablated these two neurons in nematodes and found the effect of...L-leucine feeding (Fig. 8g) on lifespan to be abolished'\", \"maximum_lifespan_change_percent\": \"2.02\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] ablated ASI neuron +H2O: Max LS(75%) 29.7 (n=40); +L-leu[5mM]: Max LS(75%) 30.3 (n=51). (30.3-29.7)/29.7*100=2.02%\"}, {\"compound\": \"L-Leucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CX3596 kyIs128[str-3::GFP]; lin-15B(n765), sham-treated\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"11.95\", \"average_lifespan_evidence\": \"[Supplementary Table 4] CX3596(str-3::gfp) sham treated + H2O: MeanLS 25.69\\u00b10.21 (n=412); sham treated +L-leu[5mM]: p vs H2O<0.001, MeanLS 28.76\\u00b10.25 (n=406). (28.76-25.69)/25.69*100=11.95%. Supplementary Fig. 3 legend: '(a) and (b) show effect on lifespan of bcat-1 RNAi...and 5 mM L-leucine (blue) (p<0.001, log-rank test, n=3) vs. control (black) in sham-treated str3::gfp'\", \"maximum_lifespan_change_percent\": \"10.34\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] sham treated + H2O: Max LS(75%) 29 (n=412); sham treated +L-leu[5mM]: Max LS(75%) 32 (n=406). (32-29)/29*100=10.34%\"}, {\"compound\": \"L-Leucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"PS3551 hsf-1(sy441)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"3.30\", \"average_lifespan_evidence\": \"[Supplementary Table 4] PS3551 hsf-1(sy441) H2O: MeanLS 25.76\\u00b10.21 (n=405); L-Leucine[5mM]: p vs H2O=0.059, MeanLS 26.61\\u00b10.23 (n=694). (26.61-25.76)/25.76*100=3.30%. Main text: 'impairment of hsf-1 abolished lifespan extension (Fig. 8b, Supplementary Fig. 2g)'\", \"maximum_lifespan_change_percent\": \"3.45\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] PS3551 hsf-1(sy441) H2O: Max LS(75%) 29 (n=405); L-Leucine[5mM]: Max LS(75%) 30 (n=694). (30-29)/29*100=3.45%\"}, {\"compound\": \"L-Leucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"EU31 skn-1(zu135)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"5.59\", \"average_lifespan_evidence\": \"[Supplementary Table 4] EU31 skn-1(zu135) H2O: MeanLS 29.90\\u00b10.26 (n=317); L-leucine [5mM]: p vs H2O=0.0269, MeanLS 31.57\\u00b10.29 (n=240). (31.57-29.90)/29.90*100=5.59%. Supplementary Fig. 2 legend: '(f) depict lifespan effect of...5 mM L-leucine (blue) (p<0.05, log-rank test, n=3) vs. control (black) in skn-1(zu135) K.O. mutants'\", \"maximum_lifespan_change_percent\": \"3.03\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] EU31 skn-1(zu135) H2O: Max LS(75%) 33 (n=317); L-leucine [5mM]: Max LS(75%) 34 (n=240). (34-33)/33*100=3.03%\"}, {\"compound\": \"L-Leucine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 daf-16(mu86)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"2.12\", \"average_lifespan_evidence\": \"[Supplementary Table 4] CF1038 daf-16(mu86) H2O: MeanLS 21.24\\u00b10.17 (n=462); L-leucine [5mM]: p vs H2O=0.2539 (not significant), MeanLS 21.69\\u00b10.16 (n=416). (21.69-21.24)/21.24*100=2.12%. Main text: 'impaired daf-16 expression reduced it almost completely (Fig. 8c and Supplementary Fig. 2h)'\", \"maximum_lifespan_change_percent\": \"3.04\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] CF1038 daf-16(mu86) H2O: Max LS(75%) 23 (n=462); L-leucine [5mM]: Max LS(75%) 23.7 (n=416). (23.7-23)/23*100=3.04%\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 wild-type (L4440 empty-vector RNAi control background)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"4.09\", \"average_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype L4440 DMSO: MeanLS 23.00\\u00b10.24 (n=247); N2 wildtype L4440 rapamycin[100 microM]: p vs L4440=0.0148, MeanLS 23.94\\u00b10.29 (n=216). (23.94-23.00)/23.00*100=4.09%. Main text: 'As previously observed, rapamycin extended lifespan of C. elegans (Fig. 8d)'\", \"maximum_lifespan_change_percent\": \"4.76\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype L4440 DMSO: Max LS(75%) 25.2 (n=247); L4440 rapamycin[100 microM]: Max LS(75%) 26.4 (n=216). (26.4-25.2)/25.2*100=4.76%\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 wild-type; bcat-1(RNAi)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-8.13\", \"average_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype bcat-1 DMSO: MeanLS 27.05\\u00b10.21 (n=220); N2 wildtype bcat-1 rapamycin[100 microM]: p vs bcat-1<0.0001, MeanLS 24.85\\u00b10.23 (n=232). (24.85-27.05)/27.05*100=-8.13%. Main text: 'the effect of bcat-1 on lifespan was reduced by chemically inhibiting LET-363 to the same extent as lifespan was increased by rapamycin alone (Fig. 8d)'\", \"maximum_lifespan_change_percent\": \"-5.56\", \"maximum_lifespan_evidence\": \"[Supplementary Table 4] N2 wildtype bcat-1 DMSO: Max LS(75%) 28.8 (n=220); bcat-1 rapamycin[100 microM]: Max LS(75%) 27.2 (n=232). (27.2-28.8)/28.8*100=-5.56%\"}]}",
+ "experiments": [
+  {
+   "compound": "L-Leucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 wild-type",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "6.84",
+   "average_lifespan_evidence": "[Supplementary Table 4] N2 wildtype '-' H2O: MeanLS 25.30±0.21 (n=292); N2 wildtype '-' L-Leucine[5mM]: p vs H2O <0.0001, MeanLS 27.03±0.29 (n=306). (27.03-25.30)/25.30*100=6.84%. Main text: 'we then exposed wild-type N2 nematodes to the BCAA L-leucine at a concentration of 5 mM...L-leucine did promote longevity (Fig. 8a, Supplementary Table 4...)'",
+   "maximum_lifespan_change_percent": "7.33",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] N2 wildtype H2O: Max LS(75%) 27.3 (n=292); L-Leucine[5mM]: Max LS(75%) 29.3 (n=306). (29.3-27.3)/27.3*100=7.33%"
+  },
+  {
+   "compound": "L-Alanine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 wild-type",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "1.54",
+   "average_lifespan_evidence": "[Supplementary Table 4] N2 wildtype '-' H2O: MeanLS 25.30±0.21 (n=292); N2 wildtype '-' L-Alanine[5mM]: p vs H2O=0.243 (not significant), MeanLS 25.69±0.25 (n=228). (25.69-25.30)/25.30*100=1.54%. Main text: 'While L-alanine had no effect on C. elegans lifespan, L-leucine did promote longevity'",
+   "maximum_lifespan_change_percent": "-1.10",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] N2 wildtype H2O: Max LS(75%) 27.3 (n=292); L-Alanine[5mM]: Max LS(75%) 27 (n=228). (27-27.3)/27.3*100=-1.10%"
+  },
+  {
+   "compound": "L-Isoleucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 wild-type",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "9.50",
+   "average_lifespan_evidence": "[Supplementary Table 4] N2 wildtype '-' H2O: MeanLS 27.37±0.23 (n=372); N2 wildtype '-' L-isoleucine: p vs H2O<0.0001, MeanLS 29.97±0.18 (n=421). (29.97-27.37)/27.37*100=9.50%. Supplementary Fig. 2 legend: 'lifespan effect of...5 mM L-isoleucine (dark green) (p<0.0001, log-rank test, n=3)...vs. control (black) in N2 wildtype worms'",
+   "maximum_lifespan_change_percent": "6.45",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] N2 wildtype H2O: Max LS(75%) 31 (n=372); L-isoleucine: Max LS(75%) 33 (n=421). (33-31)/31*100=6.45%"
+  },
+  {
+   "compound": "L-Valine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 wild-type",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "4.46",
+   "average_lifespan_evidence": "[Supplementary Table 4] N2 wildtype '-' H2O: MeanLS 27.37±0.23 (n=372); N2 wildtype '-' L-valine: p vs H2O<0.01, MeanLS 28.59±0.19 (n=421). (28.59-27.37)/27.37*100=4.46%. Supplementary Fig. 2 legend: 'lifespan effect of 5 mM L-isoleucine...and L-valine (bright green) (p<0.001, log-rank test, n=3) vs. control (black) in N2 wildtype worms'",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] N2 wildtype H2O: Max LS(75%) 31 (n=372); L-valine: Max LS(75%) 31 (n=421). (31-31)/31*100=0%"
+  },
+  {
+   "compound": "L-Leucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "CX3596 kyIs128[str-3::GFP]; lin-15B(n765), ASI neurons laser-ablated",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-0.11",
+   "average_lifespan_evidence": "[Supplementary Table 4] CX3596(str-3::gfp) ablated ASI neuron +H2O: MeanLS 27.15±0.75 (n=40); ablated ASI neuron +L-leu[5mM]: p vs H2O=0.9577, MeanLS 27.12±0.65 (n=51). (27.12-27.15)/27.15*100=-0.11%. Main text: 'we laser-ablated these two neurons in nematodes and found the effect of...L-leucine feeding (Fig. 8g) on lifespan to be abolished'",
+   "maximum_lifespan_change_percent": "2.02",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] ablated ASI neuron +H2O: Max LS(75%) 29.7 (n=40); +L-leu[5mM]: Max LS(75%) 30.3 (n=51). (30.3-29.7)/29.7*100=2.02%"
+  },
+  {
+   "compound": "L-Leucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "CX3596 kyIs128[str-3::GFP]; lin-15B(n765), sham-treated",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "11.95",
+   "average_lifespan_evidence": "[Supplementary Table 4] CX3596(str-3::gfp) sham treated + H2O: MeanLS 25.69±0.21 (n=412); sham treated +L-leu[5mM]: p vs H2O<0.001, MeanLS 28.76±0.25 (n=406). (28.76-25.69)/25.69*100=11.95%. Supplementary Fig. 3 legend: '(a) and (b) show effect on lifespan of bcat-1 RNAi...and 5 mM L-leucine (blue) (p<0.001, log-rank test, n=3) vs. control (black) in sham-treated str3::gfp'",
+   "maximum_lifespan_change_percent": "10.34",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] sham treated + H2O: Max LS(75%) 29 (n=412); sham treated +L-leu[5mM]: Max LS(75%) 32 (n=406). (32-29)/29*100=10.34%"
+  },
+  {
+   "compound": "L-Leucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "PS3551 hsf-1(sy441)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "3.30",
+   "average_lifespan_evidence": "[Supplementary Table 4] PS3551 hsf-1(sy441) H2O: MeanLS 25.76±0.21 (n=405); L-Leucine[5mM]: p vs H2O=0.059, MeanLS 26.61±0.23 (n=694). (26.61-25.76)/25.76*100=3.30%. Main text: 'impairment of hsf-1 abolished lifespan extension (Fig. 8b, Supplementary Fig. 2g)'",
+   "maximum_lifespan_change_percent": "3.45",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] PS3551 hsf-1(sy441) H2O: Max LS(75%) 29 (n=405); L-Leucine[5mM]: Max LS(75%) 30 (n=694). (30-29)/29*100=3.45%"
+  },
+  {
+   "compound": "L-Leucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "EU31 skn-1(zu135)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "5.59",
+   "average_lifespan_evidence": "[Supplementary Table 4] EU31 skn-1(zu135) H2O: MeanLS 29.90±0.26 (n=317); L-leucine [5mM]: p vs H2O=0.0269, MeanLS 31.57±0.29 (n=240). (31.57-29.90)/29.90*100=5.59%. Supplementary Fig. 2 legend: '(f) depict lifespan effect of...5 mM L-leucine (blue) (p<0.05, log-rank test, n=3) vs. control (black) in skn-1(zu135) K.O. mutants'",
+   "maximum_lifespan_change_percent": "3.03",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] EU31 skn-1(zu135) H2O: Max LS(75%) 33 (n=317); L-leucine [5mM]: Max LS(75%) 34 (n=240). (34-33)/33*100=3.03%"
+  },
+  {
+   "compound": "L-Leucine",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 daf-16(mu86)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "2.12",
+   "average_lifespan_evidence": "[Supplementary Table 4] CF1038 daf-16(mu86) H2O: MeanLS 21.24±0.17 (n=462); L-leucine [5mM]: p vs H2O=0.2539 (not significant), MeanLS 21.69±0.16 (n=416). (21.69-21.24)/21.24*100=2.12%. Main text: 'impaired daf-16 expression reduced it almost completely (Fig. 8c and Supplementary Fig. 2h)'",
+   "maximum_lifespan_change_percent": "3.04",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] CF1038 daf-16(mu86) H2O: Max LS(75%) 23 (n=462); L-leucine [5mM]: Max LS(75%) 23.7 (n=416). (23.7-23)/23*100=3.04%"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 wild-type (L4440 empty-vector RNAi control background)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "4.09",
+   "average_lifespan_evidence": "[Supplementary Table 4] N2 wildtype L4440 DMSO: MeanLS 23.00±0.24 (n=247); N2 wildtype L4440 rapamycin[100 microM]: p vs L4440=0.0148, MeanLS 23.94±0.29 (n=216). (23.94-23.00)/23.00*100=4.09%. Main text: 'As previously observed, rapamycin extended lifespan of C. elegans (Fig. 8d)'",
+   "maximum_lifespan_change_percent": "4.76",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] N2 wildtype L4440 DMSO: Max LS(75%) 25.2 (n=247); L4440 rapamycin[100 microM]: Max LS(75%) 26.4 (n=216). (26.4-25.2)/25.2*100=4.76%"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 wild-type; bcat-1(RNAi)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-8.13",
+   "average_lifespan_evidence": "[Supplementary Table 4] N2 wildtype bcat-1 DMSO: MeanLS 27.05±0.21 (n=220); N2 wildtype bcat-1 rapamycin[100 microM]: p vs bcat-1<0.0001, MeanLS 24.85±0.23 (n=232). (24.85-27.05)/27.05*100=-8.13%. Main text: 'the effect of bcat-1 on lifespan was reduced by chemically inhibiting LET-363 to the same extent as lifespan was increased by rapamycin alone (Fig. 8d)'",
+   "maximum_lifespan_change_percent": "-5.56",
+   "maximum_lifespan_evidence": "[Supplementary Table 4] N2 wildtype bcat-1 DMSO: Max LS(75%) 28.8 (n=220); bcat-1 rapamycin[100 microM]: Max LS(75%) 27.2 (n=232). (27.2-28.8)/28.8*100=-5.56%"
+  }
+ ]
+}

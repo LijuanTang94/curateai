@@ -1,0 +1,32 @@
+{
+ "pmcid": "PMC2695675",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Nordihydroguaiaretic acid",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

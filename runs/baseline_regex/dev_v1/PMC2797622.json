@@ -1,0 +1,123 @@
+{
+ "pmcid": "PMC2797622",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "12 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "48 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "24 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "5 mm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "6 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "7%",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "15%",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "55%",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "12 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

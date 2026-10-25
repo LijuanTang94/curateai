@@ -1,0 +1,100 @@
+{
+ "pmcid": "PMC2603168",
+ "fed_pmcid": "PMC2603168",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 29678,
+ "truncated": false,
+ "prompt_tokens": 27398,
+ "seconds": 76.5,
+ "output_tokens": 8149,
+ "cost_usd": 0.1705618,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"\\u03b1-lipoic acid (LA; lipoic acid; [NUM]-dithiolane-[NUM]-pentanoic acid)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc52)I; fer-15(b26)II]\", \"dosage\": \"not reported (stated only as \\\"[NUM] mM\\\" in text)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (compound treatment begun on first day of adulthood, transferred to fresh compound plates every 2-3 days)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results 3.2 Antioxidants that enhance lifespan] \\\"\\u03b1-lipoic acid increased survival in five of six trials at a concentration of [NUM]mM (log rank test; p \\u2264[NUM]). Median lifespan was increased by on average [NUM]%. ... Interestingly, there appears to be little effect on maximum survival leading to a 'squaring' of the survival curve.\\\"\"}, {\"compound\": \"Propyl gallate (PG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc52)I; fer-15(b26)II]\", \"dosage\": \"not reported (higher dose, stated only as \\\"[NUM] mM\\\" in text)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; increased lifespan in two of three trials at this dose\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Propyl gallate (PG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc52)I; fer-15(b26)II]\", \"dosage\": \"not reported (lower dose, stated only as \\\"[NUM] \\u03bcM\\\" in text)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; increased lifespan in one trial at this dose\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Trolox ([NUM]-Hydroxy-[NUM]-tetramethylchroman-[NUM]-carboxylic acid)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc52)I; fer-15(b26)II]\", \"dosage\": \"not reported (stated as a range from \\\"[NUM] mM to [NUM] mM\\\" in text)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; effect seen in all four trials across this concentration range\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results 3.2 Antioxidants that enhance lifespan; Figure 4; Table 2] \\\"Trolox increased median lifespan on average by [NUM]% in all four trials at concentrations from [NUM]mM to [NUM]mM (p<[NUM]). Maximum lifespan was also significantly increased (Figure 4; Table 2).\\\"\"}, {\"compound\": \"Taxifolin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc52)I; fer-15(b26)II]\", \"dosage\": \"not reported (higher dose, stated only as \\\"[NUM] \\u03bcM\\\" in text)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; effect seen in all three trials at this dose\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taxifolin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc52)I; fer-15(b26)II]\", \"dosage\": \"not reported (\\\"lower concentrations\\\" than the main [NUM]\\u03bcM dose, exact value not given)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; tested in two additional trials at lower concentration\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "α-lipoic acid (LA; lipoic acid; [NUM]-dithiolane-[NUM]-pentanoic acid)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc52)I; fer-15(b26)II]",
+   "dosage": "not reported (stated only as \"[NUM] mM\" in text)",
+   "sex": "Hermaphrodite",
+   "condition": "standard (compound treatment begun on first day of adulthood, transferred to fresh compound plates every 2-3 days)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results 3.2 Antioxidants that enhance lifespan] \"α-lipoic acid increased survival in five of six trials at a concentration of [NUM]mM (log rank test; p ≤[NUM]). Median lifespan was increased by on average [NUM]%. ... Interestingly, there appears to be little effect on maximum survival leading to a 'squaring' of the survival curve.\""
+  },
+  {
+   "compound": "Propyl gallate (PG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc52)I; fer-15(b26)II]",
+   "dosage": "not reported (higher dose, stated only as \"[NUM] mM\" in text)",
+   "sex": "Hermaphrodite",
+   "condition": "standard; increased lifespan in two of three trials at this dose",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Propyl gallate (PG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc52)I; fer-15(b26)II]",
+   "dosage": "not reported (lower dose, stated only as \"[NUM] μM\" in text)",
+   "sex": "Hermaphrodite",
+   "condition": "standard; increased lifespan in one trial at this dose",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Trolox ([NUM]-Hydroxy-[NUM]-tetramethylchroman-[NUM]-carboxylic acid)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc52)I; fer-15(b26)II]",
+   "dosage": "not reported (stated as a range from \"[NUM] mM to [NUM] mM\" in text)",
+   "sex": "Hermaphrodite",
+   "condition": "standard; effect seen in all four trials across this concentration range",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results 3.2 Antioxidants that enhance lifespan; Figure 4; Table 2] \"Trolox increased median lifespan on average by [NUM]% in all four trials at concentrations from [NUM]mM to [NUM]mM (p<[NUM]). Maximum lifespan was also significantly increased (Figure 4; Table 2).\""
+  },
+  {
+   "compound": "Taxifolin",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc52)I; fer-15(b26)II]",
+   "dosage": "not reported (higher dose, stated only as \"[NUM] μM\" in text)",
+   "sex": "Hermaphrodite",
+   "condition": "standard; effect seen in all three trials at this dose",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taxifolin",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc52)I; fer-15(b26)II]",
+   "dosage": "not reported (\"lower concentrations\" than the main [NUM]μM dose, exact value not given)",
+   "sex": "Hermaphrodite",
+   "condition": "standard; tested in two additional trials at lower concentration",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

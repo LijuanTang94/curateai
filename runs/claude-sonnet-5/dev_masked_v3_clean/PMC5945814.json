@@ -1,0 +1,100 @@
+{
+ "pmcid": "PMC5945814",
+ "fed_pmcid": "PMC5945814",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 54285,
+ "truncated": false,
+ "prompt_tokens": 85488,
+ "seconds": 96.0,
+ "output_tokens": 10916,
+ "cost_usd": 0.28537840000000003,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Quercetin\", \"species\": \"Podospora anserina\", \"strain\": \"wild type \\\"s\\\" (Rizet)\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard (M2 medium with DMSO solvent control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results/Figure 1B,C; Table 1] \\\"Treatment of the P. anserina WT resulted in a mean lifespan increase of [NUM]% ([NUM] d vs. [NUM] d)\\\"; Table 1: Wild type Quercetin +[NUM]% ([NUM] d vs. [NUM] d)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results] \\\"...and a maximal lifespan extension of [NUM]% ([NUM] d vs. [NUM] d) (Figures 1B,C and Supplementary Figure S2A).\\\"\"}, {\"compound\": \"Isorhamnetin\", \"species\": \"Podospora anserina\", \"strain\": \"wild type \\\"s\\\" (Rizet)\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard (M2 medium with DMSO solvent control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results/Figure 5C,D; Table 1] \\\"Compared to the DMSO control, the mean lifespan is significantly increased by [NUM]% ([NUM] d vs. [NUM] d; Figure 5D and Supplementary Figure S4A).\\\"; Table 1: Wild type Isorhamnetin +[NUM]% ([NUM] d vs. [NUM] d)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Podospora anserina\", \"strain\": \"\\u0394PaMth[NUM] (PaMth[NUM] deletion mutant)\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard (M2 medium with DMSO solvent control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results/Figure 4A,B; Table 1] \\\"the lifespan of \\u0394PaMth[NUM] is not affected by quercetin treatment (Figure 4A). Most interestingly, the mean lifespan increasing effect of quercetin in the WT (Figure 4C) is not observed in the deletion mutant (Figure 4B, Table 1...)\\\"; Table 1: \\u0394PaMth[NUM] Quercetin +[NUM]% ([NUM] d vs. [NUM] d)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Isorhamnetin\", \"species\": \"Podospora anserina\", \"strain\": \"\\u0394PaMth[NUM] (PaMth[NUM] deletion mutant)\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard (M2 medium with DMSO solvent control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results/Figure 6E; Table 1] \\\"Compared to the DMSO control, the mean lifespan is increased by [NUM]% ([NUM] d vs. [NUM] d) (Figure 6F, Table 1, and Supplementary Figure S4B).\\\"; Table 1: \\u0394PaMth[NUM] Isorhamnetin +[NUM]% ([NUM] d vs. [NUM] d)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Podospora anserina\", \"strain\": \"PaMth[NUM]_OEx (PaMth[NUM] overexpression strain)\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard (M2 medium with DMSO solvent control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results/Figure 4D,E; Table 1] \\\"In the overexpression mutant, the relative mean lifespan is increased by [NUM]% ([NUM] d vs. [NUM] d) (Figure 4E, Table 1, and Supplementary Figure S2E)\\\"; Table 1: PaMth[NUM]_OEx Quercetin +[NUM]% ([NUM] d vs. [NUM] d)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"DMSO (dimethylsulfoxide; solvent control)\", \"species\": \"Podospora anserina\", \"strain\": \"wild type \\\"s\\\" (Rizet)\", \"dosage\": \"[NUM]% DMSO\", \"sex\": \"Unknown\", \"condition\": \"compared to untreated (no supplement) cultures\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Figure S1] \\\"Lifespan and respiration of P. anserina wild type are not affected by the solvent DMSO. (A) Lifespan of P. anserina wild-type cultures grown on standard M2 medium containing DMSO (Con; n=[NUM]) compared to untreated cultures (n = [NUM]).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "wild type \"s\" (Rizet)",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium with DMSO solvent control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Figure 1B,C; Table 1] \"Treatment of the P. anserina WT resulted in a mean lifespan increase of [NUM]% ([NUM] d vs. [NUM] d)\"; Table 1: Wild type Quercetin +[NUM]% ([NUM] d vs. [NUM] d)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"...and a maximal lifespan extension of [NUM]% ([NUM] d vs. [NUM] d) (Figures 1B,C and Supplementary Figure S2A).\""
+  },
+  {
+   "compound": "Isorhamnetin",
+   "species": "Podospora anserina",
+   "strain": "wild type \"s\" (Rizet)",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium with DMSO solvent control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Figure 5C,D; Table 1] \"Compared to the DMSO control, the mean lifespan is significantly increased by [NUM]% ([NUM] d vs. [NUM] d; Figure 5D and Supplementary Figure S4A).\"; Table 1: Wild type Isorhamnetin +[NUM]% ([NUM] d vs. [NUM] d)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "ΔPaMth[NUM] (PaMth[NUM] deletion mutant)",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium with DMSO solvent control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Figure 4A,B; Table 1] \"the lifespan of ΔPaMth[NUM] is not affected by quercetin treatment (Figure 4A). Most interestingly, the mean lifespan increasing effect of quercetin in the WT (Figure 4C) is not observed in the deletion mutant (Figure 4B, Table 1...)\"; Table 1: ΔPaMth[NUM] Quercetin +[NUM]% ([NUM] d vs. [NUM] d)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Isorhamnetin",
+   "species": "Podospora anserina",
+   "strain": "ΔPaMth[NUM] (PaMth[NUM] deletion mutant)",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium with DMSO solvent control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Figure 6E; Table 1] \"Compared to the DMSO control, the mean lifespan is increased by [NUM]% ([NUM] d vs. [NUM] d) (Figure 6F, Table 1, and Supplementary Figure S4B).\"; Table 1: ΔPaMth[NUM] Isorhamnetin +[NUM]% ([NUM] d vs. [NUM] d)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "PaMth[NUM]_OEx (PaMth[NUM] overexpression strain)",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium with DMSO solvent control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Figure 4D,E; Table 1] \"In the overexpression mutant, the relative mean lifespan is increased by [NUM]% ([NUM] d vs. [NUM] d) (Figure 4E, Table 1, and Supplementary Figure S2E)\"; Table 1: PaMth[NUM]_OEx Quercetin +[NUM]% ([NUM] d vs. [NUM] d)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "DMSO (dimethylsulfoxide; solvent control)",
+   "species": "Podospora anserina",
+   "strain": "wild type \"s\" (Rizet)",
+   "dosage": "[NUM]% DMSO",
+   "sex": "Unknown",
+   "condition": "compared to untreated (no supplement) cultures",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Figure S1] \"Lifespan and respiration of P. anserina wild type are not affected by the solvent DMSO. (A) Lifespan of P. anserina wild-type cultures grown on standard M2 medium containing DMSO (Con; n=[NUM]) compared to untreated cultures (n = [NUM]).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

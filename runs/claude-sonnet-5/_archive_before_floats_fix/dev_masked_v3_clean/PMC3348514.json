@@ -1,0 +1,113 @@
+{
+ "pmcid": "PMC3348514",
+ "fed_pmcid": "PMC3348514",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 38541,
+ "truncated": false,
+ "prompt_tokens": 71381,
+ "seconds": 64.2,
+ "output_tokens": 7515,
+ "cost_usd": 0.2168854,
+ "json_complete": true,
+ "n_rows_raw": 7,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild type\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (adulthood treatment, skn-1-dependent lifespan extension observed)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"skn-1 mutant\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (lifespan extension abolished, skn-1-dependent)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mgDf50)\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86)\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild type\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"condition\": \"without FUdR (fluorodeoxyuridine)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild type\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"condition\": \"grown on standard bacterial strain OP50\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild type\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"condition\": \"grown on feeding RNAi bacterial strain HT115\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild type",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "standard (adulthood treatment, skn-1-dependent lifespan extension observed)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1 mutant",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "standard (lifespan extension abolished, skn-1-dependent)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf50)",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild type",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "without FUdR (fluorodeoxyuridine)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild type",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "grown on standard bacterial strain OP50",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild type",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "grown on feeding RNAi bacterial strain HT115",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

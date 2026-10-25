@@ -1,0 +1,82 @@
+{
+ "pmcid": "PMC4996648",
+ "fed_pmcid": "PMC4996648",
+ "model": "claude-sonnet-5",
+ "chars": 39177,
+ "truncated": false,
+ "prompt_tokens": 85403,
+ "seconds": 78.0,
+ "output_tokens": 8666,
+ "cost_usd": 0.24767660000000002,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "raw": "{\"experiments\": [{\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"8 mg/kg/day (i.p. injection)\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"13\", \"average_lifespan_evidence\": \"[Table 2] \\\"Vehicle M ... Mean lifespan (days) 929 ... Rapamycin (8mg/kg/day) M ... Mean lifespan (days) 1050 ... Percent mean lifespan increase 13\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"8 mg/kg/day (i.p. injection)\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"-1\", \"average_lifespan_evidence\": \"[Table 2] \\\"Vehicle F ... Mean lifespan (days) 858 ... Rapamycin (8mg/kg/day) F ... Mean lifespan (days) 853 ... Percent mean lifespan increase -1\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"126 ppm (dietary encapsulated rapamycin, eRapa)\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Table 2] \\\"Eudragit M ... Mean lifespan (days) 912 ... Rapamycin (126 ppm) M ... Mean lifespan (days) 984 ... Percent mean lifespan increase 8\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"126 ppm (dietary encapsulated rapamycin, eRapa)\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Table 2] \\\"Eudragit F ... Mean lifespan (days) 883 ... Rapamycin (126 ppm) F ... Mean lifespan (days) 951 ... Percent mean lifespan increase 8\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"8 mg/kg/day (i.p. injection)\", \"sex\": \"Mixed\", \"average_lifespan_change_percent\": \"5\", \"average_lifespan_evidence\": \"[Table 4] \\\"Vehicle ... Mean lifespan (days) 892 ... Rapamycin (8mg/kg/day) ... Mean lifespan (days) 944 ... Percent mean lifespan increase 5\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6JNia\", \"dosage\": \"126 ppm (dietary encapsulated rapamycin, eRapa)\", \"sex\": \"Mixed\", \"average_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Table 4] \\\"Eudragit ... Mean lifespan (days) 899 ... Rapamycin (126 ppm) ... Mean lifespan (days) 968 ... Percent mean lifespan increase 8\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "8 mg/kg/day (i.p. injection)",
+   "sex": "Male",
+   "average_lifespan_change_percent": "13",
+   "average_lifespan_evidence": "[Table 2] \"Vehicle M ... Mean lifespan (days) 929 ... Rapamycin (8mg/kg/day) M ... Mean lifespan (days) 1050 ... Percent mean lifespan increase 13\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "8 mg/kg/day (i.p. injection)",
+   "sex": "Female",
+   "average_lifespan_change_percent": "-1",
+   "average_lifespan_evidence": "[Table 2] \"Vehicle F ... Mean lifespan (days) 858 ... Rapamycin (8mg/kg/day) F ... Mean lifespan (days) 853 ... Percent mean lifespan increase -1\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "126 ppm (dietary encapsulated rapamycin, eRapa)",
+   "sex": "Male",
+   "average_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Table 2] \"Eudragit M ... Mean lifespan (days) 912 ... Rapamycin (126 ppm) M ... Mean lifespan (days) 984 ... Percent mean lifespan increase 8\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "126 ppm (dietary encapsulated rapamycin, eRapa)",
+   "sex": "Female",
+   "average_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Table 2] \"Eudragit F ... Mean lifespan (days) 883 ... Rapamycin (126 ppm) F ... Mean lifespan (days) 951 ... Percent mean lifespan increase 8\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "8 mg/kg/day (i.p. injection)",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "5",
+   "average_lifespan_evidence": "[Table 4] \"Vehicle ... Mean lifespan (days) 892 ... Rapamycin (8mg/kg/day) ... Mean lifespan (days) 944 ... Percent mean lifespan increase 5\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6JNia",
+   "dosage": "126 ppm (dietary encapsulated rapamycin, eRapa)",
+   "sex": "Mixed",
+   "average_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Table 4] \"Eudragit ... Mean lifespan (days) 899 ... Rapamycin (126 ppm) ... Mean lifespan (days) 968 ... Percent mean lifespan increase 8\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

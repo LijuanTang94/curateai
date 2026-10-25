@@ -1,0 +1,106 @@
+{
+ "pmcid": "PMC2695675",
+ "fed_pmcid": "PMC2695675",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 38360,
+ "truncated": false,
+ "prompt_tokens": 37366,
+ "seconds": 47.7,
+ "output_tokens": 5354,
+ "cost_usd": 0.170396,
+ "json_complete": true,
+ "n_rows_raw": 8,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Nordihydroguaiaretic acid (NDGA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"2500 mg NDGA per kg food (~417 mg/kg body weight/day), started at 9 months of age\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"12\", \"average_lifespan_evidence\": \"[RESULTS > Survival analysis: NDGA and aspirin increased longevity in male (but not female) UM-HET3 mice] \\\"Median survival for control mice was 786 days, compared to 881 days (12% increase) for NDGA and 849 days (8% increase) for aspirin.\\\"\", \"maximum_lifespan_change_percent\": \"52.3\", \"maximum_lifespan_evidence\": \"[RESULTS > Survival analysis: NDGA and aspirin increased longevity in male (but not female) UM-HET3 mice] \\\"For NDGA, 8.6% of control mice (i.e. 30 of 350) were alive at this time point, compared to 13.1% of treated mice (22 of 168); this difference, at p = 0.12, does not meet our significance criterion.\\\" Computed as (13.1-8.6)/8.6*100 = 52.3%.\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"2500 mg NDGA per kg food (~417 mg/kg body weight/day), started at 9 months of age\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Aspirin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"21 mg aspirin per kg food (~3.3 mg/kg body weight/day), from 4 months of age\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[RESULTS > Survival analysis: NDGA and aspirin increased longevity in male (but not female) UM-HET3 mice] \\\"Median survival for control mice was 786 days, compared to 881 days (12% increase) for NDGA and 849 days (8% increase) for aspirin.\\\"\", \"maximum_lifespan_change_percent\": \"47.2\", \"maximum_lifespan_evidence\": \"[RESULTS > Survival analysis: NDGA and aspirin increased longevity in male (but not female) UM-HET3 mice] \\\"A parallel calculation for aspirin treatment found 8.9% of control males and 13.1% of aspirin-treated males alive at the 90% mortality point, again not significant at p = 0.16.\\\" Computed as (13.1-8.9)/8.9*100 = 47.2%.\"}, {\"compound\": \"Aspirin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"21 mg aspirin per kg food (~3.3 mg/kg body weight/day), from 4 months of age\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nitroflurbiprofen (NFP)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"200 mg NFP per kg food (~33 mg/kg body weight/day), from 4 months of age\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nitroflurbiprofen (NFP)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"200 mg NFP per kg food (~33 mg/kg body weight/day), from 4 months of age\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"4-OH-\\u03b1-phenyl-N-tert-butyl nitrone (4-OH-PBN)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"350 mg 4-OH-PBN per kg food (~53 mg/kg body weight/day), from 4 months of age\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"4-OH-\\u03b1-phenyl-N-tert-butyl nitrone (4-OH-PBN)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"350 mg 4-OH-PBN per kg food (~53 mg/kg body weight/day), from 4 months of age\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "2500 mg NDGA per kg food (~417 mg/kg body weight/day), started at 9 months of age",
+   "sex": "Male",
+   "average_lifespan_change_percent": "12",
+   "average_lifespan_evidence": "[RESULTS > Survival analysis: NDGA and aspirin increased longevity in male (but not female) UM-HET3 mice] \"Median survival for control mice was 786 days, compared to 881 days (12% increase) for NDGA and 849 days (8% increase) for aspirin.\"",
+   "maximum_lifespan_change_percent": "52.3",
+   "maximum_lifespan_evidence": "[RESULTS > Survival analysis: NDGA and aspirin increased longevity in male (but not female) UM-HET3 mice] \"For NDGA, 8.6% of control mice (i.e. 30 of 350) were alive at this time point, compared to 13.1% of treated mice (22 of 168); this difference, at p = 0.12, does not meet our significance criterion.\" Computed as (13.1-8.6)/8.6*100 = 52.3%."
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "2500 mg NDGA per kg food (~417 mg/kg body weight/day), started at 9 months of age",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Aspirin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "21 mg aspirin per kg food (~3.3 mg/kg body weight/day), from 4 months of age",
+   "sex": "Male",
+   "average_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[RESULTS > Survival analysis: NDGA and aspirin increased longevity in male (but not female) UM-HET3 mice] \"Median survival for control mice was 786 days, compared to 881 days (12% increase) for NDGA and 849 days (8% increase) for aspirin.\"",
+   "maximum_lifespan_change_percent": "47.2",
+   "maximum_lifespan_evidence": "[RESULTS > Survival analysis: NDGA and aspirin increased longevity in male (but not female) UM-HET3 mice] \"A parallel calculation for aspirin treatment found 8.9% of control males and 13.1% of aspirin-treated males alive at the 90% mortality point, again not significant at p = 0.16.\" Computed as (13.1-8.9)/8.9*100 = 47.2%."
+  },
+  {
+   "compound": "Aspirin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "21 mg aspirin per kg food (~3.3 mg/kg body weight/day), from 4 months of age",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nitroflurbiprofen (NFP)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "200 mg NFP per kg food (~33 mg/kg body weight/day), from 4 months of age",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nitroflurbiprofen (NFP)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "200 mg NFP per kg food (~33 mg/kg body weight/day), from 4 months of age",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "4-OH-α-phenyl-N-tert-butyl nitrone (4-OH-PBN)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "350 mg 4-OH-PBN per kg food (~53 mg/kg body weight/day), from 4 months of age",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "4-OH-α-phenyl-N-tert-butyl nitrone (4-OH-PBN)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous, CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "350 mg 4-OH-PBN per kg food (~53 mg/kg body weight/day), from 4 months of age",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

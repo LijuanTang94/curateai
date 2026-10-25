@@ -1,0 +1,320 @@
+{
+ "pmcid": "PMC7852388",
+ "model": "qwen3:8b",
+ "chars": 57032,
+ "truncated": false,
+ "prompt_tokens": 13359,
+ "seconds": 215.0,
+ "output_tokens": 4096,
+ "json_complete": false,
+ "n_rows_raw": 47,
+ "raw": "{\n  \"experiments\": [\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"skn-1 mutant\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"skn-1 mutant\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"tetracycline\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"dihydrorotenone\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"carvedilol\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"carvedilol\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"dihydrorotenone\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"dihydrorotenone\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"podophyllotoxin\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"podophyllotoxin\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"berberine\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"berberine\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"clofilium tosylate\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"clofilium tosylate\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"antimycin A\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"antimycin A\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"diphenyleneiodonium\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"diphenyleneiodonium\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"podophyllotoxin\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"female\",\n      \"dosage\": \"20 μM\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"podophyllotoxin\",\n      \"species\": \"Drosophila melanogaster\",\n      \"strain\": \"male\",\n      \"dosage\": \"200 μM\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"curcumin\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"not reported\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"arsenite\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"not reported\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"tetracycline\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"dihydrorotenone\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"hermaphrodite\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"tetracycline\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"dihydrorotenone\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"skn-1 mutant\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"skn-1 mutant\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"tetracycline\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"skn-1 mutant\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"dihydrorotenone\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"skn-1 mutant\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"cardamonin\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"AEG 3482\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"tetracycline\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n      \"dosage\": \"10 μM, 100 μM\",\n      \"sex\": \"Hermaphrodite\",\n      \"average_lifespan_change_percent\": \"not reported\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"dihydrorotenone\",\n      \"species\": \"Caenorhabditis elegans\",\n      \"strain\": \"wild-type\",\n     ",
+ "experiments": [
+  {
+   "compound": "cardamonin",
+   "species": "Caenorhabditis elegans",
+   "strain": "hermaphrodite",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "cardamonin",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "cardamonin",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1 mutant",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "AEG 3482",
+   "species": "Caenorhabditis elegans",
+   "strain": "hermaphrodite",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "AEG 3482",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "AEG 3482",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1 mutant",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "tetracycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "hermaphrodite",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "dihydrorotenone",
+   "species": "Caenorhabditis elegans",
+   "strain": "hermaphrodite",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "rapamycin",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "rapamycin",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "carvedilol",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "carvedilol",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "cardamonin",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "cardamonin",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "AEG 3482",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "AEG 3482",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "dihydrorotenone",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "dihydrorotenone",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "podophyllotoxin",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "podophyllotoxin",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "berberine",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "berberine",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "clofilium tosylate",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "clofilium tosylate",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "antimycin A",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "antimycin A",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "diphenyleneiodonium",
+   "species": "Drosophila melanogaster",
+   "strain": "female",
+   "dosage": "20 μM",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "diphenyleneiodonium",
+   "species": "Drosophila melanogaster",
+   "strain": "male",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "curcumin",
+   "species": "Caenorhabditis elegans",
+   "strain": "hermaphrodite",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "arsenite",
+   "species": "Caenorhabditis elegans",
+   "strain": "hermaphrodite",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "tetracycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "dihydrorotenone",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "tetracycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1 mutant",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "dihydrorotenone",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1 mutant",
+   "dosage": "10 μM, 100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

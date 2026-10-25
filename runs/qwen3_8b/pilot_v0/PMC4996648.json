@@ -1,0 +1,77 @@
+{
+ "pmcid": "PMC4996648",
+ "model": "qwen3:8b",
+ "chars": 66514,
+ "truncated": false,
+ "prompt_tokens": 16714,
+ "seconds": 108.1,
+ "output_tokens": 966,
+ "json_complete": true,
+ "n_rows_raw": 12,
+ "raw": "{\n  \"experiments\": [\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"8 mg/kg/day\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"53\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"8 mg/kg/day\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"-3\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"126 ppm\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"21\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"126 ppm\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"37\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"8 mg/kg/day\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"14\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"8 mg/kg/day\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"-1\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"126 ppm\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"8\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"126 ppm\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"37\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"8 mg/kg/day\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"14\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"8 mg/kg/day\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"-1\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"126 ppm\",\n      \"sex\": \"Male\",\n      \"average_lifespan_change_percent\": \"8\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    },\n    {\n      \"compound\": \"rapamycin\",\n      \"species\": \"Mus musculus\",\n      \"strain\": \"C57BL6/JNia\",\n      \"dosage\": \"126 ppm\",\n      \"sex\": \"Female\",\n      \"average_lifespan_change_percent\": \"37\",\n      \"maximum_lifespan_change_percent\": \"not reported\"\n    }\n  ]\n}",
+ "experiments": [
+  {
+   "compound": "rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "8 mg/kg/day",
+   "sex": "Male",
+   "average_lifespan_change_percent": "53",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "8 mg/kg/day",
+   "sex": "Female",
+   "average_lifespan_change_percent": "-3",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "126 ppm",
+   "sex": "Male",
+   "average_lifespan_change_percent": "21",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "126 ppm",
+   "sex": "Female",
+   "average_lifespan_change_percent": "37",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "8 mg/kg/day",
+   "sex": "Male",
+   "average_lifespan_change_percent": "14",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "8 mg/kg/day",
+   "sex": "Female",
+   "average_lifespan_change_percent": "-1",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "rapamycin",
+   "species": "Mus musculus",
+   "strain": "C57BL6/JNia",
+   "dosage": "126 ppm",
+   "sex": "Male",
+   "average_lifespan_change_percent": "8",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

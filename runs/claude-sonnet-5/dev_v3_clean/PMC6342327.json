@@ -1,0 +1,52 @@
+{
+ "pmcid": "PMC6342327",
+ "fed_pmcid": "PMC6342327",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 88892,
+ "truncated": false,
+ "prompt_tokens": 118497,
+ "seconds": 46.3,
+ "output_tokens": 5108,
+ "cost_usd": 0.2881642,
+ "json_complete": true,
+ "n_rows_raw": 2,
+ "verification": {
+  "rows_checked": 2,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Tanespimycin (17-AAG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Treatment from first day of adulthood onward, 20\\u00b0C, in the presence of empty vector (L4440) RNAi control (hsp-90 intact), fed E. coli\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"23\", \"average_lifespan_evidence\": \"[Discussion] \\\"We found that tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans, through its target HSP-90...\\\"; also [Fig 3 caption] \\\"0.1% DMSO (n = 102, 14 censored, median lifespan = 17 days), 100 \\u03bcM tanespimycin (n = 107, 9 censored, median lifespan 21 days)\\\" \\u2014 computed (21-17)/17*100 \\u2248 23.5%\", \"maximum_lifespan_change_percent\": \"16\", \"maximum_lifespan_evidence\": \"[Discussion] \\\"We found that tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans, through its target HSP-90, possibly through the induction of cytoprotective pathways.\\\"\"}, {\"compound\": \"Tanespimycin (17-AAG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Treatment from first day of adulthood onward, 20\\u00b0C, in the presence of hsp-90(RNAi) knockdown\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Fig 3 caption] \\\"0.1% DMSO + hsp-90(RNAi) (n = 69, 30 censored, median lifespan = 15 days), 100 \\u03bcM tanespimycin + hsp-90(RNAi) (n = 92, 22 censored, median lifespan = 15 days)\\\" \\u2014 computed (15-15)/15*100 = 0%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Tanespimycin (17-AAG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Treatment from first day of adulthood onward, 20°C, in the presence of empty vector (L4440) RNAi control (hsp-90 intact), fed E. coli",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "23",
+   "average_lifespan_evidence": "[Discussion] \"We found that tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans, through its target HSP-90...\"; also [Fig 3 caption] \"0.1% DMSO (n = 102, 14 censored, median lifespan = 17 days), 100 μM tanespimycin (n = 107, 9 censored, median lifespan 21 days)\" — computed (21-17)/17*100 ≈ 23.5%",
+   "maximum_lifespan_change_percent": "16",
+   "maximum_lifespan_evidence": "[Discussion] \"We found that tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans, through its target HSP-90, possibly through the induction of cytoprotective pathways.\""
+  },
+  {
+   "compound": "Tanespimycin (17-AAG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Treatment from first day of adulthood onward, 20°C, in the presence of hsp-90(RNAi) knockdown",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Fig 3 caption] \"0.1% DMSO + hsp-90(RNAi) (n = 69, 30 censored, median lifespan = 15 days), 100 μM tanespimycin + hsp-90(RNAi) (n = 92, 22 censored, median lifespan = 15 days)\" — computed (15-15)/15*100 = 0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

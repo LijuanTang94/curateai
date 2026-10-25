@@ -1,0 +1,82 @@
+[
+ {
+  "pmid": "24399048",
+  "compound": "Glyceollin I",
+  "n_pred": 3,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "29579097",
+  "compound": "S-allylmercapto-N-acetylcysteine",
+  "n_pred": 11,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "26620638",
+  "compound": "L-Valine",
+  "n_pred": 92,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "33008901",
+  "compound": "Memantine Hydrochloride",
+  "n_pred": 6,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "27549339",
+  "compound": "Rapamycin",
+  "n_pred": 8,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "25628774",
+  "compound": "Chrysanthemum extract",
+  "n_pred": 24,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "27312235",
+  "compound": "Protandim",
+  "n_pred": 125,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "31474368",
+  "compound": "Metformin",
+  "n_pred": 40,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "24764514",
+  "compound": "Caffeine",
+  "n_pred": 25,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ },
+ {
+  "pmid": "19883616",
+  "compound": "Glucose",
+  "n_pred": 14,
+  "aligned": false,
+  "compound_found": false,
+  "tiebreak": false
+ }
+]

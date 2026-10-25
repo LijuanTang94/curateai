@@ -1,0 +1,100 @@
+{
+ "pmcid": "PMC5945814",
+ "fed_pmcid": "PMC5945814",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 54101,
+ "truncated": false,
+ "prompt_tokens": 84250,
+ "seconds": 79.9,
+ "output_tokens": 8792,
+ "cost_usd": 0.259422,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Quercetin\", \"species\": \"Podospora anserina\", \"strain\": \"Wild type (\\\"s\\\")\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Isorhamnetin\", \"species\": \"Podospora anserina\", \"strain\": \"Wild type (\\\"s\\\")\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Podospora anserina\", \"strain\": \"\\u0394PaMth[NUM] (PaMth[NUM] deletion mutant)\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Isorhamnetin\", \"species\": \"Podospora anserina\", \"strain\": \"\\u0394PaMth[NUM] (PaMth[NUM] deletion mutant)\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Podospora anserina\", \"strain\": \"PaMth[NUM]_OEx (PaMth[NUM] overexpression mutant)\", \"dosage\": \"[NUM] \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"DMSO (dimethylsulfoxide, solvent control)\", \"species\": \"Podospora anserina\", \"strain\": \"Wild type (\\\"s\\\")\", \"dosage\": \"[NUM]% DMSO\", \"sex\": \"Unknown\", \"condition\": \"standard (compared to untreated cultures)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "Wild type (\"s\")",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Isorhamnetin",
+   "species": "Podospora anserina",
+   "strain": "Wild type (\"s\")",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "ΔPaMth[NUM] (PaMth[NUM] deletion mutant)",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Isorhamnetin",
+   "species": "Podospora anserina",
+   "strain": "ΔPaMth[NUM] (PaMth[NUM] deletion mutant)",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "PaMth[NUM]_OEx (PaMth[NUM] overexpression mutant)",
+   "dosage": "[NUM] μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "DMSO (dimethylsulfoxide, solvent control)",
+   "species": "Podospora anserina",
+   "strain": "Wild type (\"s\")",
+   "dosage": "[NUM]% DMSO",
+   "sex": "Unknown",
+   "condition": "standard (compared to untreated cultures)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

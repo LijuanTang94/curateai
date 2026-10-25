@@ -1,0 +1,29 @@
+{
+ "pmcid": "PMC9095792",
+ "fed_pmcid": "PMC9095792",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 45125,
+ "truncated": false,
+ "prompt_tokens": 42298,
+ "seconds": 11.4,
+ "output_tokens": 994,
+ "cost_usd": 0.14652400000000002,
+ "json_complete": true,
+ "n_rows_raw": 1,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Chloroquine (CQ)\", \"species\": \"Rattus norvegicus\", \"strain\": \"Sprague Dawley (SD)\", \"dosage\": \"0.1 mg/kg, twice per week, orally via drinking water\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"6\", \"average_lifespan_evidence\": \"[Main text] \\\"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\\\" (median longevity used as reported average/median lifespan metric; exact treated/control values not given numerically in text or tables beyond this percentage)\", \"maximum_lifespan_change_percent\": \"13\", \"maximum_lifespan_evidence\": \"[Main text] \\\"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\\\"\"}]}",
+ "experiments": [
+  {
+   "compound": "Chloroquine (CQ)",
+   "species": "Rattus norvegicus",
+   "strain": "Sprague Dawley (SD)",
+   "dosage": "0.1 mg/kg, twice per week, orally via drinking water",
+   "sex": "Male",
+   "average_lifespan_change_percent": "6",
+   "average_lifespan_evidence": "[Main text] \"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\" (median longevity used as reported average/median lifespan metric; exact treated/control values not given numerically in text or tables beyond this percentage)",
+   "maximum_lifespan_change_percent": "13",
+   "maximum_lifespan_evidence": "[Main text] \"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\""
+  }
+ ]
+}

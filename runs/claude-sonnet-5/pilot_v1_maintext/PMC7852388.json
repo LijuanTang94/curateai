@@ -1,0 +1,51 @@
+{
+ "pmcid": "PMC7852388",
+ "model": "claude-sonnet-5",
+ "chars": 57032,
+ "truncated": false,
+ "prompt_tokens": 43836,
+ "seconds": 31.2,
+ "output_tokens": 3050,
+ "cost_usd": 0.17350200000000002,
+ "json_complete": true,
+ "n_rows_raw": 4,
+ "raw": "{\"experiments\": [{\"compound\": \"Tetracycline\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Tetracycline\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Dihydrorotenone\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Dihydrorotenone\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}]}",
+ "experiments": [
+  {
+   "compound": "Tetracycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Tetracycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Dihydrorotenone",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Dihydrorotenone",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

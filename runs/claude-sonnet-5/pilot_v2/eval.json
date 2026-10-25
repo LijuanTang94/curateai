@@ -1,0 +1,501 @@
+[
+ {
+  "pmid": "24399048",
+  "pmcid": "PMC6270785",
+  "compound_name": "Glyceollin I",
+  "n_pred": 5,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "not_found",
+   "scored": true
+  },
+  "dosage": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "sex": {
+   "status": "not_found",
+   "scored": true
+  },
+  "strain": {
+   "status": "gold_empty",
+   "scored": false
+  },
+  "avg": {
+   "status": "not_found",
+   "scored": false
+  },
+  "max": {
+   "status": "not_found",
+   "scored": false
+  },
+  "entry_found": false
+ },
+ {
+  "pmid": "29579097",
+  "pmcid": "PMC5868827",
+  "compound_name": "S-allylmercapto-N-acetylcysteine",
+  "n_pred": 3,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true
+  },
+  "max": {
+   "status": "missed",
+   "scored": true,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true
+ },
+ {
+  "pmid": "26620638",
+  "pmcid": "PMC4686672",
+  "compound_name": "L-Valine",
+  "n_pred": 10,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": false,
+   "upper": false,
+   "primary": false
+  },
+  "max": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true
+  },
+  "entry_found": true
+ },
+ {
+  "pmid": "33008901",
+  "pmcid": "PMC7852388",
+  "compound_name": "Memantine Hydrochloride",
+  "n_pred": 38,
+  "compound": {
+   "status": "not_found",
+   "scored": true
+  },
+  "species": {
+   "status": "not_found",
+   "scored": true
+  },
+  "dosage": {
+   "status": "not_found",
+   "scored": true
+  },
+  "sex": {
+   "status": "not_found",
+   "scored": true
+  },
+  "strain": {
+   "status": "not_found",
+   "scored": true
+  },
+  "avg": {
+   "status": "not_found",
+   "scored": true
+  },
+  "max": {
+   "status": "not_found",
+   "scored": false
+  },
+  "entry_found": false
+ },
+ {
+  "pmid": "27549339",
+  "pmcid": "PMC4996648",
+  "compound_name": "Rapamycin",
+  "n_pred": 6,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "not_found",
+   "scored": true
+  },
+  "dosage": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 2,
+   "lower": false,
+   "upper": false
+  },
+  "sex": {
+   "status": "not_found",
+   "scored": true
+  },
+  "strain": {
+   "status": "not_found",
+   "scored": true
+  },
+  "avg": {
+   "status": "not_found",
+   "scored": true
+  },
+  "max": {
+   "status": "not_found",
+   "scored": false
+  },
+  "entry_found": false
+ },
+ {
+  "pmid": "25628774",
+  "pmcid": "PMC4299306",
+  "compound_name": "Chrysanthemum extract",
+  "n_pred": 8,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "gold_empty",
+   "scored": false
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 8,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 4,
+   "n_numbers": 2,
+   "lower": false,
+   "upper": false,
+   "primary": false
+  },
+  "max": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 4,
+   "n_numbers": 2,
+   "lower": false,
+   "upper": false,
+   "primary": false
+  },
+  "entry_found": true
+ },
+ {
+  "pmid": "27312235",
+  "pmcid": "PMC5013015",
+  "compound_name": "Protandim",
+  "n_pred": 24,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true
+  },
+  "max": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true
+  },
+  "entry_found": true
+ },
+ {
+  "pmid": "31474368",
+  "pmcid": "PMC6736778",
+  "compound_name": "Metformin",
+  "n_pred": 95,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 9,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": true,
+   "primary": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true
+ },
+ {
+  "pmid": "24764514",
+  "pmcid": "PMC3922918",
+  "compound_name": "Caffeine",
+  "n_pred": 40,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 40,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": true,
+   "primary": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true
+ },
+ {
+  "pmid": "19883616",
+  "pmcid": "PMC2887095",
+  "compound_name": "Glucose",
+  "n_pred": 24,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 18,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 19,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 18,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 18,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 5,
+   "n_numbers": 1,
+   "lower": false,
+   "upper": false,
+   "primary": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 5,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true
+ }
+]

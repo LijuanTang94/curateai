@@ -1,0 +1,104 @@
+{
+ "pmcid": "PMC4299306",
+ "fed_pmcid": "PMC4299306",
+ "model": "claude-sonnet-5",
+ "chars": 33232,
+ "truncated": false,
+ "prompt_tokens": 79912,
+ "seconds": 61.5,
+ "output_tokens": 7958,
+ "cost_usd": 0.22679499999999997,
+ "json_complete": true,
+ "n_rows_raw": 8,
+ "raw": "{\"experiments\": [{\"compound\": \"PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R+\", \"dosage\": \"0.0022%\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R+\", \"dosage\": \"0.0067%\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"15.49\", \"average_lifespan_evidence\": \"[Table 6] \\\"Results of multiple comparison (Table 6) showed that the average lifespan and the average maximum lifespan of male Drosophila group at the dose of 0.0067% are significantly longer than those of control group and the other four groups (P < 0.01), and the rate of life extension was 15.49% and 10.43%, respectively.\\\"\", \"maximum_lifespan_change_percent\": \"10.43\", \"maximum_lifespan_evidence\": \"[Table 6] \\\"Results of multiple comparison (Table 6) showed that the average lifespan and the average maximum lifespan of male Drosophila group at the dose of 0.0067% are significantly longer than those of control group and the other four groups (P < 0.01), and the rate of life extension was 15.49% and 10.43%, respectively.\\\"\"}, {\"compound\": \"PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R+\", \"dosage\": \"0.0201%\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R+\", \"dosage\": \"0.0603%\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R+\", \"dosage\": \"0.0022%\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R+\", \"dosage\": \"0.0067%\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"16.77\", \"average_lifespan_evidence\": \"[Table 6] \\\"The average lifespan and the average maximum lifespan of female Drosophila groups at the dosage of 0.0067% and 0.0201% were significantly longer than those of control group (P < 0.01), and the rate of life extension was 16.77% and 14.03% and 13.86% and 8.91%, respectively.\\\"\", \"maximum_lifespan_change_percent\": \"13.86\", \"maximum_lifespan_evidence\": \"[Table 6] \\\"The average lifespan and the average maximum lifespan of female Drosophila groups at the dosage of 0.0067% and 0.0201% were significantly longer than those of control group (P < 0.01), and the rate of life extension was 16.77% and 14.03% and 13.86% and 8.91%, respectively.\\\"\"}, {\"compound\": \"PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R+\", \"dosage\": \"0.0201%\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"14.03\", \"average_lifespan_evidence\": \"[Table 6] \\\"The average lifespan and the average maximum lifespan of female Drosophila groups at the dosage of 0.0067% and 0.0201% were significantly longer than those of control group (P < 0.01), and the rate of life extension was 16.77% and 14.03% and 13.86% and 8.91%, respectively.\\\"\", \"maximum_lifespan_change_percent\": \"8.91\", \"maximum_lifespan_evidence\": \"[Table 6] \\\"The average lifespan and the average maximum lifespan of female Drosophila groups at the dosage of 0.0067% and 0.0201% were significantly longer than those of control group (P < 0.01), and the rate of life extension was 16.77% and 14.03% and 13.86% and 8.91%, respectively.\\\"\"}, {\"compound\": \"PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R+\", \"dosage\": \"0.0603%\", \"sex\": \"Female\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R+",
+   "dosage": "0.0022%",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R+",
+   "dosage": "0.0067%",
+   "sex": "Male",
+   "average_lifespan_change_percent": "15.49",
+   "average_lifespan_evidence": "[Table 6] \"Results of multiple comparison (Table 6) showed that the average lifespan and the average maximum lifespan of male Drosophila group at the dose of 0.0067% are significantly longer than those of control group and the other four groups (P < 0.01), and the rate of life extension was 15.49% and 10.43%, respectively.\"",
+   "maximum_lifespan_change_percent": "10.43",
+   "maximum_lifespan_evidence": "[Table 6] \"Results of multiple comparison (Table 6) showed that the average lifespan and the average maximum lifespan of male Drosophila group at the dose of 0.0067% are significantly longer than those of control group and the other four groups (P < 0.01), and the rate of life extension was 15.49% and 10.43%, respectively.\""
+  },
+  {
+   "compound": "PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R+",
+   "dosage": "0.0201%",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R+",
+   "dosage": "0.0603%",
+   "sex": "Male",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R+",
+   "dosage": "0.0022%",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R+",
+   "dosage": "0.0067%",
+   "sex": "Female",
+   "average_lifespan_change_percent": "16.77",
+   "average_lifespan_evidence": "[Table 6] \"The average lifespan and the average maximum lifespan of female Drosophila groups at the dosage of 0.0067% and 0.0201% were significantly longer than those of control group (P < 0.01), and the rate of life extension was 16.77% and 14.03% and 13.86% and 8.91%, respectively.\"",
+   "maximum_lifespan_change_percent": "13.86",
+   "maximum_lifespan_evidence": "[Table 6] \"The average lifespan and the average maximum lifespan of female Drosophila groups at the dosage of 0.0067% and 0.0201% were significantly longer than those of control group (P < 0.01), and the rate of life extension was 16.77% and 14.03% and 13.86% and 8.91%, respectively.\""
+  },
+  {
+   "compound": "PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R+",
+   "dosage": "0.0201%",
+   "sex": "Female",
+   "average_lifespan_change_percent": "14.03",
+   "average_lifespan_evidence": "[Table 6] \"The average lifespan and the average maximum lifespan of female Drosophila groups at the dosage of 0.0067% and 0.0201% were significantly longer than those of control group (P < 0.01), and the rate of life extension was 16.77% and 14.03% and 13.86% and 8.91%, respectively.\"",
+   "maximum_lifespan_change_percent": "8.91",
+   "maximum_lifespan_evidence": "[Table 6] \"The average lifespan and the average maximum lifespan of female Drosophila groups at the dosage of 0.0067% and 0.0201% were significantly longer than those of control group (P < 0.01), and the rate of life extension was 16.77% and 14.03% and 13.86% and 8.91%, respectively.\""
+  },
+  {
+   "compound": "PKCF (proanthocyanidins from Kunlun Chrysanthemum flowers)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R+",
+   "dosage": "0.0603%",
+   "sex": "Female",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

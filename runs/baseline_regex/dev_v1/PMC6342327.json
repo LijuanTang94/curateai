@@ -1,0 +1,123 @@
+{
+ "pmcid": "PMC6342327",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "C) Lifespan at 20°C of N2 worms grown on plates containing 0.1% DMSO or 100 μM Tanespimycin (17-AAG) from the first day of adulthood onward in the presence of empty vector control or hsp-90(RNAi).",
+   "maximum_lifespan_change_percent": "23",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0.1%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "C) Lifespan at 20°C of N2 worms grown on plates containing 0.1% DMSO or 100 μM Tanespimycin (17-AAG) from the first day of adulthood onward in the presence of empty vector control or hsp-90(RNAi).",
+   "maximum_lifespan_change_percent": "23",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "25 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "C) Lifespan at 20°C of N2 worms grown on plates containing 0.1% DMSO or 100 μM Tanespimycin (17-AAG) from the first day of adulthood onward in the presence of empty vector control or hsp-90(RNAi).",
+   "maximum_lifespan_change_percent": "23",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "23%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "C) Lifespan at 20°C of N2 worms grown on plates containing 0.1% DMSO or 100 μM Tanespimycin (17-AAG) from the first day of adulthood onward in the presence of empty vector control or hsp-90(RNAi).",
+   "maximum_lifespan_change_percent": "23",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "16%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "C) Lifespan at 20°C of N2 worms grown on plates containing 0.1% DMSO or 100 μM Tanespimycin (17-AAG) from the first day of adulthood onward in the presence of empty vector control or hsp-90(RNAi).",
+   "maximum_lifespan_change_percent": "23",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "C) Lifespan at 20°C of N2 worms grown on plates containing 0.1% DMSO or 100 μM Tanespimycin (17-AAG) from the first day of adulthood onward in the presence of empty vector control or hsp-90(RNAi).",
+   "maximum_lifespan_change_percent": "23",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "C) Lifespan at 20°C of N2 worms grown on plates containing 0.1% DMSO or 100 μM Tanespimycin (17-AAG) from the first day of adulthood onward in the presence of empty vector control or hsp-90(RNAi).",
+   "maximum_lifespan_change_percent": "23",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Treatment groups: 0.1% DMSO (n = 102, 14 censored, median lifespan = 17 days), 100 μM tanespimycin (n = 107, 9 censored, median lifespan 21 days), 0.1% DMSO + hsp-90(RNAi) (n = 69, 30 censored, median",
+   "maximum_lifespan_change_percent": "16",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tanespimycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Treatment groups: 0.1% DMSO (n = 102, 14 censored, median lifespan = 17 days), 100 μM tanespimycin (n = 107, 9 censored, median lifespan 21 days), 0.1% DMSO + hsp-90(RNAi) (n = 69, 30 censored, median",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

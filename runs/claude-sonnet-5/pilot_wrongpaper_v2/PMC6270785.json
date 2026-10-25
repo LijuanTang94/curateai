@@ -1,0 +1,49 @@
+{
+ "pmcid": "PMC6270785",
+ "fed_pmcid": "PMC5868827",
+ "model": "claude-sonnet-5",
+ "chars": 24034,
+ "truncated": false,
+ "prompt_tokens": 68618,
+ "seconds": 21.2,
+ "output_tokens": 2612,
+ "cost_usd": 0.1412804,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "raw": "{\"experiments\": [{\"compound\": \"ASSNAC\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II;fem-1(hc17) IV)\", \"dosage\": \"0.5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"8.39\", \"average_lifespan_evidence\": \"[Table 1] ASSNAC effect on lifespan: Phosphate buffer 22.90 \\u00b1 0.59 days; ASSNAC 0.5 mM 24.82 \\u00b1 0.63 days (Change of Mean Lifespan 1.08, p<0.0290). Computed as (24.82-22.90)/22.90*100.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"ASSNAC\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II;fem-1(hc17) IV)\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"15.50\", \"average_lifespan_evidence\": \"[Results > ASSNAC effect on C. elegans lifespan] \\\"Mean lifespan was increased in treated cultures to 26.45 \\u00b1 0.64 days compared to 22.90 \\u00b1 0.59 days in control; log-rank p \\u2264 0.001\\\" (also [Table 1]: ASSNAC 2 mM 26.45 \\u00b1 0.64 days vs Phosphate buffer 22.90 \\u00b1 0.59 days). Computed as (26.45-22.90)/22.90*100.\", \"maximum_lifespan_change_percent\": \"11.11\", \"maximum_lifespan_evidence\": \"[Results > ASSNAC effect on C. elegans lifespan] \\\"with maximal lifespan of 40 versus 36 days, respectively\\\". Computed as (40-36)/36*100.\"}, {\"compound\": \"ASSNAC\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II;fem-1(hc17) IV)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"14.24\", \"average_lifespan_evidence\": \"[Table 1] ASSNAC effect on lifespan: Phosphate buffer 22.90 \\u00b1 0.59 days; ASSNAC 5 mM 26.16 \\u00b1 0.63 days (Change of Mean Lifespan 1.14, p<0.0002). Computed as (26.16-22.90)/22.90*100.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "ASSNAC",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II;fem-1(hc17) IV)",
+   "dosage": "0.5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "8.39",
+   "average_lifespan_evidence": "[Table 1] ASSNAC effect on lifespan: Phosphate buffer 22.90 ± 0.59 days; ASSNAC 0.5 mM 24.82 ± 0.63 days (Change of Mean Lifespan 1.08, p<0.0290). Computed as (24.82-22.90)/22.90*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "ASSNAC",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II;fem-1(hc17) IV)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "15.50",
+   "average_lifespan_evidence": "[Results > ASSNAC effect on C. elegans lifespan] \"Mean lifespan was increased in treated cultures to 26.45 ± 0.64 days compared to 22.90 ± 0.59 days in control; log-rank p ≤ 0.001\" (also [Table 1]: ASSNAC 2 mM 26.45 ± 0.64 days vs Phosphate buffer 22.90 ± 0.59 days). Computed as (26.45-22.90)/22.90*100.",
+   "maximum_lifespan_change_percent": "11.11",
+   "maximum_lifespan_evidence": "[Results > ASSNAC effect on C. elegans lifespan] \"with maximal lifespan of 40 versus 36 days, respectively\". Computed as (40-36)/36*100."
+  },
+  {
+   "compound": "ASSNAC",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II;fem-1(hc17) IV)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "14.24",
+   "average_lifespan_evidence": "[Table 1] ASSNAC effect on lifespan: Phosphate buffer 22.90 ± 0.59 days; ASSNAC 5 mM 26.16 ± 0.63 days (Change of Mean Lifespan 1.14, p<0.0002). Computed as (26.16-22.90)/22.90*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

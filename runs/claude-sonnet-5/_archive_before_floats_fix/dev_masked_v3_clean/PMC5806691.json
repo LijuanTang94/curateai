@@ -1,0 +1,87 @@
+{
+ "pmcid": "PMC5806691",
+ "fed_pmcid": "PMC5806691",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 78958,
+ "truncated": false,
+ "prompt_tokens": 102324,
+ "seconds": 103.8,
+ "output_tokens": 11565,
+ "cost_usd": 0.32884660000000004,
+ "json_complete": true,
+ "n_rows_raw": 5,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"spermidine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J:Crl (Charles River)\", \"dosage\": \"not reported (paper states a distinct concentration in mM was used for this life-long lifespan experiment, but the numeric value is redacted in the text)\", \"sex\": \"Female\", \"condition\": \"life-long supplementation via drinking water, starting at 1 month of age, wild-type mice\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \\\"spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice (Fig. [NUM]b, c and Supplementary Tables [NUM] and [NUM])\\\" - significance stated but no numeric percent given.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"spermine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J:Crl (Charles River)\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"life-long supplementation via drinking water, starting at 1 month of age, wild-type mice\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \\\"spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice (Fig. [NUM]b, c and Supplementary Tables [NUM] and [NUM])\\\" - significance stated but no numeric percent given.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"putrescine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J:Crl (Charles River)\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"life-long supplementation via drinking water, starting at 1 month of age, wild-type mice\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \\\"spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice\\\" - implies putrescine group was not significantly different from control (i.e. no extension), but no numeric value is given.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"spermidine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J (in-house bred, \\u22655 backcrosses to C57BL/6J)\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"late-in-life supplementation via drinking water started in pre-aged mice (a regimen more applicable to humans)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (paper states \\\"~[NUM]%\\\", the numeric value is redacted)\", \"average_lifespan_evidence\": \"[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \\\"we administered spermidine late-in-life...to pre-aged male and female mice (Fig. [NUM]a)...we found that spermidine feeding significantly prolonged median lifespan by ~[NUM]% (Fig. [NUM]d and Supplementary Fig. [NUM])\\\" - combined male/female cohort; sex-specific breakdown given in Supplementary Tables 1-2 (not available in provided text) per Methods reference.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"spermidine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J (in-house bred, \\u22655 backcrosses to C57BL/6J)\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"late-in-life supplementation via drinking water started in pre-aged mice (a regimen more applicable to humans)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (paper states \\\"~[NUM]%\\\", the numeric value is redacted)\", \"average_lifespan_evidence\": \"[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \\\"we administered spermidine late-in-life...to pre-aged male and female mice (Fig. [NUM]a)...we found that spermidine feeding significantly prolonged median lifespan by ~[NUM]% (Fig. [NUM]d and Supplementary Fig. [NUM])\\\" - combined male/female cohort; sex-specific breakdown given in Supplementary Tables 1-2 (not available in provided text) per Methods reference.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl (Charles River)",
+   "dosage": "not reported (paper states a distinct concentration in mM was used for this life-long lifespan experiment, but the numeric value is redacted in the text)",
+   "sex": "Female",
+   "condition": "life-long supplementation via drinking water, starting at 1 month of age, wild-type mice",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \"spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice (Fig. [NUM]b, c and Supplementary Tables [NUM] and [NUM])\" - significance stated but no numeric percent given.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "spermine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl (Charles River)",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "life-long supplementation via drinking water, starting at 1 month of age, wild-type mice",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \"spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice (Fig. [NUM]b, c and Supplementary Tables [NUM] and [NUM])\" - significance stated but no numeric percent given.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "putrescine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl (Charles River)",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "life-long supplementation via drinking water, starting at 1 month of age, wild-type mice",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \"spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice\" - implies putrescine group was not significantly different from control (i.e. no extension), but no numeric value is given.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J (in-house bred, ≥5 backcrosses to C57BL/6J)",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "late-in-life supplementation via drinking water started in pre-aged mice (a regimen more applicable to humans)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (paper states \"~[NUM]%\", the numeric value is redacted)",
+   "average_lifespan_evidence": "[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \"we administered spermidine late-in-life...to pre-aged male and female mice (Fig. [NUM]a)...we found that spermidine feeding significantly prolonged median lifespan by ~[NUM]% (Fig. [NUM]d and Supplementary Fig. [NUM])\" - combined male/female cohort; sex-specific breakdown given in Supplementary Tables 1-2 (not available in provided text) per Methods reference.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J (in-house bred, ≥5 backcrosses to C57BL/6J)",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "late-in-life supplementation via drinking water started in pre-aged mice (a regimen more applicable to humans)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (paper states \"~[NUM]%\", the numeric value is redacted)",
+   "average_lifespan_evidence": "[Results, Spermidine extends the lifespan of wild-type C57BL/6 mice] \"we administered spermidine late-in-life...to pre-aged male and female mice (Fig. [NUM]a)...we found that spermidine feeding significantly prolonged median lifespan by ~[NUM]% (Fig. [NUM]d and Supplementary Fig. [NUM])\" - combined male/female cohort; sex-specific breakdown given in Supplementary Tables 1-2 (not available in provided text) per Methods reference.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

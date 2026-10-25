@@ -1,0 +1,58 @@
+{
+ "pmcid": "PMC2603168",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Propyl gallate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "1.3 mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Propyl gallate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "53 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Propyl gallate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "1mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Propyl gallate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "1.3 mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

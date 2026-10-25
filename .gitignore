@@ -1,0 +1,15 @@
+# 课程要求不提交数据，只提交下载脚本；样本划分文件除外（没有脚本能重新生成 dev30 和 pilot10）
+data/*
+!data/pilot10.json
+!data/dev30.csv
+!data/sample150.csv
+!data/sample150_meta.json
+
+# Claude 的第三方标注：两人独立标完 dev_practice 之前不能看
+annotation/sealed/
+
+__pycache__/
+.venv/
+.claude/
+.DS_Store
+~$*

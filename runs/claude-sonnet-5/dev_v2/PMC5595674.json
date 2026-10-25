@@ -1,0 +1,150 @@
+{
+ "pmcid": "PMC5595674",
+ "fed_pmcid": "PMC5595674",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 111688,
+ "truncated": false,
+ "prompt_tokens": 178898,
+ "seconds": 140.4,
+ "output_tokens": 17069,
+ "cost_usd": 0.5389122,
+ "json_complete": true,
+ "n_rows_raw": 12,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26))\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"10.5\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1B Lifetable_mean survival] Mean survival: '2mM ALA | 82 | 14.53044' vs 'Control | 88 | 13.15341'; computed (14.53044-13.15341)/13.15341*100 = 10.5%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26))\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"28.7\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1B Lifetable_mean survival] Mean survival: '5mM ALA | 96 | 16.92646' vs 'Control | 88 | 13.15341'; computed (16.92646-13.15341)/13.15341*100 = 28.7%. Also main text: 'In multiple trials, this concentration consistently produced a ~30% increase in mean lifespan.'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26))\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"15.1\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1B Lifetable_mean survival] Mean survival: '10mM ALA | 80 | 15.14565' vs 'Control | 88 | 13.15341'; computed (15.14565-13.15341)/13.15341*100 = 15.1%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type, sterilized with fluorodeoxyuridine/FUDR)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"18.8\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1C Lifetable_Mean Survival] Mean survival: '5mM ALA | 75 | 17.10571' vs 'Control | 77 | 14.39845'; computed (17.10571-14.39845)/14.39845*100 = 18.8%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26)); control RNAi\", \"dosage\": \"5 mM (dose not explicitly restated in Fig. 1E legend; standard lifespan dose used elsewhere in study)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"22.0\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1E Lifetable_Mean Survival] Mean survival: 'Con RNAi + ALA | 119 | 15.12629' vs 'Con RNAi | 121 | 12.39507'; computed (15.12629-12.39507)/12.39507*100 = 22.0%. Fig.1E legend: 'P < 0.0001 for control RNAi control treated vs. control RNAi ALA treated.'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26)); acs-2 + acs-7 RNAi\", \"dosage\": \"5 mM (dose not explicitly restated in Fig. 1E legend; standard lifespan dose used elsewhere in study)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"9.1\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1E Lifetable_Mean Survival] Mean survival: 'acs-2 + acs-7 RNAi + ALA | 100 | 13.79714' vs 'acs-2 + acs-7 RNAi | 103 | 12.64483'; computed (13.79714-12.64483)/12.64483*100 = 9.1%. Fig.1E legend: 'P = NS for acs\\u20102 + acs\\u20107 RNAi control treated vs. control RNAi control treated by log\\u2010rank test.'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26)); control RNAi\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"21.4\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1G Lifetable_Mean Survival] Mean survival: 'Con RNAi + ALA | 78 | 14.9517' vs 'Con RNAi | 72 | 12.31458'; computed (14.9517-12.31458)/12.31458*100 = 21.4%. Fig.1G legend: 'P<0.0001 for control RNAi \\u2212ALA vs. +ALA'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26)); nhr-49 RNAi\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-3.1\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1G Lifetable_Mean Survival] Mean survival: 'nhr-49 RNAi + ALA | 81 | 9.90387' vs 'nhr-49 RNAi | 81 | 10.22394'; computed (9.90387-10.22394)/10.22394*100 = -3.1%. Fig.1G legend: 'P = NS for nhr\\u201049 RNAi \\u2212ALA vs. +ALA.'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26)); control RNAi\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"21.3\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig4A Lifetable_MeanSurvival] Mean survival: 'Con RNAi + ALA | 83 | 13.76509' vs 'Con RNAi | 95 | 11.34336'; computed (13.76509-11.34336)/11.34336*100 = 21.3%. Fig.4A legend: 'P < 0.0001 for control RNAi \\u2010ALA vs. +ALA by log\\u2010rank test'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26)); skn-1 RNAi\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"11.1\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig4A Lifetable_MeanSurvival] Mean survival: 'skn-1 RNAi + ALA | 56 | 12.06361' vs 'skn-1 RNAi | 75 | 10.85618'; computed (12.06361-10.85618)/10.85618*100 = 11.1%. Fig.4A legend: 'P = NS for skn\\u20101 RNAi \\u2010ALA vs. +ALA by log\\u2010rank test.'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"\\u03b1-linolenic acid (ALA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26))\", \"dosage\": \"5 mM (fresh ALA)\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"20.7\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig6D Lifetable_Mean Survival] Mean survival: 'ALA | 39 | 14.65584' vs 'Control | 58 | 12.14335'; computed (14.65584-12.14335)/12.14335*100 = 20.7%. Sheet statistics: 'p= 0.0013 for Control vs. ALA'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"ALA + 9(S)-HpOTrE\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 (spe-9(hc88); fer-15(b26))\", \"dosage\": \"5 mM ALA + 0.2 mM 9(S)-HpOTrE\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"34.8\", \"average_lifespan_evidence\": \"[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig6D Lifetable_Mean Survival] Mean survival: 'ALA+9(S)-HpOTrE | 50 | 16.37512' vs 'Control | 58 | 12.14335'; computed (16.37512-12.14335)/12.14335*100 = 34.8%. Sheet statistics also report 'p=0.041 for ALA vs. ALA + 9s-HpOTrE' (11.7% higher than ALA alone: (16.37512-14.65584)/14.65584*100=11.7%). Main text: 'the addition of 9(S)\\u2010HpOTrE to the fresh ALA produced a greater effect on lifespan than did the ALA treatment alone (Fig. 6G)' [note: main text cites this as Fig 6G, while the supplementary data table for this experiment is labeled Fig6D].\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26))",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "10.5",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1B Lifetable_mean survival] Mean survival: '2mM ALA | 82 | 14.53044' vs 'Control | 88 | 13.15341'; computed (14.53044-13.15341)/13.15341*100 = 10.5%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26))",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "28.7",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1B Lifetable_mean survival] Mean survival: '5mM ALA | 96 | 16.92646' vs 'Control | 88 | 13.15341'; computed (16.92646-13.15341)/13.15341*100 = 28.7%. Also main text: 'In multiple trials, this concentration consistently produced a ~30% increase in mean lifespan.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26))",
+   "dosage": "10 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "15.1",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1B Lifetable_mean survival] Mean survival: '10mM ALA | 80 | 15.14565' vs 'Control | 88 | 13.15341'; computed (15.14565-13.15341)/13.15341*100 = 15.1%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type, sterilized with fluorodeoxyuridine/FUDR)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "18.8",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1C Lifetable_Mean Survival] Mean survival: '5mM ALA | 75 | 17.10571' vs 'Control | 77 | 14.39845'; computed (17.10571-14.39845)/14.39845*100 = 18.8%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26)); control RNAi",
+   "dosage": "5 mM (dose not explicitly restated in Fig. 1E legend; standard lifespan dose used elsewhere in study)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "22.0",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1E Lifetable_Mean Survival] Mean survival: 'Con RNAi + ALA | 119 | 15.12629' vs 'Con RNAi | 121 | 12.39507'; computed (15.12629-12.39507)/12.39507*100 = 22.0%. Fig.1E legend: 'P < 0.0001 for control RNAi control treated vs. control RNAi ALA treated.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26)); acs-2 + acs-7 RNAi",
+   "dosage": "5 mM (dose not explicitly restated in Fig. 1E legend; standard lifespan dose used elsewhere in study)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "9.1",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1E Lifetable_Mean Survival] Mean survival: 'acs-2 + acs-7 RNAi + ALA | 100 | 13.79714' vs 'acs-2 + acs-7 RNAi | 103 | 12.64483'; computed (13.79714-12.64483)/12.64483*100 = 9.1%. Fig.1E legend: 'P = NS for acs‐2 + acs‐7 RNAi control treated vs. control RNAi control treated by log‐rank test.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26)); control RNAi",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "21.4",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1G Lifetable_Mean Survival] Mean survival: 'Con RNAi + ALA | 78 | 14.9517' vs 'Con RNAi | 72 | 12.31458'; computed (14.9517-12.31458)/12.31458*100 = 21.4%. Fig.1G legend: 'P<0.0001 for control RNAi −ALA vs. +ALA'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26)); nhr-49 RNAi",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-3.1",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig1G Lifetable_Mean Survival] Mean survival: 'nhr-49 RNAi + ALA | 81 | 9.90387' vs 'nhr-49 RNAi | 81 | 10.22394'; computed (9.90387-10.22394)/10.22394*100 = -3.1%. Fig.1G legend: 'P = NS for nhr‐49 RNAi −ALA vs. +ALA.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26)); control RNAi",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "21.3",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig4A Lifetable_MeanSurvival] Mean survival: 'Con RNAi + ALA | 83 | 13.76509' vs 'Con RNAi | 95 | 11.34336'; computed (13.76509-11.34336)/11.34336*100 = 21.3%. Fig.4A legend: 'P < 0.0001 for control RNAi ‐ALA vs. +ALA by log‐rank test'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26)); skn-1 RNAi",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "11.1",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig4A Lifetable_MeanSurvival] Mean survival: 'skn-1 RNAi + ALA | 56 | 12.06361' vs 'skn-1 RNAi | 75 | 10.85618'; computed (12.06361-10.85618)/10.85618*100 = 11.1%. Fig.4A legend: 'P = NS for skn‐1 RNAi ‐ALA vs. +ALA by log‐rank test.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "α-linolenic acid (ALA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26))",
+   "dosage": "5 mM (fresh ALA)",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "20.7",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig6D Lifetable_Mean Survival] Mean survival: 'ALA | 39 | 14.65584' vs 'Control | 58 | 12.14335'; computed (14.65584-12.14335)/12.14335*100 = 20.7%. Sheet statistics: 'p= 0.0013 for Control vs. ALA'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "ALA + 9(S)-HpOTrE",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 (spe-9(hc88); fer-15(b26))",
+   "dosage": "5 mM ALA + 0.2 mM 9(S)-HpOTrE",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "34.8",
+   "average_lifespan_evidence": "[Supplementary file ACEL-16-1125-s001.xlsx, sheet Fig6D Lifetable_Mean Survival] Mean survival: 'ALA+9(S)-HpOTrE | 50 | 16.37512' vs 'Control | 58 | 12.14335'; computed (16.37512-12.14335)/12.14335*100 = 34.8%. Sheet statistics also report 'p=0.041 for ALA vs. ALA + 9s-HpOTrE' (11.7% higher than ALA alone: (16.37512-14.65584)/14.65584*100=11.7%). Main text: 'the addition of 9(S)‐HpOTrE to the fresh ALA produced a greater effect on lifespan than did the ALA treatment alone (Fig. 6G)' [note: main text cites this as Fig 6G, while the supplementary data table for this experiment is labeled Fig6D].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

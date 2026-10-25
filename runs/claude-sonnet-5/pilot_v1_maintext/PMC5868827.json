@@ -1,0 +1,42 @@
+{
+ "pmcid": "PMC5868827",
+ "model": "claude-sonnet-5",
+ "chars": 23159,
+ "truncated": false,
+ "prompt_tokens": 32706,
+ "seconds": 15.4,
+ "output_tokens": 1417,
+ "cost_usd": 0.112652,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "raw": "{\"experiments\": [{\"compound\": \"ASSNAC (S-allylmercapto-N-acetylcysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II; fem-1(hc17) IV)\", \"dosage\": \"0.5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"8.4\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"ASSNAC (S-allylmercapto-N-acetylcysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II; fem-1(hc17) IV)\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"15.5\", \"maximum_lifespan_change_percent\": \"11.1\"}, {\"compound\": \"ASSNAC (S-allylmercapto-N-acetylcysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF512 (fer-15(b26) II; fem-1(hc17) IV)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"14.2\", \"maximum_lifespan_change_percent\": \"not reported\"}]}",
+ "experiments": [
+  {
+   "compound": "ASSNAC (S-allylmercapto-N-acetylcysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II; fem-1(hc17) IV)",
+   "dosage": "0.5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "8.4",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "ASSNAC (S-allylmercapto-N-acetylcysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II; fem-1(hc17) IV)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "15.5",
+   "maximum_lifespan_change_percent": "11.1"
+  },
+  {
+   "compound": "ASSNAC (S-allylmercapto-N-acetylcysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF512 (fer-15(b26) II; fem-1(hc17) IV)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "14.2",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

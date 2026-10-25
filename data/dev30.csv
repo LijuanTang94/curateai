@@ -1,0 +1,31 @@
+compound_name,species,strain,dosage,age_at_initiation,treatment_duration,avg_lifespan_change_percent,avg_lifespan_significance,max_lifespan_change_percent,max_lifespan_significance,gender,weight_change_percent,weight_change_significance,ITP,pubmed_id,row_id,pmcid
+Quercetin,Podospora anserina,s,300 μM,,,10.2,S,16.6,NA,Unknown,,NA,No,29780405,2356,PMC5945814
+Sodium borate,Drosophila melanogaster,Oregon R,1 µM,,,0,NS,,NA,Male,,NA,No,7889879,524,PMC1566629
+Allantoin,Caenorhabditis elegans,N2,250 µM,,,21.9,S,,NA,Unknown,,NA,No,26676933,1960,PMC4783339
+Nectarine extract,Drosophila melanogaster,Canton S,0.04,,,17.6,S,2.7,NA,Female,,NA,No,21406223,1120,PMC3090488
+Propyl gallate,Caenorhabditis elegans,N2,1 mM,,,12,S,0,NA,Unknown,,NA,No,18755260,919,PMC2603168
+SQDB,Caenorhabditis elegans,N2,100 µg/ml,,,12,S,,NA,Unknown,,NA,No,20179756,1025,PMC2825258
+Vaccinium angustifolium extract,Caenorhabditis elegans,fem-1(hc17),1.5 mg/mL,,,37,S,,NA,Unknown,,NA,No,16441844,775,PMC1413581
+Caffeine,Caenorhabditis elegans,N2,5 mM,,,0,NS,,NA,Unknown,,NA,No,26696878,1969,PMC4672644
+Phenformin,Caenorhabditis elegans,N2,4.5 mM,,,29,S,,NA,Unknown,,NA,No,23540700,1409,PMC3898468
+Ciclopirox olamine,Caenorhabditis elegans,N2,0.0001,,,41,S,52,NA,Unknown,,NA,No,22114686,1231,PMC3218048
+Lamotrigine,Drosophila melanogaster,Ives,12 mg/ml,,,17.2,S,,NA,Female,,NA,No,19430925,977,PMC2797622
+Chloroquine,Rattus Norvegicus,Sprague Dawley,twice a week at 0.1 mg/kg orally by water,24 months,,6,S,13,NA,Male,,NA,No,35023015,3359,PMC9095792
+Chicoric acid,Caenorhabditis elegans,N2,25 µM,,,21.05,S,,NA,Unknown,,NA,No,30845140,2520,PMC6424468
+Arbutin,Caenorhabditis elegans,N2,5 mM,,,11.89,S,,NA,Unknown,,NA,No,29340230,2321,PMC5741975
+Theobromine,Caenorhabditis elegans,N2,1 mM,,,-0.85,NS,,NA,Unknown,,NA,No,31432005,2649,PMC6694850
+Gr-4D,Caenorhabditis elegans,N2,60 μM,,,50.5,S,,NA,Unknown,,NA,No,31879284,2710,PMC7003076
+Nordihydroguaiaretic acid,Mus musculus,UM-HET3,2500 ppm food (417 ppm bodyweight),9 months,until death,0,NS,0,NS,Female,,NA,Yes,18631321,909,PMC2695675
+Tanespimycin,Caenorhabditis elegans,N2,100 µM,,,23.52,S,,NA,Unknown,,NA,No,30625143,2498,PMC6342327
+Lithocholic acid,Saccharomyces cerevisiae,BY4741,50 µM ,,,100,S,,NA,Unknown,,NA,No,20622262,1051,PMC2933888
+Apple extract,Saccharomyces cerevisiae,MCY4/KlLSM4::kanMX4,1 gr,,,28.5,NS,,NA,Unknown,,NA,No,22970337,1342,PMC3437301
+Spermine,Mus musculus,C57BL/6J,3 mM water,4 months,until death,14,S,,NA,Female,,NA,No,27841876,2126,PMC5806691
+Cranberry extract,Caenorhabditis elegans,N2,2 mg/ml,,,12.8,S,,NA,Unknown,,NA,No,24566444,1589,PMC3942739
+Rapamycin,Caenorhabditis elegans,N2,100 µM,,,19,S,,NA,Unknown,,NA,No,22560223,1306,PMC3348514
+Epigallocatechin-3-gallate,Caenorhabditis elegans,N2,100 µM,,,12.85,S,,NA,Unknown,,NA,No,31432005,2648,PMC6694850
+Selenomethionine ,Saccharomyces cerevisiae,BY4741/BY4742,0.00%,,,,S,62,NA,Unknown,,NA,No,33783357,3295,PMC8009673
+Lovastin,Caenorhabditis elegans,N2,25 µM,,,12.96,S,,NA,Unknown,,NA,No,32010481,2723,PMC6961767
+Mifepristone,Drosophila melanogaster,Progeny of w[1118] X y; ElavGS,160 μg/mL,,,67.1,S,,NA,Female,,NA,No,28451923,2202,PMC5507676
+Alpha‐linolenic acid,Caenorhabditis elegans,N2,2 mM,,,10.49,S,4.35,NA,Unknown,,NA,No,28772063,2249,PMC5595674
+Baicalein,Caenorhabditis elegans,N2,0.001,,,36.7,S,52,NA,Unknown,,NA,No,22114686,1233,PMC3218048
+Terreic acid,Saccharomyces cerevisiae,BY4741,10 μM,,,15,S,,NA,Unknown,,NA,No,29186697,2293,PMC5728442

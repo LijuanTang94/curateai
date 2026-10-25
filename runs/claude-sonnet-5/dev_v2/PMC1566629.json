@@ -1,0 +1,117 @@
+{
+ "pmcid": "PMC1566629",
+ "fed_pmcid": "PMC1566629",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 20102,
+ "truncated": false,
+ "prompt_tokens": 31351,
+ "seconds": 49.6,
+ "output_tokens": 5762,
+ "cost_usd": 0.150416,
+ "json_complete": true,
+ "n_rows_raw": 9,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"sodium borate (Na2B4O7)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R\", \"dosage\": \"0.010 M in Instant medium\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"-69.2\", \"average_lifespan_evidence\": \"[Table 1] Row: \\\"0.010  12  16  19  -69.2  <0.01\\\" (Concentration Na2B4O7, % Survival 80/50/20, % Change from control median); text: \\\"Adding 0.01 M sodium borate to Instant medium decreased the average life span by 69.2%.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"sodium borate (Na2B4O7)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R\", \"dosage\": \"0.050 M in Instant medium\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"-51.9\", \"average_lifespan_evidence\": \"[Table 1] Row: \\\"0.050  21  25  28  -51.9  <0.01\\\"; text: \\\"Life span also was reduced by 0.05 and 0.001 M sodium borate additions by 51.9 and 21.2% respectively (Table 1).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"sodium borate (Na2B4O7)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R\", \"dosage\": \"0.001 M in Instant medium\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"-21.2\", \"average_lifespan_evidence\": \"[Table 1] Row: \\\"0.001  37  41  49  -21.2  <0.01\\\"; text: \\\"Life span also was reduced by 0.05 and 0.001 M sodium borate additions by 51.9 and 21.2% respectively (Table 1).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"sodium borate (Na2B4O7)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R\", \"dosage\": \"0.000100 M in Instant medium\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"3.0\", \"average_lifespan_evidence\": \"[Table 1] Row: \\\"0.000100  59  70  78  +3.0  <0.05\\\"; text: \\\"there were small but significant increases in life span with the 0.0001 and 0.00001 M sodium borate additions.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"sodium borate (Na2B4O7)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R\", \"dosage\": \"0.000010 M in Instant medium\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"1.5\", \"average_lifespan_evidence\": \"[Table 1] Row: \\\"0.000010  58  69  78  +1.5  <0.05\\\"; text: \\\"there were small but significant increases in life span with the 0.0001 and 0.00001 M sodium borate additions.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"sodium borate (Na2B4O7)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R\", \"dosage\": \"0.000001 M in Instant medium\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table 1] Row: \\\"0.000001  59  68  73  0  >0.05\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"sodium borate (Na2B4O7)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon R\", \"dosage\": \"0.00025 M in white corn meal medium\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"9.5\", \"average_lifespan_evidence\": \"[Table 2] Row: \\\"0.00025  60  69  75  +9.5  >0.01\\\"; text: \\\"the average survival time increased 9.5% when 0.00025 M borate was added to the white corn meal medium (Table 2).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"sodium borate\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"0.0001 M in drinking water (4.3 ppm boron)\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"-2.87\", \"average_lifespan_evidence\": \"Computed from text: \\\"The average survival time was 870 days for the control group ... 845 days for the 0.0001 M borate group (SD = 27.9, n = 15)...\\\"; (845-870)/870*100 = -2.87%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"sodium borate\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"0.0005 M in drinking water (21.6 ppm boron)\", \"sex\": \"Male\", \"average_lifespan_change_percent\": \"0.80\", \"average_lifespan_evidence\": \"Computed from text: \\\"The average survival time was 870 days for the control group ... 877 days for the 0.0005 M borate group (SD = 52.0, n= 15).\\\"; (877-870)/870*100 = 0.80%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "sodium borate (Na2B4O7)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.010 M in Instant medium",
+   "sex": "Male",
+   "average_lifespan_change_percent": "-69.2",
+   "average_lifespan_evidence": "[Table 1] Row: \"0.010  12  16  19  -69.2  <0.01\" (Concentration Na2B4O7, % Survival 80/50/20, % Change from control median); text: \"Adding 0.01 M sodium borate to Instant medium decreased the average life span by 69.2%.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "sodium borate (Na2B4O7)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.050 M in Instant medium",
+   "sex": "Male",
+   "average_lifespan_change_percent": "-51.9",
+   "average_lifespan_evidence": "[Table 1] Row: \"0.050  21  25  28  -51.9  <0.01\"; text: \"Life span also was reduced by 0.05 and 0.001 M sodium borate additions by 51.9 and 21.2% respectively (Table 1).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "sodium borate (Na2B4O7)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.001 M in Instant medium",
+   "sex": "Male",
+   "average_lifespan_change_percent": "-21.2",
+   "average_lifespan_evidence": "[Table 1] Row: \"0.001  37  41  49  -21.2  <0.01\"; text: \"Life span also was reduced by 0.05 and 0.001 M sodium borate additions by 51.9 and 21.2% respectively (Table 1).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "sodium borate (Na2B4O7)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.000100 M in Instant medium",
+   "sex": "Male",
+   "average_lifespan_change_percent": "3.0",
+   "average_lifespan_evidence": "[Table 1] Row: \"0.000100  59  70  78  +3.0  <0.05\"; text: \"there were small but significant increases in life span with the 0.0001 and 0.00001 M sodium borate additions.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "sodium borate (Na2B4O7)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.000010 M in Instant medium",
+   "sex": "Male",
+   "average_lifespan_change_percent": "1.5",
+   "average_lifespan_evidence": "[Table 1] Row: \"0.000010  58  69  78  +1.5  <0.05\"; text: \"there were small but significant increases in life span with the 0.0001 and 0.00001 M sodium borate additions.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "sodium borate (Na2B4O7)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.000001 M in Instant medium",
+   "sex": "Male",
+   "average_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 1] Row: \"0.000001  59  68  73  0  >0.05\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "sodium borate (Na2B4O7)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.00025 M in white corn meal medium",
+   "sex": "Male",
+   "average_lifespan_change_percent": "9.5",
+   "average_lifespan_evidence": "[Table 2] Row: \"0.00025  60  69  75  +9.5  >0.01\"; text: \"the average survival time increased 9.5% when 0.00025 M borate was added to the white corn meal medium (Table 2).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "sodium borate",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "0.0001 M in drinking water (4.3 ppm boron)",
+   "sex": "Male",
+   "average_lifespan_change_percent": "-2.87",
+   "average_lifespan_evidence": "Computed from text: \"The average survival time was 870 days for the control group ... 845 days for the 0.0001 M borate group (SD = 27.9, n = 15)...\"; (845-870)/870*100 = -2.87%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "sodium borate",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "0.0005 M in drinking water (21.6 ppm boron)",
+   "sex": "Male",
+   "average_lifespan_change_percent": "0.80",
+   "average_lifespan_evidence": "Computed from text: \"The average survival time was 870 days for the control group ... 877 days for the 0.0005 M borate group (SD = 52.0, n= 15).\"; (877-870)/870*100 = 0.80%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "seed": 7380,
+ "cap_per_paper": 3,
+ "n": 150,
+ "n_papers": 97,
+ "excluded_pilot_pmids": [
+  "19883616",
+  "24399048",
+  "24764514",
+  "25628774",
+  "26620638",
+  "27312235",
+  "27549339",
+  "29579097",
+  "31474368",
+  "33008901"
+ ],
+ "frame": "DrugAge 2024-11 entries whose paper is in pmc-oa-opendata S3 (250 papers, 1273 entries, pilot excluded)"
+}

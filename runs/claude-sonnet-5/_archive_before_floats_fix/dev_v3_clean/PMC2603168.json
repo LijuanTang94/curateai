@@ -1,0 +1,104 @@
+{
+ "pmcid": "PMC2603168",
+ "fed_pmcid": "PMC2603168",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 28863,
+ "truncated": false,
+ "prompt_tokens": 58839,
+ "seconds": 59.3,
+ "output_tokens": 7503,
+ "cost_usd": 0.1890478,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": {
+  "rows_checked": 6,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"\\u03b1-lipoic acid (LA; 1,2-dithiolane-3-pentanoic acid)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (worms sterile at 25\\u00b0C, treated from day 1 of adulthood; significant increase in 5 of 6 trials)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"21\", \"average_lifespan_evidence\": \"[Section 3.2, Table 3] \\\"\\u03b1-lipoic acid increased survival in five of six trials at a concentration of 1mM (log rank test; p \\u22640.0043). Median lifespan was increased by on average 21%.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Section 3.2] \\\"Interestingly, there appears to be little effect on maximum survival leading to a 'squaring' of the survival curve.\\\" (no numeric value given)\"}, {\"compound\": \"Propyl gallate (PG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (worms sterile at 25\\u00b0C, treated from day 1 of adulthood; significant increase in 2 of 3 trials)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"12\", \"average_lifespan_evidence\": \"[Section 3.2, Table 3] \\\"A similar trend was apparent for worms treated with PG which increased lifespan in two of three trails at 1mM (p<0.003)... Where significant, PG-treatment increased median lifespan by 12%.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Propyl gallate (PG)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (worms sterile at 25\\u00b0C, treated from day 1 of adulthood; significant in 1 trial)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Section 3.2, Table 3] \\\"...and at 50\\u03bcM in one trial (p = 0.018).\\\" (no percent lifespan change given)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Trolox (6-Hydroxy-2,5,7,8-tetramethylchroman-2-carboxylic acid)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)\", \"dosage\": \"0.6 mM to 3 mM (range of concentrations used across the four trials)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (worms sterile at 25\\u00b0C, treated from day 1 of adulthood; significant in all 4 trials)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"31\", \"average_lifespan_evidence\": \"[Section 3.2, Table 3] \\\"Trolox increased median lifespan on average by 31% in all four trials at concentrations from 0.6mM to 3mM (p<0.0001).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Section 3.2] \\\"Maximum lifespan was also significantly increased (Figure 2; Table 3).\\\" (no numeric value given)\"}, {\"compound\": \"Taxifolin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)\", \"dosage\": \"820 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (worms sterile at 25\\u00b0C, treated from day 1 of adulthood; significant in all 3 trials)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"51\", \"average_lifespan_evidence\": \"[Section 3.2, Table 3] \\\"Taxifolin at 820 \\u03bcM increased median lifespan on average by 51% in all three trails (p<0.0001)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taxifolin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)\", \"dosage\": \"not reported (lower concentrations than 820 \\u03bcM)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (worms sterile at 25\\u00b0C, treated from day 1 of adulthood; two additional trials at lower doses)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Section 3.2, Table 3] \\\"...and also increased median lifespan in two other trials at lower concentrations (p\\u22640.032) (Figure 2; Table 3).\\\" (significance reported but no percent value given)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "α-lipoic acid (LA; 1,2-dithiolane-3-pentanoic acid)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (worms sterile at 25°C, treated from day 1 of adulthood; significant increase in 5 of 6 trials)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "21",
+   "average_lifespan_evidence": "[Section 3.2, Table 3] \"α-lipoic acid increased survival in five of six trials at a concentration of 1mM (log rank test; p ≤0.0043). Median lifespan was increased by on average 21%.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Section 3.2] \"Interestingly, there appears to be little effect on maximum survival leading to a 'squaring' of the survival curve.\" (no numeric value given)"
+  },
+  {
+   "compound": "Propyl gallate (PG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (worms sterile at 25°C, treated from day 1 of adulthood; significant increase in 2 of 3 trials)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12",
+   "average_lifespan_evidence": "[Section 3.2, Table 3] \"A similar trend was apparent for worms treated with PG which increased lifespan in two of three trails at 1mM (p<0.003)... Where significant, PG-treatment increased median lifespan by 12%.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Propyl gallate (PG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (worms sterile at 25°C, treated from day 1 of adulthood; significant in 1 trial)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Section 3.2, Table 3] \"...and at 50μM in one trial (p = 0.018).\" (no percent lifespan change given)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Trolox (6-Hydroxy-2,5,7,8-tetramethylchroman-2-carboxylic acid)",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)",
+   "dosage": "0.6 mM to 3 mM (range of concentrations used across the four trials)",
+   "sex": "Hermaphrodite",
+   "condition": "standard (worms sterile at 25°C, treated from day 1 of adulthood; significant in all 4 trials)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "31",
+   "average_lifespan_evidence": "[Section 3.2, Table 3] \"Trolox increased median lifespan on average by 31% in all four trials at concentrations from 0.6mM to 3mM (p<0.0001).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Section 3.2] \"Maximum lifespan was also significantly increased (Figure 2; Table 3).\" (no numeric value given)"
+  },
+  {
+   "compound": "Taxifolin",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)",
+   "dosage": "820 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (worms sterile at 25°C, treated from day 1 of adulthood; significant in all 3 trials)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "51",
+   "average_lifespan_evidence": "[Section 3.2, Table 3] \"Taxifolin at 820 μM increased median lifespan on average by 51% in all three trails (p<0.0001)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taxifolin",
+   "species": "Caenorhabditis elegans",
+   "strain": "TJ1060 [spe-9(hc88)I; fer-15(b26)II] (sterile)",
+   "dosage": "not reported (lower concentrations than 820 μM)",
+   "sex": "Hermaphrodite",
+   "condition": "standard (worms sterile at 25°C, treated from day 1 of adulthood; two additional trials at lower doses)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Section 3.2, Table 3] \"...and also increased median lifespan in two other trials at lower concentrations (p≤0.032) (Figure 2; Table 3).\" (significance reported but no percent value given)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

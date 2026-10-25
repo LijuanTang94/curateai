@@ -1,0 +1,35 @@
+{
+ "pmcid": "PMC9095792",
+ "fed_pmcid": "PMC9095792",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 46511,
+ "truncated": false,
+ "prompt_tokens": 75222,
+ "seconds": 37.1,
+ "output_tokens": 3706,
+ "cost_usd": 0.1811102,
+ "json_complete": true,
+ "n_rows_raw": 1,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Chloroquine (CQ)\", \"species\": \"Rattus norvegicus\", \"strain\": \"Sprague Dawley (SD)\", \"dosage\": \"not reported (paper states a low dose in mg/kg, twice per week, but the numeric value is redacted/masked as \\\"[NUM] mg/kg\\\" throughout the text)\", \"sex\": \"Male\", \"condition\": \"Aged rats treated orally via drinking water twice per week, starting at old age, continued until death (lifespan experiment); compared against age-matched old control (O-Ctrl) rats given water only\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Fig. 1F] \\\"Low-dose CQ administration extended the lifespan of rats by approximately [NUM]% in terms of median longevity and by about [NUM]% in terms of maximum longevity (Fig. 1F).\\\" The percent values are given only as redacted placeholders ([NUM]) in the source text, so no usable number is reported.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Fig. 1F] \\\"Low-dose CQ administration extended the lifespan of rats by approximately [NUM]% in terms of median longevity and by about [NUM]% in terms of maximum longevity (Fig. 1F).\\\" The percent values are given only as redacted placeholders ([NUM]) in the source text, so no usable number is reported.\"}]}",
+ "experiments": [
+  {
+   "compound": "Chloroquine (CQ)",
+   "species": "Rattus norvegicus",
+   "strain": "Sprague Dawley (SD)",
+   "dosage": "not reported (paper states a low dose in mg/kg, twice per week, but the numeric value is redacted/masked as \"[NUM] mg/kg\" throughout the text)",
+   "sex": "Male",
+   "condition": "Aged rats treated orally via drinking water twice per week, starting at old age, continued until death (lifespan experiment); compared against age-matched old control (O-Ctrl) rats given water only",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Fig. 1F] \"Low-dose CQ administration extended the lifespan of rats by approximately [NUM]% in terms of median longevity and by about [NUM]% in terms of maximum longevity (Fig. 1F).\" The percent values are given only as redacted placeholders ([NUM]) in the source text, so no usable number is reported.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Fig. 1F] \"Low-dose CQ administration extended the lifespan of rats by approximately [NUM]% in terms of median longevity and by about [NUM]% in terms of maximum longevity (Fig. 1F).\" The percent values are given only as redacted placeholders ([NUM]) in the source text, so no usable number is reported."
+  }
+ ]
+}

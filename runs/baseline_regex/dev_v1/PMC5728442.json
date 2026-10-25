@@ -1,0 +1,110 @@
+{
+ "pmcid": "PMC5728442",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "15%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "15",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Two hits, terreic acid and mycophenolic acid, were validated on our single-cell Replicator device, and found to extend mean replicative lifespan by 15% and 20%, respectively.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "20%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "15",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Two hits, terreic acid and mycophenolic acid, were validated on our single-cell Replicator device, and found to extend mean replicative lifespan by 15% and 20%, respectively.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "10 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "15",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Two hits, terreic acid and mycophenolic acid, were validated on our single-cell Replicator device, and found to extend mean replicative lifespan by 15% and 20%, respectively.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "2%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "15",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Two hits, terreic acid and mycophenolic acid, were validated on our single-cell Replicator device, and found to extend mean replicative lifespan by 15% and 20%, respectively.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "15%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "15",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Two hits, terreic acid and mycophenolic acid, were validated on our single-cell Replicator device, and found to extend mean replicative lifespan by 15% and 20%, respectively.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "15%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "20",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Two hits, terreic acid and mycophenolic acid, were validated on our single-cell Replicator device, and found to extend mean replicative lifespan by 15% and 20%, respectively.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "15%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "15",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "However, terreic acid and mycophenolic acid exhibited 15% and 20% extension of mean replicative lifespan, respectively, compared to untreated cells (Fig.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "15%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "20",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "However, terreic acid and mycophenolic acid exhibited 15% and 20% extension of mean replicative lifespan, respectively, compared to untreated cells (Fig.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

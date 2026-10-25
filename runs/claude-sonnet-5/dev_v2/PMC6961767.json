@@ -1,0 +1,150 @@
+{
+ "pmcid": "PMC6961767",
+ "fed_pmcid": "PMC6961767",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 58384,
+ "truncated": false,
+ "prompt_tokens": 99503,
+ "seconds": 77.6,
+ "output_tokens": 10022,
+ "cost_usd": 0.2908542,
+ "json_complete": true,
+ "n_rows_raw": 12,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 1 of adulthood\", \"dosage\": \"25 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"12.96\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 21.76\\u00b10.68 | 128\\\" and \\\"25 \\u03bcM lovastatin | 24.58\\u00b10.64 | 132 | 12.96 | 0.004*\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 1 of adulthood\", \"dosage\": \"50 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"13.14\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 21.76\\u00b10.68 | 128\\\" and \\\"50 \\u03bcM lovastatin | 24.62\\u00b10.72 | 130 | 13.14 | 0.001*\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 1 of adulthood\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"24.54\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 21.76\\u00b10.68 | 128\\\" and \\\"100 \\u03bcM lovastatin | 27.10\\u00b10.76 | 123 | 24.54 | <0.001*\\\"; also RESULTS: \\\"100 \\u00b5M lovastatin increased the mean lifespan by about 25 % (5.5 days).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 8 of adulthood (post-reproductive)\", \"dosage\": \"25 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"18.91\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 12.80\\u00b10.49 | 96\\\" and \\\"25 \\u03bcM lovastatin | 15.22\\u00b10.48 | 96 | 18.91 | <0.001*\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 8 of adulthood (post-reproductive)\", \"dosage\": \"50 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"24.53\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 12.80\\u00b10.49 | 96\\\" and \\\"50 \\u03bcM lovastatin | 15.94\\u00b10.50 | 96 | 24.53 | <0.001*\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 8 of adulthood (post-reproductive)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"29.92\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 12.80\\u00b10.49 | 96\\\" and \\\"100 \\u03bcM lovastatin | 16.63\\u00b10.51 | 86 | 29.92 | <0.001*\\\"; also RESULTS: \\\"100 \\u00b5M lovastatin conferring a lifespan extension of about 30 % (4 days).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Simvastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 1 of adulthood\", \"dosage\": \"25 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"2.5\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 16.88\\u00b10.61 | 102\\\" and \\\"25 \\u03bcM simvastatin | 17.30\\u00b10.56 | 113 | 2.5 | 0.89\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Simvastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 1 of adulthood\", \"dosage\": \"50 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"13.2\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 16.88\\u00b10.61 | 102\\\" and \\\"50 \\u03bcM simvastatin | 19.11\\u00b10.66 | 107 | 13.2 | 0.001*\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Simvastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type); treatment started day 1 of adulthood\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"12.9\", \"average_lifespan_evidence\": \"[Table 2] \\\"control | 16.88\\u00b10.61 | 102\\\" and \\\"100 \\u03bcM simvastatin | 19.05\\u00b10.78 | 106 | 12.9 | <0.001*\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 daf-16(mu86); treatment started day 1 of adulthood\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"2.27\", \"average_lifespan_evidence\": \"[Table 2] \\\"daf-16(mu86) [adult +1] control | 17.11\\u00b10.33 | 213\\\" and \\\"100 \\u03bcM lovastatin | 17.50\\u00b10.33 | 213 | 2.27 | 0.320\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CB1370 daf-2(e1370); treatment started day 1 of adulthood\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"10.78\", \"average_lifespan_evidence\": \"[Table 2] \\\"daf-2(e1370) [adult +1] control | 25.13\\u00b10.73 | 214\\\" and \\\"100 \\u03bcM lovastatin | 27.84\\u00b10.92 | 199 | 10.78 | 0.002*\\\"; also RESULTS: \\\"lovastatin further increased the already elevated lifespan of daf-2(e1370) animals by 11 % (2.7 days)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lovastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"VC8 jnk-1(gk7); treatment started day 1 of adulthood\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"-1.73\", \"average_lifespan_evidence\": \"[Table 2] \\\"jnk-1(gk7) [adult +1] control | 22.49\\u00b10.44 | 186\\\" and \\\"100 \\u03bcM lovastatin | 22.10\\u00b10.49 | 187 | 1.73 | 0.856\\\" (table lists magnitude 1.73 but treated mean 22.10 is lower than control 22.49, so computed change is -1.73%; RESULTS text states lovastatin \\\"had no effect in daf-16(mu86) or jnk-1(gk7) knockouts\\\")\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 1 of adulthood",
+   "dosage": "25 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "12.96",
+   "average_lifespan_evidence": "[Table 2] \"control | 21.76±0.68 | 128\" and \"25 μM lovastatin | 24.58±0.64 | 132 | 12.96 | 0.004*\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 1 of adulthood",
+   "dosage": "50 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "13.14",
+   "average_lifespan_evidence": "[Table 2] \"control | 21.76±0.68 | 128\" and \"50 μM lovastatin | 24.62±0.72 | 130 | 13.14 | 0.001*\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 1 of adulthood",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "24.54",
+   "average_lifespan_evidence": "[Table 2] \"control | 21.76±0.68 | 128\" and \"100 μM lovastatin | 27.10±0.76 | 123 | 24.54 | <0.001*\"; also RESULTS: \"100 µM lovastatin increased the mean lifespan by about 25 % (5.5 days).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 8 of adulthood (post-reproductive)",
+   "dosage": "25 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "18.91",
+   "average_lifespan_evidence": "[Table 2] \"control | 12.80±0.49 | 96\" and \"25 μM lovastatin | 15.22±0.48 | 96 | 18.91 | <0.001*\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 8 of adulthood (post-reproductive)",
+   "dosage": "50 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "24.53",
+   "average_lifespan_evidence": "[Table 2] \"control | 12.80±0.49 | 96\" and \"50 μM lovastatin | 15.94±0.50 | 96 | 24.53 | <0.001*\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 8 of adulthood (post-reproductive)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "29.92",
+   "average_lifespan_evidence": "[Table 2] \"control | 12.80±0.49 | 96\" and \"100 μM lovastatin | 16.63±0.51 | 86 | 29.92 | <0.001*\"; also RESULTS: \"100 µM lovastatin conferring a lifespan extension of about 30 % (4 days).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Simvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 1 of adulthood",
+   "dosage": "25 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "2.5",
+   "average_lifespan_evidence": "[Table 2] \"control | 16.88±0.61 | 102\" and \"25 μM simvastatin | 17.30±0.56 | 113 | 2.5 | 0.89\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Simvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 1 of adulthood",
+   "dosage": "50 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "13.2",
+   "average_lifespan_evidence": "[Table 2] \"control | 16.88±0.61 | 102\" and \"50 μM simvastatin | 19.11±0.66 | 107 | 13.2 | 0.001*\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Simvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type); treatment started day 1 of adulthood",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "12.9",
+   "average_lifespan_evidence": "[Table 2] \"control | 16.88±0.61 | 102\" and \"100 μM simvastatin | 19.05±0.78 | 106 | 12.9 | <0.001*\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 daf-16(mu86); treatment started day 1 of adulthood",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "2.27",
+   "average_lifespan_evidence": "[Table 2] \"daf-16(mu86) [adult +1] control | 17.11±0.33 | 213\" and \"100 μM lovastatin | 17.50±0.33 | 213 | 2.27 | 0.320\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "CB1370 daf-2(e1370); treatment started day 1 of adulthood",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "10.78",
+   "average_lifespan_evidence": "[Table 2] \"daf-2(e1370) [adult +1] control | 25.13±0.73 | 214\" and \"100 μM lovastatin | 27.84±0.92 | 199 | 10.78 | 0.002*\"; also RESULTS: \"lovastatin further increased the already elevated lifespan of daf-2(e1370) animals by 11 % (2.7 days)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lovastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC8 jnk-1(gk7); treatment started day 1 of adulthood",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "-1.73",
+   "average_lifespan_evidence": "[Table 2] \"jnk-1(gk7) [adult +1] control | 22.49±0.44 | 186\" and \"100 μM lovastatin | 22.10±0.49 | 187 | 1.73 | 0.856\" (table lists magnitude 1.73 but treated mean 22.10 is lower than control 22.49, so computed change is -1.73%; RESULTS text states lovastatin \"had no effect in daf-16(mu86) or jnk-1(gk7) knockouts\")",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

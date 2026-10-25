@@ -1,0 +1,78 @@
+{
+ "pmcid": "PMC5806691",
+ "fed_pmcid": "PMC5806691",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 88757,
+ "truncated": false,
+ "prompt_tokens": 104150,
+ "seconds": 56.4,
+ "output_tokens": 6550,
+ "cost_usd": 0.274992,
+ "json_complete": true,
+ "n_rows_raw": 4,
+ "verification": {
+  "rows_checked": 4,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Spermidine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J:Crl (Charles River)\", \"dosage\": \"0.3 mM (in drinking water)\", \"sex\": \"Female\", \"condition\": \"life-long supplementation starting at 4 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Spermine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J:Crl (Charles River)\", \"dosage\": \"3 mM (in drinking water)\", \"sex\": \"Female\", \"condition\": \"life-long supplementation starting at 4 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Putrescine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J:Crl (Charles River)\", \"dosage\": \"3 mM (in drinking water)\", \"sex\": \"Female\", \"condition\": \"life-long supplementation starting at 4 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Spermidine\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J (in-house colony, multiple backcrossed breeding lines)\", \"dosage\": \"3 mM (in drinking water)\", \"sex\": \"Mixed\", \"condition\": \"late-in-life supplementation starting at 18 months of age (pre-aged mice)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10\", \"average_lifespan_evidence\": \"[Results > Spermidine extends the lifespan of wild-type C57BL/6 mice] \\\"we found that spermidine feeding significantly prolonged median lifespan by ~10% (Fig. 1d and Supplementary Fig. 1).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl (Charles River)",
+   "dosage": "0.3 mM (in drinking water)",
+   "sex": "Female",
+   "condition": "life-long supplementation starting at 4 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Spermine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl (Charles River)",
+   "dosage": "3 mM (in drinking water)",
+   "sex": "Female",
+   "condition": "life-long supplementation starting at 4 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Putrescine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl (Charles River)",
+   "dosage": "3 mM (in drinking water)",
+   "sex": "Female",
+   "condition": "life-long supplementation starting at 4 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J (in-house colony, multiple backcrossed breeding lines)",
+   "dosage": "3 mM (in drinking water)",
+   "sex": "Mixed",
+   "condition": "late-in-life supplementation starting at 18 months of age (pre-aged mice)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10",
+   "average_lifespan_evidence": "[Results > Spermidine extends the lifespan of wild-type C57BL/6 mice] \"we found that spermidine feeding significantly prolonged median lifespan by ~10% (Fig. 1d and Supplementary Fig. 1).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

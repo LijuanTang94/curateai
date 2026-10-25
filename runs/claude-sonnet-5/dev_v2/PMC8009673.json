@@ -1,0 +1,84 @@
+{
+ "pmcid": "PMC8009673",
+ "fed_pmcid": "PMC8009673",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v2",
+ "chars": 80408,
+ "truncated": false,
+ "prompt_tokens": 52770,
+ "seconds": 88.6,
+ "output_tokens": 9208,
+ "cost_usd": 0.270552,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Selenomethionine\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4741 (wild-type)\", \"dosage\": \"0.00045% in SC medium (~1:20 selenomethionine:methionine)\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"62\", \"maximum_lifespan_evidence\": \"[Results > Selenium supplementation extends the lifespan of yeast and requires both mitophagy and Alt1 transaminase activity] \\\"We found that aging wild-type yeast in selenomethionine-containing medium resulted in a 62% extension of maximum CLS (21 days vs 13 days; p=0.0164) as compared with yeast aged in control medium (Figure 9A).\\\"\"}, {\"compound\": \"Selenomethionine\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4742 (wild-type)\", \"dosage\": \"0.00061% on SDC plates (~1:20 selenomethionine:methionine)\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"30\", \"average_lifespan_evidence\": \"[Results > Selenium supplementation extends the lifespan of yeast and requires both mitophagy and Alt1 transaminase activity] \\\"In addition, selenium supplementation also produced a dramatic extension of RLS, with median survival extended by nine generations (30%; p=0.00008) as compared with controls (Figure 9B).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Selenomethionine\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"atg32\\u0394 (BY4741 background, mitophagy-deficient)\", \"dosage\": \"0.00045% in SC medium (~1:20 selenomethionine:methionine)\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Selenomethionine\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"alt1\\u0394 (BY4741 background, Alt1 transaminase-deficient)\", \"dosage\": \"0.00045% in SC medium (~1:20 selenomethionine:methionine)\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"18.2\", \"maximum_lifespan_evidence\": \"[Results > Selenium supplementation extends the lifespan of yeast and requires both mitophagy and Alt1 transaminase activity] \\\"Alt1-deficient cells aged in selenomethionine-containing media demonstrated only a modest extension of CLS as compared with control cells (13 days vs 11 days; p=0.014).\\\" Computed as (13-11)/11*100.\"}, {\"compound\": \"Methionine restriction (low-methionine medium)\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"alt1\\u0394 (BY4741 background, Alt1 transaminase-deficient)\", \"dosage\": \"not reported\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Methionine restriction (low-methionine medium)\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"BY4741 (wild-type)\", \"dosage\": \"not reported\", \"sex\": \"Unknown\", \"average_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Selenomethionine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 (wild-type)",
+   "dosage": "0.00045% in SC medium (~1:20 selenomethionine:methionine)",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "62",
+   "maximum_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast and requires both mitophagy and Alt1 transaminase activity] \"We found that aging wild-type yeast in selenomethionine-containing medium resulted in a 62% extension of maximum CLS (21 days vs 13 days; p=0.0164) as compared with yeast aged in control medium (Figure 9A).\""
+  },
+  {
+   "compound": "Selenomethionine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 (wild-type)",
+   "dosage": "0.00061% on SDC plates (~1:20 selenomethionine:methionine)",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "30",
+   "average_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast and requires both mitophagy and Alt1 transaminase activity] \"In addition, selenium supplementation also produced a dramatic extension of RLS, with median survival extended by nine generations (30%; p=0.00008) as compared with controls (Figure 9B).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Selenomethionine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "atg32Δ (BY4741 background, mitophagy-deficient)",
+   "dosage": "0.00045% in SC medium (~1:20 selenomethionine:methionine)",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Selenomethionine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "alt1Δ (BY4741 background, Alt1 transaminase-deficient)",
+   "dosage": "0.00045% in SC medium (~1:20 selenomethionine:methionine)",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "18.2",
+   "maximum_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast and requires both mitophagy and Alt1 transaminase activity] \"Alt1-deficient cells aged in selenomethionine-containing media demonstrated only a modest extension of CLS as compared with control cells (13 days vs 11 days; p=0.014).\" Computed as (13-11)/11*100."
+  },
+  {
+   "compound": "Methionine restriction (low-methionine medium)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "alt1Δ (BY4741 background, Alt1 transaminase-deficient)",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Methionine restriction (low-methionine medium)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 (wild-type)",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "average_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

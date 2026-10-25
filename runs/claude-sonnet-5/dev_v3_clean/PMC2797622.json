@@ -1,0 +1,78 @@
+{
+ "pmcid": "PMC2797622",
+ "fed_pmcid": "PMC2797622",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 22897,
+ "truncated": false,
+ "prompt_tokens": 23833,
+ "seconds": 76.1,
+ "output_tokens": 8222,
+ "cost_usd": 0.1570318,
+ "json_complete": true,
+ "n_rows_raw": 4,
+ "verification": {
+  "rows_checked": 4,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Lamotrigine\", \"species\": \"Drosophila melanogaster\", \"strain\": \"IV (Ives population-derived outbred stock)\", \"dosage\": \"6 mg/ml\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"12.0\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] 'At 6 mg/ml, mean lifespan was increased by 2.6 days (12.0%) in males (P < 0.05)...' Median lifespan not reported.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lamotrigine\", \"species\": \"Drosophila melanogaster\", \"strain\": \"IV (Ives population-derived outbred stock)\", \"dosage\": \"6 mg/ml\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"12.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] '...and 3.1 days (12.8%) in females (P < 0.05).' Median lifespan not reported.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Lamotrigine\", \"species\": \"Drosophila melanogaster\", \"strain\": \"IV (Ives population-derived outbred stock)\", \"dosage\": \"12 mg/ml\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"15.4\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] 'At 12 mg/ml, mean and maximum lifespan in males were increased by 3.3 days (15.4%) and 6.5 days, respectively... (P < 0.01, P < 0.001 for mean increases).' Median lifespan not reported.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results] 'At 12 mg/ml, mean and maximum lifespan in males were increased by 3.3 days (15.4%) and 6.5 days, respectively.' Absolute increase given in days only; no percent or baseline maximum-lifespan value stated, so percent change cannot be computed.\"}, {\"compound\": \"Lamotrigine\", \"species\": \"Drosophila melanogaster\", \"strain\": \"IV (Ives population-derived outbred stock)\", \"dosage\": \"12 mg/ml\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"17.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] '...and in females by 4.2 days (17.2%) and 6.3 days, respectively (P < 0.01, P < 0.001 for mean increases).' Median lifespan not reported.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results] '...and in females by 4.2 days (17.2%) and 6.3 days, respectively.' Absolute increase given in days only; no percent or baseline maximum-lifespan value stated, so percent change cannot be computed.\"}]}",
+ "experiments": [
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "IV (Ives population-derived outbred stock)",
+   "dosage": "6 mg/ml",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "12.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'At 6 mg/ml, mean lifespan was increased by 2.6 days (12.0%) in males (P < 0.05)...' Median lifespan not reported.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "IV (Ives population-derived outbred stock)",
+   "dosage": "6 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "12.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] '...and 3.1 days (12.8%) in females (P < 0.05).' Median lifespan not reported.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "IV (Ives population-derived outbred stock)",
+   "dosage": "12 mg/ml",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "15.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'At 12 mg/ml, mean and maximum lifespan in males were increased by 3.3 days (15.4%) and 6.5 days, respectively... (P < 0.01, P < 0.001 for mean increases).' Median lifespan not reported.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] 'At 12 mg/ml, mean and maximum lifespan in males were increased by 3.3 days (15.4%) and 6.5 days, respectively.' Absolute increase given in days only; no percent or baseline maximum-lifespan value stated, so percent change cannot be computed."
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "IV (Ives population-derived outbred stock)",
+   "dosage": "12 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] '...and in females by 4.2 days (17.2%) and 6.3 days, respectively (P < 0.01, P < 0.001 for mean increases).' Median lifespan not reported.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] '...and in females by 4.2 days (17.2%) and 6.3 days, respectively.' Absolute increase given in days only; no percent or baseline maximum-lifespan value stated, so percent change cannot be computed."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "pmcid": "PMC3348514",
+ "fed_pmcid": "PMC3348514",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 43560,
+ "truncated": false,
+ "prompt_tokens": 33465,
+ "seconds": 97.7,
+ "output_tokens": 10605,
+ "cost_usd": 0.21938980000000002,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": {
+  "rows_checked": 6,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (adult-only rapamycin exposure on OP50, plate agar)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] \\\"Exposure of adult C. elegans to rapamycin dramatically increased both stress resistance and lifespan... increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\\\" No numeric mean/median values are given in the main text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"skn-1(zu67)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (adult-only rapamycin exposure on OP50, plate agar)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] \\\"Rapamycin increased oxidative stress (TBHP) resistance dependent upon skn-1 but not daf-16, and increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\\\" This indicates rapamycin failed to extend lifespan in the skn-1 mutant, but no numeric values are given in the main text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mgDf47)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (adult-only rapamycin exposure on OP50, plate agar)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] \\\"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86).\\\" No numeric mean/median values are given in the main text (see Table S5).\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (adult-only rapamycin exposure on OP50, plate agar)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] \\\"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86).\\\" No numeric mean/median values are given in the main text (see Table S5).\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mgDf47) and daf-16(mu86)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"without FUdR (no fluorodeoxyuridine to block progeny)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] \\\"Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5).\\\" No numeric values are given in the main text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type) / daf-16(mgDf47) / daf-16(mu86)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"grown on HT115 (feeding RNAi bacterial strain) instead of standard OP50 food\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] \\\"Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5)... the longevity and lifespan extensions associated with rapamycin seemed to be more robust on HT115 than OP50 (Table S5).\\\" No numeric values are given in the main text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (adult-only rapamycin exposure on OP50, plate agar)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"Exposure of adult C. elegans to rapamycin dramatically increased both stress resistance and lifespan... increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\" No numeric mean/median values are given in the main text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1(zu67)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (adult-only rapamycin exposure on OP50, plate agar)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"Rapamycin increased oxidative stress (TBHP) resistance dependent upon skn-1 but not daf-16, and increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\" This indicates rapamycin failed to extend lifespan in the skn-1 mutant, but no numeric values are given in the main text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf47)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (adult-only rapamycin exposure on OP50, plate agar)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86).\" No numeric mean/median values are given in the main text (see Table S5).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (adult-only rapamycin exposure on OP50, plate agar)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86).\" No numeric mean/median values are given in the main text (see Table S5).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf47) and daf-16(mu86)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "without FUdR (no fluorodeoxyuridine to block progeny)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5).\" No numeric values are given in the main text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type) / daf-16(mgDf47) / daf-16(mu86)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "grown on HT115 (feeding RNAi bacterial strain) instead of standard OP50 food",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5)... the longevity and lifespan extensions associated with rapamycin seemed to be more robust on HT115 than OP50 (Table S5).\" No numeric values are given in the main text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

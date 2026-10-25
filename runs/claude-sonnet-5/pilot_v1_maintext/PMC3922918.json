@@ -1,0 +1,267 @@
+{
+ "pmcid": "PMC3922918",
+ "model": "claude-sonnet-5",
+ "chars": 33430,
+ "truncated": false,
+ "prompt_tokens": 34957,
+ "seconds": 117.0,
+ "output_tokens": 13222,
+ "cost_usd": 0.23970600000000003,
+ "json_complete": true,
+ "n_rows_raw": 28,
+ "raw": "{\"experiments\": [{\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"7.5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"5 mM, 20\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"7.5 mM, 20\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"5 mM, 25\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"7.5 mM, 25\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"0.5 mM, 20\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"10 mM, 20\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"16.9\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"20 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"10 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"36.7\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"30 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"30 mM, 20\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (ad libitum vs. bacterial deprivation)\", \"dosage\": \"30 mM + bacterial deprivation, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (ad libitum vs. bacterial deprivation)\", \"dosage\": \"30 mM + bacterial deprivation, 20\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"sir-2.1(ok434)\", \"dosage\": \"5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"sir-2.1(ok434)\", \"dosage\": \"10 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"hif-1(ia4)\", \"dosage\": \"5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"hif-1(ia4)\", \"dosage\": \"10 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"cep-1(gk138)\", \"dosage\": \"5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"cep-1(gk138)\", \"dosage\": \"10 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86)\", \"dosage\": \"5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86)\", \"dosage\": \"10 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type, EV(RNAi)\", \"dosage\": \"5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type, EV(RNAi)\", \"dosage\": \"10 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type, daf-16(RNAi)\", \"dosage\": \"5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type, daf-16(RNAi)\", \"dosage\": \"10 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type, daf-2(RNAi)\", \"dosage\": \"5 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}, {\"compound\": \"Caffeine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type, daf-2(RNAi)\", \"dosage\": \"10 mM, 15\\u00b0C\", \"sex\": \"Hermaphrodite\", \"average_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\"}]}",
+ "experiments": [
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "7.5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "5 mM, 20°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "7.5 mM, 20°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "5 mM, 25°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "7.5 mM, 25°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "0.5 mM, 20°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 mM, 20°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "16.9",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "20 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "36.7",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "30 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "30 mM, 20°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (ad libitum vs. bacterial deprivation)",
+   "dosage": "30 mM + bacterial deprivation, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (ad libitum vs. bacterial deprivation)",
+   "dosage": "30 mM + bacterial deprivation, 20°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "sir-2.1(ok434)",
+   "dosage": "5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "sir-2.1(ok434)",
+   "dosage": "10 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "hif-1(ia4)",
+   "dosage": "5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "hif-1(ia4)",
+   "dosage": "10 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "cep-1(gk138)",
+   "dosage": "5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "cep-1(gk138)",
+   "dosage": "10 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "10 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type, EV(RNAi)",
+   "dosage": "5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type, EV(RNAi)",
+   "dosage": "10 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type, daf-16(RNAi)",
+   "dosage": "5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type, daf-16(RNAi)",
+   "dosage": "10 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type, daf-2(RNAi)",
+   "dosage": "5 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type, daf-2(RNAi)",
+   "dosage": "10 mM, 15°C",
+   "sex": "Hermaphrodite",
+   "average_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported"
+  }
+ ]
+}

@@ -13,6 +13,9 @@ Can an Agent Reproduce a Hand-Curated Scientific Database?（CSYE 7380 期末项
 | `EVAL_RULES.md` | 数据划分和评估规则（test 之前冻结） |
 | `OA_BIAS.md` | 只用开放获取论文带来的样本偏差 |
 | `annotation/ANNOTATION_GUIDE.md` | 失败类型的标注指南 |
+| `ANALYSIS_PLAN.md` | 分析计划（参照 PhenoAge 示例逐项改过；test 之前冻结）：三个条件、分层、指标、敏感性探针 |
+| `AGENT_DESIGN.md` | 工具 agent 的设计说明（实验条件、工具、日志、上限） |
+| `CHECKPOINT.md` | 一页进度总结（英文，待交） |
 
 ## 目录
 

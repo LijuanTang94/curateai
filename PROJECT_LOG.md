@@ -253,6 +253,28 @@ dev 上 avg 判错的原因：报了区间（"14 to 22"）、容差边缘（23 �
 - **封存的 Claude 第三标注者表格没有 `stage` 列**，没有打开、也没有改。阶段的一致性只在两位人类标注者之间算。
 - **同一天改成中英并列**：仓库要共享给老师，报告和图要用英文。所有下拉选项改成"中文 | English"（`fault` 的 `agent`、`gold` 本来就是英文，不变）；`summary --en` 输出英文标签，画图直接用；标注指南开头加了英文摘要，README 加了中英两段标注说明。`read_sheet` 会把旧的纯中文标签换成新写法，所以封存的 Claude 表格和新表格可以直接比、直接算 κ（用一份旧标签假表测过，结果一致）。两份练习表又重新生成了一次，预填内容仍和原来逐格相同。
 
+## 9l. 定下研究问题、实验条件和时间表（2026-11-18）
+- **研究问题（定稿）**：On 150 randomly sampled DrugAge entries with open-access source papers, how much lower is an LLM's agreement with the curated database on quantitative lifespan fields than on categorical fields, and does a tool-using agent that navigates the paper itself narrow or widen that gap compared with reading the full text at once?
+- **实验条件：方案 A，两个条件都带 Python 计算工具**，唯一的差别是能不能自己翻论文。条件 FT = 全文放在提示里，工具只有 Python 和提交；条件 NAV = 只给 PMCID，工具还有列出内容、打开某一部分、全文搜索。同一个 MCP 服务器的两种模式，接到 `claude -p`；记完整的工具调用日志，设步数和时间上限。两个条件用同一个模型（Claude Sonnet 5）、同一份预处理好的输入、同一段字段定义。现在的 v3 单次调用流程（没有工具）保留作参照，不是两个条件之一。"有无计算工具"的 2 × 2 不做（时间不够）。设计细节见 `AGENT_DESIGN.md`。
+  - 更正（同日）：最初这里把条件 1 写成"现在的 v3 单次调用流程"，和选定的方案 A（两个条件都带计算工具）不符，已改。
+- **对照和 baseline**：换错文章、遮掉数字两个对照，prior、regex 两个 baseline，都在 test 上用冻结版本重跑。
+- **额外报告的三个比例**（对应老师提的三个问题）：化合物对了但剂量错、把最大寿命报成平均寿命、gold 为空 agent 却给了数字。
+- **标注**：先一起练标 10–15 行；正式标注两人独立标同一批约 80–100 行算 κ，其余分着标；只标工具 agent 条件的错误。
+- **分工不变**：Lijuan 负责数据、评分、baseline；Yuemeng 负责工具 agent；标注、图、报告、答辩两人共同做。
+- **现状**：proposal 之后没有收到老师或助教对范围的反馈；checkpoint 还没交，日期也没公布。草稿见 `CHECKPOINT.md`。提交和展示日期仍待老师确认（暂按 12/11 交材料、12/14 展示排）。
+- **时间表**：11/18–11/24 发邮件问日期、练标、agent 原型；11/25–12/1 冻结后跑 test；12/2–12/6 标注、κ、置信区间、图；12/7–12/10 报告、英文 README、`requirements.txt`、练答辩。
+
+## 9m. 参照 PhenoAge 示例逐项改方案（2026-11-18）
+用户要求按老师的 PhenoAge 示例逐项调整方案。逐项对照表和完整的分析计划在 `ANALYSIS_PLAN.md`（test 之前冻结）。主要改动：
+- **三个条件**：FT0（现在的 v3，没有工具）、FT（全文 + Python）、NAV（自己翻论文 + Python）。FT vs NAV 是主对比（对应"公式直接给 vs 自己找"），FT0 vs FT 是次要对比（对应"有没有代码工具"）。FT0 已有代码，只多跑一次 test。
+- **按答案位置分层**：A 正文原样 / B 只在表格或补充材料 / C 只能计算 / D 找不到。只用 gold 和原文自动判定，跑 agent 前存成 `data/sample150_strata.csv`。可行性检查（只看 gold 和原文，没保存）：test 的寿命字段里，A 81、B 16、C 28（26 条）、D 89，gold 为空 86。D 层很多，说明不少 gold 要用表里不同行的数去算、只在图上，或者 gold 本身有问题。
+- **新指标**：误差大小（百分点）、Python 使用率、引用数字准确率、沉默失败率（新加 `uncertainty` 字段，只在 FT 和 NAV 上算）、编造率、不可能的值、老师的三个问题。
+- **敏感性探针**：从 C 层挑最多 20 条，把那一行的对照组寿命改成 ×1.10，看 agent 的答案是否移到公式算出的新值。C 层有 26 条，够用。
+- **重复运行**（可做）：冻结后 dev 30 条在 FT、NAV 下各再跑 2 次，代替"多个随机种子"。
+- **预先写定"怎样算有差别"**：配对 bootstrap 的差值 95% 置信区间不含 0 才算有差别；只在三个假设上下结论。
+- **要读**：DrugAge 的数据库论文（Barardo et al., 2017, *Aging Cell*）和 HAGR 网站说明，弄清专家整理规则。
+- `AGENT_DESIGN.md` 相应更新：FT0、`uncertainty` 字段、`python_outputs` 日志字段、探针和重复运行的 split。
+
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |
 |---|---|
@@ -273,8 +295,9 @@ dev 上 avg 判错的原因：报了区间（"14 to 22"）、容差边缘（23 �
 
 ## 12. 还没做 / 下一步
 - [ ] **把单次调用流程升级成调用工具的 agent**（见第 0 节 2026-09-27 更新），先在 dev 的几篇论文上做原型
-- [ ] 向老师确认截止日期（12/11 交材料？12/14 展示？）、展示时长、checkpoint 日期
-- [ ] 研究问题定稿成一句话（建议围绕"数字字段 vs 名称字段"和"有没有计算工具"）
+- [ ] 向老师确认截止日期（12/11 交材料？12/14 展示？）、展示时长、checkpoint 日期（邮件草稿已写，待发）
+- [ ] 交 checkpoint（草稿 `CHECKPOINT.md`）
+- [x] 研究问题定稿（2026-11-18，见 9l）
 - [ ] **你和 Yuemeng 审阅 `EVAL_RULES.md`**，然后冻结 v3 和比对规则
 - [ ] 预处理 test 的 97 篇（本地 Docling，大约 1 小时，不花钱）
 - [ ] 跑 test 的 150 条 + 换错文章对照（可以分两天跑）
@@ -283,6 +306,11 @@ dev 上 avg 判错的原因：报了区间（"14 to 22"）、容差边缘（23 �
 - [ ] 用 `annotation/dev_practice_*.xlsx` 一起练习 10–15 行，把判断标准补进 EVAL_RULES 第 6 节
 - [ ] 两人分别独立标注 test 的 failure taxonomy，算 Cohen's κ（工具已就绪，见 9e）
 - [ ] 工具 agent 保存完整的工具调用日志，标注 `stage` 时要用（见 9k）
+- [ ] 读 DrugAge 数据库论文和 HAGR 整理说明（9m）
+- [ ] 写分层脚本，跑 agent 前生成并提交 `data/sample150_strata.csv`（ANALYSIS_PLAN 第 2 节）
+- [ ] 写 `scripts/make_probe.py`，生成探针论文和预期值（ANALYSIS_PLAN 第 6 节）
+- [ ] `evaluate.py` 加误差大小、沉默失败率等次要指标（ANALYSIS_PLAN 第 3 节）
+- [ ] test 前冻结 `ANALYSIS_PLAN.md`
 - [ ] "可核实条目"的判定（两人独立判断，一致的才排除）
 - [x] 朴素 baseline：prior + regex，dev 上已跑通（第 9b 节）；test 上还要再跑一次
 - [x] "遮掉数字"的记忆对照：dev 上通过（第 9d 节）；test 上还要用冻结版本再跑一次

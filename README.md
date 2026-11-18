@@ -21,6 +21,18 @@ Can an Agent Reproduce a Hand-Curated Scientific Database?（CSYE 7380 期末项
 - `runs/`：各模型、各版本提示在 dev 上的输出
 - `annotation/`：标注指南和两人的练习表；`annotation/sealed/` 不进仓库
 
+## 失败类型标注 / Error annotation
+
+两位标注者各自独立标同一份表格，每一行是一个没被自动评分判对的字段。要填 5 列：错误类别、错在哪一方、失败阶段（定位 / 读取 / 计算 / 报告）、gold 能否核实、备注。下拉选项中英并列。完整说明见 `annotation/ANNOTATION_GUIDE.md`，开头有英文摘要。
+
+Two annotators label the same sheet independently. Each row is one field the automatic scorer did not mark correct. They fill five columns: error category, fault (agent, gold, paper, scoring rule), failure stage (Locate / Read / Compute / Report), whether the gold value is verifiable, and a note. All dropdown options are bilingual. See `annotation/ANNOTATION_GUIDE.md`, which opens with an English summary.
+
+```bash
+python scripts/annotate.py make runs/claude-sonnet-5/dev_v3_clean data/dev30.csv dev_practice
+python scripts/annotate.py kappa annotation/dev_practice_lijuan.xlsx annotation/dev_practice_yuemeng.xlsx
+python scripts/annotate.py summary annotation/dev_practice_final.xlsx --en
+```
+
 ## 复现
 
 ```bash

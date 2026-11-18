@@ -1,6 +1,67 @@
-# CurateAI 人工标注指南
+# CurateAI 人工标注指南 / Annotation Guide
 
-给 Lijuan 和 Yuemeng。标注之前请从头到尾读一遍；标的时候放在旁边随时查。
+给 Lijuan 和 Yuemeng。标注之前请从头到尾读一遍；标的时候放在旁边随时查。下拉菜单里的选项都是中英并列的。
+
+## English summary
+
+This guide tells the two annotators how to label every field that the automatic scorer did not mark correct. The full guide below is in Chinese. Every dropdown option in the sheets is bilingual.
+
+**Why humans label.** The scorer can only say that the agent's value and the DrugAge value (the *gold*) disagree. It cannot say why. That "where and why it breaks" taxonomy is a core deliverable. Two annotators label the same sheet **independently**, and we report Cohen's κ.
+
+**Rows.** Each row is one field of one DrugAge entry: compound, species, strain, dosage, sex, average or maximum lifespan change. A sheet contains every field the scorer marked wrong, missed, not found or ambiguous, every gold-empty field where the agent gave a number, and a random 10% of correct fields to audit the scorer.
+
+**The five columns to fill** (yellow headers):
+
+| Column | Question | Options |
+|---|---|---|
+| `category` | What does the error look like? | 13 categories (below) |
+| `fault` | Whose error is it? | None / agent / gold / Paper / Scoring rule / Unclear |
+| `stage` | If it is the agent's error, at which step did it first go wrong? | Locate / Read / Compute / Report / Unclear, or N/A when fault is not agent |
+| `gold_verifiable` | Can the gold value be found in, or computed from, the paper? | Yes / No / Unsure |
+| `note` | Free text: what you checked and why | |
+
+**Default rule.** The gold is assumed correct. A row is blamed on the gold only with concrete evidence from the paper.
+
+**Categories:**
+
+| # | Category |
+|---|---|
+| 0 | No error (the scorer was right) |
+| 1 | Gold disagrees with the paper, or cannot be verified |
+| 2 | Gold took one of several conditions without recording which |
+| 3 | Mean and median mixed up |
+| 4 | Answer only in a figure |
+| 5 | Agent missed the experiment row |
+| 6 | Table misread (row, column, unit, sex group) |
+| 7 | Paper inconsistent with itself |
+| 8 | Large screen; compound not found |
+| 9 | Agent gave a range instead of one number |
+| 10 | Gold formatting issue |
+| 11 | Scoring-rule error (both sides actually agree) |
+| 12 | Other (explain in the note) |
+
+**Failure stage** (section 6b). Ask in order and stop at the first "no":
+
+1. Did the agent look where the answer is (the right section, table or supplementary file)? If not → **Locate**
+2. Did it take the right number and condition (row, column, unit, sex group, mean versus median)? If not → **Read**
+3. Was its value correctly derived from those numbers? If not, or if it estimated instead of calculating → **Compute**
+4. Everything above was fine, but the answer is still wrong: it invented a value the paper does not give, gave a range, or did not answer "not reported" → **Report**
+
+In the full-text condition, judge "where it looked" from the agent's cited evidence. In the tool-agent condition, use the run log (tool calls, sections opened, Python calls). **The model's own explanation is only a hint, never the evidence.**
+
+The instructor's three questions map onto stages: right compound but wrong dose → Read; maximum reported as average lifespan → Read; a percentage invented when the paper only shows a survival curve → Report.
+
+**Commands:**
+
+```
+python3 scripts/annotate.py make    <run dir> <gold csv> <name>       # build one sheet per annotator
+python3 scripts/annotate.py kappa   <sheet A> <sheet B>               # κ per column + disagreement list
+python3 scripts/annotate.py summary <adjudicated sheet> [--en]        # counts; --en prints English labels
+```
+
+The κ for `stage` is computed only on rows where both annotators chose fault = agent. Rows where `stage` and `fault` are out of step are listed first and must be fixed.
+
+---
 
 ---
 
@@ -31,13 +92,13 @@
 2. **浏览器**：用来打开论文原文。
 3. **一个能搜索文本的编辑器**（可选，但很好用）：VS Code，或者 Mac 自带的"文本编辑"。用来打开本地整理好的论文文本。
 
-练习阶段用的是 `dev_practice_*.xlsx`（开发集，54 行）。正式标注时会给你们新的表格，用法完全一样。
+练习阶段用的是 `dev_practice_*.xlsx`（开发集，55 行）。正式标注时会给你们新的表格，用法完全一样。
 
 ---
 
 ## 2. 表格里每一列是什么
 
-表格分两部分。**白色表头的列是我预先填好的，只看不改；黄色表头的 4 列是你要填的。**
+表格分两部分。**白色表头的列是我预先填好的，只看不改；黄色表头的 5 列是你要填的。**下拉选项写成"中文 | English"，选哪一个都一样，下面的指南只写中文部分。
 
 ### 预先填好的列
 
@@ -82,12 +143,13 @@
 
 **提示只是线索，不是结论。**最后的判断要你自己做。大部分行看提示加上 `agent_evidence`，1 到 2 分钟就能判断；只有"没找到"的行，才需要真正去翻原文。
 
-### 你要填的 4 列（黄色表头）
+### 你要填的 5 列（黄色表头）
 
 | 列名 | 填什么 |
 |---|---|
 | `category` | **错误类别**（下拉菜单，13 选 1，见第 5 节） |
 | `fault` | **错在哪一方**（下拉菜单，6 选 1，见第 6 节） |
+| `stage` | **agent 在哪一步出的错**（下拉菜单，6 选 1，见第 6b 节）。只有 `fault` 选 `agent` 时才选具体阶段，其余一律选"不适用" |
 | `gold_verifiable` | **gold 的值能不能在论文里找到**（下拉菜单：能 / 不能 / 不确定，见第 7 节） |
 | `note` | 备注，自由填写。拿不准、或者有特殊情况时一定要写 |
 
@@ -165,6 +227,9 @@
 
 问题 3：gold 的值能不能在原文里找到（或者从原文的数字算出来）？
    → 能 / 不能 / 不确定
+
+问题 4：如果是 agent 的错，它最早在哪一步走错了？（见第 6b 节）
+   → 定位 / 读取 / 计算 / 报告 / 说不清；不是 agent 的错就选"不适用"
 ```
 
 ---
@@ -204,6 +269,41 @@
 
 ---
 
+## 6b. 失败阶段（`stage`）怎么选
+
+`category` 回答"错误看起来是什么样"，`stage` 回答"**agent 最早在哪一步走错**"。两列各管一件事：同样是"报了区间"（类别 9），可能是它没去看有精确数字的那张表（定位），也可能是看了表却还是抄了正文的区间（报告）。报告里最重要的一张图，就是"数字字段的错误主要出在哪个阶段"。
+
+**只在 `fault` 选 `agent` 时选具体阶段。**`fault` 是 gold、论文本身、评分规则、说不清或无错误时，`stage` 一律选"不适用"。两列对不上时，`kappa` 和 `summary` 命令会把这些行列出来。
+
+**按顺序问，停在第一个"否"：**
+
+```
+1. 它看了有答案的那个地方吗？（那一节、那张表、那个补充文件）
+   └─ 否 → 定位
+2. 看对了地方，取的数和条件对吗？（行、列、单位、性别分组、mean / median、实验条件）
+   └─ 否 → 读取
+3. 取对了数，最后的值是从这些数正确得出来的吗？（要算百分比的，算对了吗？是真算还是估的？）
+   └─ 否 → 计算
+4. 前三步都没问题，答案还是不对：编了一个原文没有的数、给了区间、该写 not reported 却给了数
+   └─ 报告
+```
+
+| 阶段 | 意思 | 典型情况 | 常见搭配的类别 |
+|---|---|---|---|
+| **定位** | 没去看有答案的地方 | 答案在 Table 1 或补充表里，agent 的出处只指向正文；大筛选论文里漏了这个化合物 | 5、8，有时是 9 |
+| **读取** | 去对了地方，但取错了数或条件 | 取了 25°C 那一行；把 median 当 mean；读错单位或性别分组；化合物对了、剂量错了 | 3、6，有时是 5 |
+| **计算** | 取的数对，算出来的值不对 | 对照组和给药组的天数都引对了，百分比却算错；或者没有计算、直接估了一个数 | 6、12 |
+| **报告** | 前面都对，但给出的答案本身有问题 | gold 为空、原文也没有，agent 却填了一个数；只有生存曲线时编了一个百分比；报区间而不是一个数 | 4、9、12 |
+| **说不清** | 证据不够，判断不了是哪一步 | 出处缺失或含糊，又找不到它的数从哪来 | 任意 |
+
+**怎么判断它"看了哪里"：**
+
+- **全文直接给的条件**：agent 拿到的是整篇文本，没法知道它"看"了哪里，只能看 `agent_evidence` 里的出处标记。出处指向的地方没有答案，而答案在别处 → 定位；出处指向对的表，但引用的是别的行 → 读取
+- **工具 agent 的条件**：看这一篇的运行日志（每一步调用了什么工具、打开了哪一节、有没有调 Python）。没打开过有答案的那一节或那张表 → 定位；该算百分比时没调 Python、直接给了数 → 多半是计算
+- **不要只凭 agent 自己写的推理来判断。**它说"我用了 Table 2"不代表真的用了，要以出处和日志为准；它的解释只能当线索
+
+**和老师的三个问题怎么对应**：化合物对了、剂量错了 → 读取；把最大寿命报成平均寿命 → 读取；只有生存曲线时编了一个百分比 → 报告。
+
 ## 7. gold 能否核实（`gold_verifiable`）怎么选
 
 | 选项 | 什么时候选 |
@@ -223,46 +323,47 @@
 ### 例 1：Quercetin 的品系（机器判对，抽查）
 - gold：`s`；agent：`wild type "s"`；状态：`correct (audit sample)`
 - 想：`s` 是这种真菌（Podospora anserina）野生型的名字，agent 写的是同一个东西。
-- 填：`0 无错误` ／ `无（没有错误）` ／ `能`
+- 填：`0 无错误` ／ `无（没有错误）` ／ `不适用` ／ `能`
 
 ### 例 2：Allantoin 的平均寿命变化（有歧义，但主实验对）
 - gold：`21.9`；agent 主答案：`mean=21.86`（cond: standard）；其他行：`20.1`（双剂量对比实验）
 - 状态：`ambiguous; primary=correct`
 - 想：21.86 四舍五入就是 21.9，出处里的图注也写着 "21.9% increase"。20.1 是另一组实验，本来就是不同的实验。
-- 填：`0 无错误` ／ `无（没有错误）` ／ `能`
+- 填：`0 无错误` ／ `无（没有错误）` ／ `不适用` ／ `能`
 
 ### 例 3：Nectarine 的平均寿命变化（报了区间）
 - gold：`17.6`；agent：`mean=14-22`
 - 出处：正文写着 "increased the mean lifespan … by approximately 14–22%"
 - 想：agent 照抄了正文里的区间。打开原文看 Table 1，如果里面有 17.6（或者能算出 17.6），说明 agent 没去找更精确的数。
-- 填（假设 Table 1 里有）：`9 agent 报了区间` ／ `agent` ／ `能`
+- 填（假设 Table 1 里有）：`9 agent 报了区间` ／ `agent` ／ `定位` ／ `能`
+- 为什么阶段是定位：精确的数在 Table 1 里，agent 的出处只指向正文那句话，它没用那张表。如果它的出处是 Table 1，却还是报了区间，阶段就选 `报告`
 - 如果 Table 1 里也没有：`gold_verifiable` 改选 `不能` 或 `不确定`，并在备注里写明。
 
 ### 例 4：Tanespimycin 的平均寿命变化（两边都对，四舍五入不同）
 - gold：`23.52`；agent：`median=23`
 - 出处：讨论部分写 "extended median (23%)"；图注写对照组中位寿命 17 天、给药组 21 天。
 - 想：(21 − 17) ÷ 17 × 100 = 23.53%，正是 gold。数据库用图注的天数算，agent 引用了正文四舍五入后的 23%。两边都来自论文，只是差了 0.52，超过了 0.5 的容差。
-- 填：`11 评分规则误判` ／ `评分规则` ／ `能`
+- 填：`11 评分规则误判` ／ `评分规则` ／ `不适用` ／ `能`
 
 ### 例 5：Chicoric acid（化合物都没找到）
 - gold：`Chicoric acid`；agent 列出的化合物只有 `Glycine; Serine`
 - 想：论文标题是 *Glycine promotes longevity in C. elegans…*，讲的是甘氨酸。在正文和所有补充材料里搜 "chicoric"，一次都没有出现。很可能是数据库把这条记录挂错了论文。agent 没有凭空编出这个化合物，是对的。
-- 填：`1 gold 与论文不一致 / gold 核实不了` ／ `gold` ／ `不能`
+- 填：`1 gold 与论文不一致 / gold 核实不了` ／ `gold` ／ `不适用` ／ `不能`
 - 备注：`论文里完全没有这个化合物，可能 PMID 挂错了`
 
 ### 例 6：Theobromine 的平均寿命变化（要去原文里查）
 - gold：`-0.85`；agent：`mean=-5.06, median=-11.11`
 - 出处：补充表 1，对照组平均 16.80 天，1 mM theobromine 组 15.95 天。
 - 想：(15.95 − 16.80) ÷ 16.80 × 100 = −5.06%，agent 算得对。但 −0.85 从这张表里算不出来。打开原文，找找有没有别的实验（另一次重复、另一个温度等）能算出 −0.85：
-  - 找到了 → `2 gold 的实验条件没记录` ／ `gold` ／ `能`
-  - 找不到 → `1 gold 与论文不一致 / gold 核实不了` ／ `gold` ／ `不能`
+  - 找到了 → `2 gold 的实验条件没记录` ／ `gold` ／ `不适用` ／ `能`
+  - 找不到 → `1 gold 与论文不一致 / gold 核实不了` ／ `gold` ／ `不适用` ／ `不能`
   - 拿不准 → `gold_verifiable` 选 `不确定`，备注里写"查了正文和补充表 1，没找到 −0.85"
 
 ---
 
 ## 9. 常见情况速查
 
-| 你看到的情况 | 通常这样填 |
+| 你看到的情况 | 通常这样填（category ／ fault ／ gold_verifiable；fault 是 agent 时另按第 6b 节选 stage） |
 |---|---|
 | `audit sample`，两边一致 | 0 ／ 无 ／ 能 |
 | 只差四舍五入，但被判错 | 11 ／ 评分规则 ／ 能 |
@@ -280,7 +381,7 @@
 
 1. **独立**：标完之前不讨论、不看对方的表格。
 2. **按顺序标**，不要跳着挑容易的先做。
-3. **每行都要把 3 个下拉菜单填满**。实在判断不了就选"说不清"或"不确定"，不要空着。
+3. **每行都要把 4 个下拉菜单填满**。实在判断不了就选"说不清"或"不确定"，不要空着。
 4. **备注要具体**：写"查了 Table 2 和补充表 S1，没找到 −0.85"，比写"找不到"有用得多。
 5. **记下时间**：在 README 工作表里写上你总共花了多久，报告里要用。
 6. **遇到本指南没覆盖的情况**：按你的判断填，在备注里写"指南未覆盖"，讨论时一起定规则。
@@ -293,7 +394,7 @@
    ```
    python3 scripts/annotate.py kappa annotation/dev_practice_lijuan.xlsx annotation/dev_practice_yuemeng.xlsx
    ```
-   它会输出每一列的 κ，并在 `annotation/` 下生成一份"分歧清单"（CSV）。κ ≥ 0.6 算可以接受，≥ 0.8 算很好。
+   它会输出每一列的 κ，并在 `annotation/` 下生成一份"分歧清单"（CSV）。κ ≥ 0.6 算可以接受，≥ 0.8 算很好。`stage` 的 κ 只在**两人都选了 fault = agent** 的行上算（否则大量"不适用"会把一致率虚高）；`stage` 和 `fault` 对不上的行会先列出来，要先改好。
 2. **两人一起讨论分歧清单上的每一条**，商量出一个最终答案，填进一份新的表格（比如另存为 `dev_practice_final.xlsx`）。
 3. 把讨论中定下来的新判断标准，补进本指南和 `EVAL_RULES.md` 第 6 节。
 4. 汇总最终结果：

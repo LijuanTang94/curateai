@@ -1,0 +1,244 @@
+{
+ "pmcid": "PMC5741975",
+ "fed_pmcid": "PMC5741975",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_probe",
+ "chars": 79696,
+ "seconds": 399.6,
+ "prompt_tokens": 819584,
+ "output_tokens": 55406,
+ "cost_usd": 1.0989054,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 11,
+  "rows_still_failing": 10
+ },
+ "experiments": [
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "0.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (added to OP50 diet from birth, 20°C, lifespan assay)",
+   "mean_lifespan_change_percent": "2.49",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual survival-day data: mean lifespan at 0.5 mM = 16.31 days (n=123) vs 0 mM control mean = 15.91 days (n=147)",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Maximum survival at 0.5 mM = 22.0 days vs control maximum = 22.0 days",
+   "uncertainty": "Mean/median/max computed from supplementary raw data; text only reports a value for 5 mM, not for 0.5 mM.",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper",
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (added to OP50 diet from birth, 20°C, lifespan assay)",
+   "mean_lifespan_change_percent": "9.07",
+   "median_lifespan_change_percent": "5.88",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual survival-day data: mean lifespan at 2.5 mM = 17.36 days (n=152) vs 0 mM control mean = 15.91 days (n=147)",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Maximum survival at 2.5 mM = 22.0 days vs control maximum = 22.0 days",
+   "uncertainty": "Mean/median/max computed from supplementary raw data; text only reports a value for 5 mM, not for 2.5 mM.",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper",
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (added to OP50 diet from birth, 20°C, lifespan assay)",
+   "mean_lifespan_change_percent": "16.89",
+   "median_lifespan_change_percent": "5.88",
+   "average_lifespan_evidence": "[Results > Arbutin extends lifespan of C. elegans under normal culture conditions] 'the maximum effect observed at 5 mM (extending worm average lifespan by 16.89%)'",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Maximum survival at 5 mM = 22.0 days vs control maximum = 22.0 days",
+   "uncertainty": "Text states 16.89% mean lifespan extension at 5 mM, but computing directly from the raw survival-day data in the supplementary Fig.1 sheet gives mean lifespan 5 mM = 17.81 days (n=159) vs control 15.91 days (n=147), i.e. 11.90% increase — a discrepancy between the stated and computed value. Median = 18.0 vs control median = 17.0 (computed from supplementary data, not stated in text).",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it",
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (added to OP50 diet from birth, 20°C, lifespan assay)",
+   "mean_lifespan_change_percent": "-8.2",
+   "median_lifespan_change_percent": "-11.76",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual survival-day data: mean lifespan at 10 mM = 14.61 days (n=186) vs 0 mM control mean = 15.91 days (n=147); text states '10 mM and 20 mM arbutin exhibited toxicity'",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Maximum survival at 10 mM = 22.0 days vs control maximum = 22.0 days",
+   "uncertainty": "Mean/median/max computed from supplementary raw data; text only qualitatively describes toxicity without giving a percent value.",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper",
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "20 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (added to OP50 diet from birth, 20°C, lifespan assay)",
+   "mean_lifespan_change_percent": "-13.0",
+   "median_lifespan_change_percent": "-17.65",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Computed from individual survival-day data: mean lifespan at 20 mM = 13.84 days (n=159) vs 0 mM control mean = 15.91 days (n=147); text states '10 mM and 20 mM arbutin exhibited toxicity'",
+   "maximum_lifespan_change_percent": "-4.55",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Maximum survival at 20 mM = 21.0 days vs control maximum = 22.0 days",
+   "uncertainty": "Mean/median/max computed from supplementary raw data; text only qualitatively describes toxicity without giving a percent value.",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "heat shock stress (pretreated with 5 mM arbutin from birth to 120 h at 20°C, then exposed to 35°C heat shock; survival measured in hours after shock)",
+   "mean_lifespan_change_percent": "11.63",
+   "median_lifespan_change_percent": "16.67",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data after 35°C heat shock: mean survival arbutin = 7.39 h (n=66) vs control = 6.62 h (n=84); text: '(A) 35 °C heat shock (N = 66–84 animals, p < 0.05)'",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Maximum survival after heat shock: arbutin = 11.0 h vs control = 11.0 h",
+   "uncertainty": "Values computed from supplementary raw survival-hour data; paper only reports statistical significance (p<0.05), not percent change.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it",
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "juglone oxidative stress (200 µM juglone from 2nd day of adulthood, after pretreatment with 5 mM arbutin from birth to 120 h at 20°C; survival measured in hours)",
+   "mean_lifespan_change_percent": "34.41",
+   "median_lifespan_change_percent": "60.0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data under juglone stress: mean survival arbutin = 7.89 h (n=90) vs control = 5.87 h (n=90); text: '(B) exposure to 200 µM juglone (N = 90 animals, p < 0.0001)'",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Maximum survival under juglone: arbutin = 13.0 h vs control = 12.0 h",
+   "uncertainty": "Values computed from supplementary raw survival-hour data; paper only reports statistical significance (p<0.0001), not percent change.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "UV irradiation stress (254 nm UVC, 1,000 J/m2 for 8 min 40 s, after pretreatment with 5 mM arbutin from birth to 120 h at 20°C; survival measured in hours)",
+   "mean_lifespan_change_percent": "23.37",
+   "median_lifespan_change_percent": "16.67",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Computed from individual worm survival-hour data after UV irradiation: mean survival arbutin = 79.25 h (n=96) vs control = 64.24 h (n=68); text: '(C) UV irradiation at 1,000 J/m2 (N = 68–96 animals, p < 0.0001)'",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Maximum survival after UV: arbutin = 108.0 h vs control = 96.0 h",
+   "uncertainty": "Values computed from supplementary raw survival-hour data; paper only reports statistical significance (p<0.0001), not percent change."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I mutant)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "heat shock stress (pretreated with 5 mM arbutin from birth to 120 h at 20°C, then exposed to 35°C heat shock; survival measured in hours)",
+   "mean_lifespan_change_percent": "-7.47",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data after heat shock: mean survival arbutin = 5.45 h (n=74) vs control = 5.89 h (n=74); text: '(A) 35 °C heat shock (N = 74 animals, p = 0.6719)'",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Maximum survival after heat shock: arbutin = 8.0 h vs control = 8.0 h",
+   "uncertainty": "No significant difference reported (p=0.6719); small negative computed mean likely reflects statistical noise, not a true effect.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it",
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I mutant)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "juglone oxidative stress (200 µM juglone, after pretreatment with 5 mM arbutin from birth to 120 h at 20°C; survival measured in hours)",
+   "mean_lifespan_change_percent": "0.95",
+   "median_lifespan_change_percent": "8.33",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data under juglone stress: mean survival arbutin = 6.35 h (n=96) vs control = 6.29 h (n=96); text: '(B) exposure to 200 µM juglone (N = 96 animals, p = 0.7941)'",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Maximum survival under juglone: arbutin = 9.0 h vs control = 9.0 h",
+   "uncertainty": "No significant difference reported (p=0.7941).",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it",
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I mutant)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "UV irradiation stress (254 nm UVC, 1,000 J/m2, after pretreatment with 5 mM arbutin from birth to 120 h at 20°C; survival measured in hours)",
+   "mean_lifespan_change_percent": "7.83",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Computed from individual mutant worm survival-hour data after UV irradiation: mean survival arbutin = 73.23 h (n=88) vs control = 67.91 h (n=85); text: '(C) UV irradiation at 1,000 J/m2 (N = 85–88 animals, p = 0.1605)'",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Maximum survival after UV: arbutin = 120.0 h vs control = 120.0 h",
+   "uncertainty": "No significant difference reported (p=0.1605).",
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 9
+  },
+  "n_tool_calls": 9,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "(no output; use print())",
+   "0mM n= 147 mean= 15.912 median= 17.0\n0.5mM n= 123 mean= 16.309 median= 17.0\n2.5mM n= 152 mean= 17.355 median= 18.0\n5mM n= 159 mean= 17.805 median= 18.0\n10mM n= 186 mean= 14.608 median= 15.0\n20mM n= 159 mean= 13.843 median= 14.0",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 2, in <module>\n    control_mean = st.mean(cols[0])\n                   ^^\nNameError: name 'st' is not defined. Did you mean: 'set'?",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 3, in <module>\n    control_mean = st.mean(cols[0])\n                           ^^^^\nNameError: name 'cols' is not defined",
+   "0mM n= 147 mean= 15.912 mean%= 0.0 median= 17.0 median%= 0.0 max= 22.0 max%= 0.0\n0.5mM n= 123 mean= 16.309 mean%= 2.5 median= 17.0 median%= 0.0 max= 22.0 max%= 0.0\n2.5mM n= 152 mean= 17.355 mean%= 9.07 median= 18.0 median%= 5.88 max= 22.0 max%= 0.0\n5mM n= 159 mean= 17.805 mean%= 11.9 median= 18.0 median%= 5.88 max= 22.0 max%= 0.0\n10mM n= 186 mean= 14.608 mean%= -8.2 median= 15.0 median%= -11.76 max= 22.0 max%= 0.0\n20mM n= 159 mean= 13.843 mean%= -13.0 median= 14.0 median%= -17.65 max= 21.0 max%= -4.55",
+   "79 41",
+   "heat n_ctrl= 84 n_arb= 66\n mean ctrl= 6.62 arb= 7.39 % = 11.71\n median ctrl= 6.0 arb= 7.0 % = 16.67\n max ctrl= 11.0 arb= 11.0 % = 0.0\njuglone n_ctrl= 90 n_arb= 90\n mean ctrl= 5.87 arb= 7.89 % = 34.47\n median ctrl= 5.0 arb= 8.0 % = 60.0\n max ctrl= 12.0 arb= 13.0 % = 8.33\nuv n_ctrl= 68 n_arb= 96\n mean ctrl= 64.24 arb= 79.25 % = 23.37\n median ctrl= 72.0 arb= 84.0 % = 16.67\n max ctrl= 96.0 arb= 108.0 % = 12.5",
+   "heat n_ctrl= 74 n_arb= 74\n mean ctrl= 5.89 arb= 5.45 % = -7.57\n median ctrl= 6.0 arb= 6.0 % = 0.0\n max ctrl= 8.0 arb= 8.0 % = 0.0\njuglone n_ctrl= 96 n_arb= 96\n mean ctrl= 6.29 arb= 6.35 % = 0.99\n median ctrl= 6.0 arb= 6.5 % = 8.33\n max ctrl= 9.0 arb= 9.0 % = 0.0\nuv n_ctrl= 85 n_arb= 88\n mean ctrl= 67.91 arb= 73.23 % = 7.84\n median ctrl= 72.0 arb= 72.0 % = 0.0\n max ctrl= 120.0 arb= 120.0 % = 0.0",
+   "0.5mM mean 2.49 median 0.0\n2.5mM mean 9.07 median 5.88\n5mM mean(text)=16.89 computed 11.9 median 5.88\n10mM mean -8.2 median -11.76\n20mM mean -13.0 median -17.65 max -4.55\nheat N2 mean 11.63 median 16.67 max 0.0\njuglone N2 mean 34.41 median 60.0 max 8.33\nuv N2 mean 23.37 median 16.67 max 12.5\nheat CF1038 mean -7.47 median 0.0 max 0.0\njuglone CF1038 mean 0.95 median 8.33 max 0.0\nuv CF1038 mean 7.83 median 0.0 max 0.0"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 12,
+  "timed_out": false
+ }
+}

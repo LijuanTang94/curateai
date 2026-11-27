@@ -1,0 +1,107 @@
+{
+ "pmcid": "PMC5806691",
+ "fed_pmcid": "PMC5806691",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 88757,
+ "seconds": 75.4,
+ "prompt_tokens": 148398,
+ "output_tokens": 7498,
+ "cost_usd": 0.202409,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 1
+ },
+ "experiments": [
+  {
+   "compound": "Spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl",
+   "dosage": "0.3 mM (drinking water)",
+   "sex": "Female",
+   "condition": "Life-long supplementation starting at 4 months of age via drinking water, standard chow, compared to untreated control group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states spermidine-supplemented mice had a significantly extended median lifespan vs control (Fig. 1b, Supplementary Tables 1-2) but gives no numeric percentage in the accessible text; raw values are only in supplementary tables not available to us."
+  },
+  {
+   "compound": "Spermine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl",
+   "dosage": "3 mM (drinking water)",
+   "sex": "Female",
+   "condition": "Life-long supplementation starting at 4 months of age via drinking water, standard chow, compared to untreated control group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states spermine-supplemented mice had a significantly extended median lifespan vs control (Fig. 1c, Supplementary Tables 1-2) but gives no numeric percentage in the accessible text; raw values are only in supplementary tables not available to us."
+  },
+  {
+   "compound": "Putrescine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J:Crl",
+   "dosage": "3 mM (drinking water)",
+   "sex": "Female",
+   "condition": "Life-long supplementation starting at 4 months of age via drinking water, standard chow, compared to untreated control group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states spermidine- or spermine-supplemented mice had extended median lifespan 'as compared to control...or putrescine-supplemented mice', implying putrescine was not different from control, but no numeric value is given in the accessible text (Fig. 1c, Supplementary Tables 1-2 not available)."
+  },
+  {
+   "compound": "Spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J (in-house bred, backcrossed ≥5 generations to C57BL/6J)",
+   "dosage": "3 mM (drinking water)",
+   "sex": "Mixed",
+   "condition": "Late-in-life supplementation starting at 18 months of age via drinking water, standard chow, combined male and female cohort (N=91 control/86 spermidine), compared to untreated control group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > Spermidine extends the lifespan of wild-type C57BL/6 mice] \"we found that spermidine feeding significantly prolonged median lifespan by ~10% (Fig. 1d and Supplementary Fig. 1)\"",
+   "uncertainty": "Text reports median lifespan increase as an approximate value '~10%', not an exact number.",
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 6,
+   "search": 10
+  },
+  "n_tool_calls": 17,
+  "items_opened": [
+   "f01",
+   "s06",
+   "s11",
+   "s13",
+   "s14",
+   "s15"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 20,
+  "timed_out": false
+ }
+}

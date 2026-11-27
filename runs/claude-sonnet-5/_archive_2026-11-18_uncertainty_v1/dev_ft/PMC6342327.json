@@ -1,0 +1,69 @@
+{
+ "pmcid": "PMC6342327",
+ "fed_pmcid": "PMC6342327",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 88892,
+ "seconds": 45.6,
+ "prompt_tokens": 121695,
+ "output_tokens": 4193,
+ "cost_usd": 0.22698559999999998,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 2,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Tanespimycin (17-AAG), an HSP-90 inhibitor",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, grown on E. coli OP50, treated with empty vector (L4440) control bacteria from the first day of adulthood onward, vehicle = 0.1% DMSO",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "23.5",
+   "average_lifespan_evidence": "[Fig 3 caption] 'Treatment groups: 0.1% DMSO (n = 102, 14 censored, median lifespan = 17 days), 100 μM tanespimycin (n = 107, 9 censored, median lifespan 21 days)'; computed as (21-17)/17*100 = 23.5%. Also stated in Discussion: 'tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans'",
+   "maximum_lifespan_change_percent": "16",
+   "maximum_lifespan_evidence": "[Discussion] 'We found that tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans, through its target HSP-90, possibly through the induction of cytoprotective pathways.' (raw maximum lifespan values not given in text or figure legend)",
+   "uncertainty": "Paper gives both an explicit rounded percentage (23%) in the Discussion and raw median-lifespan day values in the Fig 3 legend (17 vs 21 days) that compute to 23.5%; reported the computed value here. No raw numbers are given anywhere for maximum lifespan, only the 16% figure stated in the Discussion text, so that number cannot be independently verified from a table/data point. Mean lifespan was not reported in this paper (only median)."
+  },
+  {
+   "compound": "Tanespimycin (17-AAG), an HSP-90 inhibitor",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, grown on E. coli OP50, treated with hsp-90(RNAi) bacteria from the first day of adulthood onward, vehicle = 0.1% DMSO",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Fig 3 caption] 'Treatment groups: ... 0.1% DMSO + hsp-90(RNAi) (n = 69, 30 censored, median lifespan = 15 days), 100 μM tanespimycin + hsp-90(RNAi) (n = 92, 22 censored, median lifespan = 15 days)'; computed as (15-15)/15*100 = 0%. Text states: 'upon depletion of HSP-90, tanespimycin treatment no longer increased lifespan compared to vehicle controls'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Maximum lifespan values were not reported for the hsp-90(RNAi) condition; only median lifespan values (15 vs 15 days, giving 0% change) are given in the Fig 3 legend. Mean lifespan was not reported in this paper."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "23.52941176470588\n0.0"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

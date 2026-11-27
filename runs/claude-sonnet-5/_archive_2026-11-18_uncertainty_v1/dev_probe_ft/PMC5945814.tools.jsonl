@@ -1,0 +1,2 @@
+{"i": 1, "t": 33.42, "ms": 49, "tool": "python", "args": {"code": "\nprint((21-19)/19*100)\nprint((28-24)/24*100)\nprint((20-19)/19*100)\nprint((23-20)/20*100)\nprint((24-21)/21*100)\nprint((23-20)/20*100)\n"}, "result_chars": 84, "limited": false, "result": "10.526315789473683\n16.666666666666664\n5.263157894736842\n15.0\n14.285714285714285\n15.0"}
+{"i": 1, "t": 54.26, "ms": 4, "tool": "submit_experiments", "args": {"n_rows": 7}, "result_chars": 9, "limited": false, "result_head": "submitted"}

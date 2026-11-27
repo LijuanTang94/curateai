@@ -1,0 +1,62 @@
+{
+ "pmcid": "PMC9095792",
+ "fed_pmcid": "PMC9095792",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 45125,
+ "seconds": 21.9,
+ "prompt_tokens": 71151,
+ "output_tokens": 1691,
+ "cost_usd": 0.0930296,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 1,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Chloroquine (CQ)",
+   "species": "Rattus norvegicus",
+   "strain": "Sprague Dawley (SD)",
+   "dosage": "0.1 mg/kg, twice per week, orally in water",
+   "sex": "Male",
+   "condition": "treatment started at 24 months of age, continued twice weekly until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "6",
+   "average_lifespan_evidence": "[Dear Editor,] 'Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).'",
+   "maximum_lifespan_change_percent": "13",
+   "maximum_lifespan_evidence": "[Dear Editor,] 'Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).'",
+   "uncertainty": "Paper gives only approximate percent changes ('approximately 6%', 'about 13%') rather than exact treated/control survival values; mean lifespan change is not reported at all."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 6,
+   "search": 2
+  },
+  "n_tool_calls": 9,
+  "items_opened": [
+   "f01",
+   "f02",
+   "s04",
+   "s05",
+   "s06",
+   "x01"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 12,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,2 @@
+{"i": 1, "t": 26.79, "ms": 24, "tool": "python", "args": {"code": "\nmedian_control = 17\nmedian_treated = 21\npct = (median_treated - median_control) / median_control * 100\nprint(pct)\n\nmedian_control_rnai = 15\nmedian_treated_rnai = 15\npct_rnai = (median_treated_rnai - median_control_rnai) / median_control_rnai * 100\nprint(pct_rnai)\n"}, "result_chars": 21, "limited": false, "result": "23.52941176470588\n0.0"}
+{"i": 1, "t": 37.63, "ms": 5, "tool": "submit_experiments", "args": {"n_rows": 2}, "result_chars": 9, "limited": false, "result_head": "submitted"}

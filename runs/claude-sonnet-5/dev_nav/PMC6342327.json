@@ -1,0 +1,81 @@
+{
+ "pmcid": "PMC6342327",
+ "fed_pmcid": "PMC6342327",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 88892,
+ "seconds": 41.0,
+ "prompt_tokens": 90432,
+ "output_tokens": 3836,
+ "cost_usd": 0.11746140000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 2,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Tanespimycin (17-AAG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Treated from first day of adulthood onward, on empty vector (L4440) control bacteria, 20°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "23.5",
+   "average_lifespan_evidence": "[Fig 3 caption] \"0.1% DMSO (n = 102, 14 censored, median lifespan = 17 days), 100 μM tanespimycin (n = 107, 9 censored, median lifespan 21 days)\" computed (21-17)/17*100=23.5%; also stated in [Discussion] \"tanespimycin treatment extended median (23%) ... lifespan in C. elegans\"",
+   "maximum_lifespan_change_percent": "16",
+   "maximum_lifespan_evidence": "[Discussion] \"We found that tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans\"",
+   "uncertainty": "Discussion reports 23% while computed value from Fig 3 median numbers is 23.5%, likely rounding; maximum lifespan raw values not given, only the percent figure in Discussion."
+  },
+  {
+   "compound": "Tanespimycin (17-AAG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Treated from first day of adulthood onward, in presence of hsp-90(RNAi) knockdown, 20°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Fig 3 caption] \"0.1% DMSO + hsp-90(RNAi) (n = 69, 30 censored, median lifespan = 15 days), 100 μM tanespimycin + hsp-90(RNAi) (n = 92, 22 censored, median lifespan = 15 days)\" computed (15-15)/15*100=0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 4,
+   "python": 1
+  },
+  "n_tool_calls": 14,
+  "items_opened": [
+   "f03",
+   "s11",
+   "s12",
+   "s13",
+   "s14",
+   "s23",
+   "s24",
+   "s26"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "23.52941176470588\n0.0"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 16,
+  "timed_out": false
+ }
+}

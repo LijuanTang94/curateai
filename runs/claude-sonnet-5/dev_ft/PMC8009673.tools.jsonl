@@ -1,0 +1,2 @@
+{"i": 1, "t": 75.63, "ms": 41, "tool": "python", "args": {"code": "\nv1 = (21-13)/13*100\nv2 = (13-11)/11*100\nprint(v1, v2)\n"}, "result_chars": 36, "limited": false, "result": "61.53846153846154 18.181818181818183"}
+{"i": 1, "t": 93.57, "ms": 1, "tool": "submit_experiments", "args": {"n_rows": 6}, "result_chars": 9, "limited": false, "result_head": "submitted"}

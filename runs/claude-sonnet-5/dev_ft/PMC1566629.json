@@ -1,0 +1,167 @@
+{
+ "pmcid": "PMC1566629",
+ "fed_pmcid": "PMC1566629",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 20102,
+ "seconds": 106.3,
+ "prompt_tokens": 49352,
+ "output_tokens": 11424,
+ "cost_usd": 0.20807840000000002,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.010 M",
+   "sex": "Male",
+   "condition": "Instant medium (Carolina Biological Supply Formula 4-24), adult treatment, 25C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-69.23",
+   "average_lifespan_evidence": "[Table 1] 'Control median 52 ... 0.010 M: % Survival 12/16/19 ... % Change control median -69.2, p<0.01' and text 'Adding 0.01 M sodium borate to Instant medium decreased the average life span by 69.2%'; computed (16-52)/52*100=-69.23",
+   "maximum_lifespan_change_percent": "-71.21",
+   "maximum_lifespan_evidence": "[Table 1] age at 20% survival: control=66 days, 0.010 M=19 days; computed (19-66)/66*100=-71.21",
+   "uncertainty": "Paper's text calls this statistic 'average life span' but the Table 1 header explicitly computes it from the control median (50% survival), and the abstract also calls it 'median life span'; it is unclear if the value truly represents mean or median lifespan. The '20%' survival column is not explicitly labeled 'maximum lifespan' by the paper; it was used here as the longest-time data point given."
+  },
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.050 M",
+   "sex": "Male",
+   "condition": "Instant medium (Carolina Biological Supply Formula 4-24), adult treatment, 25C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-51.92",
+   "average_lifespan_evidence": "[Table 1] 'Control median 52 ... 0.050 M: % Survival 21/25/28 ... % Change control median -51.9, p<0.01'; computed (25-52)/52*100=-51.92",
+   "maximum_lifespan_change_percent": "-57.58",
+   "maximum_lifespan_evidence": "[Table 1] age at 20% survival: control=66 days, 0.050 M=28 days; computed (28-66)/66*100=-57.58",
+   "uncertainty": "Same terminology ambiguity as other Table 1 rows regarding mean vs median labeling; 20% survival column treated as a maximum-lifespan proxy though not explicitly labeled as such by the paper."
+  },
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.001 M",
+   "sex": "Male",
+   "condition": "Instant medium (Carolina Biological Supply Formula 4-24), adult treatment, 25C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-21.15",
+   "average_lifespan_evidence": "[Table 1] 'Control median 52 ... 0.001 M: % Survival 37/41/49 ... % Change control median -21.2, p<0.01'; computed (41-52)/52*100=-21.15",
+   "maximum_lifespan_change_percent": "-25.76",
+   "maximum_lifespan_evidence": "[Table 1] age at 20% survival: control=66 days, 0.001 M=49 days; computed (49-66)/66*100=-25.76",
+   "uncertainty": "Same terminology ambiguity as other Table 1 rows regarding mean vs median labeling; 20% survival column treated as a maximum-lifespan proxy though not explicitly labeled as such by the paper."
+  },
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.000100 M",
+   "sex": "Male",
+   "condition": "Instant medium (Carolina Biological Supply Formula 4-24), adult treatment, 25C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "2.94",
+   "average_lifespan_evidence": "[Table 1] 'Control (2nd group) median 68 ... 0.000100 M: % Survival 59/70/78 ... % Change +3.0, p<0.05'; computed (70-68)/68*100=2.94",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Table 1] age at 20% survival: control=72 days, 0.000100 M=78 days; computed (78-72)/72*100=8.33",
+   "uncertainty": "20% survival column treated as a maximum-lifespan proxy though not explicitly labeled as such by the paper."
+  },
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.000010 M",
+   "sex": "Male",
+   "condition": "Instant medium (Carolina Biological Supply Formula 4-24), adult treatment, 25C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "1.47",
+   "average_lifespan_evidence": "[Table 1] 'Control (2nd group) median 68 ... 0.000010 M: % Survival 58/69/78 ... % Change +1.5, p<0.05'; computed (69-68)/68*100=1.47",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Table 1] age at 20% survival: control=72 days, 0.000010 M=78 days; computed (78-72)/72*100=8.33",
+   "uncertainty": "20% survival column treated as a maximum-lifespan proxy though not explicitly labeled as such by the paper."
+  },
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.000001 M",
+   "sex": "Male",
+   "condition": "Instant medium (Carolina Biological Supply Formula 4-24), adult treatment, 25C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 1] 'Control (2nd group) median 68 ... 0.000001 M: % Survival 59/68/73 ... % Change 0, p>0.05'; computed (68-68)/68*100=0",
+   "maximum_lifespan_change_percent": "1.39",
+   "maximum_lifespan_evidence": "[Table 1] age at 20% survival: control=72 days, 0.000001 M=73 days; computed (73-72)/72*100=1.39",
+   "uncertainty": "This dose was not statistically significant (p>0.05) per the paper; 20% survival column treated as a maximum-lifespan proxy though not explicitly labeled as such by the paper."
+  },
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon R",
+   "dosage": "0.00025 M",
+   "sex": "Male",
+   "condition": "White corn meal medium (low-boron diet), adult treatment, 25C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.52",
+   "average_lifespan_evidence": "[Table 2] 'Control median 63 ... 0.00025 M: % Survival 60/69/75 ... % Change from control +9.5, p>0.01' and text 'the average survival time increased 9.5% when 0.00025 M borate was added to the white corn meal medium'; computed (69-63)/63*100=9.52",
+   "maximum_lifespan_change_percent": "8.70",
+   "maximum_lifespan_evidence": "[Table 2] age at 20% survival: control=69 days, 0.00025 M=75 days; computed (75-69)/69*100=8.70",
+   "uncertainty": "Paper's text calls this 'average survival time' while it is computed from the median (50%) survival column, consistent with the mean/median terminology ambiguity seen in Table 1. Table 2 reports p>0.01 for this comparison, which is an unusual way to denote significance (typically <0.01 would indicate significance) and may be a typographical error in the paper. 20% survival column treated as a maximum-lifespan proxy though not explicitly labeled as such by the paper."
+  },
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "0.0001 M (4.3 ppm boron) in drinking water",
+   "sex": "Male",
+   "condition": "Old mice (starting at 794 days of age) fed Purina #5001 diet (31.1 ppm boron)",
+   "mean_lifespan_change_percent": "-2.87",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Main text] 'The average survival time was 870 days for the control group (SD=43.6, n=14), 845 days for the 0.0001 M borate group (SD=27.9, n=15)...'; computed (845-870)/870*100=-2.87",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states overall 'no significant difference (p>0.05)' comparing survival curves but does not give a separate p-value for each dose group."
+  },
+  {
+   "compound": "Sodium borate (Na2B4O7, sodium tetraborate/borax)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "0.0005 M (21.6 ppm boron) in drinking water",
+   "sex": "Male",
+   "condition": "Old mice (starting at 794 days of age) fed Purina #5001 diet (31.1 ppm boron)",
+   "mean_lifespan_change_percent": "0.80",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Main text] 'The average survival time was 870 days for the control group (SD=43.6, n=14) ... and 877 days for the 0.0005 M borate group (SD=52.0, n=15)'; computed (877-870)/870*100=0.80",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states overall 'no significant difference (p>0.05)' comparing survival curves but does not give a separate p-value for each dose group."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "0.010M median -69.23 max(20col) -71.21\n0.050M median -51.92 max(20col) -57.58\n0.001M median -21.15 max(20col) -25.76\n0.0001M median 2.94 max(20col) 8.33\n0.00001M median 1.47 max(20col) 8.33\n0.000001M median 0.0 max(20col) 1.39\n0.00025M median 9.52 max(20col) 8.7\nmouse 0.0001M mean -2.87\nmouse 0.0005M mean 0.8"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

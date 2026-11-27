@@ -1,0 +1,2 @@
+{"i": 1, "t": 194.18, "ms": 28, "tool": "python", "args": {"code": "\nc1=(31.9-21.2)/21.2*100\nc2=(28.1-21.2)/21.2*100\nc3=(22.5-18.4)/18.4*100\nc4=(23.4-18.4)/18.4*100\nprint(c1,c2,c3,c4)\n"}, "result_chars": 75, "limited": false, "result": "50.471698113207545 32.547169811320764 22.282608695652183 27.173913043478265"}
+{"i": 1, "t": 268.88, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 43}, "result_chars": 9, "limited": false, "result_head": "submitted"}

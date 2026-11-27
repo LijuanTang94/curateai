@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC5945814",
+ "fed_pmcid": "PMC5945814",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_probe",
+ "chars": 52376,
+ "seconds": 51.2,
+ "prompt_tokens": 80209,
+ "output_tokens": 5598,
+ "cost_usd": 0.1832396,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "Wild type \"s\"",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "10.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Figure 1B,C] \"Treatment of the P. anserina WT resulted in a mean lifespan increase of 10.2% (21 d vs. 19 d)\"",
+   "maximum_lifespan_change_percent": "21.6",
+   "maximum_lifespan_evidence": "[Results/Figure 1B,C] \"a maximal lifespan extension of 21.6% (28 d vs. 24 d)\"",
+   "uncertainty": "Recomputing (21-19)/19*100=10.5% and (28-24)/24*100=16.7%, which do not exactly match the paper's stated 10.2% and 21.6%, likely due to rounding of the underlying (non-integer) mean/max day values; paper's stated percentages are reported as given."
+  },
+  {
+   "compound": "DMSO (solvent control)",
+   "species": "Podospora anserina",
+   "strain": "Wild type \"s\"",
+   "dosage": "0.15%",
+   "sex": "Unknown",
+   "condition": "standard; compared to untreated cultures",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper only states qualitatively that 'DMSO does neither influences lifespan nor the growth rate' (Supplementary Figures S1A-C) without giving numeric percent values."
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "ΔPaMth1 (PaMth1 deletion mutant)",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "4.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"ΔPaMth1 +4.9% (20 d vs. 19 d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Recomputing (20-19)/19*100=5.3%, slightly different from stated 4.9%, likely due to rounding of underlying day values; survival curve comparison was not statistically significant (P=0.13878, Figure 5A)."
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "PaMth1_OEx (PaMth1 overexpression mutant)",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1 / Results] \"the relative mean lifespan is increased by 13.4% (23 d vs. 20 d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Recomputing (23-20)/20*100=15.0%, slightly different from stated 13.4%, likely due to rounding of underlying day values."
+  },
+  {
+   "compound": "Isorhamnetin",
+   "species": "Podospora anserina",
+   "strain": "Wild type \"s\"",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1 / Results] \"the mean lifespan is significantly increased by 17.5% (23 d vs. 20 d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Recomputing (23-20)/20*100=15.0%, slightly different from stated 17.5%, likely due to rounding; additionally sample size for isorhamnetin-treated WT differs between main text (Figure 7C: total n=15) and Supplementary Figure S5A (n=16)."
+  },
+  {
+   "compound": "Isorhamnetin",
+   "species": "Podospora anserina",
+   "strain": "ΔPaMth1 (PaMth1 deletion mutant)",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1 / Results] \"the mean lifespan is increased by 13.5% (24 d vs. 21 d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Recomputing (24-21)/21*100=14.3%, slightly different from stated 13.5%, likely due to rounding of underlying day values."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "WT Quercetin mean 10.53\nWT Quercetin max 16.67\nΔPaMth1 Quercetin mean 5.26\nPaMth1_OEx Quercetin mean 15.0\nWT Isorhamnetin mean 15.0\nΔPaMth1 Isorhamnetin mean 14.29"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

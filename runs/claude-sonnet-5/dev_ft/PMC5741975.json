@@ -1,0 +1,211 @@
+{
+ "pmcid": "PMC5741975",
+ "fed_pmcid": "PMC5741975",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 79696,
+ "seconds": 470.4,
+ "prompt_tokens": 938388,
+ "output_tokens": 60174,
+ "cost_usd": 1.1857472,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 11,
+  "rows_still_failing": 2
+ },
+ "experiments": [
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "0.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (lifespan assay, added to OP50 food from birth, 20°C)",
+   "mean_lifespan_change_percent": "2.5",
+   "median_lifespan_change_percent": "0.0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Mean lifespan 0.5 mM = 16.31 days vs control = 15.91 days. Median lifespan 0.5 mM = 17.0 days vs control = 17.0 days.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Mean and median computed from individual worm survival-day values in supplementary file; longest-surviving worm was tied with control (22.0 days both) so no meaningful maximum-lifespan change is reported.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (lifespan assay, added to OP50 food from birth, 20°C)",
+   "mean_lifespan_change_percent": "9.07",
+   "median_lifespan_change_percent": "5.88",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Mean lifespan 2.5 mM = 17.36 days vs control = 15.91 days. Median lifespan 2.5 mM = 18.0 days vs control = 17.0 days.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Mean and median computed from individual worm survival-day values in supplementary file; longest-surviving worm was tied with control (22.0 days both) so no meaningful maximum-lifespan change is reported."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (lifespan assay, added to OP50 food from birth, 20°C)",
+   "mean_lifespan_change_percent": "11.89",
+   "median_lifespan_change_percent": "5.88",
+   "average_lifespan_evidence": "[Results] \"the maximum effect observed at 5 mM (extending worm average lifespan by 11.89%)\". [Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Mean lifespan 5 mM = 17.78 days vs control = 15.91 days. Median lifespan 5 mM = 18.0 days vs control = 17.0 days.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 11.89% mean lifespan increase at 5 mM; supplementary raw data gives a slightly different computed value (11.73%, mean 17.78 vs 15.91 days), likely a different trial or rounding. Longest-surviving worm was tied with control (22.0 days both) so no meaningful maximum-lifespan change is reported."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (lifespan assay, added to OP50 food from birth, 20°C)",
+   "mean_lifespan_change_percent": "-8.31",
+   "median_lifespan_change_percent": "-11.76",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Mean lifespan 10 mM = 14.59 days vs control = 15.91 days. Median lifespan 10 mM = 15.0 days vs control = 17.0 days. Text: \"10 mM and 20 mM arbutin exhibited toxicity\".",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Mean and median computed from individual worm survival-day values in supplementary file; longest-surviving worm was tied with control (22.0 days both) so no meaningful maximum-lifespan change is reported."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "20 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (lifespan assay, added to OP50 food from birth, 20°C)",
+   "mean_lifespan_change_percent": "-13.25",
+   "median_lifespan_change_percent": "-17.65",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Mean lifespan 20 mM = 13.80 days vs control = 15.91 days. Median lifespan 20 mM = 14.0 days vs control = 17.0 days. Text: \"10 mM and 20 mM arbutin exhibited toxicity\".",
+   "maximum_lifespan_change_percent": "-4.55",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s001.xls, sheet Fig. 1] Longest-surviving worm at 20 mM = 21.0 days vs control = 22.0 days.",
+   "uncertainty": "Computed from individual worm survival-day table in supplementary file, not stated directly in text as a percentage."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "heat stress: pretreated with arbutin from birth to 120 h at 20°C, then 35°C heat shock, survival measured in hours",
+   "mean_lifespan_change_percent": "11.31",
+   "median_lifespan_change_percent": "16.67",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Mean survival under heat shock 5 mM = 7.39 h vs control = 6.64 h. Median survival 5 mM = 7.0 h vs control = 6.0 h. Text (Fig. 2 caption): \"35°C heat shock (N = 66–84 animals, p < 0.05)\".",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Longest-surviving worm under heat shock was tied with control (11.0 h both) so no meaningful maximum-survival change is reported."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "oxidative stress: pretreated with arbutin from birth to 120 h at 20°C, then exposed to 200 µM juglone from second day of adulthood, survival measured in hours",
+   "mean_lifespan_change_percent": "34.47",
+   "median_lifespan_change_percent": "60.0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Mean survival under juglone 5 mM = 7.89 h vs control = 5.87 h. Median survival 5 mM = 8.0 h vs control = 5.0 h. Text (Fig. 2 caption): \"exposure to 200 µM juglone (N = 90 animals, p < 0.0001)\".",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Longest-surviving worm under juglone at 5 mM = 13.0 h vs control = 12.0 h.",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "UV stress: pretreated with arbutin from birth to 120 h at 20°C, then 254 nm UVC irradiation at 1,000 J/m2 for 8 min 40 s, survival measured in hours",
+   "mean_lifespan_change_percent": "23.37",
+   "median_lifespan_change_percent": "16.67",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Mean survival under UV 5 mM = 79.25 h vs control = 64.24 h. Median survival 5 mM = 84.0 h vs control = 72.0 h. Text (Fig. 2 caption): \"UV irradiation at 1,000 J/m2 (N = 68–96 animals, p < 0.0001)\".",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Supplementary file peerj-05-4170-s002.xls, sheet Fig. 2] Longest-surviving worm under UV at 5 mM = 108.0 h vs control = 96.0 h.",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I mutant)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "heat stress: pretreated with arbutin from birth to 120 h at 20°C, then 35°C heat shock, survival measured in hours",
+   "mean_lifespan_change_percent": "-7.57",
+   "median_lifespan_change_percent": "0.0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Mean survival under heat shock 5 mM = 5.45 h vs control = 5.89 h. Median survival 5 mM = 6.0 h vs control = 6.0 h. Text (Fig. 4 caption): \"35°C heat shock (N = 74 animals, p = 0.6719)\" — no significant difference.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "No statistically significant difference (p = 0.6719) between treated and control in this strain per the paper. Longest-surviving worm was tied with control (8.0 h both).",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I mutant)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "oxidative stress: pretreated with arbutin from birth to 120 h at 20°C, then exposed to 200 µM juglone, survival measured in hours",
+   "mean_lifespan_change_percent": "0.99",
+   "median_lifespan_change_percent": "8.33",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Mean survival under juglone 5 mM = 6.35 h vs control = 6.29 h. Median survival 5 mM = 6.5 h vs control = 6.0 h. Text (Fig. 4 caption): \"exposure to 200 µM juglone (N = 96 animals, p = 0.7941)\" — no significant difference.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "No statistically significant difference (p = 0.7941) between treated and control in this strain per the paper. Longest-surviving worm was tied with control (9.0 h both)."
+  },
+  {
+   "compound": "Arbutin (p-hydroxyphenyl-β-D-glucopyranoside)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86)I mutant)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "UV stress: pretreated with arbutin from birth to 120 h at 20°C, then 254 nm UVC irradiation at 1,000 J/m2, survival measured in hours",
+   "mean_lifespan_change_percent": "8.8",
+   "median_lifespan_change_percent": "0.0",
+   "average_lifespan_evidence": "[Supplementary file peerj-05-4170-s004.xls, sheet Fig. 4] Mean survival under UV 5 mM = 73.36 h vs control = 67.43 h. Median survival 5 mM = 72.0 h vs control = 72.0 h. Text (Fig. 4 caption): \"UV irradiation at 1,000 J/m2 (N = 85–88 animals, p = 0.1605)\" — no significant difference.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "No statistically significant difference (p = 0.1605) between treated and control in this strain per the paper. Longest-surviving worm was tied with control (120.0 h both)."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 11
+  },
+  "n_tool_calls": 11,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "0mM 147 15.91156462585034 17.0 22.0\n0.5mM 123 16.308943089430894 17.0 22.0\n2.5mM 152 17.355263157894736 18.0 22.0\n5mM 158 17.77848101265823 18.0 22.0\n10mM 185 14.58918918918919 15.0 22.0\n20mM 158 13.80379746835443 14.0 21.0",
+   "0.5mM mean%: 2.5 median%: 0.0 max%: 0.0\n2.5mM mean%: 9.07 median%: 5.88 max%: 0.0\n5mM mean%: 11.73 median%: 5.88 max%: 0.0\n10mM mean%: -8.31 median%: -11.76 max%: 0.0\n20mM mean%: -13.25 median%: -17.65 max%: -4.55",
+   "78 42\n6.730769230769231 6.0 11\n7.095238095238095 7.0 11",
+   "heat_0 80 6.55 6.0 11.0\nheat_5 64 7.40625 7.0 11.0\njug_0 82 5.524390243902439 5.0 12.0\njug_5 82 7.585365853658536 8.0 13.0\nuv_0 66 64.0 72.0 96.0\nuv_5 88 78.27272727272727 84.0 108.0",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 115, in <module>\n    print(name, len(lst), statistics.mean(lst), statistics.median(lst), max(lst))\n                          ^^^^^^^^^^\nNameError: name 'statistics' is not defined. Did you forget to import 'statistics'?",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 3, in <module>\n    for name, lst in [(\"heat_0\",heat_0),(\"heat_5\",heat_5),(\"jug_0\",jug_0),(\"jug_5\",jug_5),(\"uv_0\",uv_0),(\"uv_5\",uv_5)]:\n                                ^^^^^^\nNameError: name 'heat_0' is not defined",
+   "heat_0 84 6.643 6.0 11.0\nheat_5 66 7.394 7.0 11.0\njug_0 90 5.867 5.0 12.0\njug_5 90 7.889 8.0 13.0\nuv_0 68 64.235 72.0 96.0\nuv_5 96 79.25 84.0 108.0",
+   "Heat shock mean%: 11.306614532420973\nHeat shock median%: 16.666666666666664\nHeat shock max%: 0.0\nJuglone mean%: 34.46969696969698\nJuglone median%: 60.0\nJuglone max%: 8.333333333333332\nUV mean%: 23.374542124542124\nUV median%: 16.666666666666664\nUV max%: 12.5",
+   "heat_0 74 5.8919 6.0 8.0\nheat_5 74 5.4459 6.0 8.0\njug_0 96 6.2917 6.0 9.0\njug_5 96 6.3542 6.5 9.0\nuv_0 84 67.4286 72.0 120.0\nuv_5 88 73.3636 72.0 120.0",
+   "CF1038 Heat shock mean%: -7.56880733944955\nCF1038 Heat shock median%: 0.0\nCF1038 Heat shock max%: 0.0\nCF1038 Juglone mean%: 0.9933774834437085\nCF1038 Juglone median%: 8.333333333333332\nCF1038 Juglone max%: 0.0\nCF1038 UV mean%: 8.80200308166409\nCF1038 UV median%: 0.0\nCF1038 UV max%: 0.0",
+   "0.5 [2.5, 0.0, 0.0]\n2.5 [9.07, 5.88, 0.0]\n5 [11.73, 5.88, 0.0]\n10 [-8.31, -11.76, 0.0]\n20 [-13.25, -17.65, -4.55]"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 14,
+  "timed_out": false
+ }
+}

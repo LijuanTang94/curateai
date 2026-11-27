@@ -1,0 +1,112 @@
+{
+ "pmcid": "PMC2797622",
+ "fed_pmcid": "PMC2797622",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_probe",
+ "chars": 22897,
+ "seconds": 46.5,
+ "prompt_tokens": 48609,
+ "output_tokens": 4686,
+ "cost_usd": 0.1059084,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "Ives (IV) outbred population",
+   "dosage": "6 mg/ml",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "12.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"At 6 mg/ml, mean lifespan was increased by 2.6 days (12.0%) in males (P < 0.05) and 3.1 days (12.8%) in females (P < 0.05).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Maximum lifespan at 6 mg/ml not reported as significant and no numeric value given, so percent change cannot be determined."
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "Ives (IV) outbred population",
+   "dosage": "6 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "12.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"At 6 mg/ml, mean lifespan was increased by 2.6 days (12.0%) in males (P < 0.05) and 3.1 days (12.8%) in females (P < 0.05).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Maximum lifespan at 6 mg/ml not reported as significant and no numeric value given, so percent change cannot be determined."
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "Ives (IV) outbred population",
+   "dosage": "12 mg/ml",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "15.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"At 12 mg/ml, mean and maximum lifespan in males were increased by 3.3 days (15.4%) and 6.5 days, respectively; and in females by 4.2 days (22.2%) and 6.3 days, respectively (P < 0.01, P < 0.001 for mean increases).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"At 12 mg/ml, mean and maximum lifespan in males were increased by 3.3 days (15.4%) and 6.5 days, respectively...\"",
+   "uncertainty": "Maximum lifespan increase given only as an absolute day value (6.5 days) with no control value or percent reported, so percent change cannot be computed."
+  },
+  {
+   "compound": "Lamotrigine",
+   "species": "Drosophila melanogaster",
+   "strain": "Ives (IV) outbred population",
+   "dosage": "12 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "22.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"At 12 mg/ml, mean and maximum lifespan in males were increased by 3.3 days (15.4%) and 6.5 days, respectively; and in females by 4.2 days (22.2%) and 6.3 days, respectively (P < 0.01, P < 0.001 for mean increases).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"...and in females by 4.2 days (22.2%) and 6.3 days, respectively (P < 0.01, P < 0.001 for mean increases).\"",
+   "uncertainty": "Maximum lifespan increase given only as an absolute day value (6.3 days) with no control value or percent reported, so percent change cannot be computed."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 15
+  },
+  "n_tool_calls": 16,
+  "items_opened": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "s04",
+   "s06",
+   "s07",
+   "s08",
+   "s09",
+   "s13",
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "s18"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 18,
+  "timed_out": false
+ }
+}

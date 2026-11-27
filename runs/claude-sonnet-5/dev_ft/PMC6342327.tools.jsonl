@@ -1,0 +1,2 @@
+{"i": 1, "t": 38.52, "ms": 28, "tool": "python", "args": {"code": "\ndmso_ev = 17\ntane_ev = 21\npct_ev = (tane_ev - dmso_ev) / dmso_ev * 100\n\ndmso_rnai = 15\ntane_rnai = 15\npct_rnai = (tane_rnai - dmso_rnai) / dmso_rnai * 100\n\nprint(pct_ev, pct_rnai)\n"}, "result_chars": 21, "limited": false, "result": "23.52941176470588 0.0"}
+{"i": 1, "t": 46.58, "ms": 5, "tool": "submit_experiments", "args": {"n_rows": 2}, "result_chars": 9, "limited": false, "result_head": "submitted"}

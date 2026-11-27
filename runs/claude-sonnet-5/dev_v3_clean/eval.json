@@ -8,6 +8,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -43,7 +44,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "correct",
@@ -52,7 +54,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "entry_found": true,
   "marginal": {
@@ -74,6 +77,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -109,7 +113,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",
@@ -137,6 +142,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -172,7 +178,8 @@
    "n_numbers": 2,
    "lower": false,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",
@@ -200,6 +207,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -235,7 +243,8 @@
    "n_numbers": 3,
    "lower": false,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "ambiguous",
@@ -244,7 +253,8 @@
    "n_numbers": 3,
    "lower": false,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "entry_found": true,
   "marginal": {
@@ -266,6 +276,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -301,7 +312,8 @@
    "n_numbers": 3,
    "lower": false,
    "upper": false,
-   "primary": false
+   "primary": false,
+   "primary_first": false
   },
   "max": {
    "status": "wrong",
@@ -310,7 +322,8 @@
    "n_numbers": 3,
    "lower": false,
    "upper": false,
-   "primary": false
+   "primary": false,
+   "primary_first": false
   },
   "entry_found": true,
   "marginal": {
@@ -332,6 +345,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -367,7 +381,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",
@@ -395,6 +410,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -430,7 +446,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",
@@ -458,6 +475,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": true,
   "species": {
    "status": "correct",
    "scored": true,
@@ -493,7 +511,8 @@
    "n_numbers": 10,
    "lower": false,
    "upper": true,
-   "primary": false
+   "primary": true,
+   "primary_first": false
   },
   "max": {
    "status": "abstain_ok",
@@ -521,6 +540,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -556,7 +576,8 @@
    "n_numbers": 4,
    "lower": false,
    "upper": false,
-   "primary": false
+   "primary": false,
+   "primary_first": false
   },
   "max": {
    "status": "abstain_ok",
@@ -584,6 +605,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -619,7 +641,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "correct",
@@ -628,7 +651,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "entry_found": true,
   "marginal": {
@@ -650,6 +674,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -685,7 +710,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",
@@ -713,6 +739,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -748,7 +775,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "correct",
@@ -757,7 +785,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "entry_found": true,
   "marginal": {
@@ -779,6 +808,7 @@
    "status": "not_found",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "not_found",
    "scored": true
@@ -822,6 +852,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -857,7 +888,8 @@
    "n_numbers": 4,
    "lower": false,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "check",
@@ -883,6 +915,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -918,7 +951,8 @@
    "n_numbers": 1,
    "lower": false,
    "upper": false,
-   "primary": false
+   "primary": false,
+   "primary_first": false
   },
   "max": {
    "status": "abstain_ok",
@@ -946,6 +980,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -981,7 +1016,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",
@@ -1009,6 +1045,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1071,6 +1108,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": true,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1106,7 +1144,8 @@
    "n_numbers": 2,
    "lower": false,
    "upper": false,
-   "primary": false
+   "primary": false,
+   "primary_first": false
   },
   "max": {
    "status": "check",
@@ -1132,6 +1171,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1193,37 +1233,47 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": true,
   "species": {
-   "status": "not_found",
-   "scored": true
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
   },
   "dosage": {
-   "status": "wrong",
+   "status": "gold_empty",
+   "scored": false
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "missed",
    "scored": true,
    "n_rows": 7,
    "lower": false,
    "upper": false
   },
-  "sex": {
-   "status": "not_found",
-   "scored": true
-  },
-  "strain": {
-   "status": "not_found",
-   "scored": true
-  },
-  "avg": {
-   "status": "not_found",
-   "scored": true
-  },
   "max": {
-   "status": "not_found",
-   "scored": false
+   "status": "check",
+   "scored": false,
+   "n_rows": 7
   },
-  "entry_found": false,
+  "entry_found": true,
   "marginal": {
    "species": true,
-   "dosage": false,
    "sex": true,
    "strain": true,
    "avg": false
@@ -1239,6 +1289,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1300,6 +1351,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": true,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1335,7 +1387,8 @@
    "n_numbers": 19,
    "lower": false,
    "upper": true,
-   "primary": false
+   "primary": true,
+   "primary_first": false
   },
   "max": {
    "status": "abstain_ok",
@@ -1363,6 +1416,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1424,6 +1478,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1459,7 +1514,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",
@@ -1487,37 +1543,52 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": true,
   "species": {
-   "status": "not_found",
-   "scored": true
-  },
-  "dosage": {
-   "status": "wrong",
+   "status": "correct",
    "scored": true,
    "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "gold_empty",
+   "scored": false
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
    "lower": false,
    "upper": false
   },
-  "sex": {
-   "status": "not_found",
-   "scored": true
-  },
-  "strain": {
-   "status": "not_found",
-   "scored": true
-  },
-  "avg": {
-   "status": "not_found",
-   "scored": false
-  },
   "max": {
-   "status": "not_found",
-   "scored": true
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
   },
-  "entry_found": false,
+  "entry_found": true,
   "marginal": {
    "species": true,
-   "dosage": false,
    "sex": true,
    "strain": true,
    "max": true
@@ -1533,6 +1604,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1568,7 +1640,8 @@
    "n_numbers": 2,
    "lower": false,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",
@@ -1596,6 +1669,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": true,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1631,7 +1705,8 @@
    "n_numbers": 17,
    "lower": false,
    "upper": false,
-   "primary": false
+   "primary": false,
+   "primary_first": false
   },
   "max": {
    "status": "abstain_ok",
@@ -1659,6 +1734,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1694,7 +1770,8 @@
    "n_numbers": 2,
    "lower": false,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "missed",
@@ -1723,6 +1800,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1758,7 +1836,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "correct",
@@ -1767,7 +1846,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "entry_found": true,
   "marginal": {
@@ -1789,6 +1869,7 @@
    "status": "correct",
    "scored": true
   },
+  "indistinct": false,
   "species": {
    "status": "correct",
    "scored": true,
@@ -1824,7 +1905,8 @@
    "n_numbers": 1,
    "lower": true,
    "upper": true,
-   "primary": true
+   "primary": true,
+   "primary_first": true
   },
   "max": {
    "status": "abstain_ok",

@@ -39,6 +39,7 @@ This guide tells the two annotators how to label every field that the automatic 
 | 10 | Gold formatting issue |
 | 11 | Scoring-rule error (both sides actually agree) |
 | 12 | Other (explain in the note) |
+| 13 | The paper does not say which statistic (mean, median or max) the value is |
 
 **Failure stage** (section 6b). Ask in order and stop at the first "no":
 
@@ -251,6 +252,7 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 | **10 gold 格式问题** | 数据库写法有问题：没有单位的比例、拼写错误、被显示成 "0.00%" | 例：gold 剂量写 `0.00%`，论文是 0.00045% |
 | **11 评分规则误判** | 两边其实一致，是机器的规则没认出来（或者反过来，机器误判为对） | 例：gold 23.52 和 agent 23 都来自论文，只差四舍五入 |
 | **12 其他** | 以上都不合适 | **必须在备注里写清楚是什么情况** |
+| **13 论文没说是哪种统计量** | 论文只给了一个百分比，没说是 mean、median 还是 max，agent 和 gold 归到了不同的字段 | 例：Apple 原文只说"存活时间延长约 28,5%"，DrugAge 记在 avg，agent 填在 max（2026-11-26 加入） |
 
 **选不出唯一类别时**：选你认为**最主要**的那个原因，其他的写进备注。
 

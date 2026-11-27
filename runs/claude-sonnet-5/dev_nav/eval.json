@@ -1,0 +1,1926 @@
+[
+ {
+  "pmid": "29780405",
+  "pmcid": "PMC5945814",
+  "compound_name": "Quercetin",
+  "n_pred": 5,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": false,
+   "avg": true,
+   "max": true
+  },
+  "n_rows_with_number": 5
+ },
+ {
+  "pmid": "7889879",
+  "pmcid": "PMC1566629",
+  "compound_name": "Sodium borate",
+  "n_pred": 9,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 9
+ },
+ {
+  "pmid": "26676933",
+  "pmcid": "PMC4783339",
+  "compound_name": "Allantoin",
+  "n_pred": 21,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 2,
+   "n_numbers": 2,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 2,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 21
+ },
+ {
+  "pmid": "21406223",
+  "pmcid": "PMC3090488",
+  "compound_name": "Nectarine extract",
+  "n_pred": 18,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 9,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 8,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true,
+   "max": true
+  },
+  "n_rows_with_number": 18
+ },
+ {
+  "pmid": "18755260",
+  "pmcid": "PMC2603168",
+  "compound_name": "Propyl gallate",
+  "n_pred": 24,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "avg": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": false,
+   "primary": false,
+   "primary_first": false
+  },
+  "max": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": false,
+   "primary": false,
+   "primary_first": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": false,
+   "avg": false,
+   "max": false
+  },
+  "n_rows_with_number": 24
+ },
+ {
+  "pmid": "20179756",
+  "pmcid": "PMC2825258",
+  "compound_name": "SQDB",
+  "n_pred": 39,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 39
+ },
+ {
+  "pmid": "16441844",
+  "pmcid": "PMC1413581",
+  "compound_name": "Vaccinium angustifolium extract",
+  "n_pred": 30,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 28
+ },
+ {
+  "pmid": "26696878",
+  "pmcid": "PMC4672644",
+  "compound_name": "Caffeine",
+  "n_pred": 19,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": true,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 12,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 16,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 12,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 12,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 10,
+   "n_numbers": 10,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 10,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 19
+ },
+ {
+  "pmid": "23540700",
+  "pmcid": "PMC3898468",
+  "compound_name": "Phenformin",
+  "n_pred": 86,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 9,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 4,
+   "n_numbers": 4,
+   "lower": false,
+   "upper": false,
+   "primary": false,
+   "primary_first": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 4,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": false
+  },
+  "n_rows_with_number": 86
+ },
+ {
+  "pmid": "22114686",
+  "pmcid": "PMC3218048",
+  "compound_name": "Ciclopirox olamine",
+  "n_pred": 37,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true,
+   "max": true
+  },
+  "n_rows_with_number": 6
+ },
+ {
+  "pmid": "19430925",
+  "pmcid": "PMC2797622",
+  "compound_name": "Lamotrigine",
+  "n_pred": 9,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 4
+ },
+ {
+  "pmid": "35023015",
+  "pmcid": "PMC9095792",
+  "compound_name": "Chloroquine",
+  "n_pred": 1,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true,
+   "max": true
+  },
+  "n_rows_with_number": 1
+ },
+ {
+  "pmid": "30845140",
+  "pmcid": "PMC6424468",
+  "compound_name": "Chicoric acid",
+  "n_pred": 16,
+  "compound": {
+   "status": "not_found",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "not_found",
+   "scored": true
+  },
+  "dosage": {
+   "status": "not_found",
+   "scored": true
+  },
+  "sex": {
+   "status": "not_found",
+   "scored": true
+  },
+  "strain": {
+   "status": "not_found",
+   "scored": true
+  },
+  "avg": {
+   "status": "not_found",
+   "scored": true
+  },
+  "max": {
+   "status": "not_found",
+   "scored": false
+  },
+  "entry_found": false,
+  "marginal": {
+   "species": false,
+   "dosage": false,
+   "sex": false,
+   "strain": false,
+   "avg": false
+  },
+  "n_rows_with_number": 16
+ },
+ {
+  "pmid": "29340230",
+  "pmcid": "PMC5741975",
+  "compound_name": "Arbutin",
+  "n_pred": 5,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 1
+ },
+ {
+  "pmid": "31432005",
+  "pmcid": "PMC6694850",
+  "compound_name": "Theobromine",
+  "n_pred": 17,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": false,
+   "upper": false,
+   "primary": false,
+   "primary_first": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": false
+  },
+  "n_rows_with_number": 17
+ },
+ {
+  "pmid": "31879284",
+  "pmcid": "PMC7003076",
+  "compound_name": "Gr-4D",
+  "n_pred": 44,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 11,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 3,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 3,
+   "n_numbers": 3,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "check",
+   "scored": false,
+   "n_rows": 3
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": false,
+   "avg": true
+  },
+  "n_rows_with_number": 8
+ },
+ {
+  "pmid": "18631321",
+  "pmcid": "PMC2695675",
+  "compound_name": "Nordihydroguaiaretic acid",
+  "n_pred": 14,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "missed",
+   "scored": true,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "max": {
+   "status": "missed",
+   "scored": true,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": false,
+   "max": false
+  },
+  "n_rows_with_number": 2
+ },
+ {
+  "pmid": "30625143",
+  "pmcid": "PMC6342327",
+  "compound_name": "Tanespimycin",
+  "n_pred": 2,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": true,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 2,
+   "n_numbers": 2,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "check",
+   "scored": false,
+   "n_rows": 2
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 2
+ },
+ {
+  "pmid": "20622262",
+  "pmcid": "PMC2933888",
+  "compound_name": "Lithocholic acid",
+  "n_pred": 29,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 9,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 18,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 9,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 9,
+   "lower": false,
+   "upper": false
+  },
+  "avg": {
+   "status": "missed",
+   "scored": true,
+   "n_rows": 9,
+   "lower": false,
+   "upper": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 9,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": false,
+   "avg": false
+  },
+  "n_rows_with_number": 1
+ },
+ {
+  "pmid": "22970337",
+  "pmcid": "PMC3437301",
+  "compound_name": "Apple extract",
+  "n_pred": 7,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": true,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "gold_empty",
+   "scored": false
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "missed",
+   "scored": true,
+   "n_rows": 7,
+   "lower": false,
+   "upper": false
+  },
+  "max": {
+   "status": "check",
+   "scored": false,
+   "n_rows": 7
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "sex": true,
+   "strain": true,
+   "avg": false
+  },
+  "n_rows_with_number": 7
+ },
+ {
+  "pmid": "27841876",
+  "pmcid": "PMC5806691",
+  "compound_name": "Spermine",
+  "n_pred": 4,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "missed",
+   "scored": true,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": false
+  },
+  "n_rows_with_number": 1
+ },
+ {
+  "pmid": "24566444",
+  "pmcid": "PMC3942739",
+  "compound_name": "Cranberry extract",
+  "n_pred": 15,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": true,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 15,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 15,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 15,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 15,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 15,
+   "n_numbers": 15,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 15,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 15
+ },
+ {
+  "pmid": "22560223",
+  "pmcid": "PMC3348514",
+  "compound_name": "Rapamycin",
+  "n_pred": 6,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 6,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "missed",
+   "scored": true,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 3,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": false
+  },
+  "n_rows_with_number": 0
+ },
+ {
+  "pmid": "31432005",
+  "pmcid": "PMC6694850",
+  "compound_name": "Epigallocatechin-3-gallate",
+  "n_pred": 17,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 17
+ },
+ {
+  "pmid": "33783357",
+  "pmcid": "PMC8009673",
+  "compound_name": "Selenomethionine ",
+  "n_pred": 6,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": true,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "gold_empty",
+   "scored": false
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 4,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 1,
+   "lower": false,
+   "upper": false
+  },
+  "max": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 1,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "sex": true,
+   "strain": true,
+   "max": true
+  },
+  "n_rows_with_number": 3
+ },
+ {
+  "pmid": "32010481",
+  "pmcid": "PMC6961767",
+  "compound_name": "Lovastin",
+  "n_pred": 13,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 10,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 2,
+   "n_numbers": 2,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 2,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 12
+ },
+ {
+  "pmid": "28451923",
+  "pmcid": "PMC5507676",
+  "compound_name": "Mifepristone",
+  "n_pred": 30,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": true,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 14,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 23,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 14,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 14,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 14,
+   "n_numbers": 14,
+   "lower": false,
+   "upper": false,
+   "primary": false,
+   "primary_first": false
+  },
+  "max": {
+   "status": "check",
+   "scored": false,
+   "n_rows": 14
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": false
+  },
+  "n_rows_with_number": 14
+ },
+ {
+  "pmid": "28772063",
+  "pmcid": "PMC5595674",
+  "compound_name": "Alpha‐linolenic acid",
+  "n_pred": 25,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 24,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "wrong",
+   "scored": true,
+   "n_rows": 2,
+   "lower": false,
+   "upper": false
+  },
+  "avg": {
+   "status": "ambiguous",
+   "scored": true,
+   "n_rows": 2,
+   "n_numbers": 2,
+   "lower": false,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "missed",
+   "scored": true,
+   "n_rows": 2,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true,
+   "max": false
+  },
+  "n_rows_with_number": 24
+ },
+ {
+  "pmid": "22114686",
+  "pmcid": "PMC3218048",
+  "compound_name": "Baicalein",
+  "n_pred": 37,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 7,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 5,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true,
+   "max": true
+  },
+  "n_rows_with_number": 6
+ },
+ {
+  "pmid": "29186697",
+  "pmcid": "PMC5728442",
+  "compound_name": "Terreic acid",
+  "n_pred": 8,
+  "compound": {
+   "status": "correct",
+   "scored": true
+  },
+  "indistinct": false,
+  "species": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "dosage": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "sex": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "strain": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "lower": true,
+   "upper": true
+  },
+  "avg": {
+   "status": "correct",
+   "scored": true,
+   "n_rows": 2,
+   "n_numbers": 1,
+   "lower": true,
+   "upper": true,
+   "primary": true,
+   "primary_first": true
+  },
+  "max": {
+   "status": "abstain_ok",
+   "scored": false,
+   "n_rows": 2,
+   "lower": false,
+   "upper": false
+  },
+  "entry_found": true,
+  "marginal": {
+   "species": true,
+   "dosage": true,
+   "sex": true,
+   "strain": true,
+   "avg": true
+  },
+  "n_rows_with_number": 2
+ }
+]

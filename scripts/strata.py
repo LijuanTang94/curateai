@@ -41,9 +41,27 @@ def kind(label):
     return "main"
 
 
-def names_compound(text, compound):
+def abbreviations(doc, compound):
+    """Short forms the paper itself defines for the compound, as in "cranberry extract (CBE)" (EVAL_RULES 8D)."""
+    words = compound.split()
+    if not words:
+        return set()
+    # the phrase before "(" must end with the compound's last word, and the short form's letters must appear in it in order
+    pat = r"((?:[\w-]+\s+){0,5}%s)\s*\(([A-Za-z][A-Za-z0-9-]{1,9})\)" % re.escape(words[-1])
+    out = set()
+    for m in re.finditer(pat, doc, re.I):
+        phrase, ab = m.group(1).lower(), m.group(2)
+        letters = iter(phrase)
+        if any(c.isupper() for c in ab) and all(c in letters for c in ab.lower() if c.isalpha()):
+            out.add(ab)
+    return out
+
+
+def names_compound(text, compound, abbrevs=()):
     toks = [t for t in E.tokens(compound) if len(t) > 3]
-    return bool(toks) and any(re.search(re.escape(t), text, re.I) for t in toks)
+    if toks and any(re.search(re.escape(t), text, re.I) for t in toks):
+        return True
+    return any(re.search(r"\b%s\b" % re.escape(a), text) for a in abbrevs)
 
 
 def body(line):
@@ -67,11 +85,12 @@ def locate(doc_lines, value, compound):
         items.setdefault(label, []).append(line)
     items = {k: "\n".join(x) for k, x in items.items()}
     hits = [(label, line) for label, line in doc_lines if matches(line, v, tol)]
+    abbrevs = abbreviations("\n".join(line for _, line in doc_lines), compound)
     good = []
     for label, line in hits:
         k = kind(label)
         scope = line if k == "main" else items[label]
-        if names_compound(scope, compound) and LIFE.search(scope):
+        if names_compound(scope, compound, abbrevs) and LIFE.search(scope):
             good.append((k, label))
     if any(k == "main" for k, _ in good):
         return "A", next(l for k, l in good if k == "main"), len(hits)

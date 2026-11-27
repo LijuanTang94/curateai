@@ -196,7 +196,7 @@ row_id,pmcid,compound_name,field,gold,layer,where,occurrences
 2481,PMC6257811,Minocycline,avg,33,U,,
 2481,PMC6257811,Minocycline,max,,-,,
 2404,PMC6188487,N-acetyl-L-cysteine,avg,31,U,,
-2404,PMC6188487,N-acetyl-L-cysteine,max,7.6,B,Supplementary file aging-10-101561-s002.pdf,14
+2404,PMC6188487,N-acetyl-L-cysteine,max,7.6,A,RESULTS > Lifespan,14
 2223,PMC5635830,Colanic acid,avg,24,U,,
 2223,PMC5635830,Colanic acid,max,,-,,
 2689,PMC6925072,Thioflavin T,avg,75,U,,
@@ -205,9 +205,9 @@ row_id,pmcid,compound_name,field,gold,layer,where,occurrences
 1981,PMC4761713,Glucose,max,7.14,N,,0
 2083,PMC5065615,Naproxen,avg,13.93,N,,0
 2083,PMC5065615,Naproxen,max,5.56,N,,0
-2350,PMC5841413,Tert-butyl hydroperoxide,avg,18.3,N,,1
+2350,PMC5841413,Tert-butyl hydroperoxide,avg,18.3,B,Supplementary file 41467_2018_3070_MOESM2_ESM.pdf,1
 2350,PMC5841413,Tert-butyl hydroperoxide,max,,-,,
-2458,PMC6171454,Sandalwood oil,avg,26.36,B,Supplementary file RA-008-C8RA05195J-s001.pdf,2
+2458,PMC6171454,Sandalwood oil,avg,26.36,A,Results and discussion > EISO extends the mean lifespan of wild-type C. elegans,2
 2458,PMC6171454,Sandalwood oil,max,34.78,N,,0
 1252,PMC3282711,Quercetin dihydrate,avg,23,U,,
 1252,PMC3282711,Quercetin dihydrate,max,,-,,
@@ -235,8 +235,8 @@ row_id,pmcid,compound_name,field,gold,layer,where,occurrences
 1592,PMC3988823,D-glucosamine,max,,-,,
 1323,PMC3403692,Cynomorium songaricum extract,avg,3.7,N,,0
 1323,PMC3403692,Cynomorium songaricum extract,max,,-,,
-2394,PMC6188487,N-acetyl-L-cysteine,avg,3.7,B,Supplementary file aging-10-101561-s002.pdf,12
-2394,PMC6188487,N-acetyl-L-cysteine,max,1.6,B,Supplementary file aging-10-101561-s002.pdf,52
+2394,PMC6188487,N-acetyl-L-cysteine,avg,3.7,A,RESULTS > Lifespan,12
+2394,PMC6188487,N-acetyl-L-cysteine,max,1.6,A,RESULTS > Lifespan,52
 2322,PMC5834582,Pravastatin,avg,7.5,N,,0
 2322,PMC5834582,Pravastatin,max,,-,,
 2787,PMC7479145,IP6,avg,10,U,,
@@ -279,8 +279,8 @@ row_id,pmcid,compound_name,field,gold,layer,where,occurrences
 2363,PMC6008442,L2-Cmu (IGF-1R antagonist),max,0,U,,
 3422,PMC11291288,X203 (anti-IL-11),avg,22,U,,
 3422,PMC11291288,X203 (anti-IL-11),max,,-,,
-2400,PMC6188487,N-acetyl-L-cysteine,avg,5.6,B,Supplementary file aging-10-101561-s002.pdf,16
-2400,PMC6188487,N-acetyl-L-cysteine,max,4.7,B,Supplementary file aging-10-101561-s002.pdf,10
+2400,PMC6188487,N-acetyl-L-cysteine,avg,5.6,A,RESULTS > Lifespan,16
+2400,PMC6188487,N-acetyl-L-cysteine,max,4.7,A,RESULTS > Lifespan,10
 2013,PMC4850359,Lithium Chloride,avg,18,U,,
 2013,PMC4850359,Lithium Chloride,max,18,U,,
 2453,PMC6171454,Alpha-santalol,avg,4.33,A,Results and discussion > EISO triggers the ERK-MAPK mediated SKN-1 dependent pathway to exert the protective effect,2

@@ -64,7 +64,9 @@
 1. 原计划还有一层"只能计算"（用同一行的两个数能算出 gold）。试做发现，在大表格里两个不相关的数凑出 gold 太容易：分析证书、基因表达表、另一个化合物的行都出现过。所以去掉这一层，并进 N。哪些值能算出来，由标注时人工判断
 2. 整数 gold 单列成 U。例：一条 gold 是 "1"，全文出现了 1,061 次
 
-**test 的分层结果**（有 gold 的寿命字段 194 个）：A 7、B 19、N 78、U 110。dev：A 4、B 1、N 14、U 19。U 占了一半以上，所以**分层分析只作为探索性结果**，主结论不依赖它。分层表存成 `data/sample150_strata.csv` 和 `data/dev30_strata.csv`，跑 agent 前提交，之后不改。
+**test 的分层结果**（有 gold 的寿命字段 214 个，原来写的 194 是笔误）：A 7、B 19、N 78、U 110。dev：A 4、B 1、N 14、U 19。U 占了一半以上，所以**分层分析只作为探索性结果**，主结论不依赖它。分层表存成 `data/sample150_strata.csv` 和 `data/dev30_strata.csv`，跑 agent 前提交，之后不改。
+
+**2026-11-26 改了一处（`EVAL_RULES.md` 第 8 节 D）**：论文自己定义的缩写也算化合物名（"cranberry extract (CBE)"）。括号前的短语要以化合物名的最后一个词结尾，缩写的字母要按顺序出现在这个短语里。重新生成后 test 是 A 13、B 14、N 77、U 110，dev 是 A 5、B 1、N 13、U 19。变了的 8 个字段（dev 的 Cranberry；test 的 N-acetyl-L-cysteine 5 个、Sandalwood oil、Tert-butyl hydroperoxide）逐条看过，触发它们的那一行确实用缩写讲寿命。这个规则也会认出一些不对的缩写（比如 Lithium Chloride 认出 NaCl），但这些都没有改变任何一层。分层表只由 gold 和原文生成，这次重新生成时还没给 test 打过分。**探针清单 `data/*_probe.csv` 没有重新生成**，它已经预先登记、test 探针也已经开始跑，保持不变。
 
 ## 3. 指标
 

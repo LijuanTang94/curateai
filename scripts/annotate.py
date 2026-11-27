@@ -38,6 +38,7 @@ CATEGORY_OPTS = [
     ("10 gold 格式问题（无单位比例/拼写/四舍五入）", "10 Gold formatting issue"),
     ("11 评分规则误判", "11 Scoring-rule error"),
     ("12 其他（写在备注里）", "12 Other (see note)"),
+    ("13 论文没说是哪种统计量（mean/median/max）", "13 Paper does not say which statistic"),  # EVAL_RULES 8C
 ]
 FAULT_OPTS = [("无（没有错误）", "None"), ("agent", "agent"), ("gold", "gold"),
               ("论文本身", "Paper"), ("评分规则", "Scoring rule"), ("说不清", "Unclear")]

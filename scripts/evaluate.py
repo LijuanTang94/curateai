@@ -19,6 +19,11 @@ Rules (fixed before the test run; see EVAL_RULES.md):
   chosen WITHOUT looking at the gold value: the row whose condition is "standard", then the row whose strain
   matches the gold, then the first row listed.
   The alignment never looks at the field being scored.
+  Exception (EVAL_RULES 8A): when another DrugAge entry shares this entry's paper, compound, species, strain,
+  dose, sex, age at initiation and treatment duration, the gold cannot say which experiment it is, so PRIMARY
+  takes the upper bound. `primary_first` keeps the old pick for the sensitivity analysis.
+- A gold dose that does not parse or parses to 0 is treated as empty (EVAL_RULES 8B): not used for alignment,
+  and the dosage field is not scored.
 - Gold empty -> the field is not scored. For lifespan numbers we record whether the agent abstained or gave a
   number ("check": to be adjudicated by hand as hallucination vs gold omission).
 - avg is correct if it matches the agent's mean OR median change (DrugAge's "average" is either), within
@@ -29,6 +34,7 @@ Rules (fixed before the test run; see EVAL_RULES.md):
 
 Usage: python scripts/evaluate.py <run dir> <gold file: data/pilot10.json | data/dev30.csv | data/sample150.csv>
 """
+import collections
 import csv
 import json
 import os
@@ -111,6 +117,12 @@ def dose(s):
     return v, u
 
 
+def gold_dose_usable(gold):
+    """EVAL_RULES 8B: a gold dose that does not parse or parses to 0 ("0.00%", "1 gr") is treated as empty."""
+    d = dose(gold)
+    return d is not None and d[0] != 0
+
+
 def dosage_match(gold, pred):
     g, p = dose(gold), dose(pred)
     return g is not None and p is not None and g[1] == p[1] and abs(g[0] - p[0]) <= 0.01 * max(abs(g[0]), 1e-9)
@@ -183,12 +195,31 @@ ALIGN_ON = {"species": ["dosage", "sex"], "dosage": ["species", "sex"], "sex": [
             "max": ["species", "dosage", "sex"]}
 
 
+def constrains(g, k):
+    # gold "Unknown" sex still constrains; empty dose/strain and an unusable gold dose do not
+    if k == "sex":
+        return True
+    if k == "dosage":
+        return gold_dose_usable(g["dosage"])
+    return bool(g[GOLDCOL[k]].strip())
+
+
 def picked(g, exps, keys):
     rows = [e for e in exps if compound_match(g["compound_name"], e.get("compound"))]
     for k in keys:
-        if k == "sex" or g[GOLDCOL[k]].strip():  # gold "Unknown" sex still constrains; empty dose/strain do not
+        if constrains(g, k):
             rows = [e for e in rows if KEYS[k](g, e)]
     return rows
+
+
+INDISTINCT_KEY = ["pubmed_id", "compound_name", "species", "strain", "dosage", "gender",
+                  "age_at_initiation", "treatment_duration"]
+
+
+def indistinct_keys(drugage_path=os.path.join(os.path.dirname(__file__), "..", "data", "drugage.csv")):
+    """EVAL_RULES 8A: keys shared by two or more DrugAge entries, judged from DrugAge alone."""
+    c = collections.Counter(tuple(r[k].strip() for k in INDISTINCT_KEY) for r in csv.DictReader(open(drugage_path)))
+    return {k for k, n in c.items() if n > 1}
 
 
 def primary_row(g, rows):
@@ -201,7 +232,7 @@ def primary_row(g, rows):
     return rows2[0]
 
 
-def score_field(g, exps, field):
+def score_field(g, exps, field, indistinct=False):
     rows = picked(g, exps, ALIGN_ON[field])
     if field in ("avg", "max"):
         gold = g["avg_lifespan_change_percent" if field == "avg" else "max_lifespan_change_percent"].strip()
@@ -220,11 +251,11 @@ def score_field(g, exps, field):
             return {"status": "check", "scored": False, "n_rows": len(rows)}
         lower, upper = all(c == "correct" for c in given), any(c == "correct" for c in given)
         num_rows = [e for e, c in zip(rows, cats) if c not in ("missed", "abstain_ok")]
-        prim = primary_row(g, num_rows)
+        first = f(gold, primary_row(g, num_rows)) == "correct"
         return {"status": "correct" if lower else ("ambiguous" if upper else "wrong"), "scored": True,
                 "n_rows": len(rows), "n_numbers": len(given), "lower": lower, "upper": upper,
-                "primary": f(gold, prim) == "correct"}
-    if not g[GOLDCOL[field]].strip() and field != "sex":
+                "primary": upper if indistinct else first, "primary_first": first}
+    if not constrains(g, field):
         return {"status": "gold_empty", "scored": False}
     if not rows:
         return {"status": "not_found", "scored": True}
@@ -240,15 +271,17 @@ FIELDS = ["compound", "species", "dosage", "sex", "strain", "avg", "max"]
 
 
 def evaluate(gold, run_dir):
-    out = []
+    out, same = [], indistinct_keys()
     for g in gold:
+        indistinct = tuple(g[k].strip() for k in INDISTINCT_KEY) in same
         f = os.path.join(run_dir, g["pmcid"] + ".json")
         exps = (json.load(open(f)).get("experiments") or []) if os.path.exists(f) else []
         r = {"pmid": g["pubmed_id"], "pmcid": g["pmcid"], "compound_name": g["compound_name"], "n_pred": len(exps),
              "compound": {"status": "correct" if any(compound_match(g["compound_name"], e.get("compound"))
                                                      for e in exps) else "not_found", "scored": True}}
+        r["indistinct"] = indistinct
         for fld in FIELDS[1:]:
-            r[fld] = score_field(g, exps, fld)
+            r[fld] = score_field(g, exps, fld, indistinct)
         r["entry_found"] = bool(picked(g, exps, ["species", "dosage", "sex"]))
         r["marginal"] = marginal(g, exps)
         r["n_rows_with_number"] = sum(1 for e in exps if avg_values(e) or is_num(e.get("maximum_lifespan_change_percent")))
@@ -260,7 +293,7 @@ def marginal(g, exps):
     rows = [e for e in exps if compound_match(g["compound_name"], e.get("compound"))]
     out = {}
     for f in ("species", "dosage", "sex", "strain"):
-        if f == "sex" or g[GOLDCOL[f]].strip():
+        if constrains(g, f):
             out[f] = any(KEYS[f](g, e) for e in rows)
     for f, col, fn in (("avg", "avg_lifespan_change_percent", score_avg), ("max", "max_lifespan_change_percent", score_max)):
         if g[col].strip():
@@ -304,6 +337,16 @@ def summary(rows):
             fld, n, 100 * lo, 100 * pr, 100 * up,
             "%.0f–%.0f%%" % (100 * ci[0], 100 * ci[1]) if ci[0] is not None else "-",
             cnt("not_found"), cnt("wrong"), cnt("missed"), cnt("ambiguous")))
+    ind = sum(r["indistinct"] for r in rows)
+    sens = []
+    for fld in ("avg", "max"):
+        dist = [r for r in rows if not r["indistinct"]]
+        pd, nd = rate(dist, fld, "primary")
+        pf, _ = rate(rows, fld, "primary_first")
+        if nd:
+            sens.append("%s: distinguishable only %.0f%% (n %d), first-row primary on all %.0f%%" % (fld, 100 * pd, nd, 100 * pf))
+    lines.append("")
+    lines.append("gold indistinguishable within DrugAge: %d/%d entries (primary = upper). " % (ind, len(rows)) + "; ".join(sens))
     lines.append("")
     lines.append("marginal (compound-only alignment, lenient): " + ", ".join(
         "%s %.0f%%" % (f, 100 * sum(r["marginal"][f] for r in rows if f in r["marginal"]) /

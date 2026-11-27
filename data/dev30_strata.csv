@@ -41,7 +41,7 @@ row_id,pmcid,compound_name,field,gold,layer,where,occurrences
 1342,PMC3437301,Apple extract,max,,-,,
 2126,PMC5806691,Spermine,avg,14,U,,
 2126,PMC5806691,Spermine,max,,-,,
-1589,PMC3942739,Cranberry extract,avg,12.8,N,,1
+1589,PMC3942739,Cranberry extract,avg,12.8,A,3. Results and Discussion > 3.2. Early Developmental Stages of C. elegans Play More Prominent Role in CBE-Mediated Lifespan Extension as Compared to CBE Long-Term Supplementation,1
 1589,PMC3942739,Cranberry extract,max,,-,,
 1306,PMC3348514,Rapamycin,avg,19,U,,
 1306,PMC3348514,Rapamycin,max,,-,,

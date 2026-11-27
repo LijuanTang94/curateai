@@ -36,6 +36,15 @@ python scripts/annotate.py kappa annotation/dev_practice_lijuan.xlsx annotation/
 python scripts/annotate.py summary annotation/dev_practice_final.xlsx --en
 ```
 
+判"失败阶段"时看工具 agent 的运行记录：`show` 按顺序列出每次工具调用和模型的简短说明，`seen` 查某段原文在哪一项、agent 有没有打开那一页或搜到那一行。以工具调用为准，模型自己的说明只作参考；模型的思考内容没有保存。
+
+To label the failure stage, read the tool agent's trace. `show` lists every tool call in order with the agent's short notes. `seen` finds where a piece of text is in the paper and whether the agent opened that page or searched for that line. Go by the tool calls; treat the agent's own notes as a hint only. The model's thinking is not saved.
+
+```bash
+python scripts/trace_view.py show runs/claude-sonnet-5/dev_nav PMC2603168
+python scripts/trace_view.py seen runs/claude-sonnet-5/dev_nav PMC2603168 "Where significant, PG"
+```
+
 ## 复现
 
 ```bash

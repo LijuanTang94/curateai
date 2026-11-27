@@ -1,6 +1,6 @@
 """Run a queue of test-set jobs to completion, waiting out subscription rate limits.
 
-Usage: python scripts/run_test_batch.py <lane>   (lane = ft0 | tools)
+Usage: python scripts/run_test_batch.py <lane>   (lane = ft0 | tools | controls | probes)
 Only runs the agents; scoring happens separately, after EVAL_RULES is frozen.
 Tool-agent records that failed because of a rate limit are deleted and rerun; real outcomes
 (timeouts, no submission) are kept. Logs go to data/run_logs/ (not committed).
@@ -15,10 +15,12 @@ import time
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 PY = os.path.join(ROOT, ".venv", "bin", "python")
 RUNS = os.path.join(ROOT, "runs", "claude-sonnet-5")
+# Controls and probes run in their own lanes, after the three main conditions.
 LANES = {
-    "ft0": [("run_agent.py", ["sample"]), ("run_agent.py", ["sample_masked"]), ("run_agent.py", ["sample_wrongpaper"])],
-    "tools": [("run_tool_agent.py", ["ft", "sample"]), ("run_tool_agent.py", ["nav", "sample"]),
-              ("run_tool_agent.py", ["ft", "sample_probe"]), ("run_tool_agent.py", ["nav", "sample_probe"])],
+    "ft0": [("run_agent.py", ["sample"])],
+    "tools": [("run_tool_agent.py", ["ft", "sample"]), ("run_tool_agent.py", ["nav", "sample"])],
+    "controls": [("run_agent.py", ["sample_masked"]), ("run_agent.py", ["sample_wrongpaper"])],
+    "probes": [("run_tool_agent.py", ["ft", "sample_probe"]), ("run_tool_agent.py", ["nav", "sample_probe"])],
 }
 FALLBACK_WAIT = 20 * 60
 MAX_OTHER_RETRIES = 2
@@ -72,6 +74,43 @@ def wait_until(fh, reset):
     time.sleep(secs)
 
 
+TIMEOUTS = os.path.join(ROOT, "data", "run_logs", "ft0_timeouts.json")
+
+
+def next_unfinished(split):
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import run_agent as R
+    out_dir = os.path.join(RUNS, "%s_%s_clean" % (split, R.VERSION))
+    for gold_id, fed_id in R.load_items(split):
+        if not os.path.exists(os.path.join(out_dir, gold_id + ".json")):
+            return gold_id, fed_id, out_dir
+    return None
+
+
+def record_timeout(fh, split):
+    """A paper whose single call times out twice is kept as a timed-out outcome, like the tool agent's timeouts."""
+    nxt = next_unfinished(split)
+    if not nxt:
+        return
+    gold_id, fed_id, out_dir = nxt
+    seen = json.load(open(TIMEOUTS)) if os.path.exists(TIMEOUTS) else {}
+    key = "%s/%s" % (split, gold_id)
+    seen[key] = seen.get(key, 0) + 1
+    json.dump(seen, open(TIMEOUTS, "w"), indent=1)
+    log(fh, "%s timed out (%d)" % (key, seen[key]))
+    if seen[key] >= 2:
+        json.dump({"pmcid": gold_id, "fed_pmcid": fed_id, "model": "claude-sonnet-5", "prompt_version": "v3",
+                   "system_prompt": "clean", "timed_out": True, "error": "claude -p timed out twice (1800 s)",
+                   "experiments": []}, open(os.path.join(out_dir, gold_id + ".json"), "w"), indent=1)
+        log(fh, "%s recorded as timed out" % key)
+
+
+def log_since(fh, pos):
+    with open(fh.name) as r:
+        r.seek(pos)
+        return r.read()
+
+
 def run_job(fh, script, args):
     env = dict(os.environ, CURATEAI_MODEL="claude-sonnet-5")
     tool = script == "run_tool_agent.py"
@@ -79,12 +118,17 @@ def run_job(fh, script, args):
     other_retries = 0
     while True:
         log(fh, "start %s %s" % (script, " ".join(args)))
+        pos = fh.tell()
         p = subprocess.run([PY, os.path.join(ROOT, "scripts", script)] + args, cwd=ROOT, env=env,
                            stdout=fh, stderr=subprocess.STDOUT, text=True)
         if not tool:
             if p.returncode == 0:
                 log(fh, "done %s" % " ".join(args))
                 return
+            out = log_since(fh, pos)
+            if "TimeoutExpired" in out and "session limit" not in out:
+                record_timeout(fh, args[0])
+                continue
             other_retries += 1
             if other_retries > 30:
                 log(fh, "giving up on %s after repeated failures" % " ".join(args))

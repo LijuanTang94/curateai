@@ -1,6 +1,8 @@
 # 工具 agent 设计说明 / Tool-agent design
 
-> 给 Yuemeng。2026-11-18 写，Lijuan 审过方案。按这份做，有要改的地方先在这里改、写进 `PROJECT_LOG.md`，再动代码。
+> 给 Yuemeng。2026-11-18 写，Lijuan 审过方案。
+>
+> **2026-11-18 更新：原型已经按这份说明写好**（`scripts/papers_server.py`、`scripts/run_tool_agent.py`、`tests/test_papers_server.py`），8 个工具测试都通过，MCP 服务器能连上 Claude。还没有真正跑过论文：电脑上的 Claude 命令行登录过期了。Yuemeng 接手后从第 9 节第 2 步（连接测试）开始，检查、修改，再提交 agent 部分。按这份做，有要改的地方先在这里改、写进 `PROJECT_LOG.md`，再动代码。
 >
 > 先读：`ANALYSIS_PLAN.md`（参照 PhenoAge 示例改过的方案：三个条件、分层、指标、敏感性探针）、`PROJECT_LOG.md` 第 9l、9m 节、`scripts/run_agent.py`（现在的单次调用流程，很多函数可以直接复用）、`annotation/ANNOTATION_GUIDE.md` 第 6b 节（失败阶段，日志要能支撑它）。
 
@@ -130,7 +132,9 @@ claude -p --model claude-sonnet-5 \
 
 ### 4.4 `python(code)`（两个条件都有）
 
-> Run a short Python snippet for arithmetic and print the result. No file or network access; 10-second limit.
+> Run a short Python snippet for arithmetic and print the result. Each call is a fresh process: nothing is kept between calls, so define every value you use in the same snippet. No file or network access; 10-second limit.
+
+（"每次调用互不相通"这一句是 2026-11-18 在 dev 上加的：Arbutin 那篇里模型以为变量会保留，连续出了 NameError，最后超时。）
 
 - 参数：`code`
 - 实现：`subprocess.run([sys.executable, "-I", "-c", code], cwd=<空临时目录>, timeout=10, capture_output=True)`，只返回 stdout 和 stderr 的前 2,000 字符
@@ -166,7 +170,8 @@ claude -p --model claude-sonnet-5 \
   - FT：后面接整篇论文文本，和现在一样
   - NAV：改成一句 "The paper is PMCID <id>. It is not included here: use list_contents, open_item and search to read it."
 - 两个条件都加两句：
-  - "For each experiment, also fill `uncertainty`: say which value you are unsure about and why, or write `none` if you are confident in every value."
+  - "For each experiment, also fill `uncertainty`. Write a note only when you have a specific reason to doubt a value you reported: for example, the paper gives two different numbers for it, the control value needed to compute it is missing, or the text and a table disagree. Name the value and the reason in one sentence. Otherwise write `none`. A value you computed from numbers stated in the paper is not uncertain for that reason alone."
+  - （2026-11-18 在 dev 上收紧过。原来的写法是"说出你对哪个值不确定、为什么"，FT 有 78% 的行都写了不确定。）
   - "When you are done, call submit_experiments once with all experiments."
 
 ---
@@ -199,6 +204,8 @@ claude -p --model claude-sonnet-5 \
 | `<PMCID>.stream.jsonl` | `claude -p` 的 stream-json 原样保存，一字不改 |
 | `<PMCID>.tools.jsonl` | 服务器日志，每次工具调用一行：序号、时间戳、耗时（毫秒）、工具名、参数、返回的字符数、是否撞了上限 |
 
+查看这些记录用 `scripts/trace_view.py`（`show` 列步骤，`seen` 查某段原文 agent 有没有看到）。有两个限制（2026-11-18 发现）：stream 里的 thinking 只有签名、没有文字；tools.jsonl 只存每次结果的前 300 字（python 存全文），所以 `seen` 是用论文重建页面来判断的。
+
 `agent` 字段：
 
 ```json
@@ -225,7 +232,7 @@ claude -p --model claude-sonnet-5 \
 
 另外两种运行（细节见 `ANALYSIS_PLAN.md` 第 6、7 节）：
 
-- `sample_probe`（敏感性探针）：服务器读 `data/inputs_probe/<PMCID>.md`（改过一个对照组数字的论文），只跑探针挑出的那几篇。改论文、挑条目、算预期值的脚本由 Lijuan 写（`scripts/make_probe.py`），服务器只需要支持"从另一个目录读论文"
+- `sample_probe`（敏感性探针）：服务器读 `data/inputs_probe/<PMCID>.md`（把印着 gold 的那个数改掉的论文），只跑探针挑出的那几篇（test 9 篇、dev 3 篇）。改论文和挑条目的脚本是 `scripts/make_probe.py`，已经写好
 - `dev_rep2`、`dev_rep3`（重复运行）：和 `dev` 完全一样，只是输出到不同的目录。`load_items()` 里把这两个后缀当作 `dev` 处理
 
 ---

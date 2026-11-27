@@ -1,0 +1,61 @@
+row_id,pmcid,compound_name,field,gold,layer,where,occurrences
+2356,PMC5945814,Quercetin,avg,10.2,A,Results > Quercetin Leads to an Increased Lifespan of P. anserina,4
+2356,PMC5945814,Quercetin,max,16.6,A,Results > Quercetin Leads to an Increased Lifespan of P. anserina,1
+524,PMC1566629,Sodium borate,avg,0,U,,
+524,PMC1566629,Sodium borate,max,,-,,
+1960,PMC4783339,Allantoin,avg,21.9,B,Figure 1 caption,2
+1960,PMC4783339,Allantoin,max,,-,,
+1120,PMC3090488,Nectarine extract,avg,17.6,N,,0
+1120,PMC3090488,Nectarine extract,max,2.7,N,,0
+919,PMC2603168,Propyl gallate,avg,12,U,,
+919,PMC2603168,Propyl gallate,max,0,U,,
+1025,PMC2825258,SQDB,avg,12,U,,
+1025,PMC2825258,SQDB,max,,-,,
+775,PMC1413581,Vaccinium angustifolium extract,avg,37,U,,
+775,PMC1413581,Vaccinium angustifolium extract,max,,-,,
+1969,PMC4672644,Caffeine,avg,0,U,,
+1969,PMC4672644,Caffeine,max,,-,,
+1409,PMC3898468,Phenformin,avg,29,U,,
+1409,PMC3898468,Phenformin,max,,-,,
+1231,PMC3218048,Ciclopirox olamine,avg,41,U,,
+1231,PMC3218048,Ciclopirox olamine,max,52,U,,
+977,PMC2797622,Lamotrigine,avg,17.2,A,Results,1
+977,PMC2797622,Lamotrigine,max,,-,,
+3359,PMC9095792,Chloroquine,avg,6,U,,
+3359,PMC9095792,Chloroquine,max,13,U,,
+2520,PMC6424468,Chicoric acid,avg,21.05,N,,0
+2520,PMC6424468,Chicoric acid,max,,-,,
+2321,PMC5741975,Arbutin,avg,11.89,A,Results > Arbutin extends lifespan of C. elegans under normal culture conditions,1
+2321,PMC5741975,Arbutin,max,,-,,
+2649,PMC6694850,Theobromine,avg,-0.85,N,,0
+2649,PMC6694850,Theobromine,max,,-,,
+2710,PMC7003076,Gr-4D,avg,50.5,N,,1
+2710,PMC7003076,Gr-4D,max,,-,,
+909,PMC2695675,Nordihydroguaiaretic acid,avg,0,U,,
+909,PMC2695675,Nordihydroguaiaretic acid,max,0,U,,
+2498,PMC6342327,Tanespimycin,avg,23.52,N,,0
+2498,PMC6342327,Tanespimycin,max,,-,,
+1051,PMC2933888,Lithocholic acid,avg,100,U,,
+1051,PMC2933888,Lithocholic acid,max,,-,,
+1342,PMC3437301,Apple extract,avg,28.5,N,,0
+1342,PMC3437301,Apple extract,max,,-,,
+2126,PMC5806691,Spermine,avg,14,U,,
+2126,PMC5806691,Spermine,max,,-,,
+1589,PMC3942739,Cranberry extract,avg,12.8,N,,1
+1589,PMC3942739,Cranberry extract,max,,-,,
+1306,PMC3348514,Rapamycin,avg,19,U,,
+1306,PMC3348514,Rapamycin,max,,-,,
+2648,PMC6694850,Epigallocatechin-3-gallate,avg,12.85,N,,0
+2648,PMC6694850,Epigallocatechin-3-gallate,max,,-,,
+3295,PMC8009673,Selenomethionine ,avg,,-,,
+3295,PMC8009673,Selenomethionine ,max,62,U,,
+2723,PMC6961767,Lovastin,avg,12.96,N,,1
+2723,PMC6961767,Lovastin,max,,-,,
+2202,PMC5507676,Mifepristone,avg,67.1,N,,0
+2202,PMC5507676,Mifepristone,max,,-,,
+2249,PMC5595674,Alpha‐linolenic acid,avg,10.49,N,,0
+2249,PMC5595674,Alpha‐linolenic acid,max,4.35,N,,0
+1233,PMC3218048,Baicalein,avg,36.7,N,,0
+1233,PMC3218048,Baicalein,max,52,U,,
+2293,PMC5728442,Terreic acid,avg,15,U,,
+2293,PMC5728442,Terreic acid,max,,-,,

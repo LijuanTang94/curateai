@@ -4,6 +4,9 @@ data/*
 !data/dev30.csv
 !data/sample150.csv
 !data/sample150_meta.json
+# 分层表和探针清单只由 gold 和原文生成，跑 agent 前提交（ANALYSIS_PLAN 第 2、6 节）；改过的论文本身不提交
+!data/*_strata.csv
+!data/*_probe.csv
 
 # Claude 的第三方标注：两人独立标完 dev_practice 之前不能看
 annotation/sealed/

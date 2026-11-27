@@ -1,0 +1,301 @@
+row_id,pmcid,compound_name,field,gold,layer,where,occurrences
+1117,PMC3032517,Resveratrol,avg,11,U,,
+1117,PMC3032517,Resveratrol,max,11.5,N,,0
+1794,PMC4328591,Glutamate,avg,-8,U,,
+1794,PMC4328591,Glutamate,max,,-,,
+984,PMC2786175,Rapamycin,avg,13,U,,
+984,PMC2786175,Rapamycin,max,14,U,,
+1181,PMC3135594,Naphthazarin,avg,14,U,,
+1181,PMC3135594,Naphthazarin,max,8,U,,
+3256,PMC7681050,MitoQ,avg,2,U,,
+3256,PMC7681050,MitoQ,max,2,U,,
+2015,PMC4835580,Paraquat,avg,-41.4,B,Supplementary file mmc2.xlsx > sheet Sheet1,1
+2015,PMC4835580,Paraquat,max,,-,,
+2445,PMC6171454,Beta-santalol,avg,4.64,B,Supplementary file RA-008-C8RA05195J-s001.pdf,2
+2445,PMC6171454,Beta-santalol,max,8.33,N,,0
+1531,PMC3954939,17‐alpha‐estradiol,avg,12,U,,
+1531,PMC3954939,17‐alpha‐estradiol,max,5,U,,
+3399,PMC10828146,Astaxanthin,avg,3,U,,
+3399,PMC10828146,Astaxanthin,max,-1,U,,
+2086,PMC5032694,Salicylamine,avg,56,U,,
+2086,PMC5032694,Salicylamine,max,,-,,
+2084,PMC5065615,Hydralazine,avg,9.01,N,,0
+2084,PMC5065615,Hydralazine,max,0,U,,
+1153,PMC3135594,Plumbagin,avg,-23,U,,
+1153,PMC3135594,Plumbagin,max,,-,,
+2173,PMC5179547,Quercetin,avg,-12,U,,
+2173,PMC5179547,Quercetin,max,-13.84,N,,0
+2110,PMC5061323,Genistein,avg,61.5,N,,0
+2110,PMC5061323,Genistein,max,-15.64,N,,0
+2539,PMC6548519,KC03,avg,-7,U,,
+2539,PMC6548519,KC03,max,,-,,
+2542,PMC6548519,JJH322,avg,1,U,,
+2542,PMC6548519,JJH322,max,,-,,
+3343,PMC8216986,Quercetin,avg,20.88,N,,0
+3343,PMC8216986,Quercetin,max,,-,,
+2797,PMC7710304,Canagliflozin,avg,14,U,,
+2797,PMC7710304,Canagliflozin,max,9,U,,
+1634,PMC4070918,Caffeic acid phenethylester,avg,9,U,,
+1634,PMC4070918,Caffeic acid phenethylester,max,17,U,,
+1170,PMC3135594,Plumbagin,avg,3,U,,
+1170,PMC3135594,Plumbagin,max,5,U,,
+1518,PMC3955372,4-phenyl-3-furoxancarbonitrile,avg,30,U,,
+1518,PMC3955372,4-phenyl-3-furoxancarbonitrile,max,,-,,
+1112,PMC3104016,Diallyl trisulfide,avg,13,U,,
+1112,PMC3104016,Diallyl trisulfide,max,,-,,
+2707,PMC6925072,NP1,avg,34.4,N,,0
+2707,PMC6925072,NP1,max,,-,,
+1933,PMC4741552,Epigallocatechin-3-gallate,avg,15.7,N,,0
+1933,PMC4741552,Epigallocatechin-3-gallate,max,,-,,
+2612,PMC6459000,Monorden,avg,24.55,N,,0
+2612,PMC6459000,Monorden,max,,-,,
+1899,PMC4463769,Sodium butyrate,avg,14.6,N,,0
+1899,PMC4463769,Sodium butyrate,max,9.1,N,,0
+2623,PMC6600480,Cyclic adenosine monophosphate,avg,-1,U,,
+2623,PMC6600480,Cyclic adenosine monophosphate,max,,-,,
+3315,PMC8001597,"6,7-Dihydroxyflavone",avg,-1.29,B,Supplementary file antioxidants-10-00438-s001.pdf,1
+3315,PMC8001597,"6,7-Dihydroxyflavone",max,,-,,
+1511,PMC3955372,Chlorprothixene hydrochloride,avg,33,U,,
+1511,PMC3955372,Chlorprothixene hydrochloride,max,,-,,
+1454,PMC3824538,N-(3-(aminomethyl)benzyl)acetamidine,avg,3,U,,
+1454,PMC3824538,N-(3-(aminomethyl)benzyl)acetamidine,max,13,U,,
+1365,PMC3473082,Metformin,avg,0,U,,
+1365,PMC3473082,Metformin,max,,-,,
+1928,PMC4637296,Aspirin,avg,32.7,A,RESULTS > Effects of NSAIDs on longevity,1
+1928,PMC4637296,Aspirin,max,,-,,
+2770,PMC7422489,Naringin,avg,23,U,,
+2770,PMC7422489,Naringin,max,,-,,
+1457,PMC3824538,Pyrrolidine dithiocarbamate,avg,10,U,,
+1457,PMC3824538,Pyrrolidine dithiocarbamate,max,,-,,
+3354,PMC8282788,Acivicin,avg,1.46,B,Supplementary file 41467_2021_24634_MOESM1_ESM.docx > table 2,5
+3354,PMC8282788,Acivicin,max,,-,,
+2101,PMC5242296,N-acetyl-L-cysteine,avg,12.53,N,,0
+2101,PMC5242296,N-acetyl-L-cysteine,max,12,U,,
+1688,PMC4270464,Ibuprofen,avg,10.51,N,,0
+1688,PMC4270464,Ibuprofen,max,,-,,
+1411,PMC3610087,Phosphatidylinositol ether lipid analogue 6,avg,10,U,,
+1411,PMC3610087,Phosphatidylinositol ether lipid analogue 6,max,,-,,
+1774,PMC4328591,Leucine,avg,6,U,,
+1774,PMC4328591,Leucine,max,,-,,
+1291,PMC3319906,Quercetin,avg,10,U,,
+1291,PMC3319906,Quercetin,max,,-,,
+1815,PMC4328591,Cysteine,avg,16,U,,
+1815,PMC4328591,Cysteine,max,,-,,
+2786,PMC7479145,Inositol,avg,26,U,,
+2786,PMC7479145,Inositol,max,20,U,,
+2383,PMC6054938,3-methylxanthine,avg,0.93,B,Table 3,2
+2383,PMC6054938,3-methylxanthine,max,,-,,
+1426,PMC3663447,Doxycycline,avg,17.6,N,,0
+1426,PMC3663447,Doxycycline,max,,-,,
+3382,PMC10630957,Taurine,avg,10,U,,
+3382,PMC10630957,Taurine,max,,-,,
+3313,PMC8001597,6-Hydroxyflavone,avg,0.57,B,Supplementary file antioxidants-10-00438-s001.pdf,1
+3313,PMC8001597,6-Hydroxyflavone,max,,-,,
+3323,PMC8001597,Baicalein,avg,4.4,B,Supplementary file antioxidants-10-00438-s001.pdf,2
+3323,PMC8001597,Baicalein,max,,-,,
+1532,PMC3832670,GYY4137,avg,20.9,N,,0
+1532,PMC3832670,GYY4137,max,,-,,
+2390,PMC6260907,5-octanoyl salicylic acid,avg,18.3,N,,0
+2390,PMC6260907,5-octanoyl salicylic acid,max,11.53,N,,0
+2502,PMC6413665,INT-767d (FXR/TGR5 agonist),avg,-3,U,,
+2502,PMC6413665,INT-767d (FXR/TGR5 agonist),max,-4,U,,
+2328,PMC5770640,Luteolin,avg,17.65,N,,0
+2328,PMC5770640,Luteolin,max,14.82,N,,0
+1950,PMC4621483,Sorbitol,avg,32.7,N,,1
+1950,PMC4621483,Sorbitol,max,,-,,
+1250,PMC3282711,SB203580,avg,30.3,B,Table 1,1
+1250,PMC3282711,SB203580,max,,-,,
+3255,PMC7681050,MitoQ,avg,-2,U,,
+3255,PMC7681050,MitoQ,max,1,U,,
+2385,PMC6054938,Xanthine,avg,0.82,B,Table 3,2
+2385,PMC6054938,Xanthine,max,,-,,
+1530,PMC3954939,17‐alpha‐estradiol,avg,0,U,,
+1530,PMC3954939,17‐alpha‐estradiol,max,0,U,,
+2745,PMC7253371,Obeticholic acid,avg,5.49,N,,0
+2745,PMC7253371,Obeticholic acid,max,,-,,
+2215,PMC5635830,Colanic acid,avg,6,U,,
+2215,PMC5635830,Colanic acid,max,,-,,
+1985,PMC4761713,Glucose,avg,-5.88,N,,0
+1985,PMC4761713,Glucose,max,12.5,N,,0
+965,PMC3044489,Resveratrol,avg,-0.5,A,2. Materials and Methods > 2.1 Measurement of lifespan and reproduction,3
+965,PMC3044489,Resveratrol,max,3.7,N,,0
+1304,PMC3328794,HuminFeed,avg,12.5,N,,1
+1304,PMC3328794,HuminFeed,max,,-,,
+1290,PMC3319906,Tannic acid,avg,18,U,,
+1290,PMC3319906,Tannic acid,max,,-,,
+3280,PMC7880325,Sulforaphane,avg,13.31,A,RESULTS > Sulforaphane prolongs longevity,1
+3280,PMC7880325,Sulforaphane,max,,-,,
+1428,PMC3663447,Doxycycline,avg,23.7,N,,0
+1428,PMC3663447,Doxycycline,max,,-,,
+2097,PMC5242296,Paraquat,avg,23.73,N,,0
+2097,PMC5242296,Paraquat,max,30.77,N,,0
+927,PMC2565500,Ethosuximide,avg,21.11,N,,0
+927,PMC2565500,Ethosuximide,max,,-,,
+2583,PMC6548519,JW1039,avg,6,U,,
+2583,PMC6548519,JW1039,max,,-,,
+1580,PMC3922952,Rhodiola rosea extract,avg,-11.9,B,Table 1,1
+1580,PMC3922952,Rhodiola rosea extract,max,-16.4,N,,0
+3261,PMC7681050,17-dimethylaminoethylamino-17-demethoxygeldanamycin hydrochloride,avg,-4,U,,
+3261,PMC7681050,17-dimethylaminoethylamino-17-demethoxygeldanamycin hydrochloride,max,-2,U,,
+2226,PMC5635830,Colanic acid,avg,20,U,,
+2226,PMC5635830,Colanic acid,max,,-,,
+3385,PMC10828146,SG1002 (hydrogen sulfide donor),avg,1,U,,
+3385,PMC10828146,SG1002 (hydrogen sulfide donor),max,4,U,,
+2369,PMC6026643,Thapsigargin,avg,9.6,A,Results > The Specific SERCA Inhibitor Thapsigargin Extends C. elegans Lifespan at Low Concentrations,3
+2369,PMC6026643,Thapsigargin,max,,-,,
+1312,PMC3551771,"3,4-dihydroxybenzaldehyde",avg,23,U,,
+1312,PMC3551771,"3,4-dihydroxybenzaldehyde",max,,-,,
+1466,PMC3955372,Vinpocetine,avg,15,U,,
+1466,PMC3955372,Vinpocetine,max,,-,,
+948,PMC3044489,Resveratrol,avg,-5.6,N,,0
+948,PMC3044489,Resveratrol,max,10.2,N,,0
+2463,PMC6236260,Selenocysteine,avg,6.93,N,,0
+2463,PMC6236260,Selenocysteine,max,,-,,
+1462,PMC4103430,Resveratrol,avg,-6.5,N,,0
+1462,PMC4103430,Resveratrol,max,,-,,
+2017,PMC4830245,Chlorophyll,avg,11.18,B,Table 1,1
+2017,PMC4830245,Chlorophyll,max,,-,,
+2234,PMC5519035,Chlorophytum borivilianum  extract,avg,23,U,,
+2234,PMC5519035,Chlorophytum borivilianum  extract,max,,-,,
+1108,PMC2998438,Paraquat,avg,58,U,,
+1108,PMC2998438,Paraquat,max,48,U,,
+1855,PMC4406675,Rifampicin,avg,34.8,N,,0
+1855,PMC4406675,Rifampicin,max,,-,,
+1994,PMC4789167,Potassium Chloride,avg,23.23,N,,0
+1994,PMC4789167,Potassium Chloride,max,31.58,N,,0
+1260,PMC3282711,Erbstatin analog,avg,18,U,,
+1260,PMC3282711,Erbstatin analog,max,,-,,
+1418,PMC3651519,Bezafibrate,avg,13,U,,
+1418,PMC3651519,Bezafibrate,max,,-,,
+1695,PMC4267107,Pomegrenate juice,avg,18,U,,
+1695,PMC4267107,Pomegrenate juice,max,,-,,
+1593,PMC3988823,D-glucosamine,avg,0,U,,
+1593,PMC3988823,D-glucosamine,max,,-,,
+2614,PMC6517414,Anisomycin,avg,-4.7,N,,0
+2614,PMC6517414,Anisomycin,max,-3.2,N,,0
+1266,PMC3449239,Ferric ammonium citrate,avg,-23.16,N,,1
+1266,PMC3449239,Ferric ammonium citrate,max,,-,,
+2274,PMC5635249,Epigallocatechin-3-gallate,avg,16.6,N,,0
+2274,PMC5635249,Epigallocatechin-3-gallate,max,3.14,N,,0
+1321,PMC3403692,Cynomorium songaricum extract,avg,15.3,N,,0
+1321,PMC3403692,Cynomorium songaricum extract,max,,-,,
+2717,PMC6988715,Beta-guanidinopropionic acid,avg,-16.82,N,,0
+2717,PMC6988715,Beta-guanidinopropionic acid,max,,-,,
+1299,PMC3319906,Quercetin,avg,-7,U,,
+1299,PMC3319906,Quercetin,max,,-,,
+2281,PMC5675679,Minocycline,avg,15.6,A,RESULTS > Minocycline feeding extends lifespan in both Canton S and w1118 Drosophila strains,1
+2281,PMC5675679,Minocycline,max,,-,,
+2600,PMC6516426,Inulin,avg,1,U,,
+2600,PMC6516426,Inulin,max,1,U,,
+1995,PMC4789167,Sodium Chloride,avg,40.53,N,,0
+1995,PMC4789167,Sodium Chloride,max,44.44,N,,0
+1924,PMC4564082,Cordyceps sinensis oral liquid,avg,32,U,,
+1924,PMC4564082,Cordyceps sinensis oral liquid,max,15.4,N,,0
+971,PMC3044489,Resveratrol,avg,-25.3,N,,0
+971,PMC3044489,Resveratrol,max,-9.5,N,,0
+2481,PMC6257811,Minocycline,avg,33,U,,
+2481,PMC6257811,Minocycline,max,,-,,
+2404,PMC6188487,N-acetyl-L-cysteine,avg,31,U,,
+2404,PMC6188487,N-acetyl-L-cysteine,max,7.6,B,Supplementary file aging-10-101561-s002.pdf,14
+2223,PMC5635830,Colanic acid,avg,24,U,,
+2223,PMC5635830,Colanic acid,max,,-,,
+2689,PMC6925072,Thioflavin T,avg,75,U,,
+2689,PMC6925072,Thioflavin T,max,,-,,
+1981,PMC4761713,Glucose,avg,37.5,N,,0
+1981,PMC4761713,Glucose,max,7.14,N,,0
+2083,PMC5065615,Naproxen,avg,13.93,N,,0
+2083,PMC5065615,Naproxen,max,5.56,N,,0
+2350,PMC5841413,Tert-butyl hydroperoxide,avg,18.3,N,,1
+2350,PMC5841413,Tert-butyl hydroperoxide,max,,-,,
+2458,PMC6171454,Sandalwood oil,avg,26.36,B,Supplementary file RA-008-C8RA05195J-s001.pdf,2
+2458,PMC6171454,Sandalwood oil,max,34.78,N,,0
+1252,PMC3282711,Quercetin dihydrate,avg,23,U,,
+1252,PMC3282711,Quercetin dihydrate,max,,-,,
+1377,PMC3473082,Metformin,avg,-22,U,,
+1377,PMC3473082,Metformin,max,,-,,
+2018,PMC4830245,Chlorophyll,avg,13.9,B,Table 1,1
+2018,PMC4830245,Chlorophyll,max,,-,,
+1679,PMC4309393,Cinnamon extract,avg,37,U,,
+1679,PMC4309393,Cinnamon extract,max,,-,,
+2336,PMC5770640,Naringin,avg,6.95,N,,0
+2336,PMC5770640,Naringin,max,-0.68,N,,0
+2778,PMC8508957,Alpha-ketoglutarate,avg,6,U,,
+2778,PMC8508957,Alpha-ketoglutarate,max,9,U,,
+3365,PMC9741502,Syringaresinol,avg,-2,U,,
+3365,PMC9741502,Syringaresinol,max,-1,U,,
+3389,PMC10828146,Meclizine,avg,3,U,,
+3389,PMC10828146,Meclizine,max,1,U,,
+1555,PMC4032600,Rapamycin,avg,13,U,,
+1555,PMC4032600,Rapamycin,max,8,U,,
+2640,PMC6589324,Cucurbitacin B,avg,38.13,N,,0
+2640,PMC6589324,Cucurbitacin B,max,,-,,
+2102,PMC5242296,N-acetyl-L-cysteine,avg,9.07,N,,0
+2102,PMC5242296,N-acetyl-L-cysteine,max,20,U,,
+1592,PMC3988823,D-glucosamine,avg,,-,,
+1592,PMC3988823,D-glucosamine,max,,-,,
+1323,PMC3403692,Cynomorium songaricum extract,avg,3.7,N,,0
+1323,PMC3403692,Cynomorium songaricum extract,max,,-,,
+2394,PMC6188487,N-acetyl-L-cysteine,avg,3.7,B,Supplementary file aging-10-101561-s002.pdf,12
+2394,PMC6188487,N-acetyl-L-cysteine,max,1.6,B,Supplementary file aging-10-101561-s002.pdf,52
+2322,PMC5834582,Pravastatin,avg,7.5,N,,0
+2322,PMC5834582,Pravastatin,max,,-,,
+2787,PMC7479145,IP6,avg,10,U,,
+2787,PMC7479145,IP6,max,12,U,,
+2692,PMC6925072,Resveratrol,avg,5.36,N,,0
+2692,PMC6925072,Resveratrol,max,,-,,
+1891,PMC4449467,N-acetyl-L-cysteine,avg,6.1,B,Table 1,1
+1891,PMC4449467,N-acetyl-L-cysteine,max,9.5,N,,0
+1118,PMC3082008,Eicosapentaenoic acid,avg,-20.37,N,,0
+1118,PMC3082008,Eicosapentaenoic acid,max,,-,,
+3358,PMC8688144,Procyanidin C1,avg,9,U,,
+3358,PMC8688144,Procyanidin C1,max,,-,,
+1942,PMC4624075,Vitexin,avg,8,U,,
+1942,PMC4624075,Vitexin,max,5.3,N,,0
+2318,PMC5766080,Torin 1,avg,59.09,N,,0
+2318,PMC5766080,Torin 1,max,0,U,,
+1221,PMC3288696,Rosa damascena extract,avg,31.7,N,,0
+1221,PMC3288696,Rosa damascena extract,max,13,U,,
+2011,PMC4850359,Lithium Chloride,avg,23,U,,
+2011,PMC4850359,Lithium Chloride,max,13.5,A,Salt,2
+2443,PMC6197652,Fisetin,avg,10,U,,
+2443,PMC6197652,Fisetin,max,6,U,,
+2748,PMC7287109,FW1256,avg,16.94,N,,0
+2748,PMC7287109,FW1256,max,,-,,
+1951,PMC4621483,Sorbitol,avg,17.9,N,,1
+1951,PMC4621483,Sorbitol,max,,-,,
+1324,PMC3403692,Cynomorium songaricum extract,avg,2.2,N,,0
+1324,PMC3403692,Cynomorium songaricum extract,max,,-,,
+2262,PMC5579318,Selenocysteine,avg,24.34,N,,0
+2262,PMC5579318,Selenocysteine,max,10.52,N,,0
+3375,PMC9741502,"(R/S)-1,3-butanediol",avg,1,U,,
+3375,PMC9741502,"(R/S)-1,3-butanediol",max,4,U,,
+2673,PMC6974710,Berberine,avg,16,U,,
+2673,PMC6974710,Berberine,max,,-,,
+1552,PMC4032600,Rapamycin,avg,26,U,,
+1552,PMC4032600,Rapamycin,max,11,U,,
+1410,PMC3610087,Phosphatidylinositol ether lipid analogue 24 ,avg,14,U,,
+1410,PMC3610087,Phosphatidylinositol ether lipid analogue 24 ,max,,-,,
+2363,PMC6008442,L2-Cmu (IGF-1R antagonist),avg,9,U,,
+2363,PMC6008442,L2-Cmu (IGF-1R antagonist),max,0,U,,
+3422,PMC11291288,X203 (anti-IL-11),avg,22,U,,
+3422,PMC11291288,X203 (anti-IL-11),max,,-,,
+2400,PMC6188487,N-acetyl-L-cysteine,avg,5.6,B,Supplementary file aging-10-101561-s002.pdf,16
+2400,PMC6188487,N-acetyl-L-cysteine,max,4.7,B,Supplementary file aging-10-101561-s002.pdf,10
+2013,PMC4850359,Lithium Chloride,avg,18,U,,
+2013,PMC4850359,Lithium Chloride,max,18,U,,
+2453,PMC6171454,Alpha-santalol,avg,4.33,A,Results and discussion > EISO triggers the ERK-MAPK mediated SKN-1 dependent pathway to exert the protective effect,2
+2453,PMC6171454,Alpha-santalol,max,0,U,,
+1423,PMC3663447,Rapamycin,avg,20.6,N,,0
+1423,PMC3663447,Rapamycin,max,,-,,
+2166,PMC5179547,Epicatechin,avg,-3.78,N,,0
+2166,PMC5179547,Epicatechin,max,-4.48,N,,0
+2508,PMC6413665,Acarbose,avg,11,U,,
+2508,PMC6413665,Acarbose,max,11,U,,
+1854,PMC4406675,Rifampicin,avg,37.9,N,,0
+1854,PMC4406675,Rifampicin,max,,-,,
+1664,PMC4631105,Nordihydroguaiaretic acid,avg,12,U,,
+1664,PMC4631105,Nordihydroguaiaretic acid,max,0,U,,
+1405,PMC3593131,Fish oil,avg,9.6,N,,1
+1405,PMC3593131,Fish oil,max,,-,,
+1628,PMC4055904,Fluvastatin,avg,14,U,,
+1628,PMC4055904,Fluvastatin,max,,-,,

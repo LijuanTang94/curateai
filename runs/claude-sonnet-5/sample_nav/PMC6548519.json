@@ -1,0 +1,61 @@
+{
+ "pmcid": "PMC6548519",
+ "fed_pmcid": "PMC6548519",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 339998,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 14,
+   "search": 4,
+   "python": 9
+  },
+  "n_tool_calls": 28,
+  "items_opened": [
+   "f02",
+   "f06",
+   "s06",
+   "s09",
+   "s17",
+   "x03",
+   "x04",
+   "x05",
+   "x06",
+   "x07",
+   "x08",
+   "x09",
+   "x10",
+   "x14"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "JZL184_50 [24.72, 790, 18.59, 788, 32.97]\nJZL184_25 [24.12, 582, 17.78, 551, 35.62]\nJZL184_10 [23.27, 764, 18.96, 773, 22.71]\nJZL184_5 [20.03, 426, 20.47, 422, -2.13]\nJZL184_2.5 [18.2, 304, 20.01, 357, -9.08]\nJZL184_1 [18.1, 373, 19.92, 379, -9.12]\nJZL184_0.5 [17.4, 427, 20.36, 444, -14.55]\nJZL184_0.1 [16.41, 291, 20.02, 298, -18.04]\nJZL184_0.01 [16.89, 339, 20.54, 363, -17.78]\nJZL184_0.001 [17.8, 191, 21.88, 222, -18.65]",
+   "JZL184_50 45.26 790\nJZL184_25 46.2 582\nJZL184_10 38.24 764\nJZL184_5 21.34 426\nJZL184_2.5 11.48 304\nJZL184_1 8.65 373\nJZL184_0.5 6.45 427\nJZL184_0.1 -1.1 291\nJZL184_0.01 2.62 339\nJZL184_0.001 2.23 191",
+   "ABC23_50 20.43 200 200\nABC28_50 21.5 200 200\nABC63_50 26.34 185 185\nALC1_50 -4.83 540 540\nALC3_50 -6.79 479 479\nALC6_50 0.47 276 276\nWWL154_50 27.24 381 381\nURB597_50 6.14 282 282\nCL01_50 39.99 258 258",
+   "L1 54.8 216\nL2_3 61.19 215\nL4 60.47 156\nDay1 46.59 432\nDay2 7.52 215\nDay3 -11.7 196\nDay4 -7.09 231\nDay5 -3.37 344",
+   "hsf-1 9.83 182\neat-2 0.77 205\nxbp-1 0.95 208\ndaf-16 29.25 179\nhif-1 33.57 220\nglp-1_noFUDR -1.5 131\nglp-1_FUDR 0.72 157",
+   "faah4del_JZL184 33.97 1274\ny53f4b18del_JZL184 41.11 223\ndoubledel_JZL184 19.43 185\nN2_JZL184_cohort20 47.74 1504",
+   "90\n90\nsaved",
+   "76016\n[{\"compound\": \"KT140\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"50 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (single-trial primary SH-inhibitor lifespan screen; compound administered on day 1 of adulthood)\", \"mean_lifespan_change_percent\": \"26\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Dataset 2, sheet 'Inhibitor screen results'] row: N2 | KT140 | 50 | mean lifespan 19.22 days | n=143 | % change in lifespan = 26 | log-rank p=5.76e-05 | experiment 2; matched DMSO control (experiment 2): mean lifespan 15.21 days, n=121\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"Value from a single replicate experiment (no independent repeats reported for this compound in the screen).\"}, {\"compound\": \"BIA 10-2639\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"50 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (single-trial primary SH-inhibitor lifespan screen; compound administered on day 1 of adulthood)\", \"mean_lifespan_change_percent\": \"22\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Dataset 2, sheet 'Inhibitor screen results'] row: N2 | BIA 10-2639 | 50 | mean lifespan 13.77 days | n=92 | % change in lifespan = 22 | log-rank p=0.0061654 | experiment 24; matched DMSO control (experiment 24): mean lifespan 11.27 days, n=49\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"Value from a single replicate experiment (no independent repeats reported for this compound in the screen).\"}, {\"compound\": \"ABC26\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"50 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (single-trial primary SH-inhibitor lifespan screen; compound administered on day 1 of adulthood)\", \"mean_lifespan_change_percent\": \"22\",",
+   "38\n29758"
+  ],
+  "submit_attempts": 0,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

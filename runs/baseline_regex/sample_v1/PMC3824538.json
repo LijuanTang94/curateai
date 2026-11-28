@@ -1,0 +1,110 @@
+{
+ "pmcid": "PMC3824538",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "N-(3-(aminomethyl)benzyl)acetamidine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "3 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "N-(3-(aminomethyl)benzyl)acetamidine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "0.3 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "N-(3-(aminomethyl)benzyl)acetamidine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "0.03 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "N-(3-(aminomethyl)benzyl)acetamidine",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "3 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pyrrolidine dithiocarbamate",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "125 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pyrrolidine dithiocarbamate",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "12.5 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pyrrolidine dithiocarbamate",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "1.25 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pyrrolidine dithiocarbamate",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "125 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

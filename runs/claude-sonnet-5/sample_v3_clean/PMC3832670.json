@@ -1,0 +1,337 @@
+{
+ "pmcid": "PMC3832670",
+ "fed_pmcid": "PMC3832670",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 44946,
+ "truncated": false,
+ "prompt_tokens": 52965,
+ "seconds": 177.3,
+ "output_tokens": 17288,
+ "cost_usd": 0.3170694,
+ "json_complete": true,
+ "n_rows_raw": 22,
+ "verification": {
+  "rows_checked": 22,
+  "rows_failed": 3,
+  "problems": [
+   [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.18265340000000002,
+  "retry_rows_returned": 3,
+  "rows_still_failing": 3
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); Trial 1 of 4 trials\", \"mean_lifespan_change_percent\": \"16.3\", \"median_lifespan_change_percent\": \"15.4\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Normal Condition (no stress), Trial 1: Mean Lifespan \\u00b1SEM (days) -GYY4137 13.5 \\u00b1 0.3, +GYY4137 15.7 \\u00b1 0.33; Median 13 vs 15'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); Trial 2 of 4 trials\", \"mean_lifespan_change_percent\": \"28.2\", \"median_lifespan_change_percent\": \"23.1\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Normal Condition (no stress), Trial 2: Mean Lifespan \\u00b1SEM (days) -GYY4137 13.1 \\u00b1 0.4, +GYY4137 16.8 \\u00b1 0.3; Median 13 vs 16'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); Trial 3 of 4 trials\", \"mean_lifespan_change_percent\": \"25.9\", \"median_lifespan_change_percent\": \"33.3\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Normal Condition (no stress), Trial 3: Mean Lifespan \\u00b1SEM (days) -GYY4137 11.6 \\u00b1 0.5, +GYY4137 14.6 \\u00b1 0.4; Median 12 vs 16'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); Trial 4 of 4 trials\", \"mean_lifespan_change_percent\": \"13.2\", \"median_lifespan_change_percent\": \"16.7\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Normal Condition (no stress), Trial 4: Mean Lifespan \\u00b1SEM (days) -GYY4137 12.1 \\u00b1 0.02, +GYY4137 13.7 \\u00b1 0.2; Median 12 vs 14'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Oxidative stress (H2O2 0.8 mM) challenge; Trial 1 of 4 trials\", \"mean_lifespan_change_percent\": \"16.7\", \"median_lifespan_change_percent\": \"14.3\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Oxidative stress (H2O2 0.8 mM), Trial 1 +H2O2: Mean Lifespan \\u00b1SEM (days) -GYY4137 10.8 \\u00b1 0.5, +GYY4137 12.6 \\u00b1 0.5; Median 10.5 vs 12'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Oxidative stress (H2O2 0.8 mM) challenge; Trial 2 of 4 trials\", \"mean_lifespan_change_percent\": \"35.8\", \"median_lifespan_change_percent\": \"33.3\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Oxidative stress (H2O2 0.8 mM), Trial 2 +H2O2: Mean Lifespan \\u00b1SEM (days) -GYY4137 10.6 \\u00b1 0.5, +GYY4137 14.4 \\u00b1 0.6; Median 10.5 vs 14'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Oxidative stress (H2O2 0.8 mM) challenge; Trial 3 of 4 trials\", \"mean_lifespan_change_percent\": \"26.4\", \"median_lifespan_change_percent\": \"18.2\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Oxidative stress (H2O2 0.8 mM), Trial 3 +H2O2: Mean Lifespan \\u00b1SEM (days) -GYY4137 11.0 \\u00b1 0.5, +GYY4137 13.9 \\u00b1 0.6; Median 11 vs 13'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Oxidative stress (H2O2 0.8 mM) challenge; Trial 4 of 4 trials\", \"mean_lifespan_change_percent\": \"34.0\", \"median_lifespan_change_percent\": \"30\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Oxidative stress (H2O2 0.8 mM), Trial 4 +H2O2: Mean Lifespan \\u00b1SEM (days) -GYY4137 10.6 \\u00b1 0.6, +GYY4137 14.2 \\u00b1 0.6; Median 10 vs 13'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"ER stress (Tunicamycin 10 \\u00b5g/ml) challenge; Trial 1 of 3 trials\", \"mean_lifespan_change_percent\": \"20.8\", \"median_lifespan_change_percent\": \"27.3\", \"average_lifespan_evidence\": \"[Table 1] 'N2 ER stress (Tunicamycin 10 \\u00b5g/ml), Trial 1 +Tunic: Mean Lifespan \\u00b1SEM (days) -GYY4137 12.0 \\u00b1 0.5, +GYY4137 14.5 \\u00b1 0.6; Median 11 vs 14'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"ER stress (Tunicamycin 10 \\u00b5g/ml) challenge; Trial 2 of 3 trials\", \"mean_lifespan_change_percent\": \"11.5\", \"median_lifespan_change_percent\": \"18.2\", \"average_lifespan_evidence\": \"[Table 1] 'N2 ER stress (Tunicamycin 10 \\u00b5g/ml), Trial 2 +Tunic: Mean Lifespan \\u00b1SEM (days) -GYY4137 12.2 \\u00b1 0.6, +GYY4137 13.6 \\u00b1 0.5; Median 11 vs 13'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"ER stress (Tunicamycin 10 \\u00b5g/ml) challenge; Trial 3 of 3 trials\", \"mean_lifespan_change_percent\": \"19.7\", \"median_lifespan_change_percent\": \"16.7\", \"average_lifespan_evidence\": \"[Table 1] 'N2 ER stress (Tunicamycin 10 \\u00b5g/ml), Trial 3 +Tunic: Mean Lifespan \\u00b1SEM (days) -GYY4137 12.2 \\u00b1 0.5, +GYY4137 14.6 \\u00b1 0.6; Median 12 vs 14'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Metal stress (Cadmium 100 \\u00b5M) challenge; Trial 1 of 4 trials\", \"mean_lifespan_change_percent\": \"-2.7\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Metal stress (Cadmium 100 \\u00b5M), Trial 1 +Cd: Mean Lifespan \\u00b1SEM (days) -GYY4137 7.3 \\u00b1 0.2, +GYY4137 7.1 \\u00b1 0.2; Median 7 vs 7'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Metal stress (Cadmium 100 \\u00b5M) challenge; Trial 2 of 4 trials\", \"mean_lifespan_change_percent\": \"2.7\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Metal stress (Cadmium 100 \\u00b5M), Trial 2 +Cd: Mean Lifespan \\u00b1SEM (days) -GYY4137 7.5 \\u00b1 0.2, +GYY4137 7.7 \\u00b1 0.2; Median 7 vs 7'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Metal stress (Cadmium 100 \\u00b5M) challenge; Trial 3 of 4 trials\", \"mean_lifespan_change_percent\": \"-3.9\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Metal stress (Cadmium 100 \\u00b5M), Trial 3 +Cd: Mean Lifespan \\u00b1SEM (days) -GYY4137 7.6 \\u00b1 0.2, +GYY4137 7.3 \\u00b1 0.2; Median 7 vs 7'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Metal stress (Cadmium 100 \\u00b5M) challenge; Trial 4 of 4 trials\", \"mean_lifespan_change_percent\": \"-4.1\", \"median_lifespan_change_percent\": \"-6.7\", \"average_lifespan_evidence\": \"[Table 1] 'N2 Metal stress (Cadmium 100 \\u00b5M), Trial 4 +Cd: Mean Lifespan \\u00b1SEM (days) -GYY4137 7.4 \\u00b1 0.2, +GYY4137 7.1 \\u00b1 0.2; Median 7.5 vs 7'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Thermal stress (37\\u00b0C, 7 hour heat shock); viability scored post-shock, not a full survival curve\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"cysl-2(ok3516)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); Trial 1 of 2 trials; compared to untreated cysl-2 mutant control\", \"mean_lifespan_change_percent\": \"18.3\", \"median_lifespan_change_percent\": \"9.1\", \"average_lifespan_evidence\": \"[Table 1] 'cysl-2 (ok3516), Trial 1 cysl-2: Mean Lifespan \\u00b1SEM (days) -GYY4137 10.9 \\u00b1 0.3, +GYY4137 12.9 \\u00b1 0.2; Median 11 vs 12'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"cysl-2(ok3516)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); Trial 2 of 2 trials; compared to untreated cysl-2 mutant control\", \"mean_lifespan_change_percent\": \"14.3\", \"median_lifespan_change_percent\": \"9.1\", \"average_lifespan_evidence\": \"[Table 1] 'cysl-2 (ok3516), Trial 2 cysl-2: Mean Lifespan \\u00b1SEM (days) -GYY4137 11.2 \\u00b1 0.2, +GYY4137 12.8 \\u00b1 0.2; Median 11 vs 12'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mgDf50)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); pooled data of 3 independent experiments\", \"mean_lifespan_change_percent\": \"-4.6\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Supplementary file pone.0080135.s003.docx, Table S2] 'daf-16 (mgDf50): Mean Lifespan \\u00b1SEM (days) -GYY4137 8.88 \\u00b1 0.19, +GYY4137 8.47 \\u00b1 0.18; Median 9 vs 9'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"sir-2.1(ok434)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); pooled data of 3 independent experiments\", \"mean_lifespan_change_percent\": \"-8.2\", \"median_lifespan_change_percent\": \"-7.7\", \"average_lifespan_evidence\": \"[Supplementary file pone.0080135.s003.docx, Table S2] 'sir-2.1 (ok434): Mean Lifespan \\u00b1SEM (days) -GYY4137 13.14 \\u00b1 0.20, +GYY4137 12.06 \\u00b1 0.16; Median 13 vs 12'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"skn-1(zu67)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); pooled data of 3 independent experiments\", \"mean_lifespan_change_percent\": \"-9.7\", \"median_lifespan_change_percent\": \"-7.7\", \"average_lifespan_evidence\": \"[Supplementary file pone.0080135.s003.docx, Table S2] 'skn-1 (zu67): Mean Lifespan \\u00b1SEM (days) -GYY4137 12.69 \\u00b1 0.24, +GYY4137 11.46 \\u00b1 0.24; Median 13 vs 12'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"jnk-1(gk7)\", \"dosage\": \"100 \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"Normal condition (no stress); pooled data of 3 independent experiments\", \"mean_lifespan_change_percent\": \"1.2\", \"median_lifespan_change_percent\": \"6.7\", \"average_lifespan_evidence\": \"[Supplementary file pone.0080135.s003.docx, Table S2] 'jnk-1 (gk7): Mean Lifespan \\u00b1SEM (days) -GYY4137 14.63 \\u00b1 0.39, +GYY4137 14.81 \\u00b1 0.38; Median 15 vs 16'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); Trial 1 of 4 trials",
+   "mean_lifespan_change_percent": "16.3",
+   "median_lifespan_change_percent": "15.4",
+   "average_lifespan_evidence": "[Table 1] 'N2 Normal Condition (no stress), Trial 1: Mean Lifespan ±SEM (days) -GYY4137 13.5 ± 0.3, +GYY4137 15.7 ± 0.33; Median 13 vs 15'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); Trial 2 of 4 trials",
+   "mean_lifespan_change_percent": "28.2",
+   "median_lifespan_change_percent": "23.1",
+   "average_lifespan_evidence": "[Table 1] 'N2 Normal Condition (no stress), Trial 2: Mean Lifespan ±SEM (days) -GYY4137 13.1 ± 0.4, +GYY4137 16.8 ± 0.3; Median 13 vs 16'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); Trial 3 of 4 trials",
+   "mean_lifespan_change_percent": "25.9",
+   "median_lifespan_change_percent": "33.3",
+   "average_lifespan_evidence": "[Table 1] 'N2 Normal Condition (no stress), Trial 3: Mean Lifespan ±SEM (days) -GYY4137 11.6 ± 0.5, +GYY4137 14.6 ± 0.4; Median 12 vs 16'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); Trial 4 of 4 trials",
+   "mean_lifespan_change_percent": "13.2",
+   "median_lifespan_change_percent": "16.7",
+   "average_lifespan_evidence": "[Table 1] 'N2 Normal Condition (no stress), Trial 4: Mean Lifespan ±SEM (days) -GYY4137 12.1 ± 0.02, +GYY4137 13.7 ± 0.2; Median 12 vs 14'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Oxidative stress (H2O2 0.8 mM) challenge; Trial 1 of 4 trials",
+   "mean_lifespan_change_percent": "16.7",
+   "median_lifespan_change_percent": "14.3",
+   "average_lifespan_evidence": "[Table 1] 'N2 Oxidative stress (H2O2 0.8 mM), Trial 1 +H2O2: Mean Lifespan ±SEM (days) -GYY4137 10.8 ± 0.5, +GYY4137 12.6 ± 0.5; Median 10.5 vs 12'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Oxidative stress (H2O2 0.8 mM) challenge; Trial 2 of 4 trials",
+   "mean_lifespan_change_percent": "35.8",
+   "median_lifespan_change_percent": "33.3",
+   "average_lifespan_evidence": "[Table 1] 'N2 Oxidative stress (H2O2 0.8 mM), Trial 2 +H2O2: Mean Lifespan ±SEM (days) -GYY4137 10.6 ± 0.5, +GYY4137 14.4 ± 0.6; Median 10.5 vs 14'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Oxidative stress (H2O2 0.8 mM) challenge; Trial 3 of 4 trials",
+   "mean_lifespan_change_percent": "26.4",
+   "median_lifespan_change_percent": "18.2",
+   "average_lifespan_evidence": "[Table 1] 'N2 Oxidative stress (H2O2 0.8 mM), Trial 3 +H2O2: Mean Lifespan ±SEM (days) -GYY4137 11.0 ± 0.5, +GYY4137 13.9 ± 0.6; Median 11 vs 13'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Oxidative stress (H2O2 0.8 mM) challenge; Trial 4 of 4 trials",
+   "mean_lifespan_change_percent": "34.0",
+   "median_lifespan_change_percent": "30",
+   "average_lifespan_evidence": "[Table 1] 'N2 Oxidative stress (H2O2 0.8 mM), Trial 4 +H2O2: Mean Lifespan ±SEM (days) -GYY4137 10.6 ± 0.6, +GYY4137 14.2 ± 0.6; Median 10 vs 13'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "ER stress (Tunicamycin 10 µg/ml) challenge; Trial 1 of 3 trials",
+   "mean_lifespan_change_percent": "20.8",
+   "median_lifespan_change_percent": "27.3",
+   "average_lifespan_evidence": "[Table 1] 'N2 ER stress (Tunicamycin 10 µg/ml), Trial 1 +Tunic: Mean Lifespan ±SEM (days) -GYY4137 12.0 ± 0.5, +GYY4137 14.5 ± 0.6; Median 11 vs 14'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "ER stress (Tunicamycin 10 µg/ml) challenge; Trial 2 of 3 trials",
+   "mean_lifespan_change_percent": "11.5",
+   "median_lifespan_change_percent": "18.2",
+   "average_lifespan_evidence": "[Table 1] 'N2 ER stress (Tunicamycin 10 µg/ml), Trial 2 +Tunic: Mean Lifespan ±SEM (days) -GYY4137 12.2 ± 0.6, +GYY4137 13.6 ± 0.5; Median 11 vs 13'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "ER stress (Tunicamycin 10 µg/ml) challenge; Trial 3 of 3 trials",
+   "mean_lifespan_change_percent": "19.7",
+   "median_lifespan_change_percent": "16.7",
+   "average_lifespan_evidence": "[Table 1] 'N2 ER stress (Tunicamycin 10 µg/ml), Trial 3 +Tunic: Mean Lifespan ±SEM (days) -GYY4137 12.2 ± 0.5, +GYY4137 14.6 ± 0.6; Median 12 vs 14'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Metal stress (Cadmium 100 µM) challenge; Trial 1 of 4 trials",
+   "mean_lifespan_change_percent": "-2.7",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 1] 'N2 Metal stress (Cadmium 100 µM), Trial 1 +Cd: Mean Lifespan ±SEM (days) -GYY4137 7.3 ± 0.2, +GYY4137 7.1 ± 0.2; Median 7 vs 7'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Metal stress (Cadmium 100 µM) challenge; Trial 2 of 4 trials",
+   "mean_lifespan_change_percent": "2.7",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 1, N2 Metal stress (Cadmium 100 µM)] 'Trial 2 +Cd | 7.5 ± 0.2 | 7.7 ± 0.2 | 7 | 7 | 0.4097b | 60/60'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Metal stress (Cadmium 100 µM) challenge; Trial 3 of 4 trials",
+   "mean_lifespan_change_percent": "-3.9",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 1, N2 Metal stress (Cadmium 100 µM)] 'Trial 3 +Cd | 7.6 ± 0.2 | 7.3 ± 0.2 | 7 | 7 | 0.4598b | 40/40'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Metal stress (Cadmium 100 µM) challenge; Trial 4 of 4 trials",
+   "mean_lifespan_change_percent": "-4.1",
+   "median_lifespan_change_percent": "-6.7",
+   "average_lifespan_evidence": "[Table 1] 'N2 Metal stress (Cadmium 100 µM), Trial 4 +Cd: Mean Lifespan ±SEM (days) -GYY4137 7.4 ± 0.2, +GYY4137 7.1 ± 0.2; Median 7.5 vs 7'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Thermal stress (37°C, 7 hour heat shock); viability scored post-shock, not a full survival curve",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "cysl-2(ok3516)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); Trial 1 of 2 trials; compared to untreated cysl-2 mutant control",
+   "mean_lifespan_change_percent": "18.3",
+   "median_lifespan_change_percent": "9.1",
+   "average_lifespan_evidence": "[Table 1] 'cysl-2 (ok3516), Trial 1 cysl-2: Mean Lifespan ±SEM (days) -GYY4137 10.9 ± 0.3, +GYY4137 12.9 ± 0.2; Median 11 vs 12'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "cysl-2(ok3516)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); Trial 2 of 2 trials; compared to untreated cysl-2 mutant control",
+   "mean_lifespan_change_percent": "14.3",
+   "median_lifespan_change_percent": "9.1",
+   "average_lifespan_evidence": "[Table 1] 'cysl-2 (ok3516), Trial 2 cysl-2: Mean Lifespan ±SEM (days) -GYY4137 11.2 ± 0.2, +GYY4137 12.8 ± 0.2; Median 11 vs 12'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf50)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); pooled data of 3 independent experiments",
+   "mean_lifespan_change_percent": "-4.6",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file pone.0080135.s003.docx, Table S2] 'daf-16 (mgDf50) | 8.88 ± 0.19 | 8.47 ± 0.18 | 9 | 9 | 0.2512 | 113/144'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "sir-2.1(ok434)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); pooled data of 3 independent experiments",
+   "mean_lifespan_change_percent": "-8.2",
+   "median_lifespan_change_percent": "-7.7",
+   "average_lifespan_evidence": "[Supplementary file pone.0080135.s003.docx, Table S2] 'sir-2.1 (ok434): Mean Lifespan ±SEM (days) -GYY4137 13.14 ± 0.20, +GYY4137 12.06 ± 0.16; Median 13 vs 12'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1(zu67)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); pooled data of 3 independent experiments",
+   "mean_lifespan_change_percent": "-9.7",
+   "median_lifespan_change_percent": "-7.7",
+   "average_lifespan_evidence": "[Supplementary file pone.0080135.s003.docx, Table S2] 'skn-1 (zu67): Mean Lifespan ±SEM (days) -GYY4137 12.69 ± 0.24, +GYY4137 11.46 ± 0.24; Median 13 vs 12'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137 (morpholin-4-ium 4-methoxyphenyl(morpholino)phosphinodithioate, a slow-releasing hydrogen sulfide donor)",
+   "species": "Caenorhabditis elegans",
+   "strain": "jnk-1(gk7)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress); pooled data of 3 independent experiments",
+   "mean_lifespan_change_percent": "1.2",
+   "median_lifespan_change_percent": "6.7",
+   "average_lifespan_evidence": "[Supplementary file pone.0080135.s003.docx, Table S2] 'jnk-1 (gk7): Mean Lifespan ±SEM (days) -GYY4137 14.63 ± 0.39, +GYY4137 14.81 ± 0.38; Median 15 vs 16'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "pmcid": "PMC11291288",
+ "fed_pmcid": "PMC11291288",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 476773,
+ "seconds": 76.9,
+ "prompt_tokens": 781736,
+ "output_tokens": 7360,
+ "cost_usd": 1.2311326000000002,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 3,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Anti-IL-11 antibody (X203); full name: anti-interleukin-11 neutralizing antibody, clone X203",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg/kg, monthly, intraperitoneal injection",
+   "sex": "Male",
+   "condition": "treatment started at 75 weeks of age and continued until death (late-life dosing); compared with IgG (clone 11E10) control antibody-treated mice",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "22.5",
+   "average_lifespan_evidence": "[Abstract] 'Treatment with anti-IL-11 from 75 weeks of age until death extends the median lifespan of male mice by 22.5% and of female mice by 25%.' [Main text, 'Inhibition of IL-11 extends lifespan'] 'significant extension of lifespan ... which was also apparent for males (median lifespan: wild-type, 130.3 weeks; X203, 159.6 weeks)' -> computed (159.6-130.3)/130.3*100 = 22.49%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "In the main text the male control group for the anti-IL11 therapeutic lifespan study is labelled 'wild-type' (130.3 weeks) rather than 'IgG', which appears to be a labelling inconsistency since this arm is the IgG-treated comparator group per Fig. 5d-f and Extended Data Table 7; mean and maximum lifespan values are not given in the paper."
+  },
+  {
+   "compound": "Anti-IL-11 antibody (X203); full name: anti-interleukin-11 neutralizing antibody, clone X203",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg/kg, monthly, intraperitoneal injection",
+   "sex": "Female",
+   "condition": "treatment started at 75 weeks of age and continued until death (late-life dosing); compared with IgG (clone 11E10) control antibody-treated mice",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "25.02",
+   "average_lifespan_evidence": "[Abstract] 'Treatment with anti-IL-11 from 75 weeks of age until death extends the median lifespan of male mice by 22.5% and of female mice by 25%.' [Main text, 'Inhibition of IL-11 extends lifespan'] 'Sex-specific analyses showed a significant extension of lifespan in females (median lifespan: IgG, 117.1 weeks; X203, 146.4 weeks)' -> computed (146.4-117.1)/117.1*100 = 25.02%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Mean and maximum lifespan values are not given in the paper; median value computed from text-stated IgG/X203 medians matches the abstract's rounded '25%' figure."
+  },
+  {
+   "compound": "Anti-IL-11 antibody (X203); full name: anti-interleukin-11 neutralizing antibody, clone X203",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg/kg, monthly, intraperitoneal injection",
+   "sex": "Mixed",
+   "condition": "treatment started at 75 weeks of age and continued until death (late-life dosing); sex-pooled analysis; compared with IgG (clone 11E10) control antibody-treated mice",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "28.7",
+   "average_lifespan_evidence": "[Main text, 'Inhibition of IL-11 extends lifespan'] 'Pooled analysis showed that mice receiving anti-IL-11 have significantly longer lifespans (median lifespan: IgG, 120.9 weeks; X203, 155.6 weeks).' -> computed (155.6-120.9)/120.9*100 = 28.70%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Mean and maximum lifespan values are not given in the paper for the pooled-sex comparison."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "male: 22.49\nfemale: 25.02\npooled: 28.7\nil11 pooled: 24.9\nil11 female: 24.73"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

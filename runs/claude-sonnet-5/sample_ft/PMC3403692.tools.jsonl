@@ -1,0 +1,2 @@
+{"i": 1, "t": 30.18, "ms": 30, "tool": "python", "args": {"code": "\ncontrol = 25.5\nd10 = 29.4\nd20 = 30.0\nd30 = 28.4\n\nfor name, val in [(\"10\", d10), (\"20\", d20), (\"30\", d30)]:\n    pct = (val - control) / control * 100\n    print(name, round(pct, 2))\n"}, "result_chars": 26, "limited": false, "result": "10 15.29\n20 17.65\n30 11.37"}
+{"i": 1, "t": 68.62, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 15}, "result_chars": 9, "limited": false, "result_head": "submitted"}

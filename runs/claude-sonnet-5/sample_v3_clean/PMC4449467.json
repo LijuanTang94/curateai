@@ -1,0 +1,104 @@
+{
+ "pmcid": "PMC4449467",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 25214,
+ "truncated": false,
+ "prompt_tokens": 44559,
+ "seconds": 63.2,
+ "output_tokens": 6839,
+ "cost_usd": 0.1789554,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": {
+  "rows_checked": 6,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type, CGC)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard NGM plates, 20\\u00b0C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 1st (original) experiment\", \"mean_lifespan_change_percent\": \"28.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 1st Experiment: Control (0 mM) Mean lifespan(day) = 11.1; NAC 1 mM Mean lifespan(day) = 14.2, p<0.001, % increase = 28.1\", \"maximum_lifespan_change_percent\": \"23.5\", \"maximum_lifespan_evidence\": \"[Table 1] 1st Experiment: Control (0 mM) Maximum lifespan(day) = 17; NAC 1 mM Maximum lifespan(day) = 21; computed (21-17)/17*100 = 23.5%\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type, CGC)\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard NGM plates, 20\\u00b0C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 1st (original) experiment\", \"mean_lifespan_change_percent\": \"27.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 1st Experiment: Control (0 mM) Mean lifespan(day) = 11.1; NAC 2 mM Mean lifespan(day) = 14.1, p<0.001, % increase = 27.1\", \"maximum_lifespan_change_percent\": \"17.6\", \"maximum_lifespan_evidence\": \"[Table 1] 1st Experiment: Control (0 mM) Maximum lifespan(day) = 17; NAC 2 mM Maximum lifespan(day) = 20; computed (20-17)/17*100 = 17.6%\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type, CGC)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard NGM plates, 20\\u00b0C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 1st (original) experiment\", \"mean_lifespan_change_percent\": \"30.5\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] / [Results] 1st Experiment: Control (0 mM) Mean lifespan(day) = 11.1; NAC 5 mM Mean lifespan(day) = 18.3, p<0.001, % increase = 30.5; text states 'The mean lifespan was extended up to 18.3 days with 5 mM NAC treatment...The effect of NAC on the longevity calculated using the mean lifespan of untreated and 5 mM NAC-treated worms was 30.5% (p<0.001, Table 1)'\", \"maximum_lifespan_change_percent\": \"47.1\", \"maximum_lifespan_evidence\": \"[Table 1] / [Results] 1st Experiment: Control (0 mM) Maximum lifespan(day) = 17; NAC 5 mM Maximum lifespan(day) = 25; text states 'maximum lifespan increased by 8 days'; computed (25-17)/17*100 = 47.1%\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type, CGC)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard NGM plates, 20\\u00b0C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 2nd (independent repeat) experiment\", \"mean_lifespan_change_percent\": \"5.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control (0 mM) Mean lifespan(day) = 14.2; NAC 1 mM Mean lifespan(day) = 14.9, p=0.215, % increase = 5.2\", \"maximum_lifespan_change_percent\": \"9.5\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control (0 mM) Maximum lifespan(day) = 21; NAC 1 mM Maximum lifespan(day) = 23; computed (23-21)/21*100 = 9.5%\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type, CGC)\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard NGM plates, 20\\u00b0C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 2nd (independent repeat) experiment\", \"mean_lifespan_change_percent\": \"6.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control (0 mM) Mean lifespan(day) = 14.2; NAC 2 mM Mean lifespan(day) = 15.0, p=0.211, % increase = 6.1\", \"maximum_lifespan_change_percent\": \"9.5\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control (0 mM) Maximum lifespan(day) = 21; NAC 2 mM Maximum lifespan(day) = 23; computed (23-21)/21*100 = 9.5%\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type, CGC)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard NGM plates, 20\\u00b0C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 2nd (independent repeat) experiment\", \"mean_lifespan_change_percent\": \"14.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control (0 mM) Mean lifespan(day) = 14.2; NAC 5 mM Mean lifespan(day) = 16.2, p=0.003, % increase = 14.6; text: 'An independent repeat experiment also showed a significant lifespan-extending effect following supplementation with 5 mM NAC (Table 1)'\", \"maximum_lifespan_change_percent\": \"19.0\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control (0 mM) Maximum lifespan(day) = 21; NAC 5 mM Maximum lifespan(day) = 25; computed (25-21)/21*100 = 19.0%\"}]}",
+ "experiments": [
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type, CGC)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard NGM plates, 20°C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 1st (original) experiment",
+   "mean_lifespan_change_percent": "28.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control (0 mM) Mean lifespan(day) = 11.1; NAC 1 mM Mean lifespan(day) = 14.2, p<0.001, % increase = 28.1",
+   "maximum_lifespan_change_percent": "23.5",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control (0 mM) Maximum lifespan(day) = 17; NAC 1 mM Maximum lifespan(day) = 21; computed (21-17)/17*100 = 23.5%"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type, CGC)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard NGM plates, 20°C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 1st (original) experiment",
+   "mean_lifespan_change_percent": "27.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control (0 mM) Mean lifespan(day) = 11.1; NAC 2 mM Mean lifespan(day) = 14.1, p<0.001, % increase = 27.1",
+   "maximum_lifespan_change_percent": "17.6",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control (0 mM) Maximum lifespan(day) = 17; NAC 2 mM Maximum lifespan(day) = 20; computed (20-17)/17*100 = 17.6%"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type, CGC)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard NGM plates, 20°C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 1st (original) experiment",
+   "mean_lifespan_change_percent": "30.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] / [Results] 1st Experiment: Control (0 mM) Mean lifespan(day) = 11.1; NAC 5 mM Mean lifespan(day) = 18.3, p<0.001, % increase = 30.5; text states 'The mean lifespan was extended up to 18.3 days with 5 mM NAC treatment...The effect of NAC on the longevity calculated using the mean lifespan of untreated and 5 mM NAC-treated worms was 30.5% (p<0.001, Table 1)'",
+   "maximum_lifespan_change_percent": "47.1",
+   "maximum_lifespan_evidence": "[Table 1] / [Results] 1st Experiment: Control (0 mM) Maximum lifespan(day) = 17; NAC 5 mM Maximum lifespan(day) = 25; text states 'maximum lifespan increased by 8 days'; computed (25-17)/17*100 = 47.1%"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type, CGC)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard NGM plates, 20°C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 2nd (independent repeat) experiment",
+   "mean_lifespan_change_percent": "5.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control (0 mM) Mean lifespan(day) = 14.2; NAC 1 mM Mean lifespan(day) = 14.9, p=0.215, % increase = 5.2",
+   "maximum_lifespan_change_percent": "9.5",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control (0 mM) Maximum lifespan(day) = 21; NAC 1 mM Maximum lifespan(day) = 23; computed (23-21)/21*100 = 9.5%"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type, CGC)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard NGM plates, 20°C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 2nd (independent repeat) experiment",
+   "mean_lifespan_change_percent": "6.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control (0 mM) Mean lifespan(day) = 14.2; NAC 2 mM Mean lifespan(day) = 15.0, p=0.211, % increase = 6.1",
+   "maximum_lifespan_change_percent": "9.5",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control (0 mM) Maximum lifespan(day) = 21; NAC 2 mM Maximum lifespan(day) = 23; computed (23-21)/21*100 = 9.5%"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type, CGC)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard NGM plates, 20°C, treatment started at 3-day-old adult stage, with 5-fluoro-2'-deoxyuridine; 2nd (independent repeat) experiment",
+   "mean_lifespan_change_percent": "14.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control (0 mM) Mean lifespan(day) = 14.2; NAC 5 mM Mean lifespan(day) = 16.2, p=0.003, % increase = 14.6; text: 'An independent repeat experiment also showed a significant lifespan-extending effect following supplementation with 5 mM NAC (Table 1)'",
+   "maximum_lifespan_change_percent": "19.0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control (0 mM) Maximum lifespan(day) = 21; NAC 5 mM Maximum lifespan(day) = 25; computed (25-21)/21*100 = 19.0%"
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "pmcid": "PMC10630957",
+ "fed_pmcid": "PMC10630957",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 49772,
+ "truncated": false,
+ "prompt_tokens": 49944,
+ "seconds": 147.3,
+ "output_tokens": 13645,
+ "cost_usd": 0.336222,
+ "json_complete": true,
+ "n_rows_raw": 15,
+ "verification": {
+  "rows_checked": 15,
+  "rows_failed": 1,
+  "problems": [
+   [
+    "dosage: number not found in paper"
+   ]
+  ],
+  "retry_cost_usd": 0.1577194,
+  "retry_rows_returned": 1,
+  "rows_still_failing": 1
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Taurine\", \"species\": \"Mus musculus\", \"strain\": \"C57Bl/6J wild-type (WT)\", \"dosage\": \"1000 mg/kg BW/day (T1000)\", \"sex\": \"Female\", \"condition\": \"oral gavage once daily at 10:00 h, starting at 14 months of age, continued until end of life\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10 to 12\", \"average_lifespan_evidence\": \"[Results] \\\"Regardless of their sex, taurine-fed mice survived longer than control mice (Fig. 1D and E). The median lifespan increase was 10 to 12%, and life expectancy at 28 months increased by 18 to 25% (Fig. 1D and E).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Mus musculus\", \"strain\": \"C57Bl/6J wild-type (WT)\", \"dosage\": \"1000 mg/kg BW/day (T1000)\", \"sex\": \"Male\", \"condition\": \"oral gavage once daily at 10:00 h, starting at 14 months of age, continued until end of life\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10 to 12\", \"average_lifespan_evidence\": \"[Results] \\\"Regardless of their sex, taurine-fed mice survived longer than control mice (Fig. 1D and E). The median lifespan increase was 10 to 12%, and life expectancy at 28 months increased by 18 to 25% (Fig. 1D and E).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"fed diet supplemented with taurine on agar plates, standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"fed diet supplemented with taurine on agar plates, standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"fed diet supplemented with taurine on agar plates, standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"150 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"fed diet supplemented with taurine on agar plates; higher taurine concentration group (pooled across 4 cohorts, 2 laboratories: University of Washington USA and National Institute of Immunology India)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10 to 23\", \"average_lifespan_evidence\": \"[Results, Fig. 1F] \\\"Longevity, calculated using the median lifespan of untreated and taurine-treated worms, was extended by 10 to 23% in worms treated with higher taurine concentrations in four independent worm cohorts, and in two independent laboratories (University of Washington, USA, and National Institute of Immunology, India) (Fig. 1F and S1 # E through G).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type\", \"dosage\": \"300 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"fed diet supplemented with taurine on agar plates; higher taurine concentration group (pooled across 4 cohorts, 2 laboratories: University of Washington USA and National Institute of Immunology India)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10 to 23\", \"average_lifespan_evidence\": \"[Results, Fig. 1F] \\\"Longevity, calculated using the median lifespan of untreated and taurine-treated worms, was extended by 10 to 23% in worms treated with higher taurine concentrations in four independent worm cohorts, and in two independent laboratories (University of Washington, USA, and National Institute of Immunology, India) (Fig. 1F and S1 # E through G).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"not reported\", \"dosage\": \"300 \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"replicative lifespan (RLS) assay, cultured on nutrient-rich YPD (yeast extract-peptone-dextrose) plates\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"not reported\", \"dosage\": \"1000 \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"replicative lifespan (RLS) assay, cultured on nutrient-rich YPD (yeast extract-peptone-dextrose) plates\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"not reported\", \"dosage\": \"100000 \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"replicative lifespan (RLS) assay, cultured on nutrient-rich YPD (yeast extract-peptone-dextrose) plates\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"not reported\", \"dosage\": \"not reported\", \"sex\": \"Unknown\", \"condition\": \"replicative lifespan (RLS) assay, cultured on synthetic medium\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Danio rerio\", \"strain\": \"tert-/-(G2) (telomerase-deficient)\", \"dosage\": \"300 \\u03bcM\", \"sex\": \"Unknown\", \"condition\": \"taurine added to embryo medium starting 2 days post-fertilization (dpf); survival assessed by 10 dpf\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Danio rerio\", \"strain\": \"tert-/-(G2) (telomerase-deficient)\", \"dosage\": \"10 mM\", \"sex\": \"Unknown\", \"condition\": \"taurine added to embryo medium starting 2 days post-fertilization (dpf); survival assessed by 10 dpf\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Dasatinib + Quercetin (D+Q, senolytics)\", \"species\": \"Mus musculus\", \"strain\": \"Slc6a6-/- (congenitally taurine-deficient)\", \"dosage\": \"not reported\", \"sex\": \"Unknown\", \"condition\": \"bi-monthly dosing starting at 8 months of age, continued until end of life, compared with vehicle-treated Slc6a6-/- littermates\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"21\", \"average_lifespan_evidence\": \"[Results, Fig. 3D] \\\"Taurine-deficient mice had shorter lives than WT mice, and, the median lifespan of mutant mice that received senolytic treatment until the end of their life increased by ~21% (Fig. 3D).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Taurine\", \"species\": \"Mus musculus\", \"strain\": \"C57Bl/6J wild-type (WT)\", \"dosage\": \"1000 mg/kg BW/day (T1000), for 1 month prior to challenge\", \"sex\": \"Unknown\", \"condition\": \"paraquat-induced DNA damage/lethality model; survival following paraquat administration with or without prior taurine supplementation\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Taurine",
+   "species": "Mus musculus",
+   "strain": "C57Bl/6J wild-type (WT)",
+   "dosage": "1000 mg/kg BW/day (T1000)",
+   "sex": "Female",
+   "condition": "oral gavage once daily at 10:00 h, starting at 14 months of age, continued until end of life",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10 to 12",
+   "average_lifespan_evidence": "[Results] \"Regardless of their sex, taurine-fed mice survived longer than control mice (Fig. 1D and E). The median lifespan increase was 10 to 12%, and life expectancy at 28 months increased by 18 to 25% (Fig. 1D and E).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Mus musculus",
+   "strain": "C57Bl/6J wild-type (WT)",
+   "dosage": "1000 mg/kg BW/day (T1000)",
+   "sex": "Male",
+   "condition": "oral gavage once daily at 10:00 h, starting at 14 months of age, continued until end of life",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10 to 12",
+   "average_lifespan_evidence": "[Results] \"Regardless of their sex, taurine-fed mice survived longer than control mice (Fig. 1D and E). The median lifespan increase was 10 to 12%, and life expectancy at 28 months increased by 18 to 25% (Fig. 1D and E).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "condition": "fed diet supplemented with taurine on agar plates, standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "fed diet supplemented with taurine on agar plates, standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "fed diet supplemented with taurine on agar plates, standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "150 μM",
+   "sex": "Hermaphrodite",
+   "condition": "fed diet supplemented with taurine on agar plates; higher taurine concentration group (pooled across 4 cohorts, 2 laboratories: University of Washington USA and National Institute of Immunology India)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10 to 23",
+   "average_lifespan_evidence": "[Results, Fig. 1F] \"Longevity, calculated using the median lifespan of untreated and taurine-treated worms, was extended by 10 to 23% in worms treated with higher taurine concentrations in four independent worm cohorts, and in two independent laboratories (University of Washington, USA, and National Institute of Immunology, India) (Fig. 1F and S1 # E through G).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type",
+   "dosage": "300 μM",
+   "sex": "Hermaphrodite",
+   "condition": "fed diet supplemented with taurine on agar plates; higher taurine concentration group (pooled across 4 cohorts, 2 laboratories: University of Washington USA and National Institute of Immunology India)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10 to 23",
+   "average_lifespan_evidence": "[Results, Fig. 1F] \"Longevity, calculated using the median lifespan of untreated and taurine-treated worms, was extended by 10 to 23% in worms treated with higher taurine concentrations in four independent worm cohorts, and in two independent laboratories (University of Washington, USA, and National Institute of Immunology, India) (Fig. 1F and S1 # E through G).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "replicative lifespan (RLS) assay, cultured on nutrient-rich YPD (yeast extract-peptone-dextrose) plates",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "1000 μM",
+   "sex": "Unknown",
+   "condition": "replicative lifespan (RLS) assay, cultured on nutrient-rich YPD (yeast extract-peptone-dextrose) plates",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "100000 μM",
+   "sex": "Unknown",
+   "condition": "replicative lifespan (RLS) assay, cultured on nutrient-rich YPD (yeast extract-peptone-dextrose) plates",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "dosage: number not found in paper"
+   ]
+  },
+  {
+   "compound": "Taurine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "replicative lifespan (RLS) assay, cultured on synthetic medium",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Danio rerio",
+   "strain": "tert-/-(G2) (telomerase-deficient)",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "taurine added to embryo medium starting 2 days post-fertilization (dpf); survival assessed by 10 dpf",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Danio rerio",
+   "strain": "tert-/-(G2) (telomerase-deficient)",
+   "dosage": "10 mM",
+   "sex": "Unknown",
+   "condition": "taurine added to embryo medium starting 2 days post-fertilization (dpf); survival assessed by 10 dpf",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Dasatinib + Quercetin (D+Q, senolytics)",
+   "species": "Mus musculus",
+   "strain": "Slc6a6-/- (congenitally taurine-deficient)",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "bi-monthly dosing starting at 8 months of age, continued until end of life, compared with vehicle-treated Slc6a6-/- littermates",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "21",
+   "average_lifespan_evidence": "[Results, Fig. 3D] \"Taurine-deficient mice had shorter lives than WT mice, and, the median lifespan of mutant mice that received senolytic treatment until the end of their life increased by ~21% (Fig. 3D).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Taurine",
+   "species": "Mus musculus",
+   "strain": "C57Bl/6J wild-type (WT)",
+   "dosage": "1000 mg/kg BW/day (T1000), for 1 month prior to challenge",
+   "sex": "Unknown",
+   "condition": "paraquat-induced DNA damage/lethality model; survival following paraquat administration with or without prior taurine supplementation",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

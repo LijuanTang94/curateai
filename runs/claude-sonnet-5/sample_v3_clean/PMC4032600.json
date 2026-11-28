@@ -1,0 +1,510 @@
+{
+ "pmcid": "PMC4032600",
+ "fed_pmcid": "PMC4032600",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 56272,
+ "truncated": false,
+ "prompt_tokens": 58160,
+ "seconds": 290.2,
+ "output_tokens": 13022,
+ "cost_usd": 0.2951894,
+ "json_complete": true,
+ "n_rows_raw": 24,
+ "verification": {
+  "rows_checked": 24,
+  "rows_failed": 24,
+  "problems": [
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  ],
+  "retry_cost_usd": 0.5263755999999999,
+  "retry_rows_returned": 24,
+  "rows_still_failing": 24
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"4.7 ppm\", \"sex\": \"Male\", \"condition\": \"pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"6\", \"maximum_lifespan_evidence\": \"[Table 1] Males: Controls median 807, N=300, 90th %ile age 1094; Rapamycin (4.7) median 834, median increase 3, log-rank P 0.19, N=156, 90th %ile age 1162, 90th %ile increase 6, Wang/Allison 0.23\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"14 ppm\", \"sex\": \"Male\", \"condition\": \"pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"13\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"8\", \"maximum_lifespan_evidence\": \"[Table 1] Males: Controls median 807, 90th %ile age 1094; Rapamycin (14) median 909, median increase 13, P=0.0015, N=156, 90th %ile age 1180, 90th %ile increase 8, P=0.003\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"42 ppm\", \"sex\": \"Male\", \"condition\": \"pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"23\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"8\", \"maximum_lifespan_evidence\": \"[Table 1] Males: Controls median 807, 90th %ile age 1094; Rapamycin (42) median 992, median increase 23, P<0.0001, N=156, 90th %ile age 1185, 90th %ile increase 8, P=0.004. Also text: 'The highest tested rapamycin dose increased median lifespan by 23% in males...'\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"4.7 ppm\", \"sex\": \"Female\", \"condition\": \"pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"16\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"5\", \"maximum_lifespan_evidence\": \"[Table 1] Females: Controls median 896, N=280, 90th %ile age 1159; Rapamycin (4.7) median 1043, median increase 16, P<0.0001, N=136, 90th %ile age 1218, 90th %ile increase 5, P<0.0001\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"14 ppm\", \"sex\": \"Female\", \"condition\": \"pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"21\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"11\", \"maximum_lifespan_evidence\": \"[Table 1] Females: Controls median 896, 90th %ile age 1159; Rapamycin (14) median 1086, median increase 21, P<0.0001, N=136, 90th %ile age 1285, 90th %ile increase 11, P<0.0001\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"42 ppm\", \"sex\": \"Female\", \"condition\": \"pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"26\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"11\", \"maximum_lifespan_evidence\": \"[Table 1] Females: Controls median 896, 90th %ile age 1159; Rapamycin (42) median 1132, median increase 26, P<0.0001, N=136, 90th %ile age 1282, 90th %ile increase 11, P<0.0001. Also abstract/text: '26% (females)...maximal longevity was also increased in both sexes'\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"4.7 ppm\", \"sex\": \"Male\", \"condition\": \"site: TJL (Jackson Laboratory); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"4\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] TJL Males: Controls median 807, N=102, 90th %ile age 1061; Rapa (4.7) median 757, median increase -6, P=0.6, N=54, 90th %ile age 1106, 90th %ile increase 4, P=0.78\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"14 ppm\", \"sex\": \"Male\", \"condition\": \"site: TJL (Jackson Laboratory); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-10\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"10\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] TJL Males: Controls median 807, 90th %ile age 1061; Rapa (14) median 728, median increase -10, P=0.5, N=54, 90th %ile age 1163, 90th %ile increase 10, P=0.39. Text: '...a 10% decline in median lifespan at TJL' for the 14 ppm dose.\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"42 ppm\", \"sex\": \"Male\", \"condition\": \"site: TJL (Jackson Laboratory); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"7\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"20\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] TJL Males: Controls median 807, 90th %ile age 1061; Rapa (42) median 864, median increase 7, P=0.014, N=54, 90th %ile age 1272, 90th %ile increase 20, P=0.07. Text: 'median lifespan increasing between 7% (at TJL)...' for 42 ppm males.\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"4.7 ppm\", \"sex\": \"Male\", \"condition\": \"site: UM (University of Michigan); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"16\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"13\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UM Males: Controls median 925, N=99, 90th %ile age 1151; Rapa (4.7) median 1077, median increase 16, P=0.02, N=51, 90th %ile age 1297, 90th %ile increase 13, P=0.12. Text: 'it did lead to significant lifespan extension (16%, P=0.02) at UM' for 4.7 ppm males.\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"14 ppm\", \"sex\": \"Male\", \"condition\": \"site: UM (University of Michigan); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"5\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"5\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UM Males: Controls median 925, 90th %ile age 1151; Rapa (14) median 974, median increase 5, P=0.19, N=51, 90th %ile age 1203, 90th %ile increase 5, P=0.22\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"42 ppm\", \"sex\": \"Male\", \"condition\": \"site: UM (University of Michigan); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"10\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UM Males: Controls median 925, 90th %ile age 1151; Rapa (42) median 1019, median increase 10, P=0.002, N=51, 90th %ile age 1270, 90th %ile increase 10, P=0.48\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"4.7 ppm\", \"sex\": \"Male\", \"condition\": \"site: UT (University of Texas); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-4\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"1\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UT Males: Controls median 704, N=99, 90th %ile age 1013; Rapa (4.7) median 677, median increase -4, P=0.55, N=51, 90th %ile age 1025, 90th %ile increase 1, P=0.77\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"14 ppm\", \"sex\": \"Male\", \"condition\": \"site: UT (University of Texas); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"21\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"16\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UT Males: Controls median 704, 90th %ile age 1013; Rapa (14) median 855, median increase 21, P=0.0005, N=51, 90th %ile age 1178, 90th %ile increase 16, P=0.002. Text: '21% increase at UT' for 14 ppm males.\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"42 ppm\", \"sex\": \"Male\", \"condition\": \"site: UT (University of Texas); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"31\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"8\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UT Males: Controls median 704, 90th %ile age 1013; Rapa (42) median 920, median increase 31, P=0.003, N=51, 90th %ile age 1098, 90th %ile increase 8, P=0.04. Text: '31% (at UT)' for 42 ppm males.\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"4.7 ppm\", \"sex\": \"Female\", \"condition\": \"site: TJL (Jackson Laboratory); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"15\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"16\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] TJL Females: Controls median 918, N=96, 90th %ile age 1051; Rapa (4.7) median 1058, median increase 15, P<0.0001, N=48, 90th %ile age 1219, 90th %ile increase 16, P=0.001\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"14 ppm\", \"sex\": \"Female\", \"condition\": \"site: TJL (Jackson Laboratory); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"9\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"22\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] TJL Females: Controls median 918, 90th %ile age 1051; Rapa (14) median 1002, median increase 9, P=0.0001, N=48, 90th %ile age 1278, 90th %ile increase 22, P<0.0001. Text: 'increases in median of 20%, 22%, and 31% at the three sites' refers to the highest dose only; this row is the 14 ppm dose.\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"42 ppm\", \"sex\": \"Female\", \"condition\": \"site: TJL (Jackson Laboratory); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"20\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"22\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] TJL Females: Controls median 918, 90th %ile age 1051; Rapa (42) median 1106, median increase 20, P<0.0001, N=48, 90th %ile age 1283, 90th %ile increase 22, P<0.0001. Text: 'increases in median of 20%, 22%, and 31% at the three sites' (TJL=20%) for highest dose.\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"4.7 ppm\", \"sex\": \"Female\", \"condition\": \"site: UM (University of Michigan); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"30\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"12\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UM Females: Controls median 887, N=92, 90th %ile age 1089; Rapa (4.7) median 1157, median increase 30, P>0.0001, N=44, 90th %ile age 1217, 90th %ile increase 12, P<0.0001\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"14 ppm\", \"sex\": \"Female\", \"condition\": \"site: UM (University of Michigan); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"20\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"18\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UM Females: Controls median 887, 90th %ile age 1089; Rapa (14) median 1065, median increase 20, P>0.0001, N=44, 90th %ile age 1285, 90th %ile increase 18, P<0.0001. Text: 'increases in median of 20%, 22%, and 31% at the three sites' (UM=22% at highest dose; this row is 14 ppm dose, separately matching 20%).\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"42 ppm\", \"sex\": \"Female\", \"condition\": \"site: UM (University of Michigan); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"22\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"17\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UM Females: Controls median 887, 90th %ile age 1089; Rapa (42) median 1086, median increase 22, P>0.0001, N=44, 90th %ile age 1274, 90th %ile increase 17, P<0.0001. Text: 'increases in median of 20%, 22%, and 31% at the three sites' (UM=22%) for highest dose.\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"4.7 ppm\", \"sex\": \"Female\", \"condition\": \"site: UT (University of Texas); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"15\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UT Females: Controls median 864, N=92, 90th %ile age 1062; Rapa (4.7) median 930, median increase 8, P=0.0008, N=44, 90th %ile age 1218, 90th %ile increase 15, P=0.005\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"14 ppm\", \"sex\": \"Female\", \"condition\": \"site: UT (University of Texas); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"26\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"24\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UT Females: Controls median 864, 90th %ile age 1062; Rapa (14) median 1089, median increase 26, P>0.0001, N=44, 90th %ile age 1314, 90th %ile increase 24, P=0.002\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)\", \"dosage\": \"42 ppm\", \"sex\": \"Female\", \"condition\": \"site: UT (University of Texas); treatment begun at 9 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"31\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"19\", \"maximum_lifespan_evidence\": \"[Supplementary Table S1] UT Females: Controls median 864, 90th %ile age 1062; Rapa (42) median 1128, median increase 31, P>0.0001, N=44, 90th %ile age 1259, 90th %ile increase 19, P<0.0001. Text: 'increases in median of 20%, 22%, and 31% at the three sites' (UT=31%) for highest dose.\"}]}",
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "4.7 ppm",
+   "sex": "Male",
+   "condition": "pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "6",
+   "maximum_lifespan_evidence": "| Controls | 807 |  |  | 300 | 1094 |  |  |\n| Rapamycin (4.7) | 834 | 3 | 0.19 | 156 | 1162 | 6 | 0.23 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "14 ppm",
+   "sex": "Male",
+   "condition": "pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "13",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "8",
+   "maximum_lifespan_evidence": "| Controls | 807 |  |  | 300 | 1094 |  |  |\n| Rapamycin (14) | 909 | 13 | 0.0015 | 156 | 1180 | 8 | 0.003 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "42 ppm",
+   "sex": "Male",
+   "condition": "pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "23",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "8",
+   "maximum_lifespan_evidence": "| Controls | 807 |  |  | 300 | 1094 |  |  |\n| Rapamycin (42) | 992 | 23 | <0.0001 | 156 | 1185 | 8 | 0.004 |\nAlso Results: \"The highest tested rapamycin dose increased median lifespan by 23% in males and 26% in females.\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "4.7 ppm",
+   "sex": "Female",
+   "condition": "pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "16",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "5",
+   "maximum_lifespan_evidence": "| Controls | 896 |  |  | 280 | 1159 |  |  |\n| Rapamycin (4.7) | 1043 | 16 | <0.0001 | 136 | 1218 | 5 | <0.0001 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "14 ppm",
+   "sex": "Female",
+   "condition": "pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "21",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "11",
+   "maximum_lifespan_evidence": "| Controls | 896 |  |  | 280 | 1159 |  |  |\n| Rapamycin (14) | 1086 | 21 | <0.0001 | 136 | 1285 | 11 | <0.0001 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "42 ppm",
+   "sex": "Female",
+   "condition": "pooled across three test sites (TJL, UM, UT); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "26",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "11",
+   "maximum_lifespan_evidence": "| Controls | 896 |  |  | 280 | 1159 |  |  |\n| Rapamycin (42) | 1132 | 26 | <0.0001 | 136 | 1282 | 11 | <0.0001 |\nAbstract: \"increased median lifespan of genetically heterogeneous mice by 23% (males) to 26% (females)...maximal longevity was also increased in both sexes.\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "4.7 ppm",
+   "sex": "Male",
+   "condition": "site: TJL (Jackson Laboratory); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "4",
+   "maximum_lifespan_evidence": "| Controls | 807 |  |  | 102 | 1061 |  |  |\n| Rapa (4.7) | 757 | -6 | 0.6 | 54 | 1106 | 4 | 0.78 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "14 ppm",
+   "sex": "Male",
+   "condition": "site: TJL (Jackson Laboratory); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-10",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "10",
+   "maximum_lifespan_evidence": "| Rapa (14) | 728 | -10 | 0.5 | 54 | 1163 | 10 | 0.39 |\nResults: \"The effect of 14 ppm was more variable, with effects ranging from a 21% increase at UT to a 10% decline in median lifespan at TJL\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "42 ppm",
+   "sex": "Male",
+   "condition": "site: TJL (Jackson Laboratory); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "7",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "20",
+   "maximum_lifespan_evidence": "| Rapa (42) | 864 | 7 | 0.014 | 54 | 1272 | 20 | 0.07 |\nResults: \"Rapamycin at 42 ppm led to a significant improvement in survival, in males, at each site, as assessed by the log-rank procedure, with median lifespan increasing between 7% (at TJL) and 31% (at UT).\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "4.7 ppm",
+   "sex": "Male",
+   "condition": "site: UM (University of Michigan); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "16",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "13",
+   "maximum_lifespan_evidence": "| Controls | 925 |  |  | 99 | 1151 |  |  |\n| Rapa (4.7) | 1077 | 16 | 0.02 | 51 | 1297 | 13 | 0.12 |\nResults: \"Rapamycin at 4.7 ppm was not effective in increasing male lifespan in the pooled data set, although it did lead to significant lifespan extension (16%, P = 0.02) at UM.\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "14 ppm",
+   "sex": "Male",
+   "condition": "site: UM (University of Michigan); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "5",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "5",
+   "maximum_lifespan_evidence": "| Rapa (14) | 974 | 5 | 0.19 | 51 | 1203 | 5 | 0.22 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "42 ppm",
+   "sex": "Male",
+   "condition": "site: UM (University of Michigan); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "10",
+   "maximum_lifespan_evidence": "| Rapa (42) | 1019 | 10 | 0.002 | 51 | 1270 | 10 | 0.48 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "4.7 ppm",
+   "sex": "Male",
+   "condition": "site: UT (University of Texas); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-4",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "1",
+   "maximum_lifespan_evidence": "| Controls | 704 |  |  | 99 | 1013 |  |  |\n| Rapa (4.7) | 677 | -4 | 0.55 | 51 | 1025 | 1 | 0.77 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "14 ppm",
+   "sex": "Male",
+   "condition": "site: UT (University of Texas); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "21",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "16",
+   "maximum_lifespan_evidence": "| Rapa (14) | 855 | 21 | 0.0005 | 51 | 1178 | 16 | 0.002 |\nResults: \"The effect of 14 ppm was more variable, with effects ranging from a 21% increase at UT to a 10% decline in median lifespan at TJL\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "42 ppm",
+   "sex": "Male",
+   "condition": "site: UT (University of Texas); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "31",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "8",
+   "maximum_lifespan_evidence": "| Rapa (42) | 920 | 31 | 0.003 | 51 | 1098 | 8 | 0.04 |\nResults: \"Rapamycin at 42 ppm led to a significant improvement in survival, in males, at each site, as assessed by the log-rank procedure, with median lifespan increasing between 7% (at TJL) and 31% (at UT).\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "4.7 ppm",
+   "sex": "Female",
+   "condition": "site: TJL (Jackson Laboratory); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "15",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "16",
+   "maximum_lifespan_evidence": "| Controls | 918 |  |  | 96 | 1051 |  |  |\n| Rapa (4.7) | 1058 | 15 | < 0.0001 | 48 | 1219 | 16 | 0.001 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "14 ppm",
+   "sex": "Female",
+   "condition": "site: TJL (Jackson Laboratory); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "22",
+   "maximum_lifespan_evidence": "| Rapa (14) | 1002 | 9 | 0.0001 | 48 | 1278 | 22 | < 0.0001 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "42 ppm",
+   "sex": "Female",
+   "condition": "site: TJL (Jackson Laboratory); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "20",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "22",
+   "maximum_lifespan_evidence": "| Rapa (42) | 1106 | 20 | < 0.0001 | 48 | 1283 | 22 | < 0.0001 |\nResults: \"The highest dose led to increases in median of 20%, 22%, and 31% at the three sites, representing good consistency for lifespan experiments of this kind.\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "4.7 ppm",
+   "sex": "Female",
+   "condition": "site: UM (University of Michigan); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "30",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "12",
+   "maximum_lifespan_evidence": "| Controls | 887 |  |  | 92 | 1089 |  |  |\n| Rapa (4.7) | 1157 | 30 | > 0.0001 | 44 | 1217 | 12 | < 0.0001 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "14 ppm",
+   "sex": "Female",
+   "condition": "site: UM (University of Michigan); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "20",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "18",
+   "maximum_lifespan_evidence": "| Rapa (14) | 1065 | 20 | > 0.0001 | 44 | 1285 | 18 | < 0.0001 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "42 ppm",
+   "sex": "Female",
+   "condition": "site: UM (University of Michigan); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "22",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "17",
+   "maximum_lifespan_evidence": "| Rapa (42) | 1086 | 22 | > 0.0001 | 44 | 1274 | 17 | < 0.0001 |\nResults: \"The highest dose led to increases in median of 20%, 22%, and 31% at the three sites, representing good consistency for lifespan experiments of this kind.\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "4.7 ppm",
+   "sex": "Female",
+   "condition": "site: UT (University of Texas); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "15",
+   "maximum_lifespan_evidence": "| Controls | 864 |  |  | 92 | 1062 |  |  |\n| Rapa (4.7) | 930 | 8 | 0.0008 | 44 | 1218 | 15 | 0.005 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "14 ppm",
+   "sex": "Female",
+   "condition": "site: UT (University of Texas); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "26",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "24",
+   "maximum_lifespan_evidence": "| Rapa (14) | 1089 | 26 | > 0.0001 | 44 | 1314 | 24 | 0.002 |",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous; CByB6F1/J x C3D2F1/J cross)",
+   "dosage": "42 ppm",
+   "sex": "Female",
+   "condition": "site: UT (University of Texas); treatment begun at 9 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "31",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "19",
+   "maximum_lifespan_evidence": "| Rapa (42) | 1128 | 31 | > 0.0001 | 44 | 1259 | 19 | < 0.0001 |\nResults: \"The highest dose led to increases in median of 20%, 22%, and 31% at the three sites, representing good consistency for lifespan experiments of this kind.\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  }
+ ]
+}

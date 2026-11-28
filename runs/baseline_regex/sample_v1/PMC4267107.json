@@ -1,0 +1,97 @@
+{
+ "pmcid": "PMC4267107",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Pomegrenate juice",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "10%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "19.23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PJ supplementation controls the “trade-off” between fecundity and longevity] Pomegranate juice enhanced the median survival of a mixed population of flies from 20.8 (as seen in control) to ",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pomegrenate juice",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "8%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "19.23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PJ supplementation controls the “trade-off” between fecundity and longevity] Pomegranate juice enhanced the median survival of a mixed population of flies from 20.8 (as seen in control) to ",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pomegrenate juice",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "0.2 µm",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "19.23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PJ supplementation controls the “trade-off” between fecundity and longevity] Pomegranate juice enhanced the median survival of a mixed population of flies from 20.8 (as seen in control) to ",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pomegrenate juice",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "19.23%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "19.23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PJ supplementation controls the “trade-off” between fecundity and longevity] Pomegranate juice enhanced the median survival of a mixed population of flies from 20.8 (as seen in control) to ",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pomegrenate juice",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "3%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "19.23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PJ supplementation controls the “trade-off” between fecundity and longevity] Pomegranate juice enhanced the median survival of a mixed population of flies from 20.8 (as seen in control) to ",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pomegrenate juice",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "50%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "19.23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PJ supplementation controls the “trade-off” between fecundity and longevity] Pomegranate juice enhanced the median survival of a mixed population of flies from 20.8 (as seen in control) to ",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pomegrenate juice",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "10%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "19.23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PJ supplementation controls the “trade-off” between fecundity and longevity] Pomegranate juice enhanced the median survival of a mixed population of flies from 20.8 (as seen in control) to ",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

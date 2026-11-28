@@ -1,0 +1,131 @@
+{
+ "pmcid": "PMC4624075",
+ "fed_pmcid": "PMC4624075",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 28848,
+ "seconds": 31.0,
+ "prompt_tokens": 31651,
+ "output_tokens": 3187,
+ "cost_usd": 0.070427,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, NGM plates with E. coli OP50, treated from egg stage)",
+   "mean_lifespan_change_percent": "8.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1.] 50 μM | 14.6 ± 0.4 | 20 | 8.0 | p<0.05*; Control | 13.5 ± 0.5 | 19 | - | -",
+   "maximum_lifespan_change_percent": "5.3",
+   "maximum_lifespan_evidence": "[Table 1.] Control maximum lifespan 19 days; 50 μM maximum lifespan 20 days -> (20-19)/19*100=5.3%",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, NGM plates with E. coli OP50, treated from egg stage)",
+   "mean_lifespan_change_percent": "17.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1.] 100 μM | 15.8 ± 0.5 | 21 | 17.2 | p<0.001***; Control | 13.5 ± 0.5 | 19 | - | -",
+   "maximum_lifespan_change_percent": "10.5",
+   "maximum_lifespan_evidence": "[Table 1.] Control maximum lifespan 19 days; 100 μM maximum lifespan 21 days -> (21-19)/19*100=10.5%",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Thermal stress tolerance assay: adult day 4 worms transferred to 36°C, survival scored over 20 h",
+   "mean_lifespan_change_percent": "17.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2.] 36°C thermal tolerance: Control | 9.0 ± 0.6 | 15 | - | -; 50 μM | 10.6 ± 0.7 | 17 | 17.4 | p=0.063",
+   "maximum_lifespan_change_percent": "13.3",
+   "maximum_lifespan_evidence": "[Table 2.] Control maximum lifespan 15 h; 50 μM maximum lifespan 17 h -> (17-15)/15*100=13.3%",
+   "uncertainty": "mean lifespan change p=0.063, not statistically significant"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Thermal stress tolerance assay: adult day 4 worms transferred to 36°C, survival scored over 20 h",
+   "mean_lifespan_change_percent": "45.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2.] 36°C thermal tolerance: Control | 9.0 ± 0.6 | 15 | - | -; 100 μM | 13.2 ± 0.8 | 20 | 45.8 | p<0.001***",
+   "maximum_lifespan_change_percent": "33.3",
+   "maximum_lifespan_evidence": "[Table 2.] Control maximum lifespan 15 h; 100 μM maximum lifespan 20 h -> (20-15)/15*100=33.3%",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Oxidative stress tolerance assay: adult day 7 worms exposed to 1 mM juglone, survival recorded over 16 h",
+   "mean_lifespan_change_percent": "20.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2.] 1 mM Juglone: Control | 7.3 ± 0.4 | 11 | - | -; 50 μM | 8.8 ± 0.5 | 14 | 20.5 | p<0.05*",
+   "maximum_lifespan_change_percent": "27.3",
+   "maximum_lifespan_evidence": "[Table 2.] Control maximum lifespan 11 h; 50 μM maximum lifespan 14 h -> (14-11)/11*100=27.3%",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Oxidative stress tolerance assay: adult day 7 worms exposed to 1 mM juglone, survival recorded over 16 h",
+   "mean_lifespan_change_percent": "56.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2.] 1 mM Juglone: Control | 7.3 ± 0.4 | 11 | - | -; 100 μM | 11.5 ± 0.6 | 16 | 56.2 | p<0.001***",
+   "maximum_lifespan_change_percent": "45.5",
+   "maximum_lifespan_evidence": "[Table 2.] Control maximum lifespan 11 h; 100 μM maximum lifespan 16 h -> (16-11)/11*100=45.5%",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 6
+  },
+  "n_tool_calls": 7,
+  "items_opened": [
+   "s09",
+   "s10",
+   "s11",
+   "s17",
+   "t01",
+   "t02"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 9,
+  "timed_out": false
+ }
+}

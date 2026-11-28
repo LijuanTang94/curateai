@@ -1,0 +1,163 @@
+{
+ "pmcid": "PMC8688144",
+ "fed_pmcid": "PMC8688144",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 274869,
+ "seconds": 211.8,
+ "prompt_tokens": 821669,
+ "output_tokens": 20805,
+ "cost_usd": 0.6579766,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 7,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (i.p., once per week)",
+   "sex": "Male",
+   "condition": "Whole-body irradiation (5 Gy)-induced senescence model; survival analysed as disease-free interval (DFI) after WBI, PCC1 vs vehicle",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "61.76",
+   "average_lifespan_evidence": "[Supplementary file 42255_2021_491_MOESM11_ESM.xlsx > sheet Source Data Fig. 7] 'Median survival | WBI/Vehicle | 136 | ... | WBI/PCC1 | 220' ; computed (220-136)/136*100 = 61.76%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "DFI (disease-free interval) used as the survival/lifespan proxy for this model rather than an explicit lifespan measure; value computed from the raw median-survival summary in the source data file."
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (i.p., once every 2 weeks)",
+   "sex": "Male",
+   "condition": "17-month-old mice implanted subcutaneously with senescent MEF cells (0.5x10^6 cells/side); survival followed for 1 year post-implantation, PCC1 vs vehicle (both carrying senescent cells, SEN-PCC1 vs SEN-Vehicle)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.98",
+   "average_lifespan_evidence": "[Supplementary file 42255_2021_491_MOESM10_ESM.xlsx > sheet Source Data Fig. 2] 'Median survival | SEN-Vehicle | 802 | ... | SEN-PCC1 | 882'; computed (882-802)/802*100 = 9.98%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Sex of mice not explicitly stated in the text for this cohort; inferred male based on other senescent-MEF implantation experiments in the paper, all of which used male mice."
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (oral gavage, once every 2 weeks (biweekly) for 3 consecutive days)",
+   "sex": "Mixed",
+   "condition": "Treatment started at 24-27 months of age (advanced age); post-treatment survival measured from start of treatment (Fig. 8l); n = 91 PCC1 (48 males, 43 females), n = 80 vehicle (42 males, 38 females)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "64.2",
+   "average_lifespan_evidence": "[Results > PCC1 sustains physical function and prolongs survival of aged mice] 'Mice receiving PCC1 administration ... had a 64.2% longer median post-treatment lifespan (or 9.4% longer overall lifespan) and lower mortality hazard (65.0%, P < 0.0001) than the vehicle-treated group (Fig. 8l,m).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (oral gavage, once every 2 weeks (biweekly) for 3 consecutive days)",
+   "sex": "Mixed",
+   "condition": "Treatment started at 24-27 months of age; whole-life (overall) survival from birth (Fig. 8m); maximum lifespan derived from the lifespans of the top 20 longest-living mice per group (Fig. 8n)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.4",
+   "average_lifespan_evidence": "[Results > PCC1 sustains physical function and prolongs survival of aged mice] 'Mice receiving PCC1 administration ... had a 64.2% longer median post-treatment lifespan (or 9.4% longer overall lifespan) ... than the vehicle-treated group (Fig. 8l,m).'",
+   "maximum_lifespan_change_percent": "5.23",
+   "maximum_lifespan_evidence": "[Supplementary file 42255_2021_491_MOESM12_ESM.xlsx > sheet Source Data Fig. 2] 'Source data Fig. 8n' Right column, lifespan of top 20 longest-living mice (days): Vehicle 880,882,885,888,890,893,895,899,900,902,905,908,910,912,915,920,923,925,928,930 (mean=904.5); PCC1 926,928,929,936,937,938,941,942,943,944,947,948,950,956,960,968,970,981,992,1000 (mean=951.8); computed (951.8-904.5)/904.5*100 = 5.23%",
+   "uncertainty": "Maximum lifespan computed here as the mean of the top-20 longest-living mice per group (as plotted in Fig. 8n). Using only the single longest-lived mouse in each group (930 days vehicle vs 1000 days PCC1) instead gives 7.53%, a different value depending on definition."
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "NOD-SCID",
+   "dosage": "20 mg per kg (i.p., 2 doses biweekly, starting 2 weeks after the first MIT dose)",
+   "sex": "Male",
+   "condition": "PC3 prostate cancer cell + senescent PSC27 stromal cell xenograft; PCC1 monotherapy; survival to bulky disease (tumour volume >= 2000 mm3, disease-free interval), compared to placebo",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'PCC1 treatment alone only marginally extended survival' but gives no numeric value for this comparison."
+  },
+  {
+   "compound": "Mitoxantrone (MIT)",
+   "species": "Mus musculus",
+   "strain": "NOD-SCID",
+   "dosage": "0.2 mg per kg (i.p., biweekly, 3 cycles)",
+   "sex": "Male",
+   "condition": "PC3 prostate cancer cell + senescent PSC27 stromal cell xenograft; MIT monotherapy; survival to bulky disease (tumour volume >= 2000 mm3, disease-free interval), compared to placebo",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not report a numeric survival percentage for MIT alone vs placebo; only tumour-size reduction (44.0%) is quantified."
+  },
+  {
+   "compound": "Mitoxantrone (MIT) + Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "NOD-SCID",
+   "dosage": "MIT 0.2 mg per kg (i.p., biweekly, 3 cycles) + PCC1 20 mg per kg (i.p., biweekly, 2 doses starting 2 weeks after the first MIT dose)",
+   "sex": "Male",
+   "condition": "PC3 prostate cancer cell + senescent PSC27 stromal cell xenograft; combination treatment; survival to bulky disease (tumour volume >= 2000 mm3, disease-free interval), compared to MIT alone",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "48.1",
+   "average_lifespan_evidence": "[Results > PCC1 promotes tumour regression and reduces chemoresistance] 'Mice receiving the MIT-PCC1 combinatorial treatment showed the most prolonged median survival, surviving at least 48.1% longer than the group treated with MIT alone (Fig. 5i, green versus blue).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 20,
+   "search": 13,
+   "python": 2
+  },
+  "n_tool_calls": 36,
+  "items_opened": [
+   "f05",
+   "f06",
+   "f07",
+   "f08",
+   "s07",
+   "s08",
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "s18",
+   "s19",
+   "s20",
+   "s27",
+   "s28",
+   "x02",
+   "x04",
+   "x31",
+   "x37"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "20 20\n904.5 951.8 5.229408512990597\n930 1000 7.526881720430108",
+   "61.76470588235294\n9.975062344139651"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 38,
+  "timed_out": false
+ }
+}

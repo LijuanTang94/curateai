@@ -1,0 +1,2 @@
+{"i": 1, "t": 30.52, "ms": 26, "tool": "python", "args": {"code": "\nwt_eth4 = (19.5-16.1)/16.1*100\ncca1_eth4 = (20.8-15.2)/15.2*100\nprint(round(wt_eth4,2), round(cca1_eth4,2))\n"}, "result_chars": 11, "limited": false, "result": "21.12 36.84"}
+{"i": 1, "t": 47.2, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 6}, "result_chars": 9, "limited": false, "result_head": "submitted"}

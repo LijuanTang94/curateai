@@ -1,0 +1,32 @@
+{
+ "pmcid": "PMC5841413",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Tert-butyl hydroperoxide",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "20 mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Tert-butyl hydroperoxide",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "20 mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

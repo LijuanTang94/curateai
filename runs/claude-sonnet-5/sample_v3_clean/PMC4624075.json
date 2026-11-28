@@ -1,0 +1,104 @@
+{
+ "pmcid": "PMC4624075",
+ "fed_pmcid": "PMC4624075",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 28848,
+ "truncated": false,
+ "prompt_tokens": 46063,
+ "seconds": 42.4,
+ "output_tokens": 4993,
+ "cost_usd": 0.1665114,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": {
+  "rows_checked": 6,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Vitexin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (20\\u00b0C, NGM agar, E. coli OP50, normal lifespan assay)\", \"mean_lifespan_change_percent\": \"8.0\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Control 13.5 \\u00b1 0.5 ... 50 \\u03bcM 14.6 \\u00b1 0.4 ... Change in mean lifespan (%) 8.0, p<0.05*'\", \"maximum_lifespan_change_percent\": \"5.26\", \"maximum_lifespan_evidence\": \"[Table 1] computed from 'Control ... Maximum lifespan (day) 19' and '50 \\u03bcM ... Maximum lifespan (day) 20': (20-19)/19*100=5.26%\"}, {\"compound\": \"Vitexin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (20\\u00b0C, NGM agar, E. coli OP50, normal lifespan assay)\", \"mean_lifespan_change_percent\": \"17.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] / [RESULTS] 'there was a significant increase (17.2% at 100 \\u03bcM of vitexin, p<0.001) in the estimated mean life ... The mean life duration was 13.5\\u00b10.5 days for control worms, and the mean life duration of vitexin for the worms fed at 100 \\u03bcM were 15.8\\u00b10.5 days.'\", \"maximum_lifespan_change_percent\": \"10.53\", \"maximum_lifespan_evidence\": \"[Table 1] computed from 'Control ... Maximum lifespan (day) 19' and '100 \\u03bcM ... Maximum lifespan (day) 21': (21-19)/19*100=10.53%\"}, {\"compound\": \"Vitexin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"thermal stress: adult day 4 worms incubated at 36\\u00b0C, survival scored over 20 h\", \"mean_lifespan_change_percent\": \"17.4\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] '36\\u00b0C thermal tolerance ... Control 9.0 \\u00b1 0.6 ... 50 \\u03bcM 10.6 \\u00b1 0.7 ... Change in mean lifespan (%) 17.4, p=0.063'\", \"maximum_lifespan_change_percent\": \"13.33\", \"maximum_lifespan_evidence\": \"[Table 2] computed from '36\\u00b0C thermal tolerance ... Control ... Maximum lifespan (h) 15' and '50 \\u03bcM ... Maximum lifespan (h) 17': (17-15)/15*100=13.33%\"}, {\"compound\": \"Vitexin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"thermal stress: adult day 4 worms incubated at 36\\u00b0C, survival scored over 20 h\", \"mean_lifespan_change_percent\": \"45.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] '36\\u00b0C thermal tolerance ... Control 9.0 \\u00b1 0.6 ... 100 \\u03bcM 13.2 \\u00b1 0.8 ... Change in mean lifespan (%) 45.8, p<0.001***'; also [RESULTS] 'vitexin exposure extended the maximum lifespan of worms by 45.8% (100 \\u03bcM, p<0.001, Fig. 3A, Table 2)' (text uses the Table 2 mean-lifespan-change value)\", \"maximum_lifespan_change_percent\": \"33.33\", \"maximum_lifespan_evidence\": \"[Table 2] computed from '36\\u00b0C thermal tolerance ... Control ... Maximum lifespan (h) 15' and '100 \\u03bcM ... Maximum lifespan (h) 20': (20-15)/15*100=33.33%\"}, {\"compound\": \"Vitexin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"oxidative stress: adult day 7 worms exposed to 1 mM juglone liquid culture, survival scored over 16 h\", \"mean_lifespan_change_percent\": \"20.5\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] '1 mM Juglone ... Control 7.3 \\u00b1 0.4 ... 50 \\u03bcM 8.8 \\u00b1 0.5 ... Change in mean lifespan (%) 20.5, p<0.05*'\", \"maximum_lifespan_change_percent\": \"27.27\", \"maximum_lifespan_evidence\": \"[Table 2] computed from '1 mM Juglone ... Control ... Maximum lifespan (h) 11' and '50 \\u03bcM ... Maximum lifespan (h) 14': (14-11)/11*100=27.27%\"}, {\"compound\": \"Vitexin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild-type)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"oxidative stress: adult day 7 worms exposed to 1 mM juglone liquid culture, survival scored over 16 h\", \"mean_lifespan_change_percent\": \"56.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] '1 mM Juglone ... Control 7.3 \\u00b1 0.4 ... 100 \\u03bcM 11.5 \\u00b1 0.6 ... Change in mean lifespan (%) 56.2, p<0.001***'\", \"maximum_lifespan_change_percent\": \"45.45\", \"maximum_lifespan_evidence\": \"[Table 2] computed from '1 mM Juglone ... Control ... Maximum lifespan (h) 11' and '100 \\u03bcM ... Maximum lifespan (h) 16': (16-11)/11*100=45.45%\"}]}",
+ "experiments": [
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, NGM agar, E. coli OP50, normal lifespan assay)",
+   "mean_lifespan_change_percent": "8.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Control 13.5 ± 0.5 ... 50 μM 14.6 ± 0.4 ... Change in mean lifespan (%) 8.0, p<0.05*'",
+   "maximum_lifespan_change_percent": "5.26",
+   "maximum_lifespan_evidence": "[Table 1] computed from 'Control ... Maximum lifespan (day) 19' and '50 μM ... Maximum lifespan (day) 20': (20-19)/19*100=5.26%"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, NGM agar, E. coli OP50, normal lifespan assay)",
+   "mean_lifespan_change_percent": "17.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] / [RESULTS] 'there was a significant increase (17.2% at 100 μM of vitexin, p<0.001) in the estimated mean life ... The mean life duration was 13.5±0.5 days for control worms, and the mean life duration of vitexin for the worms fed at 100 μM were 15.8±0.5 days.'",
+   "maximum_lifespan_change_percent": "10.53",
+   "maximum_lifespan_evidence": "[Table 1] computed from 'Control ... Maximum lifespan (day) 19' and '100 μM ... Maximum lifespan (day) 21': (21-19)/19*100=10.53%"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "thermal stress: adult day 4 worms incubated at 36°C, survival scored over 20 h",
+   "mean_lifespan_change_percent": "17.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2] '36°C thermal tolerance ... Control 9.0 ± 0.6 ... 50 μM 10.6 ± 0.7 ... Change in mean lifespan (%) 17.4, p=0.063'",
+   "maximum_lifespan_change_percent": "13.33",
+   "maximum_lifespan_evidence": "[Table 2] computed from '36°C thermal tolerance ... Control ... Maximum lifespan (h) 15' and '50 μM ... Maximum lifespan (h) 17': (17-15)/15*100=13.33%"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "thermal stress: adult day 4 worms incubated at 36°C, survival scored over 20 h",
+   "mean_lifespan_change_percent": "45.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2] '36°C thermal tolerance ... Control 9.0 ± 0.6 ... 100 μM 13.2 ± 0.8 ... Change in mean lifespan (%) 45.8, p<0.001***'; also [RESULTS] 'vitexin exposure extended the maximum lifespan of worms by 45.8% (100 μM, p<0.001, Fig. 3A, Table 2)' (text uses the Table 2 mean-lifespan-change value)",
+   "maximum_lifespan_change_percent": "33.33",
+   "maximum_lifespan_evidence": "[Table 2] computed from '36°C thermal tolerance ... Control ... Maximum lifespan (h) 15' and '100 μM ... Maximum lifespan (h) 20': (20-15)/15*100=33.33%"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "oxidative stress: adult day 7 worms exposed to 1 mM juglone liquid culture, survival scored over 16 h",
+   "mean_lifespan_change_percent": "20.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2] '1 mM Juglone ... Control 7.3 ± 0.4 ... 50 μM 8.8 ± 0.5 ... Change in mean lifespan (%) 20.5, p<0.05*'",
+   "maximum_lifespan_change_percent": "27.27",
+   "maximum_lifespan_evidence": "[Table 2] computed from '1 mM Juglone ... Control ... Maximum lifespan (h) 11' and '50 μM ... Maximum lifespan (h) 14': (14-11)/11*100=27.27%"
+  },
+  {
+   "compound": "Vitexin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild-type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "oxidative stress: adult day 7 worms exposed to 1 mM juglone liquid culture, survival scored over 16 h",
+   "mean_lifespan_change_percent": "56.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2] '1 mM Juglone ... Control 7.3 ± 0.4 ... 100 μM 11.5 ± 0.6 ... Change in mean lifespan (%) 56.2, p<0.001***'",
+   "maximum_lifespan_change_percent": "45.45",
+   "maximum_lifespan_evidence": "[Table 2] computed from '1 mM Juglone ... Control ... Maximum lifespan (h) 11' and '100 μM ... Maximum lifespan (h) 16': (16-11)/11*100=45.45%"
+  }
+ ]
+}

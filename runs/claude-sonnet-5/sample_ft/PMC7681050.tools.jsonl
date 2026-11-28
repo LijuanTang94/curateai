@@ -1,0 +1,2 @@
+{"i": 1, "t": 41.49, "ms": 31, "tool": "python", "args": {"code": "\n# quick sanity check of percent values using control/treated numbers (spot check a few)\ndef pct(t,c): return round((t-c)/c*100,1)\nprint(pct(856,772), pct(1148,1049))\nprint(pct(1040,905), pct(1231,1095))\nprint(pct(844,772), pct(1090,1049))\n"}, "result_chars": 26, "limited": false, "result": "10.9 9.4\n14.9 12.4\n9.3 3.9"}
+{"i": 1, "t": 152.68, "ms": 4, "tool": "submit_experiments", "args": {"n_rows": 56}, "result_chars": 9, "limited": false, "result_head": "submitted"}

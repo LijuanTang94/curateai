@@ -1,0 +1,110 @@
+{
+ "pmcid": "PMC2565500",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "12 mg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Ethosuximide extended the mean adult lifespan of wild-type animals grown on agar dishes by 17% [14].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "4 mg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Ethosuximide extended the mean adult lifespan of wild-type animals grown on agar dishes by 17% [14].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "2 mg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Ethosuximide extended the mean adult lifespan of wild-type animals grown on agar dishes by 17% [14].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0 mg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Ethosuximide extended the mean adult lifespan of wild-type animals grown on agar dishes by 17% [14].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "17%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Ethosuximide extended the mean adult lifespan of wild-type animals grown on agar dishes by 17% [14].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "50 mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Ethosuximide extended the mean adult lifespan of wild-type animals grown on agar dishes by 17% [14].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0.5 mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Ethosuximide extended the mean adult lifespan of wild-type animals grown on agar dishes by 17% [14].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "12 mg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "17",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Ethosuximide extended the mean adult lifespan of wild-type animals grown on agar dishes by 17% [14].",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

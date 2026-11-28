@@ -1,0 +1,41 @@
+{
+ "pmcid": "PMC3135594",
+ "fed_pmcid": "PMC3135594",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 62311,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 7
+  },
+  "n_tool_calls": 7,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 29, in <module>\n    print(dose, \"mean%=%.1f\"%mean_pct, \"max%=\" + (\"%.1f\"%max_pct if max_pct is not None else \"NR\"), \"ntrials=\",len(trials))\n                ~~~~~~~~~~~~^~~~~~~~~\nValueError: unsupported format character '=' (0x3d) at index 5",
+   "1 mean_pct=1.2 max_pct=3.5 ntrials= 1\n2.5 mean_pct=2.5 max_pct=5.1 ntrials= 1\n5 mean_pct=2.5 max_pct=2.9 ntrials= 1\n7.5 mean_pct=0.0 max_pct=0.3 ntrials= 1\n10 mean_pct=7.5 max_pct=2.5 ntrials= 2\n25 mean_pct=11.4 max_pct=6.5 ntrials= 4\n50 mean_pct=6.9 max_pct=3.7 ntrials= 3\n150 mean_pct=-22.9 max_pct=NR ntrials= 1\n200 mean_pct=-83.9 max_pct=NR ntrials= 1\n250 mean_pct=-88.6 max_pct=NR ntrials= 2\n300 mean_pct=-86.3 max_pct=NR ntrials= 1\n400 mean_pct=-90.2 max_pct=NR ntrials= 1\n500 mean_pct=-86.6 max_pct=NR ntrials= 2",
+   "Naphthazarin N2 dose50 mean_pct=2.24 max_pct=-0.4 ntrials= 1\nNaphthazarin N2 dose100 mean_pct=9.60 max_pct=10.3 ntrials= 3\nNaphthazarin N2 dose200 mean_pct=12.69 max_pct=12.5 ntrials= 3\nNaphthazarin N2 dose500 mean_pct=15.14 max_pct=12.4 ntrials= 3\nOxoline N2 dose50 mean_pct=2.07 max_pct=1.0 ntrials= 1\nOxoline N2 dose100 mean_pct=4.45 max_pct=4.0 ntrials= 3\nOxoline N2 dose500 mean_pct=11.00 max_pct=11.6 ntrials= 3\nOxoline N2 dose1000 mean_pct=11.57 max_pct=22.2 ntrials= 3",
+   "Plumbagin 25uM skn-1(zu135) mean_pct=-4.53 max_pct=-6.5 ntrials= 4\nPlumbagin 25uM daf-16(mgDf50);daf-2(e1370) mean_pct=6.67 max_pct=2.7 ntrials= 4\nPlumbagin 10uM daf-16(mgDf50) alone mean_pct=5.52 max_pct=NR ntrials= 1\nPlumbagin 25uM daf-16(mgDf50) alone mean_pct=0.69 max_pct=NR ntrials= 1\nPlumbagin 50uM daf-16(mgDf50) alone mean_pct=-6.21 max_pct=NR ntrials= 1\nPlumbagin 100uM daf-16(mgDf50) alone mean_pct=-22.76 max_pct=NR ntrials= 1\nNaphthazarin 200uM skn-1(zu135) mean_pct=-44.70 max_pct=-51.2 ntrials= 4\nNaphthazarin 200uM daf-16(mgDf50);daf-2(e1370) mean_pct=11.03 max_pct=4.7 ntrials= 4\nOxoline 500uM skn-1(zu135) mean_pct=11.39 max_pct=9.2 ntrials= 4\nOxoline 500uM daf-16(mgDf50);daf-2(e1370) mean_pct=10.80 max_pct=7.6 ntrials= 4",
+   "Menadione 25uM N2 mean_pct=-0.46 ntrials= 1\nMenadione 50uM N2 mean_pct=-2.64 ntrials= 2\nMenadione 100uM N2 mean_pct=-17.68 ntrials= 3\nMenadione 150uM N2 mean_pct=-15.98 ntrials= 1\nMenadione 200uM N2 mean_pct=-25.11 ntrials= 1\nMenadione 250uM N2 mean_pct=-31.51 ntrials= 1\nMenadione 300uM N2 mean_pct=-31.51 ntrials= 1\nMenadione 400uM N2 mean_pct=-41.10 ntrials= 1\nMenadione 500uM N2 mean_pct=-37.57 ntrials= 2\n5-OH-1-tetralone 100uM mean_pct=-3.32 ntrials= 1\n5-OH-1-tetralone 500uM mean_pct=1.86 ntrials= 1\n7-OH-1-tetralone 100uM mean_pct=-12.32 ntrials= 1\n7-OH-1-tetralone 500uM mean_pct=-6.98 ntrials= 1\n5,8-dimethoxy-1-tetralone 60uM mean_pct=2.44 ntrials= 1\n5,8-dimethoxy-1-tetralone 100uM mean_pct=2.36 ntrials= 2\n5,8-dimethoxy-1-tetralone 200uM mean_pct=-1.46 ntrials= 2\n5,8-dimethoxy-1-tetralone 500uM mean_pct=5.66 ntrials= 1",
+   "Plumbagin 10uM RNAi=L4440 mean_pct=11.86 max_pct=13.5 ntrials= 1\nPlumbagin 10uM RNAi=skn-1 mean_pct=-3.03 max_pct=-3.8 ntrials= 1\nPlumbagin 25uM RNAi=L4440 mean_pct=14.66 max_pct=16.8 ntrials= 2\nPlumbagin 25uM RNAi=skn-1 mean_pct=0.24 max_pct=-0.8 ntrials= 2\nPlumbagin 50uM RNAi=L4440 mean_pct=15.28 max_pct=16.3 ntrials= 2\nPlumbagin 50uM RNAi=skn-1 mean_pct=-10.26 max_pct=2.9 ntrials= 2\nPlumbagin 100uM RNAi=L4440 mean_pct=-7.62 max_pct=-3.0 ntrials= 2\nPlumbagin 100uM RNAi=skn-1 mean_pct=-45.70 max_pct=-29.1 ntrials= 2\nPlumbagin 200uM RNAi=L4440 mean_pct=-58.76 max_pct=-26.5 ntrials= 1\nPlumbagin 200uM RNAi=skn-1 mean_pct=-79.39 max_pct=-73.1 ntrials= 1\nPlumbagin 300uM RNAi=L4440 mean_pct=-77.97 max_pct=-77.4 ntrials= 1\nPlumbagin 300uM RNAi=skn-1 mean_pct=-81.82 max_pct=-83.9 ntrials= 1\nNaphthazarin 200uM RNAi=L4440 mean_pct=24.72 max_pct=15.7 ntrials= 3\nNaphthazarin 200uM RNAi=skn-1 mean_pct=-10.08 max_pct=-11.2 ntrials= 3\nNaphthazarin 500uM RNAi=L4440 mean_pct=9.09 max_pct=0.0 ntrials= 1\nNaphthazarin 500uM RNAi=skn-1 mean_pct=-76.97 max_pct=-78.4 ntrials= 1\nOxoline 500uM RNAi=L4440 mean_pct=32.24 max_pct=42.5 ntrials= 3\nOxoline 500uM RNAi=skn-1 mean_pct=19.61 max_pct=18.0 ntrials= 3\nOxoline 1000uM RNAi=L4440 mean_pct=42.94 max_pct=40.4 ntrials= 1\nOxoline 1000uM RNAi=skn-1 mean_pct=55.15 max_pct=71.5 ntrials= 1",
+   "FUDR effect pct: 27.0\nExp1_P10_live 7\nExp1_P10_heat -4\nExp1_P25_live 11\nExp1_P25_heat -14\nExp1_P50_live 12\nExp1_P50_heat -33\nExp1_P100_live 1\nExp1_P100_heat -64\nExp2_P1_live 1\nExp2_P1_heat -2\nExp2_P2.5_live 3\nExp2_P2.5_heat -5\nExp2_P5_live 3\nExp2_P5_heat -6\nExp2_P7.5_live 0\nExp2_P7.5_heat -8\nExp2_P25_live 11\nExp2_P25_heat -5\nExp2_O50_live 2\nExp2_O50_heat -11\nExp2_O100_live 2\nExp2_O100_heat -3\nExp2_O500_live 13\nExp2_O500_heat 5\nExp3_P100_live -11\nExp3_P100_heat -30\nExp3_N50_live 2\nExp3_N50_heat -2\nExp3_N100_live 10\nExp3_N100_heat -31\nExp3_N200_live 8\nExp3_N200_heat -53\nExp3_N500_live 22\nExp3_N500_heat -71"
+  ],
+  "submit_attempts": 0,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "pmcid": "PMC8508957",
+ "fed_pmcid": "PMC8508957",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 50596,
+ "truncated": false,
+ "prompt_tokens": 54587,
+ "seconds": 90.7,
+ "output_tokens": 5449,
+ "cost_usd": 0.2051674,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": {
+  "rows_checked": 6,
+  "rows_failed": 4,
+  "problems": [
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  ],
+  "retry_cost_usd": 0.20001939999999999,
+  "retry_rows_returned": 4,
+  "rows_still_failing": 4
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"CaAKG (calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"2% (w/w)\", \"sex\": \"Female\", \"condition\": \"Cohort 1 (n=24 control, n=20 AKG), treatment started at 18 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"16.6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"19.7\", \"maximum_lifespan_evidence\": \"[Results] \\\"In the first cohort of females, median lifespan and survival (age at 90th percentile mortality) were significantly extended by 16.6% and 19.7% from inception of CaAKG feeding.\\\" Also [Figure 1 caption]: \\\"Maximum lifespan extensions were calculated using Fisher's exact test statistics; **p = 0.0064 for female cohort 1\\\"\"}, {\"compound\": \"CaAKG (calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"2% (w/w)\", \"sex\": \"Female\", \"condition\": \"Cohort 2 (n=23 control, n=23 AKG), treatment started at 18 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10.5\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"8\", \"maximum_lifespan_evidence\": \"[Results] \\\"In the second cohort of mice, lifespan and survival were significantly extended by 10.5% and 8% (Figures 1A and 1B; Table S1).\\\" Also [Figure 1 caption]: \\\"*p < 0.021 for female cohort 2.\\\"\"}, {\"compound\": \"CaAKG (calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"2% (w/w)\", \"sex\": \"Female\", \"condition\": \"Pooled cohorts 1 and 2 (Figure 1C)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"CaAKG (calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"2% (w/w)\", \"sex\": \"Male\", \"condition\": \"Cohort 1 (n=24 control, n=22 AKG), treatment started at 18 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"9.6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results] \\\"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for 9.6% and 12.8% from inception of treatment (Table S1).\\\" (no numeric value given for maximum/survival change in males)\"}, {\"compound\": \"CaAKG (calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"2% (w/w)\", \"sex\": \"Male\", \"condition\": \"Cohort 2 (n=24 control, n=23 AKG), treatment started at 18 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"12.8\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results] \\\"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for 9.6% and 12.8% from inception of treatment (Table S1).\\\" (no numeric value given for maximum/survival change in males)\"}, {\"compound\": \"CaAKG (calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"2% (w/w)\", \"sex\": \"Male\", \"condition\": \"Pooled cohorts 1 and 2 (Figure 1F)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "CaAKG (calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w)",
+   "sex": "Female",
+   "condition": "Cohort 1 (n=24 control, n=20 AKG), treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "16.6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "19.7",
+   "maximum_lifespan_evidence": "[Results] \"In the first cohort of females, median lifespan and survival (age at 90th percentile mortality) were significantly extended by 16.6% and 19.7% from inception of CaAKG feeding.\" Also [Figure 1 caption]: \"Maximum lifespan extensions were calculated using Fisher’s exact test statistics; **p = 0.0064 for female cohort 1\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "CaAKG (calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w)",
+   "sex": "Female",
+   "condition": "Cohort 2 (n=23 control, n=23 AKG), treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10.5",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "8",
+   "maximum_lifespan_evidence": "[Results] \"In the second cohort of mice, lifespan and survival were significantly extended by 10.5% and 8% (Figures 1A and 1B; Table S1).\" Also [Figure 1 caption]: \"*p < 0.021 for female cohort 2.\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "CaAKG (calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w)",
+   "sex": "Female",
+   "condition": "Pooled cohorts 1 and 2 (Figure 1C)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "CaAKG (calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w)",
+   "sex": "Male",
+   "condition": "Cohort 1 (n=24 control, n=22 AKG), treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for 9.6% and 12.8% from inception of treatment (Table S1).\" (no numeric value given for maximum/survival change in males)",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "CaAKG (calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w)",
+   "sex": "Male",
+   "condition": "Cohort 2 (n=24 control, n=23 AKG), treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12.8",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for 9.6% and 12.8% from inception of treatment (Table S1).\" (no numeric value given for maximum/survival change in males)",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "CaAKG (calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w)",
+   "sex": "Male",
+   "condition": "Pooled cohorts 1 and 2 (Figure 1F)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

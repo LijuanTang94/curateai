@@ -1,0 +1,104 @@
+{
+ "pmcid": "PMC3551771",
+ "fed_pmcid": "PMC3551771",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 29189,
+ "truncated": false,
+ "prompt_tokens": 47146,
+ "seconds": 25.8,
+ "output_tokens": 2897,
+ "cost_usd": 0.1498834,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": {
+  "rows_checked": 6,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y1w67c23)\", \"dosage\": \"0.3 mM\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"13\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 5 caption / Results] \\\"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y1w67c23)\", \"dosage\": \"1 mM\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"23\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 5 caption / Results] \\\"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y1w67c23)\", \"dosage\": \"3 mM\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"13\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 5 caption / Results] \\\"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y1w67c23)\", \"dosage\": \"0.3 mM\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results / Figure 5B caption] \\\"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\\\" \\\"The survival curves of males revealed no effects of PA.\\\" No numeric values given for males at any tested dose.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y1w67c23)\", \"dosage\": \"1 mM\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results / Figure 5B caption] \\\"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\\\" \\\"The survival curves of males revealed no effects of PA.\\\" No numeric values given for males at any tested dose.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y1w67c23)\", \"dosage\": \"3 mM\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results / Figure 5B caption] \\\"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\\\" \\\"The survival curves of males revealed no effects of PA.\\\" No numeric values given for males at any tested dose.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "0.3 mM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption / Results] \"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "1 mM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption / Results] \"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "3 mM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption / Results] \"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "0.3 mM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results / Figure 5B caption] \"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\" \"The survival curves of males revealed no effects of PA.\" No numeric values given for males at any tested dose.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "1 mM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results / Figure 5B caption] \"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\" \"The survival curves of males revealed no effects of PA.\" No numeric values given for males at any tested dose.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "3 mM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results / Figure 5B caption] \"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\" \"The survival curves of males revealed no effects of PA.\" No numeric values given for males at any tested dose.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

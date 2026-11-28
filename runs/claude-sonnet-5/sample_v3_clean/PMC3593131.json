@@ -1,0 +1,236 @@
+{
+ "pmcid": "PMC3593131",
+ "fed_pmcid": "PMC3593131",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 25631,
+ "truncated": false,
+ "prompt_tokens": 45418,
+ "seconds": 165.8,
+ "output_tokens": 8796,
+ "cost_usd": 0.2019614,
+ "json_complete": true,
+ "n_rows_raw": 11,
+ "verification": {
+  "rows_checked": 11,
+  "rows_failed": 9,
+  "problems": [
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.26971920000000005,
+  "retry_rows_returned": 9,
+  "rows_still_failing": 9
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Fish oil (FO)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"0.5 mg/plate (17.7 \\u00b5g/cm2)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of fish oil on C. elegans lifespan] \\\"no significant difference in the mean lifespan was found between the 0.5 mg/plate fish oil group and the control group.\\\" (no numeric percent given)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Fish oil (FO)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"1.0 mg/plate (35.4 \\u00b5g/cm2)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"9.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of fish oil on C. elegans lifespan / Fig. 1] \\\"The mean lifespan in the 1.0 mg fish oil/plate group was 109.6% of that in the control group; with a significant increase.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Fish oil (FO)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"2.0 mg/plate (70.8 \\u00b5g/cm2)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"-12.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of fish oil on C. elegans lifespan / Fig. 1] \\\"the mean lifespan in the 2.0 mg/plate fish oil group decreased significantly to 87.2% of that in the control group.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Safflower oil (SO)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"0.5 mg/plate (17.7 \\u00b5g/cm2)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"1.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of safflower oil on C. elegans lifespan / Fig. 2] \\\"The mean lifespans in the 0.5, 1.0, and 2.0 mg/plate safflower oil groups were 101.2%, 104.3%, and 97.2% of that in the control group, respectively... There were no significant differences in the lifespan among the four groups.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Safflower oil (SO)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"1.0 mg/plate (35.4 \\u00b5g/cm2)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"4.3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of safflower oil on C. elegans lifespan / Fig. 2] \\\"The mean lifespans in the 0.5, 1.0, and 2.0 mg/plate safflower oil groups were 101.2%, 104.3%, and 97.2% of that in the control group, respectively... There were no significant differences in the lifespan among the four groups.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Safflower oil (SO)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"2.0 mg/plate (70.8 \\u00b5g/cm2)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"-2.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of safflower oil on C. elegans lifespan / Fig. 2] \\\"The mean lifespans in the 0.5, 1.0, and 2.0 mg/plate safflower oil groups were 101.2%, 104.3%, and 97.2% of that in the control group, respectively... There were no significant differences in the lifespan among the four groups.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Fish oil + \\u03b1-tocopherol (FO + \\u03b1Toc)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"0.5 mg/plate fish oil with 1% \\u03b1Toc\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"-1.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effects of fish oil and \\u03b1Toc on the lifespan and lipid peroxidation in C. elegans / Fig. 4] \\\"The mean lifespans in 0.5, 1.0, and 2.0 mg/plate fish oil groups with 1% \\u03b1Toc were 98.8%, 98.1%, and 104.3% of that in the control group, respectively... There were no significant differences in the lifespan between the four groups.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Fish oil + \\u03b1-tocopherol (FO + \\u03b1Toc)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"1.0 mg/plate fish oil with 1% \\u03b1Toc\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"-1.9\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effects of fish oil and \\u03b1Toc on the lifespan and lipid peroxidation in C. elegans / Fig. 4] \\\"The mean lifespans in 0.5, 1.0, and 2.0 mg/plate fish oil groups with 1% \\u03b1Toc were 98.8%, 98.1%, and 104.3% of that in the control group, respectively... There were no significant differences in the lifespan between the four groups.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Fish oil + \\u03b1-tocopherol (FO + \\u03b1Toc)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"2.0 mg/plate fish oil with 1% \\u03b1Toc\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"4.3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effects of fish oil and \\u03b1Toc on the lifespan and lipid peroxidation in C. elegans / Fig. 4] \\\"The mean lifespans in 0.5, 1.0, and 2.0 mg/plate fish oil groups with 1% \\u03b1Toc were 98.8%, 98.1%, and 104.3% of that in the control group, respectively... There were no significant differences in the lifespan between the four groups.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Docosahexaenoic acid (DHA, ethyl ester form)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"1.0 mg/plate\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of DHA on C. elegans lifespan / Fig. 6B] \\\"No significant difference in the mean lifespan was observed between the DHA group and the control group (Fig. 6B).\\\" (no numeric percent given)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Oxidized DHA (oxDHA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"1.0 mg/plate\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"-9.3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of DHA on C. elegans lifespan / Fig. 6C] \\\"the mean lifespan in the oxDHA group was decreased significantly to 90.7% of that in the control group (Fig. 6C).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Fish oil (FO)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "0.5 mg/plate (17.7 µg/cm2)",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of fish oil on C. elegans lifespan] \"no significant difference in the mean lifespan was found between the 0.5 mg/plate fish oil group and the control group.\" (no numeric percent given)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Fish oil (FO)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1.0 mg/plate (35.4 µg/cm2)",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "9.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of fish oil on C. elegans lifespan / Fig. 1] \"The mean lifespan in the 1.0 mg fish oil/plate group was 109.6% of that in the control group; with a significant increase.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Fish oil (FO)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2.0 mg/plate (70.8 µg/cm2)",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-12.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of fish oil on C. elegans lifespan / Fig. 1] \"the mean lifespan in the 2.0 mg/plate fish oil group decreased significantly to 87.2% of that in the control group.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Safflower oil (SO)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "0.5 mg/plate (17.7 µg/cm2)",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "1.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of safflower oil on C. elegans lifespan / Fig. 2] \"The mean lifespans in the 0.5, 1.0, and 2.0 mg/plate safflower oil groups were 101.2%, 104.3%, and 97.2% of that in the control group, respectively (Fig. 2).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Safflower oil (SO)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1.0 mg/plate (35.4 µg/cm2)",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "4.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of safflower oil on C. elegans lifespan / Fig. 2] \"The mean lifespans in the 0.5, 1.0, and 2.0 mg/plate safflower oil groups were 101.2%, 104.3%, and 97.2% of that in the control group, respectively (Fig. 2).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Safflower oil (SO)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2.0 mg/plate (70.8 µg/cm2)",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-2.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of safflower oil on C. elegans lifespan / Fig. 2] \"The mean lifespans in the 0.5, 1.0, and 2.0 mg/plate safflower oil groups were 101.2%, 104.3%, and 97.2% of that in the control group, respectively (Fig. 2).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Fish oil + α-tocopherol (FO + αToc)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "0.5 mg/plate fish oil with 1% αToc",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-1.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effects of fish oil and αToc on the lifespan and lipid peroxidation in C. elegans / Fig. 4] \"The mean lifespans in 0.5, 1.0, and 2.0 mg/plate fish oil groups with 1% αToc were 98.8%, 98.1%, and 104.3% of that in the control group, respectively (Fig. 4).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Fish oil + α-tocopherol (FO + αToc)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1.0 mg/plate fish oil with 1% αToc",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-1.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effects of fish oil and αToc on the lifespan and lipid peroxidation in C. elegans / Fig. 4] \"The mean lifespans in 0.5, 1.0, and 2.0 mg/plate fish oil groups with 1% αToc were 98.8%, 98.1%, and 104.3% of that in the control group, respectively (Fig. 4).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Fish oil + α-tocopherol (FO + αToc)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2.0 mg/plate fish oil with 1% αToc",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "4.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effects of fish oil and αToc on the lifespan and lipid peroxidation in C. elegans / Fig. 4] \"The mean lifespans in 0.5, 1.0, and 2.0 mg/plate fish oil groups with 1% αToc were 98.8%, 98.1%, and 104.3% of that in the control group, respectively (Fig. 4).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Docosahexaenoic acid (DHA, ethyl ester form)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1.0 mg/plate",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of DHA on C. elegans lifespan / Fig. 6B] \"No significant difference in the mean lifespan was observed between the DHA group and the control group (Fig. 6B).\" (no numeric percent given)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Oxidized DHA (oxDHA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1.0 mg/plate",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-9.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of DHA on C. elegans lifespan / Fig. 6C] \"the mean lifespan in the oxDHA group was decreased significantly to 90.7% of that in the control group (Fig. 6C).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "pmcid": "PMC11291288",
+ "fed_pmcid": "PMC11291288",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 476773,
+ "seconds": 56.6,
+ "prompt_tokens": 145021,
+ "output_tokens": 5535,
+ "cost_usd": 0.1696472,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 3,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "anti-IL-11 antibody (X203)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg kg-1",
+   "sex": "Male",
+   "condition": "Monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age until natural death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "22.5",
+   "average_lifespan_evidence": "[Main text] \"which was also apparent for males (median lifespan: wild-type, 130.3 weeks; X203, 159.6 weeks)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Computed from text-stated median values (control 130.3 weeks; X203 159.6 weeks); paper labels the control as 'wild-type' rather than IgG for this sex-specific comparison, possible labeling inconsistency."
+  },
+  {
+   "compound": "anti-IL-11 antibody (X203)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg kg-1",
+   "sex": "Female",
+   "condition": "Monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age until natural death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "25.0",
+   "average_lifespan_evidence": "[Main text] \"Sex-specific analyses showed a significant extension of lifespan in females (median lifespan: IgG, 117.1 weeks; X203, 146.4 weeks)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "anti-IL-11 antibody (X203)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg kg-1",
+   "sex": "Mixed",
+   "condition": "Pooled sexes; monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age until natural death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "28.7",
+   "average_lifespan_evidence": "[Main text] \"Pooled analysis showed that mice receiving anti-IL-11 have significantly longer lifespans (median lifespan: IgG, 120.9 weeks; X203, 155.6 weeks)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 10,
+   "search": 2,
+   "python": 1
+  },
+  "n_tool_calls": 14,
+  "items_opened": [
+   "f05",
+   "f15",
+   "s13",
+   "s18",
+   "s19",
+   "s24",
+   "s36",
+   "s37",
+   "x03",
+   "x04"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "male 22.5\nfemale 25.0\npooled 28.7"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 17,
+  "timed_out": false
+ }
+}

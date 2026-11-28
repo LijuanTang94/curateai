@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC3551771",
+ "fed_pmcid": "PMC3551771",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 29189,
+ "seconds": 26.4,
+ "prompt_tokens": 49940,
+ "output_tokens": 2929,
+ "cost_usd": 0.10869199999999998,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Protocatechuic aldehyde (PA, 3,4-dihydroxybenzaldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "0.3 mM",
+   "sex": "Female",
+   "condition": "reared on standard medium containing PA during larval development, then newly eclosed adults kept on glucose-based medium containing PA, 25°C",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA, 3,4-dihydroxybenzaldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "1 mM",
+   "sex": "Female",
+   "condition": "reared on standard medium containing PA during larval development, then newly eclosed adults kept on glucose-based medium containing PA, 25°C",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA, 3,4-dihydroxybenzaldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "3 mM",
+   "sex": "Female",
+   "condition": "reared on standard medium containing PA during larval development, then newly eclosed adults kept on glucose-based medium containing PA, 25°C",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA, 3,4-dihydroxybenzaldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "0.3 mM",
+   "sex": "Male",
+   "condition": "reared on standard medium containing PA during larval development, then newly eclosed adults kept on glucose-based medium containing PA, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\" No numeric values given for males.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states no significant effect in males but does not give numeric percent change for any dose."
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA, 3,4-dihydroxybenzaldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "1 mM",
+   "sex": "Male",
+   "condition": "reared on standard medium containing PA during larval development, then newly eclosed adults kept on glucose-based medium containing PA, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\" No numeric values given for males.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states no significant effect in males but does not give numeric percent change for any dose."
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA, 3,4-dihydroxybenzaldehyde)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "3 mM",
+   "sex": "Male",
+   "condition": "reared on standard medium containing PA during larval development, then newly eclosed adults kept on glucose-based medium containing PA, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"However, no significant difference in lifespan was observed in male Drosophila (Figure 5B).\" No numeric values given for males.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states no significant effect in males but does not give numeric percent change for any dose."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "0.3 13\n1 23\n3 13"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

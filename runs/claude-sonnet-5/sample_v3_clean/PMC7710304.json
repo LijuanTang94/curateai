@@ -1,0 +1,130 @@
+{
+ "pmcid": "PMC7710304",
+ "fed_pmcid": "PMC7710304",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 46078,
+ "truncated": false,
+ "prompt_tokens": 111018,
+ "seconds": 102.4,
+ "output_tokens": 10983,
+ "cost_usd": 0.29204359999999996,
+ "json_complete": true,
+ "n_rows_raw": 8,
+ "verification": {
+  "rows_checked": 8,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous four-way cross)\", \"dosage\": \"180 ppm\", \"sex\": \"Male\", \"condition\": \"pooled across 3 test sites (TJL, UM, UT), started at 7 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"14\", \"average_lifespan_evidence\": \"[Results > Survival.] \\\"For male mice, Cana increased median survival age by 14%; the log-rank test yielded P < 0.001.\\\"\", \"maximum_lifespan_change_percent\": \"9\", \"maximum_lifespan_evidence\": \"[Results > Survival.] \\\"Age at the 90th percentile survival point was taken as a prespecified index of long-term (\\u201cmaximal\\u201d) survival, and this increased by 9% in the pooled male mice, with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\\\"\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous four-way cross)\", \"dosage\": \"180 ppm\", \"sex\": \"Male\", \"condition\": \"site-specific: The Jackson Laboratory (TJL), started at 7 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"15\", \"maximum_lifespan_evidence\": \"[Results > Survival.] \\\"...with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\\\"\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous four-way cross)\", \"dosage\": \"180 ppm\", \"sex\": \"Male\", \"condition\": \"site-specific: University of Michigan (UM), started at 7 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"9\", \"maximum_lifespan_evidence\": \"[Results > Survival.] \\\"...with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\\\"\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous four-way cross)\", \"dosage\": \"180 ppm\", \"sex\": \"Male\", \"condition\": \"site-specific: University of Texas Health Science Center at San Antonio (UT), started at 7 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"3\", \"maximum_lifespan_evidence\": \"[Results > Survival.] \\\"...with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\\\"\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous four-way cross)\", \"dosage\": \"180 ppm\", \"sex\": \"Female\", \"condition\": \"pooled across 3 test sites (TJL, UM, UT), started at 7 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"1\", \"average_lifespan_evidence\": \"[Results > Survival.] \\\"None of these indices of improved survival were noted in female mice, for which the median survival age increased by only 1% (site-specific changes of 3%, 4%, and \\u20134%), and age at the 90th percentile survival was increased by 1% (NS).\\\"\", \"maximum_lifespan_change_percent\": \"1\", \"maximum_lifespan_evidence\": \"[Results > Survival.] \\\"...and age at the 90th percentile survival was increased by 1% (NS).\\\"\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous four-way cross)\", \"dosage\": \"180 ppm\", \"sex\": \"Female\", \"condition\": \"site-specific: The Jackson Laboratory (TJL), started at 7 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3\", \"average_lifespan_evidence\": \"[Results > Survival.] \\\"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and \\u20134%)...\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous four-way cross)\", \"dosage\": \"180 ppm\", \"sex\": \"Female\", \"condition\": \"site-specific: University of Michigan (UM), started at 7 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"4\", \"average_lifespan_evidence\": \"[Results > Survival.] \\\"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and \\u20134%)...\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (genetically heterogeneous four-way cross)\", \"dosage\": \"180 ppm\", \"sex\": \"Female\", \"condition\": \"site-specific: University of Texas Health Science Center at San Antonio (UT), started at 7 months of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-4\", \"average_lifespan_evidence\": \"[Results > Survival.] \\\"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and \\u20134%)...\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous four-way cross)",
+   "dosage": "180 ppm",
+   "sex": "Male",
+   "condition": "pooled across 3 test sites (TJL, UM, UT), started at 7 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "14",
+   "average_lifespan_evidence": "[Results > Survival.] \"For male mice, Cana increased median survival age by 14%; the log-rank test yielded P < 0.001.\"",
+   "maximum_lifespan_change_percent": "9",
+   "maximum_lifespan_evidence": "[Results > Survival.] \"Age at the 90th percentile survival point was taken as a prespecified index of long-term (“maximal”) survival, and this increased by 9% in the pooled male mice, with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\""
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous four-way cross)",
+   "dosage": "180 ppm",
+   "sex": "Male",
+   "condition": "site-specific: The Jackson Laboratory (TJL), started at 7 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "15",
+   "maximum_lifespan_evidence": "[Results > Survival.] \"...with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\""
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous four-way cross)",
+   "dosage": "180 ppm",
+   "sex": "Male",
+   "condition": "site-specific: University of Michigan (UM), started at 7 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "9",
+   "maximum_lifespan_evidence": "[Results > Survival.] \"...with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\""
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous four-way cross)",
+   "dosage": "180 ppm",
+   "sex": "Male",
+   "condition": "site-specific: University of Texas Health Science Center at San Antonio (UT), started at 7 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "3",
+   "maximum_lifespan_evidence": "[Results > Survival.] \"...with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\""
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous four-way cross)",
+   "dosage": "180 ppm",
+   "sex": "Female",
+   "condition": "pooled across 3 test sites (TJL, UM, UT), started at 7 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "1",
+   "average_lifespan_evidence": "[Results > Survival.] \"None of these indices of improved survival were noted in female mice, for which the median survival age increased by only 1% (site-specific changes of 3%, 4%, and –4%), and age at the 90th percentile survival was increased by 1% (NS).\"",
+   "maximum_lifespan_change_percent": "1",
+   "maximum_lifespan_evidence": "[Results > Survival.] \"...and age at the 90th percentile survival was increased by 1% (NS).\""
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous four-way cross)",
+   "dosage": "180 ppm",
+   "sex": "Female",
+   "condition": "site-specific: The Jackson Laboratory (TJL), started at 7 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3",
+   "average_lifespan_evidence": "[Results > Survival.] \"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and –4%)...\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous four-way cross)",
+   "dosage": "180 ppm",
+   "sex": "Female",
+   "condition": "site-specific: University of Michigan (UM), started at 7 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "4",
+   "average_lifespan_evidence": "[Results > Survival.] \"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and –4%)...\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (genetically heterogeneous four-way cross)",
+   "dosage": "180 ppm",
+   "sex": "Female",
+   "condition": "site-specific: University of Texas Health Science Center at San Antonio (UT), started at 7 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-4",
+   "average_lifespan_evidence": "[Results > Survival.] \"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and –4%)...\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

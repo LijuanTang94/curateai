@@ -1,0 +1,181 @@
+{
+ "pmcid": "PMC5061323",
+ "fed_pmcid": "PMC5061323",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 40659,
+ "seconds": 47.6,
+ "prompt_tokens": 64916,
+ "output_tokens": 5862,
+ "cost_usd": 0.1673094,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 10,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Rv (Resveratrol)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "53.00",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 15.17 ± 2.60 | ... Rv | 23.21 ± 2.94\" (Mean Survival Days, Male); also text: \"the average lifespan increased by 52.9%, from 15.1 days (± 2.60) to 23.2 days (± 2.94)\"",
+   "maximum_lifespan_change_percent": "3.40",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 36.75 ± 2.66 | ... Rv | 38.00 ± 0.58\" (Maximum Survival Days, Male)",
+   "uncertainty": "Text states 52.9% for mean male lifespan increase using rounded values (15.1->23.2), while table values (15.17->23.21) give 53.00%; small rounding discrepancy."
+  },
+  {
+   "compound": "Rv (Resveratrol)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "49.60",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 20.00 ± 0.50 | ... Rv | 29.92 ± 2.18\" (Mean Survival Days, Female); also text: \"that of females increased by 49.6%, from 20.0 (± 0.50) to 29.9 (± 2.18)\"",
+   "maximum_lifespan_change_percent": "2.01",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 37.25 ± 3.09 | ... Rv | 38.00 ± 2.85\" (Maximum Survival Days, Female)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epi (Epi-gallo-catechin-gallate / Epigallocatechin gallate / EGCG)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "64.80",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 15.17 ± 2.60 | ... Epi | 25.00 ± 1.00\" (Mean Survival Days, Male)",
+   "maximum_lifespan_change_percent": "-2.04",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 36.75 ± 2.66 | ... Epi | 36.00 ± 1.00\" (Maximum Survival Days, Male)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epi (Epi-gallo-catechin-gallate / Epigallocatechin gallate / EGCG)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "40.00",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 20.00 ± 0.50 | ... Epi | 28.00 ± 3.50\" (Mean Survival Days, Female)",
+   "maximum_lifespan_change_percent": "3.36",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 37.25 ± 3.09 | ... Epi | 38.50 ± 5.50\" (Maximum Survival Days, Female)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Gen (Genistein)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "61.50",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 15.17 ± 2.60 | ... Gen | 24.50 ± 1.50\" (Mean Survival Days, Male)",
+   "maximum_lifespan_change_percent": "-15.65",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 36.75 ± 2.66 | ... Gen | 31.00 ± 2.00\" (Maximum Survival Days, Male)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Gen (Genistein)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "10.00",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 20.00 ± 0.50 | ... Gen | 22.00 ± 1.50\" (Mean Survival Days, Female)",
+   "maximum_lifespan_change_percent": "-15.44",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 37.25 ± 3.09 | ... Gen | 31.50 ± 1.50\" (Maximum Survival Days, Female)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Que (Quercetin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "59.85",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 15.17 ± 2.60 | ... Que | 24.25 ± 1.25\" (Mean Survival Days, Male)",
+   "maximum_lifespan_change_percent": "4.76",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 36.75 ± 2.66 | ... Que | 38.50 ± 5.50\" (Maximum Survival Days, Male)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Que (Quercetin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "30.00",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 20.00 ± 0.50 | ... Que | 26.00 ± 3.00\" (Mean Survival Days, Female)",
+   "maximum_lifespan_change_percent": "7.38",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 37.25 ± 3.09 | ... Que | 40.00 ± 7.00\" (Maximum Survival Days, Female)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "AbMix (Antibiotic mix: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin and 15 U/mL gentamicin",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "33.49",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 15.17 ± 2.60 | ... AbMix | 20.25 ± 2.25\" (Mean Survival Days, Male)",
+   "maximum_lifespan_change_percent": "8.84",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 36.75 ± 2.66 | ... AbMix | 40.00 ± 4.00\" (Maximum Survival Days, Male)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "AbMix (Antibiotic mix: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin and 15 U/mL gentamicin",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "8.75",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"Ctrl | 20.00 ± 0.50 | ... AbMix | 21.75 ± 3.25\" (Mean Survival Days, Female)",
+   "maximum_lifespan_change_percent": "4.70",
+   "maximum_lifespan_evidence": "[Table 1] \"Ctrl | 37.25 ± 3.09 | ... AbMix | 39.00 ± 1.00\" (Maximum Survival Days, Female)",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "Rv\n  mean_M: treated=23.21, ctrl=15.17, pct=53.00\n  mean_F: treated=29.92, ctrl=20.0, pct=49.60\n  max_M: treated=38.0, ctrl=36.75, pct=3.40\n  max_F: treated=38.0, ctrl=37.25, pct=2.01\nEpi\n  mean_M: treated=25.0, ctrl=15.17, pct=64.80\n  mean_F: treated=28.0, ctrl=20.0, pct=40.00\n  max_M: treated=36.0, ctrl=36.75, pct=-2.04\n  max_F: treated=38.5, ctrl=37.25, pct=3.36\nGen\n  mean_M: treated=24.5, ctrl=15.17, pct=61.50\n  mean_F: treated=22.0, ctrl=20.0, pct=10.00\n  max_M: treated=31.0, ctrl=36.75, pct=-15.65\n  max_F: treated=31.5, ctrl=37.25, pct=-15.44\nQue\n  mean_M: treated=24.25, ctrl=15.17, pct=59.85\n  mean_F: treated=26.0, ctrl=20.0, pct=30.00\n  max_M: treated=38.5, ctrl=36.75, pct=4.76\n  max_F: treated=40.0, ctrl=37.25, pct=7.38\nAbMix\n  mean_M: treated=20.25, ctrl=15.17, pct=33.49\n  mean_F: treated=21.75, ctrl=20.0, pct=8.75\n  max_M: treated=40.0, ctrl=36.75, pct=8.84\n  max_F: treated=39.0, ctrl=37.25, pct=4.70"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

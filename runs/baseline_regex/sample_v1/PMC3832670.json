@@ -1,0 +1,110 @@
+{
+ "pmcid": "PMC3832670",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Chronic treatment with a slow-releasing H2S donor, GYY4137, extended median survival by 17-23% and increased tolerance towards oxidative and endoplasmic reticulum (ER) stress.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "23%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Chronic treatment with a slow-releasing H2S donor, GYY4137, extended median survival by 17-23% and increased tolerance towards oxidative and endoplasmic reticulum (ER) stress.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0.1%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Chronic treatment with a slow-releasing H2S donor, GYY4137, extended median survival by 17-23% and increased tolerance towards oxidative and endoplasmic reticulum (ER) stress.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "1%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Chronic treatment with a slow-releasing H2S donor, GYY4137, extended median survival by 17-23% and increased tolerance towards oxidative and endoplasmic reticulum (ER) stress.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "10 µg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Chronic treatment with a slow-releasing H2S donor, GYY4137, extended median survival by 17-23% and increased tolerance towards oxidative and endoplasmic reticulum (ER) stress.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "90%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Chronic treatment with a slow-releasing H2S donor, GYY4137, extended median survival by 17-23% and increased tolerance towards oxidative and endoplasmic reticulum (ER) stress.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "64%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Chronic treatment with a slow-releasing H2S donor, GYY4137, extended median survival by 17-23% and increased tolerance towards oxidative and endoplasmic reticulum (ER) stress.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Chronic treatment with a slow-releasing H2S donor, GYY4137, extended median survival by 17-23% and increased tolerance towards oxidative and endoplasmic reticulum (ER) stress.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

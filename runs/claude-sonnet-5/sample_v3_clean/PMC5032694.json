@@ -1,0 +1,130 @@
+{
+ "pmcid": "PMC5032694",
+ "fed_pmcid": "PMC5032694",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 60015,
+ "truncated": false,
+ "prompt_tokens": 184284,
+ "seconds": 935.2,
+ "output_tokens": 12250,
+ "cost_usd": 0.351051,
+ "json_complete": true,
+ "n_rows_raw": 8,
+ "verification": {
+  "rows_checked": 8,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Salicylamine (SA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type Bristol)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"18\", \"average_lifespan_evidence\": \"[Results, 'Salicylamine increases lifespan and healthspan of wild-type adult C. elegans'] \\\"50 \\u03bcM increasing median lifespan by 18% from 16 days to 19 days\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Salicylamine (SA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type Bristol)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"32\", \"average_lifespan_evidence\": \"[Results] \\\"100 \\u03bcM increasing lifespan by 32% from 16 days to 21 days (p < 0.05)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Salicylamine (SA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type Bristol)\", \"dosage\": \"500 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"56\", \"average_lifespan_evidence\": \"[Results] \\\"500 \\u03bcM increasing median lifespan by 56% from 16 days to 25 days (p < 0.01)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Salicylamine (SA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"VC199 [sir-2.1(ok434)] (non-functional SIR-2.1 mutant)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-6.25\", \"average_lifespan_evidence\": \"[Results, Fig. 3C] \\\"VC199 median lifespan: 16 days, 0 \\u03bcM SA; 15 days, 50 \\u03bcM SA; 15 days, 100 \\u03bcM SA; 15 days, 500 \\u03bcM SA; p = 0.70\\\" (computed: (15-16)/16*100 = -6.25%, treated=15 days, control=16 days)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Salicylamine (SA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"VC199 [sir-2.1(ok434)] (non-functional SIR-2.1 mutant)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-6.25\", \"average_lifespan_evidence\": \"[Results, Fig. 3C] \\\"VC199 median lifespan: 16 days, 0 \\u03bcM SA; 15 days, 50 \\u03bcM SA; 15 days, 100 \\u03bcM SA; 15 days, 500 \\u03bcM SA; p = 0.70\\\" (computed: (15-16)/16*100 = -6.25%, treated=15 days, control=16 days)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Salicylamine (SA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"VC199 [sir-2.1(ok434)] (non-functional SIR-2.1 mutant)\", \"dosage\": \"500 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-6.25\", \"average_lifespan_evidence\": \"[Results, Fig. 3C] \\\"VC199 median lifespan: 16 days, 0 \\u03bcM SA; 15 days, 50 \\u03bcM SA; 15 days, 100 \\u03bcM SA; 15 days, 500 \\u03bcM SA; p = 0.70\\\" (computed: (15-16)/16*100 = -6.25%, treated=15 days, control=16 days)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Salicylamine (SA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"RB981 [F19F10.5/ets-7(ok888) V] (ets-7 knockout)\", \"dosage\": \"500 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-6.25\", \"average_lifespan_evidence\": \"[Results, Fig. 6C-D] \\\"RB981 median lifespan: 16 days, 0 \\u03bcM SA; 15 days, 500 \\u03bcM SA, p > 0.05\\\" (computed: (15-16)/16*100 = -6.25%, treated=15 days, control=16 days)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Salicylamine (SA)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mu86) knockout\", \"dosage\": \"not reported\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "18",
+   "average_lifespan_evidence": "[Results, 'Salicylamine increases lifespan and healthspan of wild-type adult C. elegans'] \"50 μM increasing median lifespan by 18% from 16 days to 19 days\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "32",
+   "average_lifespan_evidence": "[Results] \"100 μM increasing lifespan by 32% from 16 days to 21 days (p < 0.05)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "56",
+   "average_lifespan_evidence": "[Results] \"500 μM increasing median lifespan by 56% from 16 days to 25 days (p < 0.01)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434)] (non-functional SIR-2.1 mutant)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[Results, Fig. 3C] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\" (computed: (15-16)/16*100 = -6.25%, treated=15 days, control=16 days)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434)] (non-functional SIR-2.1 mutant)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[Results, Fig. 3C] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\" (computed: (15-16)/16*100 = -6.25%, treated=15 days, control=16 days)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434)] (non-functional SIR-2.1 mutant)",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[Results, Fig. 3C] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\" (computed: (15-16)/16*100 = -6.25%, treated=15 days, control=16 days)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "RB981 [F19F10.5/ets-7(ok888) V] (ets-7 knockout)",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[Results, Fig. 6C-D] \"RB981 median lifespan: 16 days, 0 μM SA; 15 days, 500 μM SA, p > 0.05\" (computed: (15-16)/16*100 = -6.25%, treated=15 days, control=16 days)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86) knockout",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "pmcid": "PMC3651519",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Bezafibrate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "10 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegansLife span analyses with several hundred N2 wild type nematodes each at three different concentrations of bezafibrate (0.1, 1, and 10 micromolar) versus control (0.1% DMSO).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Bezafibrate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0.1%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegansLife span analyses with several hundred N2 wild type nematodes each at three different concentrations of bezafibrate (0.1, 1, and 10 micromolar) versus control (0.1% DMSO).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Bezafibrate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0.1 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegansLife span analyses with several hundred N2 wild type nematodes each at three different concentrations of bezafibrate (0.1, 1, and 10 micromolar) versus control (0.1% DMSO).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Bezafibrate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "1 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegansLife span analyses with several hundred N2 wild type nematodes each at three different concentrations of bezafibrate (0.1, 1, and 10 micromolar) versus control (0.1% DMSO).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Bezafibrate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "10 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "elegansLife span analyses with several hundred N2 wild type nematodes each at three different concentrations of bezafibrate (0.1, 1, and 10 micromolar) versus control (0.1% DMSO).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Bezafibrate",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "10 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "0.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 4 caption] Life span extension through fibrates is NHR-49/PPARalpha-dependentA Life span analyses with several hundred nhr-49 knockout nematodes (variation ok2165, strain RB1716) at 10 micromo",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

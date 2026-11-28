@@ -1,0 +1,2 @@
+{"i": 1, "t": 72.19, "ms": 20, "tool": "python", "args": {"code": "\ncontrol = 13.96\nfor mean in [14.41, 15.61]:\n    print(mean, round((mean-control)/control*100,2))\n"}, "result_chars": 22, "limited": false, "result": "14.41 3.22\n15.61 11.82"}
+{"i": 1, "t": 133.38, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 30}, "result_chars": 9, "limited": false, "result_head": "submitted"}

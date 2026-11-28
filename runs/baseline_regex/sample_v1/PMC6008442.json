@@ -1,0 +1,32 @@
+{
+ "pmcid": "PMC6008442",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "L2-Cmu (IGF-1R antagonist)",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "L2-Cmu (IGF-1R antagonist)",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

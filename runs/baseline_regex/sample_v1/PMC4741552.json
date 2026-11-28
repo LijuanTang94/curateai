@@ -1,0 +1,45 @@
+{
+ "pmcid": "PMC4741552",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Epigallocatechin-3-gallate",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "90%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "90",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Abstract] In this study, we tested whether a standardized epigallocatechin-3-gallate (EGCG) rich green tea extract (comprising > 90% EGCG) affects fitness and lifespan as well as parameters of glucos",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Epigallocatechin-3-gallate",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "80%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "90",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Abstract] In this study, we tested whether a standardized epigallocatechin-3-gallate (EGCG) rich green tea extract (comprising > 90% EGCG) affects fitness and lifespan as well as parameters of glucos",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Epigallocatechin-3-gallate",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "90%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "90",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Abstract] In this study, we tested whether a standardized epigallocatechin-3-gallate (EGCG) rich green tea extract (comprising > 90% EGCG) affects fitness and lifespan as well as parameters of glucos",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

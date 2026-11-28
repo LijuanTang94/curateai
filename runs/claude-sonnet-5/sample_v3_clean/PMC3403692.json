@@ -1,0 +1,104 @@
+{
+ "pmcid": "PMC3403692",
+ "fed_pmcid": "PMC3403692",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 31050,
+ "truncated": false,
+ "prompt_tokens": 101189,
+ "seconds": 106.5,
+ "output_tokens": 11556,
+ "cost_usd": 0.2779022,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": {
+  "rows_checked": 6,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton S (wild-type)\", \"dosage\": \"10 mg/mL\", \"sex\": \"Male\", \"condition\": \"standard (cornmeal diet, 29\\u00b0C, fed from adult eclosion throughout life)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none \\u2014 [Section 3.1/Figure 1(a)] \\\"there was no lifespan extension in male flies treated with different doses of CS\\\" (no numeric values given for males)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none \\u2014 [Section 3.1/Figure 1(a)] \\\"there was no lifespan extension in male flies treated with different doses of CS\\\"\"}, {\"compound\": \"Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton S (wild-type)\", \"dosage\": \"20 mg/mL\", \"sex\": \"Male\", \"condition\": \"standard (cornmeal diet, 29\\u00b0C, fed from adult eclosion throughout life)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none \\u2014 [Section 3.1/Figure 1(a)] \\\"there was no lifespan extension in male flies treated with different doses of CS\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none \\u2014 [Section 3.1/Figure 1(a)] \\\"there was no lifespan extension in male flies treated with different doses of CS\\\"\"}, {\"compound\": \"Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton S (wild-type)\", \"dosage\": \"30 mg/mL\", \"sex\": \"Male\", \"condition\": \"standard (cornmeal diet, 29\\u00b0C, fed from adult eclosion throughout life)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none \\u2014 [Section 3.1/Figure 1(a)] \\\"there was no lifespan extension in male flies treated with different doses of CS\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none \\u2014 [Section 3.1/Figure 1(a)] \\\"there was no lifespan extension in male flies treated with different doses of CS\\\"\"}, {\"compound\": \"Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton S (wild-type)\", \"dosage\": \"10 mg/mL\", \"sex\": \"Female\", \"condition\": \"standard (cornmeal diet, 29\\u00b0C, fed from adult eclosion throughout life)\", \"mean_lifespan_change_percent\": \"15.3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Section 3.1] \\\"the mean lifespan was significantly extended from 25.5 (control) to 29.4, 30.0, and 28.4 days upon treatment with 10, 20, and 30 mg/mL CS, respectively (all P < 0.001)\\\"; computed as (29.4-25.5)/25.5*100 = 15.3%. Note: the text separately states \\\"the maximum magnitude of increase in the mean lifespan was 1.18% at 20 mg/mL CS,\\\" which appears inconsistent with the raw values given.\", \"maximum_lifespan_change_percent\": \"11.4\", \"maximum_lifespan_evidence\": \"[Section 3.1/Figure 1(b)] \\\"The maximum lifespan, shown by the 90th survival percentile, increased up to 11.4% with 10 mg/mL CS and 5.7% with both 20 and 30 mg/mL CS\\\"\"}, {\"compound\": \"Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton S (wild-type)\", \"dosage\": \"20 mg/mL\", \"sex\": \"Female\", \"condition\": \"standard (cornmeal diet, 29\\u00b0C, fed from adult eclosion throughout life)\", \"mean_lifespan_change_percent\": \"17.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Section 3.1] \\\"the mean lifespan was significantly extended from 25.5 (control) to 29.4, 30.0, and 28.4 days upon treatment with 10, 20, and 30 mg/mL CS, respectively (all P < 0.001)\\\"; computed as (30.0-25.5)/25.5*100 = 17.6%. Note: the text also states \\\"the maximum magnitude of increase in the mean lifespan was 1.18% at 20 mg/mL CS,\\\" which appears inconsistent with the raw values given.\", \"maximum_lifespan_change_percent\": \"5.7\", \"maximum_lifespan_evidence\": \"[Section 3.1/Figure 1(b)] \\\"The maximum lifespan, shown by the 90th survival percentile, increased up to 11.4% with 10 mg/mL CS and 5.7% with both 20 and 30 mg/mL CS\\\"\"}, {\"compound\": \"Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton S (wild-type)\", \"dosage\": \"30 mg/mL\", \"sex\": \"Female\", \"condition\": \"standard (cornmeal diet, 29\\u00b0C, fed from adult eclosion throughout life)\", \"mean_lifespan_change_percent\": \"11.4\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Section 3.1] \\\"the mean lifespan was significantly extended from 25.5 (control) to 29.4, 30.0, and 28.4 days upon treatment with 10, 20, and 30 mg/mL CS, respectively (all P < 0.001)\\\"; computed as (28.4-25.5)/25.5*100 = 11.4%.\", \"maximum_lifespan_change_percent\": \"5.7\", \"maximum_lifespan_evidence\": \"[Section 3.1/Figure 1(b)] \\\"The maximum lifespan, shown by the 90th survival percentile, increased up to 11.4% with 10 mg/mL CS and 5.7% with both 20 and 30 mg/mL CS\\\"\"}]}",
+ "experiments": [
+  {
+   "compound": "Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton S (wild-type)",
+   "dosage": "10 mg/mL",
+   "sex": "Male",
+   "condition": "standard (cornmeal diet, 29°C, fed from adult eclosion throughout life)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none — [Section 3.1/Figure 1(a)] \"there was no lifespan extension in male flies treated with different doses of CS\" (no numeric values given for males)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none — [Section 3.1/Figure 1(a)] \"there was no lifespan extension in male flies treated with different doses of CS\""
+  },
+  {
+   "compound": "Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton S (wild-type)",
+   "dosage": "20 mg/mL",
+   "sex": "Male",
+   "condition": "standard (cornmeal diet, 29°C, fed from adult eclosion throughout life)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none — [Section 3.1/Figure 1(a)] \"there was no lifespan extension in male flies treated with different doses of CS\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none — [Section 3.1/Figure 1(a)] \"there was no lifespan extension in male flies treated with different doses of CS\""
+  },
+  {
+   "compound": "Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton S (wild-type)",
+   "dosage": "30 mg/mL",
+   "sex": "Male",
+   "condition": "standard (cornmeal diet, 29°C, fed from adult eclosion throughout life)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none — [Section 3.1/Figure 1(a)] \"there was no lifespan extension in male flies treated with different doses of CS\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none — [Section 3.1/Figure 1(a)] \"there was no lifespan extension in male flies treated with different doses of CS\""
+  },
+  {
+   "compound": "Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton S (wild-type)",
+   "dosage": "10 mg/mL",
+   "sex": "Female",
+   "condition": "standard (cornmeal diet, 29°C, fed from adult eclosion throughout life)",
+   "mean_lifespan_change_percent": "15.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Section 3.1] \"the mean lifespan was significantly extended from 25.5 (control) to 29.4, 30.0, and 28.4 days upon treatment with 10, 20, and 30 mg/mL CS, respectively (all P < 0.001)\"; computed as (29.4-25.5)/25.5*100 = 15.3%. Note: the text separately states \"the maximum magnitude of increase in the mean lifespan was 1.18% at 20 mg/mL CS,\" which appears inconsistent with the raw values given.",
+   "maximum_lifespan_change_percent": "11.4",
+   "maximum_lifespan_evidence": "[Section 3.1/Figure 1(b)] \"The maximum lifespan, shown by the 90th survival percentile, increased up to 11.4% with 10 mg/mL CS and 5.7% with both 20 and 30 mg/mL CS\""
+  },
+  {
+   "compound": "Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton S (wild-type)",
+   "dosage": "20 mg/mL",
+   "sex": "Female",
+   "condition": "standard (cornmeal diet, 29°C, fed from adult eclosion throughout life)",
+   "mean_lifespan_change_percent": "17.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Section 3.1] \"the mean lifespan was significantly extended from 25.5 (control) to 29.4, 30.0, and 28.4 days upon treatment with 10, 20, and 30 mg/mL CS, respectively (all P < 0.001)\"; computed as (30.0-25.5)/25.5*100 = 17.6%. Note: the text also states \"the maximum magnitude of increase in the mean lifespan was 1.18% at 20 mg/mL CS,\" which appears inconsistent with the raw values given.",
+   "maximum_lifespan_change_percent": "5.7",
+   "maximum_lifespan_evidence": "[Section 3.1/Figure 1(b)] \"The maximum lifespan, shown by the 90th survival percentile, increased up to 11.4% with 10 mg/mL CS and 5.7% with both 20 and 30 mg/mL CS\""
+  },
+  {
+   "compound": "Cynomorium songaricum extract (CS; Cynomorium songaricum Rupr.)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton S (wild-type)",
+   "dosage": "30 mg/mL",
+   "sex": "Female",
+   "condition": "standard (cornmeal diet, 29°C, fed from adult eclosion throughout life)",
+   "mean_lifespan_change_percent": "11.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Section 3.1] \"the mean lifespan was significantly extended from 25.5 (control) to 29.4, 30.0, and 28.4 days upon treatment with 10, 20, and 30 mg/mL CS, respectively (all P < 0.001)\"; computed as (28.4-25.5)/25.5*100 = 11.4%.",
+   "maximum_lifespan_change_percent": "5.7",
+   "maximum_lifespan_evidence": "[Section 3.1/Figure 1(b)] \"The maximum lifespan, shown by the 90th survival percentile, increased up to 11.4% with 10 mg/mL CS and 5.7% with both 20 and 30 mg/mL CS\""
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "pmcid": "PMC11291288",
+ "fed_pmcid": "PMC11291288",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 476773,
+ "truncated": false,
+ "prompt_tokens": 581333,
+ "seconds": 57.4,
+ "output_tokens": 6080,
+ "cost_usd": 1.2231074,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "verification": {
+  "rows_checked": 3,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Anti-IL-11 (X203; anti-IL-11 neutralizing antibody)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"40 mg kg\\u22121\", \"sex\": \"Male\", \"condition\": \"monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age and continued until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"22.5\", \"average_lifespan_evidence\": \"[Main text, Discussion] 'current data suggest that anti-IL-11 therapy given in late life increases median lifespan by more than 20% in both sexes'; Abstract: 'Treatment with anti-IL-11 from 75 weeks of age until death extends the median lifespan of male mice by 22.5% and of female mice by 25%.' Results: '(median lifespan: wild-type, 130.3 weeks; X203, 159.6 weeks)'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Anti-IL-11 (X203; anti-IL-11 neutralizing antibody)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"40 mg kg\\u22121\", \"sex\": \"Female\", \"condition\": \"monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age and continued until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"25\", \"average_lifespan_evidence\": \"[Main text, Inhibition of IL-11 extends lifespan] 'Sex-specific analyses showed a significant extension of lifespan in females (median lifespan: IgG, 117.1 weeks; X203, 146.4 weeks)'; Abstract: 'Treatment with anti-IL-11 from 75 weeks of age until death extends the median lifespan of male mice by 22.5% and of female mice by 25%.'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Anti-IL-11 (X203; anti-IL-11 neutralizing antibody)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"40 mg kg\\u22121\", \"sex\": \"Mixed\", \"condition\": \"monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age and continued until death; sex-pooled analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"28.7\", \"average_lifespan_evidence\": \"[Main text, Inhibition of IL-11 extends lifespan] 'Pooled analysis showed that mice receiving anti-IL-11 have significantly longer lifespans (median lifespan: IgG, 120.9 weeks; X203, 155.6 weeks).' Computed: (155.6-120.9)/120.9*100 = 28.7%.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Anti-IL-11 (X203; anti-IL-11 neutralizing antibody)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg kg−1",
+   "sex": "Male",
+   "condition": "monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age and continued until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "22.5",
+   "average_lifespan_evidence": "[Main text, Discussion] 'current data suggest that anti-IL-11 therapy given in late life increases median lifespan by more than 20% in both sexes'; Abstract: 'Treatment with anti-IL-11 from 75 weeks of age until death extends the median lifespan of male mice by 22.5% and of female mice by 25%.' Results: '(median lifespan: wild-type, 130.3 weeks; X203, 159.6 weeks)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Anti-IL-11 (X203; anti-IL-11 neutralizing antibody)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg kg−1",
+   "sex": "Female",
+   "condition": "monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age and continued until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "25",
+   "average_lifespan_evidence": "[Main text, Inhibition of IL-11 extends lifespan] 'Sex-specific analyses showed a significant extension of lifespan in females (median lifespan: IgG, 117.1 weeks; X203, 146.4 weeks)'; Abstract: 'Treatment with anti-IL-11 from 75 weeks of age until death extends the median lifespan of male mice by 22.5% and of female mice by 25%.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Anti-IL-11 (X203; anti-IL-11 neutralizing antibody)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "40 mg kg−1",
+   "sex": "Mixed",
+   "condition": "monthly intraperitoneal injection of X203 vs IgG (11E10) control, starting at 75 weeks of age and continued until death; sex-pooled analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "28.7",
+   "average_lifespan_evidence": "[Main text, Inhibition of IL-11 extends lifespan] 'Pooled analysis showed that mice receiving anti-IL-11 have significantly longer lifespans (median lifespan: IgG, 120.9 weeks; X203, 155.6 weeks).' Computed: (155.6-120.9)/120.9*100 = 28.7%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

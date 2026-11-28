@@ -1,0 +1,167 @@
+{
+ "pmcid": "PMC5032694",
+ "fed_pmcid": "PMC5032694",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 60015,
+ "seconds": 79.4,
+ "prompt_tokens": 119741,
+ "output_tokens": 9248,
+ "cost_usd": 0.2118332,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 8,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50-seeded NGM plates, 20°C, treatment started Day 1 of adulthood)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "18",
+   "average_lifespan_evidence": "[RESULTS > Salicylamine increases lifespan and healthspan of wild-type adult C. elegans] \"with 50 μM increasing median lifespan by 18% from 16 days to 19 days\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50-seeded NGM plates, 20°C, treatment started Day 1 of adulthood)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "32",
+   "average_lifespan_evidence": "[RESULTS > Salicylamine increases lifespan and healthspan of wild-type adult C. elegans] \"100 μM increasing lifespan by 32% from 16 days to 21 days (p < 0.05)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50-seeded NGM plates, 20°C, treatment started Day 1 of adulthood)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "56",
+   "average_lifespan_evidence": "[RESULTS > Salicylamine increases lifespan and healthspan of wild-type adult C. elegans] \"500 μM increasing median lifespan by 56% from 16 days to 25 days (p < 0.01)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434) IV] (SIR-2.1 loss-of-function mutant)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50-seeded NGM plates, 20°C, treatment started Day 1 of adulthood)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[RESULTS > SIR-2.1 is a critical protein whose function is preserved by salicylamine] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\" (computed from 15 vs 16 days)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Overall p=0.70 (not significant); paper does not give separate significance per dose."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434) IV] (SIR-2.1 loss-of-function mutant)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50-seeded NGM plates, 20°C, treatment started Day 1 of adulthood)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[RESULTS > SIR-2.1 is a critical protein whose function is preserved by salicylamine] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\" (computed from 15 vs 16 days)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Overall p=0.70 (not significant); paper does not give separate significance per dose."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434) IV] (SIR-2.1 loss-of-function mutant)",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50-seeded NGM plates, 20°C, treatment started Day 1 of adulthood)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[RESULTS > SIR-2.1 is a critical protein whose function is preserved by salicylamine] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\" (computed from 15 vs 16 days)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Overall p=0.70 (not significant); paper does not give separate significance per dose."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "RB981 [F19F10.5/ets-7(ok888) V] (ets-7 knockout mutant)",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50-seeded NGM plates, 20°C, treatment started Day 1 of adulthood)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[RESULTS > Gene expression analysis reveals ets-7 as an important effector of salicylamine] \"RB981 median lifespan: 16 days, 0 μM SA; 15 days, 500 μM SA, p > 0.05\" (computed from 15 vs 16 days)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Figure 6 caption gives P = 0.40 while main text states p > 0.05 for this comparison; only dose 500 μM was reported (not 50 or 100 μM)."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86) (DAF-16 loss-of-function mutant)",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50-seeded NGM plates, treatment started Day 1 of adulthood)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports qualitatively (Supplemental Figure S2) that SA increased median and maximum lifespan in daf-16 mutants but gives no numeric values, control values, or specific doses tested in the available text."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 10,
+   "search": 3,
+   "python": 1
+  },
+  "n_tool_calls": 15,
+  "items_opened": [
+   "f01",
+   "f03",
+   "f06",
+   "s06",
+   "s07",
+   "s09",
+   "s10",
+   "s14",
+   "s18",
+   "x01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "N2 50uM 18.75\nN2 100uM 31.25\nN2 500uM 56.25\nVC199 50/100/500uM -6.25\nRB981 500uM -6.25"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 18,
+  "timed_out": false
+ }
+}

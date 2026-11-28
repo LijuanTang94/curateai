@@ -1,0 +1,123 @@
+{
+ "pmcid": "PMC5834582",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "1 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "39",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Exposure to 1 μM ivermectin, 1 μM naproxen, 1 μM erythromycin, 5 μM carglumic acid, or 0.5 μM pravastatin, all improved survival 25–39% over control.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0.5 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "39",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Exposure to 1 μM ivermectin, 1 μM naproxen, 1 μM erythromycin, 5 μM carglumic acid, or 0.5 μM pravastatin, all improved survival 25–39% over control.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "3 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "39",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Exposure to 1 μM ivermectin, 1 μM naproxen, 1 μM erythromycin, 5 μM carglumic acid, or 0.5 μM pravastatin, all improved survival 25–39% over control.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "5 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "39",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Exposure to 1 μM ivermectin, 1 μM naproxen, 1 μM erythromycin, 5 μM carglumic acid, or 0.5 μM pravastatin, all improved survival 25–39% over control.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "39%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "39",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Exposure to 1 μM ivermectin, 1 μM naproxen, 1 μM erythromycin, 5 μM carglumic acid, or 0.5 μM pravastatin, all improved survival 25–39% over control.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "8.9%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "39",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Exposure to 1 μM ivermectin, 1 μM naproxen, 1 μM erythromycin, 5 μM carglumic acid, or 0.5 μM pravastatin, all improved survival 25–39% over control.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "0.5uM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "39",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Exposure to 1 μM ivermectin, 1 μM naproxen, 1 μM erythromycin, 5 μM carglumic acid, or 0.5 μM pravastatin, all improved survival 25–39% over control.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "1 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "39",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Exposure to 1 μM ivermectin, 1 μM naproxen, 1 μM erythromycin, 5 μM carglumic acid, or 0.5 μM pravastatin, all improved survival 25–39% over control.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Pravastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "1 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "8.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "Four of the drugs that we tested, ivermectin, erythromycin, capecitabine, and pravastatin, all produced significant lifespan extension (7–8.9%) when started at age 9 days, about midway through the ave",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

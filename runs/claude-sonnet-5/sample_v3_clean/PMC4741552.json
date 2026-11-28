@@ -1,0 +1,52 @@
+{
+ "pmcid": "PMC4741552",
+ "fed_pmcid": "PMC4741552",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 29412,
+ "truncated": false,
+ "prompt_tokens": 46542,
+ "seconds": 31.1,
+ "output_tokens": 2999,
+ "cost_usd": 0.1484874,
+ "json_complete": true,
+ "n_rows_raw": 2,
+ "verification": {
+  "rows_checked": 2,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Epigallocatechin-3-gallate (EGCG; green tea extract, Teavigo, >90% EGCG)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"W1118\", \"dosage\": \"10 mg/ml\", \"sex\": \"Male\", \"condition\": \"standard (25\\u00b0C, 60% relative humidity, 12-h day/night cycle, reared from synchronized eggs, medium changed every 2-3 days, lifelong feeding)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results/Abstract/Figure 1a] \\\"The application of 10 mg/ml EGCG increased the mean lifespan (+ 3.3 days) and the 50% survival (+ 4.3 days) compared to control flies (Figure 1a).\\\" Only the absolute day increase is given; the paper does not state the absolute control mean lifespan value needed to compute a percent change, so percent change is not reported.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Epigallocatechin-3-gallate (EGCG; green tea extract, Teavigo, >90% EGCG)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"W1118\", \"dosage\": \"10 mg/ml\", \"sex\": \"Female\", \"condition\": \"standard (25\\u00b0C, 60% relative humidity, 12-h day/night cycle, lifelong feeding); data not shown in paper\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Discussion] \\\"Similarly to our results indicating that EGCG only extended the lifespan in male but not in female flies (data not shown), Lopez and co-workers found that lifespan is only extended in male but not in female Drosophila melanogaster following EGCG application [13].\\\" No numeric lifespan data given for the female experiment.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Epigallocatechin-3-gallate (EGCG; green tea extract, Teavigo, >90% EGCG)",
+   "species": "Drosophila melanogaster",
+   "strain": "W1118",
+   "dosage": "10 mg/ml",
+   "sex": "Male",
+   "condition": "standard (25°C, 60% relative humidity, 12-h day/night cycle, reared from synchronized eggs, medium changed every 2-3 days, lifelong feeding)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Abstract/Figure 1a] \"The application of 10 mg/ml EGCG increased the mean lifespan (+ 3.3 days) and the 50% survival (+ 4.3 days) compared to control flies (Figure 1a).\" Only the absolute day increase is given; the paper does not state the absolute control mean lifespan value needed to compute a percent change, so percent change is not reported.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Epigallocatechin-3-gallate (EGCG; green tea extract, Teavigo, >90% EGCG)",
+   "species": "Drosophila melanogaster",
+   "strain": "W1118",
+   "dosage": "10 mg/ml",
+   "sex": "Female",
+   "condition": "standard (25°C, 60% relative humidity, 12-h day/night cycle, lifelong feeding); data not shown in paper",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Discussion] \"Similarly to our results indicating that EGCG only extended the lifespan in male but not in female flies (data not shown), Lopez and co-workers found that lifespan is only extended in male but not in female Drosophila melanogaster following EGCG application [13].\" No numeric lifespan data given for the female experiment.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

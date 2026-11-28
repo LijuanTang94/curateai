@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC2565500",
+ "fed_pmcid": "PMC2565500",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 71109,
+ "seconds": 53.4,
+ "prompt_tokens": 100354,
+ "output_tokens": 6025,
+ "cost_usd": 0.21751540000000003,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild-type (N2)",
+   "dosage": "4 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death (cohort assayed alongside cca-1(gk30) mutants, Figure 1A)",
+   "mean_lifespan_change_percent": "21.12",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 1 caption] 'The mean lifespans in days±SD for WT, WT+ETH 4, cca-1, and cca-1+ETH 4 were 16.1±3.3 (n=110), 19.5±4.8 (n=120), 15.2±4.9 (n=140), and 20.8±6.6 (n=110), respectively.' Computed (19.5-16.1)/16.1*100 = 21.12%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "cca-1(gk30)",
+   "dosage": "4 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death",
+   "mean_lifespan_change_percent": "36.84",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 1 caption] 'The mean lifespans in days±SD for WT, WT+ETH 4, cca-1, and cca-1+ETH 4 were 16.1±3.3 (n=110), 19.5±4.8 (n=120), 15.2±4.9 (n=140), and 20.8±6.6 (n=110), respectively.' Computed (20.8-15.2)/15.2*100 = 36.84%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild-type (N2)",
+   "dosage": "2 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death, data pooled from three independent trials",
+   "mean_lifespan_change_percent": "16",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 6] 'WT 0: Mean Lifespan 18.7±3.7; WT 2: Mean Lifespan 21.7±6.7, Percent Change +16, p<0.0001'",
+   "maximum_lifespan_change_percent": "29.3",
+   "maximum_lifespan_evidence": "[Table 6] 'WT 0: Maximum Lifespan 24.9±1.3; WT 2: Maximum Lifespan 32.2±2.4, Percent Change +29.3, p<0.0001'",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild-type (N2)",
+   "dosage": "4 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death, data pooled from three independent trials (separate cohort from Figure 1A experiment, used for comparison with osm-3(p802))",
+   "mean_lifespan_change_percent": "13.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 6] 'WT 0: Mean Lifespan 18.7±3.7; WT 4: Mean Lifespan 21.2±5.6, Percent Change +13.4, p<0.0001'",
+   "maximum_lifespan_change_percent": "21.3",
+   "maximum_lifespan_evidence": "[Table 6] 'WT 0: Maximum Lifespan 24.9±1.3; WT 4: Maximum Lifespan 30.2±2.0, Percent Change +21.3, p<0.0001'",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "osm-3(p802)",
+   "dosage": "2 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death, data pooled from three independent trials",
+   "mean_lifespan_change_percent": "6.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 6] 'osm-3(p802) 0: Mean Lifespan 22.5±6.4; osm-3(p802) 2: Mean Lifespan 23.9±7.0, Percent Change +6.2, p=0.10'",
+   "maximum_lifespan_change_percent": "3.5",
+   "maximum_lifespan_evidence": "[Table 6] 'osm-3(p802) 0: Maximum Lifespan 34.4±4.3; osm-3(p802) 2: Maximum Lifespan 35.6±3.6, Percent Change +3.5, p=0.44'",
+   "uncertainty": "Not statistically significant (p=0.10 for mean, p=0.44 for maximum) per paper's own analysis"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "osm-3(p802)",
+   "dosage": "4 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death, data pooled from three independent trials",
+   "mean_lifespan_change_percent": "-1.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 6] 'osm-3(p802) 0: Mean Lifespan 22.5±6.4; osm-3(p802) 4: Mean Lifespan 22.1±6.2, Percent Change -1.8, p=0.65'",
+   "maximum_lifespan_change_percent": "1.7",
+   "maximum_lifespan_evidence": "[Table 6] 'osm-3(p802) 0: Maximum Lifespan 34.4±4.3; osm-3(p802) 4: Maximum Lifespan 35.0±4.0, Percent Change +1.7, p=0.71'",
+   "uncertainty": "Not statistically significant (p=0.65 for mean, p=0.71 for maximum) per paper's own analysis"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "21.12 36.84"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "pmcid": "PMC7681050",
+ "model": "baseline_prior",
+ "experiments": [
+  {
+   "compound": "MitoQ",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "9.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "5.8",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "MitoQ",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "9.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "5.8",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17-dimethylaminoethylamino-17-demethoxygeldanamycin hydrochloride",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "9.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "5.8",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

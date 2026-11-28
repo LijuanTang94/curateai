@@ -1,0 +1,32 @@
+{
+ "pmcid": "PMC6974710",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Berberine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "0.3125 µg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Berberine",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "0.3125 µg/ml",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

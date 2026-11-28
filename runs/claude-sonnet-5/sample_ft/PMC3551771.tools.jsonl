@@ -1,0 +1,2 @@
+{"i": 1, "t": 7.09, "ms": 30, "tool": "python", "args": {"code": "\nvals = [0.3,1,3]\npcts = [13,23,13]\nfor d,p in zip(vals,pcts):\n    print(d,p)\n"}, "result_chars": 16, "limited": false, "result": "0.3 13\n1 23\n3 13"}
+{"i": 1, "t": 21.11, "ms": 1, "tool": "submit_experiments", "args": {"n_rows": 6}, "result_chars": 9, "limited": false, "result_head": "submitted"}

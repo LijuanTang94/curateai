@@ -1,0 +1,84 @@
+{
+ "pmcid": "PMC3955372",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "4-phenyl-3-furoxancarbonitrile",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "132 uM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "4-phenyl-3-furoxancarbonitrile",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "132 uM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Chlorprothixene hydrochloride",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Chlorprothixene hydrochloride",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Vinpocetine",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Vinpocetine",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

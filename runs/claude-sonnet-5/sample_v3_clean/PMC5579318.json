@@ -1,0 +1,143 @@
+{
+ "pmcid": "PMC5579318",
+ "fed_pmcid": "PMC5579318",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 26589,
+ "truncated": false,
+ "prompt_tokens": 44711,
+ "seconds": 68.0,
+ "output_tokens": 7752,
+ "cost_usd": 0.1886934,
+ "json_complete": true,
+ "n_rows_raw": 9,
+ "verification": {
+  "rows_checked": 9,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st experiment (biological replicate 1); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"27.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 1st experiment: 0 mM mean lifespan 16.3 days; 1 mM mean lifespan 20.9 days; % effect 27.6. Text: \\\"the mean lifespan was increased from 16.3 days in the untreated control group to 20.9 days (27.6% increase) with 1 mM selenocysteine\\\"\", \"maximum_lifespan_change_percent\": \"8.33\", \"maximum_lifespan_evidence\": \"[Table 1] 1st experiment: 0 mM maximum lifespan 24 days; 1 mM maximum lifespan 26 days. Computed: (26-24)/24*100=8.33\"}, {\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2.5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st experiment (biological replicate 1); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"25.9\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 1st experiment: 0 mM mean lifespan 16.3 days; 2.5 mM mean lifespan 20.6 days; % effect 25.9. Text: \\\"20.6 days (25.9% increase) with 2.5 mM selenocysteine\\\"\", \"maximum_lifespan_change_percent\": \"4.17\", \"maximum_lifespan_evidence\": \"[Table 1] 1st experiment: 0 mM maximum lifespan 24 days; 2.5 mM maximum lifespan 25 days. Computed: (25-24)/24*100=4.17\"}, {\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st experiment (biological replicate 1); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"35.9\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 1st experiment: 0 mM mean lifespan 16.3 days; 5 mM mean lifespan 22.2 days; % effect 35.9. Text: \\\"22.2 days (35.9% increase) with 5 mM selenocysteine\\\"\", \"maximum_lifespan_change_percent\": \"12.5\", \"maximum_lifespan_evidence\": \"[Table 1]/Results text: 1st experiment 0 mM maximum lifespan 24 days; 5 mM maximum lifespan 27 days. Text: \\\"The maximum lifespan was also increased from 24 days to 27 days with 5 mM selenocysteine (Figure 3).\\\" Computed: (27-24)/24*100=12.5\"}, {\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd experiment (biological replicate 2); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"33.3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 days; 1 mM mean lifespan 23.9 days; % effect 33.3\", \"maximum_lifespan_change_percent\": \"3.57\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd experiment: 0 mM maximum lifespan 28 days; 1 mM maximum lifespan 29 days. Computed: (29-28)/28*100=3.57\"}, {\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2.5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd experiment (biological replicate 2); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"21.7\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 days; 2.5 mM mean lifespan 21.9 days; % effect 21.7\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd experiment: 0 mM maximum lifespan 28 days; 2.5 mM maximum lifespan 28 days. Computed: (28-28)/28*100=0\"}, {\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd experiment (biological replicate 2); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"25.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 days; 5 mM mean lifespan 22.6 days; % effect 25.8\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd experiment: 0 mM maximum lifespan 28 days; 5 mM maximum lifespan 28 days. Computed: (28-28)/28*100=0\"}, {\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"3rd experiment (biological replicate 3); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"7.0\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 days; 1 mM mean lifespan 21.5 days; % effect 7.0\", \"maximum_lifespan_change_percent\": \"12.5\", \"maximum_lifespan_evidence\": \"[Table 1] 3rd experiment: 0 mM maximum lifespan 24 days; 1 mM maximum lifespan 27 days. Computed: (27-24)/24*100=12.5\"}, {\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2.5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"3rd experiment (biological replicate 3); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"10.3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 days; 2.5 mM mean lifespan 22.2 days; % effect 10.3\", \"maximum_lifespan_change_percent\": \"20.83\", \"maximum_lifespan_evidence\": \"[Table 1] 3rd experiment: 0 mM maximum lifespan 24 days; 2.5 mM maximum lifespan 29 days. Computed: (29-24)/24*100=20.83\"}, {\"compound\": \"Selenocysteine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"3rd experiment (biological replicate 3); standard NGM/OP50, 20\\u00b0C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching\", \"mean_lifespan_change_percent\": \"7.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 days; 5 mM mean lifespan 21.6 days; % effect 7.2\", \"maximum_lifespan_change_percent\": \"20.83\", \"maximum_lifespan_evidence\": \"[Table 1] 3rd experiment: 0 mM maximum lifespan 24 days; 5 mM maximum lifespan 29 days. Computed: (29-24)/24*100=20.83\"}]}",
+ "experiments": [
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (biological replicate 1); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "27.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 days; 1 mM mean lifespan 20.9 days; % effect 27.6. Text: \"the mean lifespan was increased from 16.3 days in the untreated control group to 20.9 days (27.6% increase) with 1 mM selenocysteine\"",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Table 1] 1st experiment: 0 mM maximum lifespan 24 days; 1 mM maximum lifespan 26 days. Computed: (26-24)/24*100=8.33"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (biological replicate 1); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "25.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 days; 2.5 mM mean lifespan 20.6 days; % effect 25.9. Text: \"20.6 days (25.9% increase) with 2.5 mM selenocysteine\"",
+   "maximum_lifespan_change_percent": "4.17",
+   "maximum_lifespan_evidence": "[Table 1] 1st experiment: 0 mM maximum lifespan 24 days; 2.5 mM maximum lifespan 25 days. Computed: (25-24)/24*100=4.17"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (biological replicate 1); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "35.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 days; 5 mM mean lifespan 22.2 days; % effect 35.9. Text: \"22.2 days (35.9% increase) with 5 mM selenocysteine\"",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Table 1]/Results text: 1st experiment 0 mM maximum lifespan 24 days; 5 mM maximum lifespan 27 days. Text: \"The maximum lifespan was also increased from 24 days to 27 days with 5 mM selenocysteine (Figure 3).\" Computed: (27-24)/24*100=12.5"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (biological replicate 2); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "33.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 days; 1 mM mean lifespan 23.9 days; % effect 33.3",
+   "maximum_lifespan_change_percent": "3.57",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 days; 1 mM maximum lifespan 29 days. Computed: (29-28)/28*100=3.57"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (biological replicate 2); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "21.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 days; 2.5 mM mean lifespan 21.9 days; % effect 21.7",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 days; 2.5 mM maximum lifespan 28 days. Computed: (28-28)/28*100=0"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (biological replicate 2); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "25.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 days; 5 mM mean lifespan 22.6 days; % effect 25.8",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 days; 5 mM maximum lifespan 28 days. Computed: (28-28)/28*100=0"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd experiment (biological replicate 3); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "7.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 days; 1 mM mean lifespan 21.5 days; % effect 7.0",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 days; 1 mM maximum lifespan 27 days. Computed: (27-24)/24*100=12.5"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd experiment (biological replicate 3); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "10.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 days; 2.5 mM mean lifespan 22.2 days; % effect 10.3",
+   "maximum_lifespan_change_percent": "20.83",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 days; 2.5 mM maximum lifespan 29 days. Computed: (29-24)/24*100=20.83"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd experiment (biological replicate 3); standard NGM/OP50, 20°C, treatment of 3-day-old worms with 12.5 mg/L 5-fluoro-2'-deoxyuridine added to prevent internal hatching",
+   "mean_lifespan_change_percent": "7.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 days; 5 mM mean lifespan 21.6 days; % effect 7.2",
+   "maximum_lifespan_change_percent": "20.83",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 days; 5 mM maximum lifespan 29 days. Computed: (29-24)/24*100=20.83"
+  }
+ ]
+}

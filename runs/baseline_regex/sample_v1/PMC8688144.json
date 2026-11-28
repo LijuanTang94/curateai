@@ -1,0 +1,32 @@
+{
+ "pmcid": "PMC8688144",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Procyanidin C1",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "400 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Procyanidin C1",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "400 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

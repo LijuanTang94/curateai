@@ -1,0 +1,44 @@
+{
+ "pmcid": "PMC4761713",
+ "fed_pmcid": "PMC4761713",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 31208,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 10
+  },
+  "n_tool_calls": 10,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "FL\n1% -5.88 12.5\n2% -5.88 12.5\n4% -17.65 -8.33\n\nL4 main\n1% 12.5 0.0\n2% 31.25 14.29\n4% 37.5 7.14\n\nAdult onset\nAd1 -30.0 -25.81\nAd3 -25.0 -19.35\nAd5 -20.0 -25.81\nAd9 -20.0 -12.9\n\natfs-1(et15) L4\n1% -15.38 -14.29\n2% -30.77 -14.29\n4% -30.77 -28.57\n\natfs-1(gk3094) L4\n1% 0.0 0.0\n2% 0.0 0.0\n4% -5.88 4.0\n\nNAC cohort\n2% GE 21.43 18.52\n2% GE + NAC 10mM -7.14 11.11\n\nFig2 RNAi+GE\nEV 2% 0.0 0.0\nEV 4% -23.53 -17.24\natfs-1 RNAi 2% -7.14 0.0\natfs-1 RNAi 4% -21.43 -16.0\ndve-1 RNAi 2% -15.38 -33.33\ndve-1 RNAi 4% 0.0 -37.5\nubl-5 RNAi 2% -14.29 -24.0\nubl-5 RNAi 4% -7.14 -40.0",
+   "isp-1(qm150)\n1% 19.05 -5.41\n2% 0.0 -5.41\n4% 9.52 -5.41\n\nmev-1(kn1)\n1% -33.33 0.0\n2% -16.67 0.0\n4% -25.0 -5.0\n\nFig4 baseline L4 cohort vs no-GE control\n1% 0.0 7.41\n2% 0.0 14.81\n4% 0.0 22.22\n\n1% GE L4 + cco-1 RNAi (vs 1%GE L4 baseline mean19,max29)\nAd1_first 0.0 13.79\nAd1_dup 0.0 0.0\nAd5 -10.53 0.0\nAd9 -10.53 6.9\n\n2% GE L4 + cco-1 RNAi (vs 2%GE L4 baseline mean19,max31)\nAd1_first -10.53 0.0\nAd1_dup 0.0 -6.45\nAd5 0.0 -6.45\nAd9 -10.53 0.0\n\n4% GE L4 + cco-1 RNAi (vs 4%GE L4 baseline mean19,max33)\nAd1_first -10.53 -24.24\nAd1_dup 10.53 -6.06\nAd5 10.53 0.0\nAd9 10.53 0.0",
+   "3\n[\n {\n  \"compound\": \"D-glucose (dietary glucose enrichment, GE)\",\n  \"species\": \"Caenorhabditis elegans\",\n  \"strain\": \"N2 (wild type)\",\n  \"dosage\": \"1% glucose\",\n  \"sex\": \"Hermaphrodite\",\n  \"condition\": \"Glucose enrichment continuous from hatching until death (full-life treatment); standard NGM/OP50, 20\\u00b0C\",\n  \"mean_lifespan_change_percent\": \"-5.88\",\n  \"median_lifespan_change_percent\": \"not reported\",\n  \"average_lifespan_evidence\": \"[Supplementary Table 1] \\\"N2 Full life Treatment (FL) 0%\\\" Mean lifespan 17, maximum lifespan 24; \\\"N2 FL 1%\\\" Mean lifespan 16 (n.s. 0.7242), maximum lifespan 27\",\n  \"maximum_lifespan_change_percent\": \"12.5\",\n  \"maximum_lifespan_evidence\": \"[Supplementary Table 1] \\\"N2 Full life Treatment (FL) 0%\\\" Mean lifespan 17, maximum lifespan 24; \\\"N2 FL 1%\\\" Mean lifespan 16 (n.s. 0.7242), maximum lifespan 27\",\n  \"uncertainty\": \"[Supplementary Table 1]\"\n },\n {\n  \"compound\": \"D-glucose (dietary glucose enrichment, GE)\",\n  \"species\": \"Caenorhabditis elegans\",\n  \"strain\": \"N2 (wild type)\",\n  \"dosage\": \"2% glucose\",\n  \"sex\": \"Hermaphrodite\",\n  \"condition\": \"Glucose enrichment continuous from hatching until death (full-life treatment); standard NGM/OP50, 20\\u00b0C\",\n  \"mean_lifespan_change_percent\": \"-5.88\",\n  \"median_lifespan_change_percent\": \"not reported\",\n  \"average_lifespan_evidence\": \"[Supplementary Table 1] \\\"N2 FL 2%\\\" Mean lifespan 16 (p=0.0448), maximum lifespan 27 vs \\\"N2 FL 0%\\\" Mean lifespan 17, maximum lifespan 24\",\n  \"maximum_lifespan_change_percent\": \"12.5\",\n  \"maximum_lifespan_evidence\": \"[Supplementary Table 1] \\\"N2 FL 2%\\\" Mean lifespan 16 (p=0.0448), maximum lifespan 27 vs \\\"N2 FL 0%\\\" Mean lifespan 17, maximum lifespan 24\",\n  \"uncertainty\": \"none\"\n },\n {\n  \"compound\": \"D-glucose (dietary glucose enrichment, GE)\",\n  \"species\": \"Caenorhabditis elegans\",\n  \"strain\": \"N2 (wild type)\",\n  \"dosage\": \"4% glucose\",\n  \"sex\": \"Hermaphrodite\",\n  \"condition\": \"Glucose enrichment continuous from hatching until death (full-life treatment); ",
+   "6",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 13, in <module>\n    add(glu,\"N2 (wild type)\",\"not reported (concentration unspecified in text/table)\",\n    ^^^\nNameError: name 'add' is not defined",
+   "10",
+   "running total: 18",
+   "running total: 26",
+   "TOTAL entries: 47\nsaved",
+   "[{\"compound\": \"D-glucose (dietary glucose enrichment, GE)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"1% glucose\", \"sex\": \"Hermaphrodite\", \"condition\": \"Glucose enrichment continuous from hatching until death (full-life treatment); standard NGM/OP50, 20\\u00b0C\", \"mean_lifespan_change_percent\": \"-5.88\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 1] \\\"N2 Full life Treatment (FL) 0%\\\" Mean lifespan 17; \\\"N2 FL 1%\\\" Mean lifespan 16 (n.s. 0.7242)\", \"maximum_lifespan_change_percent\": \"12.5\", \"maximum_lifespan_evidence\": \"[Supplementary Table 1] \\\"N2 FL 0%\\\" maximum lifespan 24; \\\"N2 FL 1%\\\" maximum lifespan 27\", \"uncertainty\": \"none\"}, {\"compound\": \"D-glucose (dietary glucose enrichment, GE)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"2% glucose\", \"sex\": \"Hermaphrodite\", \"condition\": \"Glucose enrichment continuous from hatching until death (full-life treatment); standard NGM/OP50, 20\\u00b0C\", \"mean_lifespan_change_percent\": \"-5.88\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 1] \\\"N2 FL 0%\\\" Mean lifespan 17; \\\"N2 FL 2%\\\" Mean lifespan 16 (p=0.0448)\", \"maximum_lifespan_change_percent\": \"12.5\", \"maximum_lifespan_evidence\": \"[Supplementary Table 1] \\\"N2 FL 0%\\\" maximum lifespan 24; \\\"N2 FL 2%\\\" maximum lifespan 27\", \"uncertainty\": \"none\"}, {\"compound\": \"D-glucose (dietary glucose enrichment, GE)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"4% glucose\", \"sex\": \"Hermaphrodite\", \"condition\": \"Glucose enrichment continuous from hatching until death (full-life treatment); standard NGM/OP50, 20\\u00b0C; Fig. 3a\", \"mean_lifespan_change_percent\": \"-17.65\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Fig. 3a][Supplementary Table 1] \\\"GE reduced lifespan of N2 animals at 4% concentration compared to untreated animals (P<0.0001 compared"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "pmcid": "PMC3288696",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "5%",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "1%",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "9%",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "4%",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "5 mg/mL",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "12.5 mM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "80 mM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "32%",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "5%",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "damascena extended lifespan in both sexes of the B flies, by a magnitude of up to 32%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

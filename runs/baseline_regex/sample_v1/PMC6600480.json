@@ -1,0 +1,32 @@
+{
+ "pmcid": "PMC6600480",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Cyclic adenosine monophosphate",
+   "species": "Adineta vaga",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cyclic adenosine monophosphate",
+   "species": "Adineta vaga",
+   "strain": "not reported",
+   "dosage": "100 µM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

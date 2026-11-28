@@ -1,0 +1,97 @@
+{
+ "pmcid": "PMC3288696",
+ "fed_pmcid": "PMC3288696",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 35025,
+ "seconds": 30.8,
+ "prompt_tokens": 53888,
+ "output_tokens": 3400,
+ "cost_usd": 0.1196256,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Rosa damascena extract (Damask rose petal extract)",
+   "species": "Drosophila melanogaster",
+   "strain": "B flies",
+   "dosage": "5 mg/mL",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "22.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] B male control mean 23.7 ± 0.8 days, B male Rosa mean 29.0 ± 0.8 days, P < 0.001; computed (29.0-23.7)/23.7*100",
+   "maximum_lifespan_change_percent": "12.7",
+   "maximum_lifespan_evidence": "[Table 1] B male control 90% mortality 41.8 ± 0.7 days, B male Rosa 90% mortality 47.1 ± 1.2 days, P < 0.001; computed (47.1-41.8)/41.8*100",
+   "uncertainty": "90% mortality value is defined by the paper as mean age of death of longest-lived 10%, used here as the maximum lifespan metric reported by the authors, not a single maximum lifespan data point."
+  },
+  {
+   "compound": "Rosa damascena extract (Damask rose petal extract)",
+   "species": "Drosophila melanogaster",
+   "strain": "B flies",
+   "dosage": "5 mg/mL",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "31.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] B female control mean 26.2 ± 0.9 days, B female Rosa mean 34.5 ± 1.0 days, P < 0.001; computed (34.5-26.2)/26.2*100",
+   "maximum_lifespan_change_percent": "13.0",
+   "maximum_lifespan_evidence": "[Table 1] B female control 90% mortality 47.8 ± 1.0 days, B female Rosa 90% mortality 54.0 ± 1.2 days, P < 0.001; computed (54.0-47.8)/47.8*100",
+   "uncertainty": "90% mortality value is defined by the paper as mean age of death of longest-lived 10%, used here as the maximum lifespan metric reported by the authors, not a single maximum lifespan data point."
+  },
+  {
+   "compound": "Rosa damascena extract (Damask rose petal extract)",
+   "species": "Drosophila melanogaster",
+   "strain": "w1118",
+   "dosage": "5 mg/mL",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "14.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] w1118 male control mean 51.2 ± 1.3 days, w1118 male Rosa mean 58.6 ± 1.2 days, P < 0.001; computed (58.6-51.2)/51.2*100",
+   "maximum_lifespan_change_percent": "6.4",
+   "maximum_lifespan_evidence": "[Table 1] w1118 male control 90% mortality 79.3 ± 0.5 days, w1118 male Rosa 90% mortality 84.4 ± 0.4 days, P < 0.001; computed (84.4-79.3)/79.3*100",
+   "uncertainty": "90% mortality value is defined by the paper as mean age of death of longest-lived 10%, used here as the maximum lifespan metric reported by the authors, not a single maximum lifespan data point."
+  },
+  {
+   "compound": "Rosa damascena extract (Damask rose petal extract)",
+   "species": "Drosophila melanogaster",
+   "strain": "w1118",
+   "dosage": "5 mg/mL",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "4.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] w1118 female control mean 48.6 ± 1.2 days, w1118 female Rosa mean 50.8 ± 1.3 days, P > 0.05 (not significant); computed (50.8-48.6)/48.6*100",
+   "maximum_lifespan_change_percent": "7.4",
+   "maximum_lifespan_evidence": "[Table 1] w1118 female control 90% mortality 76.8 ± 1.2 days, w1118 female Rosa 90% mortality 82.5 ± 0.6 days, P < 0.001; computed (82.5-76.8)/76.8*100",
+   "uncertainty": "Mean lifespan difference in w1118 females was not statistically significant (P > 0.05) per the paper; 90% mortality value is defined as mean age of death of longest-lived 10%, used here as the maximum lifespan metric, not a single maximum lifespan data point."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "B male mean 22.36286919831224\nB male 90% 12.679425837320585\nB female mean 31.6793893129771\nB female 90% 12.970711297071135\nw1118 male mean 14.453124999999996\nw1118 male 90% 6.431273644388409\nw1118 female mean 4.526748971193407\nw1118 female 90% 7.421875000000004"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

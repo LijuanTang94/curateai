@@ -1,0 +1,84 @@
+{
+ "pmcid": "PMC4631105",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Nordihydroguaiaretic acid",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "5%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "3mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "12.5%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "1%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "3 mM",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "5%",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

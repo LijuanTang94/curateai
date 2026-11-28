@@ -1,0 +1,143 @@
+{
+ "pmcid": "PMC8216986",
+ "fed_pmcid": "PMC8216986",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 124742,
+ "truncated": false,
+ "prompt_tokens": 193606,
+ "seconds": 75.0,
+ "output_tokens": 9749,
+ "cost_usd": 0.4494258,
+ "json_complete": true,
+ "n_rows_raw": 9,
+ "verification": {
+  "rows_checked": 9,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Caffeine\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"50 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"-2.23\", \"median_lifespan_change_percent\": \"-3.33\", \"average_lifespan_evidence\": \"[Table 1] Caffeine 50 ppm: Median=58.00 (\\u00b12.49), Mean=54.70 (\\u00b11.79), N=100; compared to Control-DI: Median=60.00 (\\u00b11.54), Mean=55.95 (\\u00b11.81), N=100. Computed: median (58-60)/60*100=-3.33%; mean (54.70-55.95)/55.95*100=-2.23%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Caffeine\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"100 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"-6.83\", \"median_lifespan_change_percent\": \"-11.67\", \"average_lifespan_evidence\": \"[Table 1] Caffeine 100 ppm: Median=53.00 (\\u00b13.00), Mean=52.10 (\\u00b11.77), N=100; compared to Control-DI: Median=60.00 (\\u00b11.54), Mean=55.95 (\\u00b11.81), N=100. Computed: median (53-60)/60*100=-11.67%; mean (52.10-55.95)/55.95*100=-6.83%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Caffeine\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"200 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"-8.61\", \"median_lifespan_change_percent\": \"-15\", \"average_lifespan_evidence\": \"[Table 1] Caffeine 200 ppm: Median=51.00 (\\u00b12.73), Mean=51.13 (\\u00b11.61), N=100; compared to Control-DI: Median=60.00 (\\u00b11.54), Mean=55.95 (\\u00b11.81), N=100. Computed: median (51-60)/60*100=-15%; mean (51.13-55.95)/55.95*100=-8.61%. Text: 'higher concentrations (100 ppm and 200 ppm) of caffeine significantly reduced female Ae. albopictus survival time'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"p-Coumaric acid\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"50 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"12.98\", \"median_lifespan_change_percent\": \"20.69\", \"average_lifespan_evidence\": \"[Table 1] p-Coumaric acid 50 ppm: Median=70.00 (\\u00b11.25), Mean=61.73 (\\u00b12.32), N=100; compared to Control-DMSO: Median=58.00 (\\u00b11.67), Mean=54.64 (\\u00b11.93), N=100. Computed: median (70-58)/58*100=20.69%; mean (61.73-54.64)/54.64*100=12.98%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"p-Coumaric acid\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"100 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"20.39\", \"median_lifespan_change_percent\": \"27.59\", \"average_lifespan_evidence\": \"[Table 1] p-Coumaric acid 100 ppm: Median=74.00 (\\u00b12.50), Mean=65.78 (\\u00b12.39), N=100; compared to Control-DMSO: Median=58.00 (\\u00b11.67), Mean=54.64 (\\u00b11.93), N=100. Computed: median (74-58)/58*100=27.59%; mean (65.78-54.64)/54.64*100=20.39%. Text: 'The mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p\\u2010coumaric acid (median = 74 days)'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"p-Coumaric acid\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"200 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"23.26\", \"median_lifespan_change_percent\": \"27.59\", \"average_lifespan_evidence\": \"[Table 1] p-Coumaric acid 200 ppm: Median=74.00 (\\u00b12.86), Mean=67.35 (\\u00b12.42), N=100; compared to Control-DMSO: Median=58.00 (\\u00b11.67), Mean=54.64 (\\u00b11.93), N=100. Computed: median (74-58)/58*100=27.59%; mean (67.35-54.64)/54.64*100=23.26%. Text: 'The mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p\\u2010coumaric acid (median = 74 days)'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"100 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"19.02\", \"median_lifespan_change_percent\": \"24.14\", \"average_lifespan_evidence\": \"[Table 1] Quercetin 100 ppm: Median=72.00 (\\u00b12.73), Mean=65.03 (\\u00b12.35), N=100; compared to Control-DMSO: Median=58.00 (\\u00b11.67), Mean=54.64 (\\u00b11.93), N=100. Computed: median (72-58)/58*100=24.14%; mean (65.03-54.64)/54.64*100=19.02%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"200 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"20.88\", \"median_lifespan_change_percent\": \"18.97\", \"average_lifespan_evidence\": \"[Table 1] Quercetin 200 ppm: Median=69.00 (\\u00b12.69), Mean=66.05 (\\u00b12.37), N=100; compared to Control-DMSO: Median=58.00 (\\u00b11.67), Mean=54.64 (\\u00b11.93), N=100. Computed: median (69-58)/58*100=18.97%; mean (66.05-54.64)/54.64*100=20.88%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Aedes albopictus\", \"strain\": \"colony originally collected from Jacksonville, Florida\", \"dosage\": \"400 ppm\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"20.53\", \"median_lifespan_change_percent\": \"18.97\", \"average_lifespan_evidence\": \"[Table 1] Quercetin 400 ppm: Median=69.00 (\\u00b14.50), Mean=65.86 (\\u00b12.43), N=100; compared to Control-DMSO: Median=58.00 (\\u00b11.67), Mean=54.64 (\\u00b11.93), N=100. Computed: median (69-58)/58*100=18.97%; mean (65.86-54.64)/54.64*100=20.53%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-2.23",
+   "median_lifespan_change_percent": "-3.33",
+   "average_lifespan_evidence": "[Table 1] Caffeine 50 ppm: Median=58.00 (±2.49), Mean=54.70 (±1.79), N=100; compared to Control-DI: Median=60.00 (±1.54), Mean=55.95 (±1.81), N=100. Computed: median (58-60)/60*100=-3.33%; mean (54.70-55.95)/55.95*100=-2.23%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-6.83",
+   "median_lifespan_change_percent": "-11.67",
+   "average_lifespan_evidence": "[Table 1] Caffeine 100 ppm: Median=53.00 (±3.00), Mean=52.10 (±1.77), N=100; compared to Control-DI: Median=60.00 (±1.54), Mean=55.95 (±1.81), N=100. Computed: median (53-60)/60*100=-11.67%; mean (52.10-55.95)/55.95*100=-6.83%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-8.61",
+   "median_lifespan_change_percent": "-15",
+   "average_lifespan_evidence": "[Table 1] Caffeine 200 ppm: Median=51.00 (±2.73), Mean=51.13 (±1.61), N=100; compared to Control-DI: Median=60.00 (±1.54), Mean=55.95 (±1.81), N=100. Computed: median (51-60)/60*100=-15%; mean (51.13-55.95)/55.95*100=-8.61%. Text: 'higher concentrations (100 ppm and 200 ppm) of caffeine significantly reduced female Ae. albopictus survival time'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "12.98",
+   "median_lifespan_change_percent": "20.69",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 50 ppm: Median=70.00 (±1.25), Mean=61.73 (±2.32), N=100; compared to Control-DMSO: Median=58.00 (±1.67), Mean=54.64 (±1.93), N=100. Computed: median (70-58)/58*100=20.69%; mean (61.73-54.64)/54.64*100=12.98%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "20.39",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 100 ppm: Median=74.00 (±2.50), Mean=65.78 (±2.39), N=100; compared to Control-DMSO: Median=58.00 (±1.67), Mean=54.64 (±1.93), N=100. Computed: median (74-58)/58*100=27.59%; mean (65.78-54.64)/54.64*100=20.39%. Text: 'The mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p‐coumaric acid (median = 74 days)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23.26",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 200 ppm: Median=74.00 (±2.86), Mean=67.35 (±2.42), N=100; compared to Control-DMSO: Median=58.00 (±1.67), Mean=54.64 (±1.93), N=100. Computed: median (74-58)/58*100=27.59%; mean (67.35-54.64)/54.64*100=23.26%. Text: 'The mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p‐coumaric acid (median = 74 days)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "19.02",
+   "median_lifespan_change_percent": "24.14",
+   "average_lifespan_evidence": "[Table 1] Quercetin 100 ppm: Median=72.00 (±2.73), Mean=65.03 (±2.35), N=100; compared to Control-DMSO: Median=58.00 (±1.67), Mean=54.64 (±1.93), N=100. Computed: median (72-58)/58*100=24.14%; mean (65.03-54.64)/54.64*100=19.02%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "20.88",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] Quercetin 200 ppm: Median=69.00 (±2.69), Mean=66.05 (±2.37), N=100; compared to Control-DMSO: Median=58.00 (±1.67), Mean=54.64 (±1.93), N=100. Computed: median (69-58)/58*100=18.97%; mean (66.05-54.64)/54.64*100=20.88%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "colony originally collected from Jacksonville, Florida",
+   "dosage": "400 ppm",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "20.53",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] Quercetin 400 ppm: Median=69.00 (±4.50), Mean=65.86 (±2.43), N=100; compared to Control-DMSO: Median=58.00 (±1.67), Mean=54.64 (±1.93), N=100. Computed: median (69-58)/58*100=18.97%; mean (65.86-54.64)/54.64*100=20.53%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

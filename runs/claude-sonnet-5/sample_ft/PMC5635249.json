@@ -1,0 +1,41 @@
+{
+ "pmcid": "PMC5635249",
+ "fed_pmcid": "PMC5635249",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 77575,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 7
+  },
+  "n_tool_calls": 7,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "10 1.2 0.3\n25 0.4 0.0\n50 5.1 2.9\n100 13.4 2.3\n200 16.6 3.1\n300 7.1 4.0\n400 0.0 -0.6\n500 -0.4 -1.1\n600 -2.4 -2.6\n800 -7.9 -10.9\n1000 -16.6 -13.1",
+   "S2_LiveOP50_N2_20C 22.6 4.5\nS2_ArrestedOP50_BA17_25C 20.6 7.2\nS2_ArrestedOP50_N2_25C 11.6 5.0\nS2_EGCGpretreatedOP50_N2_20C 1.0 -1.1\nS2_NoAmpicillin_N2_20C 18.2 1.8\nS2_NoFUdR_N2_20C 16.7 -1.2\nS3_WholeAdulthood 19.2 3.7\nS3_EggsToAllDead 18.7 1.5\nS3_F1_EggsToL4 2.4 0.6\nS3_F2_EggsToL4 1.6 -2.0\nS3_F6_EggsToL4 -1.9 -1.1\nS4_First6days 9.6 2.5\nS4_6to12days 14.2 0.4\nS4_From6days_200 14.5 3.4\nS4_From6days_400 -1.2 1.9\nS4_From12days_200 14.5 4.0\nS4_From12days_400 -35.3 -7.5\nS4_From18days_200 -7.3 -6.5\nS4_From18days_400 -24.4 -12.3\nS4_WholeAdulthood 16.9 2.6\nS4_First15days 17.3 3.8\nS5_EGCGalone 14.9 0.3\nS5_EGCG_NAC 1.2 -1.5\nS5_EGCG_BHA 0.0 0.6\nS6_EGCGalone 10.5 4.0\nS6_PQalone 24.6 13.6\nS6_PQ_EGCG 12.3 8.4\nS6_2DGalone 26.2 11.3\nS6_2DG_EGCG 12.1 11.9\nS7_EGCG2d -1.2 NA\nS7_EGCG6d 22.1 NA\nS7_EGCG_NAC6d 7.9 NA\nS8_gas1 -13.3 -9.4\nS8_nuo6 -0.6 2.9\nS8_mev1 -17.9 -11.8\nS8_isp1 -1.7 -0.6\nS8_clk1 -8.7 -8.0\nS9_aak2_ok524 0.5 2.8\nS9_aak2_rr48 -2.0 -2.7\nS9_sir21_ok434 2.3 0.7\nS9_sir21_rrf3 -2.6 -1.0\nS9_double_aak2sir21 -2.3 -1.3\nS9_PQ_aak2_6dEGCG -2.6 -11.5\nS10_daf16 1.1 1.6\nS10_daf2 9.1 0.6\nS10_age1 8.9 0.9\nS10_daf16daf2 2.6 0.4\nS11_Day0to6 25.4 NA\nS11_Day6to12 15.2 NA",
+   "17",
+   "(no output; use print())",
+   "60\nsaved",
+   "{'compound': 'EGCG (Epigallocatechin-3-gallate)', 'species': 'Caenorhabditis elegans', 'strain': 'N2 (wild type)', 'dosage': '10 μM', 'sex': 'Hermaphrodite', 'condition': 'arrested (dead) OP50 bacteria, 20°C, standard FUdR+ampicillin protocol', 'mean_lifespan_change_percent': '1.2', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': '[Supplementary Table S2] Row: Arrested OP50 (N2/20C), 10 μM: Mean lifespan 25.6 vs Vehicle 25.3; Max lifespan 35.1 vs Vehicle 35.0', 'maximum_lifespan_change_percent': '0.3', 'maximum_lifespan_evidence': '[Supplementary Table S2] Row: Arrested OP50 (N2/20C), 10 μM: Mean lifespan 25.6 vs Vehicle 25.3; Max lifespan 35.1 vs Vehicle 35.0', 'uncertainty': 'none'}\n{'compound': 'EGCG (Epigallocatechin-3-gallate)', 'species': 'Caenorhabditis elegans', 'strain': 'N2 (wild type)', 'dosage': '200 μM', 'sex': 'Hermaphrodite', 'condition': 'oxidative stress resistance: EGCG added Day 6 of adulthood, then exposed to 5 mM paraquat from Day 6 to Day 12; mean survival time under PQ reported', 'mean_lifespan_change_percent': '15.2', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': '[Supplementary Table S11] Row Day 6-Day 12: Mean 5.3±0.3 (<0.05) vs Vehicle 4.6±0.2', 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'none'}",
+   "0.0\n0.0\n17.3 3.8\n0.0"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

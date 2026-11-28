@@ -1,0 +1,84 @@
+{
+ "pmcid": "PMC3403692",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "Cynomorium songaricum extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cynomorium songaricum extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cynomorium songaricum extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cynomorium songaricum extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cynomorium songaricum extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cynomorium songaricum extract",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

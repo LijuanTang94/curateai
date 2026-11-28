@@ -1,0 +1,43 @@
+{
+ "pmcid": "PMC4328591",
+ "fed_pmcid": "PMC4328591",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 108446,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 9
+  },
+  "n_tool_calls": 9,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "60",
+   "79",
+   "147\nsaved",
+   "236\nsaved2",
+   "250\nsaved final",
+   "250\n{'compound': 'L-alanine', 'species': 'Caenorhabditis elegans', 'strain': 'N2', 'dosage': '1 mM', 'sex': 'Hermaphrodite', 'condition': 'standard (liquid S-medium, heat-killed HT115 E. coli, 20°C)', 'mean_lifespan_change_percent': '8', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': \"[Supplementary file mmc1.pdf, Table S1] row: '1 mM/5 mM/10 mM alanine ... 108% of control mean lifespan, p-value 0.015'\", 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'none'}\n{'compound': 'glucose', 'species': 'Caenorhabditis elegans', 'strain': 'N2', 'dosage': '50 mM', 'sex': 'Hermaphrodite', 'condition': 'standard (liquid S-medium, heat-killed HT115 E. coli, 20°C)', 'mean_lifespan_change_percent': '-30', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': \"[Results section: Serine and tryptophan partially block lifespan reduction in high glucose culture media] quote: 'We found glucose addition decreased lifespan by 30 percent'\", 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'none'}\n{'compound': 'D-alanine', 'species': 'Caenorhabditis elegans', 'strain': 'N2', 'dosage': '1 mM', 'sex': 'Hermaphrodite', 'condition': 'standard (liquid S-medium, heat-killed HT115 E. coli, 20°C)', 'mean_lifespan_change_percent': '14', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': \"[Table 1] row: 'D-alanine 1 mM ... 114% of untreated mean lifespan, p-value <0.001'\", 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'none'}\nbad count 0",
+   "[Supplementary file mmc1.pdf, Table S1] row: '1 mM/5 mM/10 mM alanine ... 108% of control mean lifespan, p-value 0.015' -> computed change: (8% relative to the 100% untreated control baseline)\n250",
+   "60\n[Supplementary file mmc1.pdf, Table S1] row: '1 mM alanine ... 108% of control mean lifespan, p-value 0.015' -> computed change: (8% relative to the 100% untreated control baseline)\n[Supplementary file mmc1.pdf, Table S1] row: '5 mM alanine ... 104% of control mean lifespan, p-value 0.305' -> computed change: (4% relative to the 100% untreated control baseline)",
+   "250\n0 L-alanine N2 1 mM 8\n59 L-valine N2 10 mM -1\n60 D-alanine N2 1 mM 14\n78 L-histidine methyl ester N2 10 mM 4\n79 histidine daf-16(mgDf50) 5 mM -8\n96 proline N2 5 mM 8\n97 histidine aak-2(gt33) 5 mM 0\n128 proline N2 (bec-1 RNAi) 5 mM -2\n129 tryptophan rsks-1(ok1255) 1 mM -29\n146 proline mev-1(kn1) 5 mM 2\n147 succinate N2 1 mM 11\n160 citrate N2 10 mM -2\n161 ribose N2 1 mM 9\n194 DL-lactate N2 10 mM 2\n195 peptone N2 0.125 g/L 1\n235 quinolinic acid N2 1 mM -26\n236 serine CL6049 [snb-1::hTDP-43 + mtl-2::GFP] 10 mM -2\n241 alpha-ketoglutarate CL6049 [snb-1::hTDP-43 + mtl-2::GFP] 25 mM 10\n242 serine N2 10 mM 14\n248 tryptophan N2 10 mM 2\n249 glucose N2 50 mM -30"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

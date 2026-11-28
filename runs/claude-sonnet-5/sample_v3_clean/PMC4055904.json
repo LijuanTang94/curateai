@@ -1,0 +1,52 @@
+{
+ "pmcid": "PMC4055904",
+ "fed_pmcid": "PMC4055904",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 42692,
+ "truncated": false,
+ "prompt_tokens": 50183,
+ "seconds": 15.5,
+ "output_tokens": 1528,
+ "cost_usd": 0.1483414,
+ "json_complete": true,
+ "n_rows_raw": 2,
+ "verification": {
+  "rows_checked": 2,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"fluvastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type Bristol)\", \"dosage\": \"20 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (20\\u00b0C, fed E. coli HT115 (DE3), compound added to NGM agar, exposure from hatching onwards, plates changed twice weekly)\", \"mean_lifespan_change_percent\": \"14\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Impact of statins on metabolism in cultured cells and C. elegans] \\\"fluvastatin increased worm mean lifespan by 14% at 20 \\u03bcM and by 13% at 50 \\u03bcM (Figure 6L)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"fluvastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type Bristol)\", \"dosage\": \"50 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (20\\u00b0C, fed E. coli HT115 (DE3), compound added to NGM agar, exposure from hatching onwards, plates changed twice weekly)\", \"mean_lifespan_change_percent\": \"13\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Impact of statins on metabolism in cultured cells and C. elegans] \\\"fluvastatin increased worm mean lifespan by 14% at 20 \\u03bcM and by 13% at 50 \\u03bcM (Figure 6L)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "fluvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "20 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, fed E. coli HT115 (DE3), compound added to NGM agar, exposure from hatching onwards, plates changed twice weekly)",
+   "mean_lifespan_change_percent": "14",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Impact of statins on metabolism in cultured cells and C. elegans] \"fluvastatin increased worm mean lifespan by 14% at 20 μM and by 13% at 50 μM (Figure 6L)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "fluvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, fed E. coli HT115 (DE3), compound added to NGM agar, exposure from hatching onwards, plates changed twice weekly)",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Impact of statins on metabolism in cultured cells and C. elegans] \"fluvastatin increased worm mean lifespan by 14% at 20 μM and by 13% at 50 μM (Figure 6L)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

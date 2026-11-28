@@ -1,0 +1,52 @@
+{
+ "pmcid": "PMC3032517",
+ "fed_pmcid": "PMC3032517",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 35631,
+ "truncated": false,
+ "prompt_tokens": 103074,
+ "seconds": 41.6,
+ "output_tokens": 4656,
+ "cost_usd": 0.20272800000000002,
+ "json_complete": true,
+ "n_rows_raw": 2,
+ "verification": {
+  "rows_checked": 2,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Resveratrol (Resv)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type, Bristol isolate)\", \"dosage\": \"100 \\u03bcg/ml\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (autophagy-proficient, bec-1 intact)\", \"mean_lifespan_change_percent\": \"10.96\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 5 caption] \\\"Bec-1 deficiency suppresses longevity conferred by treatment with 100 \\u03bcg/ml resveratrol (Resv) (lifespan values: WT control mean 14.6\\u00b10.7, max 26.0; WT grown on Resv mean 16.2\\u00b11.0, max 29.0...)\\\" \\u2014 computed as (16.2-14.6)/14.6*100\", \"maximum_lifespan_change_percent\": \"11.54\", \"maximum_lifespan_evidence\": \"[Figure 5 caption] \\\"WT control ... max 26.0; WT grown on Resv mean 16.2\\u00b11.0, max 29.0\\\" \\u2014 computed as (29.0-26.0)/26.0*100\"}, {\"compound\": \"Resveratrol (Resv)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 background with bec-1(RNAi) knockdown\", \"dosage\": \"100 \\u03bcg/ml\", \"sex\": \"Hermaphrodite\", \"condition\": \"bec-1(RNAi) knockdown (autophagy-deficient)\", \"mean_lifespan_change_percent\": \"-1.53\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 5 caption] \\\"bec-1(RNAi) mean 13.1\\u00b11.2, max 22.0; bec-1(RNAi) grown on Resv mean 12.9\\u00b11.2, max 24.0\\\" \\u2014 computed as (12.9-13.1)/13.1*100\", \"maximum_lifespan_change_percent\": \"9.09\", \"maximum_lifespan_evidence\": \"[Figure 5 caption] \\\"bec-1(RNAi) mean 13.1\\u00b11.2, max 22.0; bec-1(RNAi) grown on Resv mean 12.9\\u00b11.2, max 24.0\\\" \\u2014 computed as (24.0-22.0)/22.0*100\"}]}",
+ "experiments": [
+  {
+   "compound": "Resveratrol (Resv)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type, Bristol isolate)",
+   "dosage": "100 μg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (autophagy-proficient, bec-1 intact)",
+   "mean_lifespan_change_percent": "10.96",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"Bec-1 deficiency suppresses longevity conferred by treatment with 100 μg/ml resveratrol (Resv) (lifespan values: WT control mean 14.6±0.7, max 26.0; WT grown on Resv mean 16.2±1.0, max 29.0...)\" — computed as (16.2-14.6)/14.6*100",
+   "maximum_lifespan_change_percent": "11.54",
+   "maximum_lifespan_evidence": "[Figure 5 caption] \"WT control ... max 26.0; WT grown on Resv mean 16.2±1.0, max 29.0\" — computed as (29.0-26.0)/26.0*100"
+  },
+  {
+   "compound": "Resveratrol (Resv)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 background with bec-1(RNAi) knockdown",
+   "dosage": "100 μg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "bec-1(RNAi) knockdown (autophagy-deficient)",
+   "mean_lifespan_change_percent": "-1.53",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"bec-1(RNAi) mean 13.1±1.2, max 22.0; bec-1(RNAi) grown on Resv mean 12.9±1.2, max 24.0\" — computed as (12.9-13.1)/13.1*100",
+   "maximum_lifespan_change_percent": "9.09",
+   "maximum_lifespan_evidence": "[Figure 5 caption] \"bec-1(RNAi) mean 13.1±1.2, max 22.0; bec-1(RNAi) grown on Resv mean 12.9±1.2, max 24.0\" — computed as (24.0-22.0)/22.0*100"
+  }
+ ]
+}

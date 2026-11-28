@@ -1,0 +1,134 @@
+{
+ "pmcid": "PMC4449467",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 25214,
+ "seconds": 38.0,
+ "prompt_tokens": 41056,
+ "output_tokens": 4292,
+ "cost_usd": 0.08849920000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, 20°C, OP50 diet",
+   "mean_lifespan_change_percent": "28.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment, Control 0 mM: Mean lifespan 11.1 day; NAC 1 mM: Mean lifespan 14.2 day, % increase 28.1, p<0.001",
+   "maximum_lifespan_change_percent": "23.5",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment, Control 0 mM: Maximum lifespan 17 day; NAC 1 mM: Maximum lifespan 21 day (computed (21-17)/17*100=23.5)",
+   "uncertainty": "Table column is labeled 'Mean lifespan' but footnote defines it as the day 50% of worms survived (a median-type measure); reported as mean per the paper's own column header."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, 20°C, OP50 diet",
+   "mean_lifespan_change_percent": "27.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment, Control 0 mM: Mean lifespan 11.1 day; NAC 2 mM: Mean lifespan 14.1 day, % increase 27.1, p<0.001",
+   "maximum_lifespan_change_percent": "17.6",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment, Control 0 mM: Maximum lifespan 17 day; NAC 2 mM: Maximum lifespan 20 day (computed (20-17)/17*100=17.6)",
+   "uncertainty": "Table column is labeled 'Mean lifespan' but footnote defines it as the day 50% of worms survived (a median-type measure); reported as mean per the paper's own column header."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, 20°C, OP50 diet",
+   "mean_lifespan_change_percent": "30.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment, Control 0 mM: Mean lifespan 11.1 day; NAC 5 mM: Mean lifespan 18.3 day, % increase 30.5, p<0.001; text: 'The mean lifespan was extended up to 18.3 days with 5 mM NAC treatment... 30.5% (p<0.001, Table 1)'",
+   "maximum_lifespan_change_percent": "47.1",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment, Control 0 mM: Maximum lifespan 17 day; NAC 5 mM: Maximum lifespan 25 day (computed (25-17)/17*100=47.1); text: 'maximum lifespan increased by 8 days'",
+   "uncertainty": "Table column is labeled 'Mean lifespan' but footnote defines it as the day 50% of worms survived (a median-type measure); reported as mean per the paper's own column header."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, 20°C, OP50 diet",
+   "mean_lifespan_change_percent": "5.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment, Control 0 mM: Mean lifespan 14.2 day; NAC 1 mM: Mean lifespan 14.9 day, % increase 5.2, p=0.215",
+   "maximum_lifespan_change_percent": "9.5",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment, Control 0 mM: Maximum lifespan 21 day; NAC 1 mM: Maximum lifespan 23 day (computed (23-21)/21*100=9.5)",
+   "uncertainty": "Not statistically significant (p=0.215). Table column is labeled 'Mean lifespan' but footnote defines it as the day 50% of worms survived (a median-type measure)."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, 20°C, OP50 diet",
+   "mean_lifespan_change_percent": "6.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment, Control 0 mM: Mean lifespan 14.2 day; NAC 2 mM: Mean lifespan 15.0 day, % increase 6.1, p=0.211",
+   "maximum_lifespan_change_percent": "9.5",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment, Control 0 mM: Maximum lifespan 21 day; NAC 2 mM: Maximum lifespan 23 day (computed (23-21)/21*100=9.5)",
+   "uncertainty": "Not statistically significant (p=0.211). Table column is labeled 'Mean lifespan' but footnote defines it as the day 50% of worms survived (a median-type measure)."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, 20°C, OP50 diet",
+   "mean_lifespan_change_percent": "14.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment, Control 0 mM: Mean lifespan 14.2 day; NAC 5 mM: Mean lifespan 16.2 day, % increase 14.6, p=0.003",
+   "maximum_lifespan_change_percent": "19.0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment, Control 0 mM: Maximum lifespan 21 day; NAC 5 mM: Maximum lifespan 25 day (computed (25-21)/21*100=19.0)",
+   "uncertainty": "Table column is labeled 'Mean lifespan' but footnote defines it as the day 50% of worms survived (a median-type measure); reported as mean per the paper's own column header."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 6,
+   "python": 1
+  },
+  "n_tool_calls": 8,
+  "items_opened": [
+   "f01",
+   "s06",
+   "s08",
+   "s13",
+   "s14",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "23.5\n17.6\n47.1\n9.5\n9.5\n19.0"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 10,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC4449467",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 25214,
+ "seconds": 42.6,
+ "prompt_tokens": 45251,
+ "output_tokens": 4999,
+ "cost_usd": 0.1259386,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (lifespan assay, 20°C, treatment from day 3 of life throughout lifespan)",
+   "mean_lifespan_change_percent": "28.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 1 mM mean lifespan 14.2 days, % increase 28.1, p<0.001",
+   "maximum_lifespan_change_percent": "23.53",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 1 mM maximum lifespan 21 days. Computed (21-17)/17*100 = 23.53%",
+   "uncertainty": "Table footnote defines this 'mean lifespan' column as 'the day when 50% of worms survived', which is the definition of median lifespan, so the paper's labeling of mean vs median may be inconsistent with standard terminology; no separate median value is given."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (lifespan assay, 20°C, treatment from day 3 of life throughout lifespan)",
+   "mean_lifespan_change_percent": "27.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 2 mM mean lifespan 14.1 days, % increase 27.1, p<0.001",
+   "maximum_lifespan_change_percent": "17.65",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 2 mM maximum lifespan 20 days. Computed (20-17)/17*100 = 17.65%",
+   "uncertainty": "Table footnote defines this 'mean lifespan' column as 'the day when 50% of worms survived', which is the definition of median lifespan, so the paper's labeling of mean vs median may be inconsistent with standard terminology; no separate median value is given."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (lifespan assay, 20°C, treatment from day 3 of life throughout lifespan)",
+   "mean_lifespan_change_percent": "30.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 5 mM mean lifespan 18.3 days, % increase 30.5, p<0.001. Also stated in Results: 'The mean lifespan was extended up to 18.3 days with 5 mM NAC treatment... 30.5% (p<0.001, Table 1)'",
+   "maximum_lifespan_change_percent": "47.06",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 5 mM maximum lifespan 25 days. Computed (25-17)/17*100 = 47.06%. Also Results/Abstract: 'maximum lifespan increased by 8 days'",
+   "uncertainty": "Table footnote defines this 'mean lifespan' column as 'the day when 50% of worms survived', which is the definition of median lifespan, so the paper's labeling of mean vs median may be inconsistent with standard terminology; no separate median value is given."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment, lifespan assay, 20°C",
+   "mean_lifespan_change_percent": "5.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 1 mM mean lifespan 14.9 days, % increase 5.2, p=0.215",
+   "maximum_lifespan_change_percent": "9.52",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 1 mM maximum lifespan 23 days. Computed (23-21)/21*100 = 9.52%",
+   "uncertainty": "Table footnote defines this 'mean lifespan' column as 'the day when 50% of worms survived', which is the definition of median lifespan; no separate median value is given. Also p=0.215 indicates this result was not statistically significant."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment, lifespan assay, 20°C",
+   "mean_lifespan_change_percent": "6.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 2 mM mean lifespan 15.0 days, % increase 6.1, p=0.211",
+   "maximum_lifespan_change_percent": "9.52",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 2 mM maximum lifespan 23 days. Computed (23-21)/21*100 = 9.52%",
+   "uncertainty": "Table footnote defines this 'mean lifespan' column as 'the day when 50% of worms survived', which is the definition of median lifespan; no separate median value is given. Also p=0.211 indicates this result was not statistically significant."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment, lifespan assay, 20°C",
+   "mean_lifespan_change_percent": "14.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 5 mM mean lifespan 16.2 days, % increase 14.6, p=0.003",
+   "maximum_lifespan_change_percent": "19.05",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 5 mM maximum lifespan 25 days. Computed (25-21)/21*100 = 19.05%",
+   "uncertainty": "Table footnote defines this 'mean lifespan' column as 'the day when 50% of worms survived', which is the definition of median lifespan; no separate median value is given."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "1st exp max 1mM: 23.53\n1st exp max 2mM: 17.65\n1st exp max 5mM: 47.06\n2nd exp max 1mM: 9.52\n2nd exp max 2mM: 9.52\n2nd exp max 5mM: 19.05"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

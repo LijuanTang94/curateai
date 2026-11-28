@@ -1,0 +1,167 @@
+{
+ "pmcid": "PMC5579318",
+ "fed_pmcid": "PMC5579318",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 26589,
+ "seconds": 52.9,
+ "prompt_tokens": 47086,
+ "output_tokens": 6114,
+ "cost_usd": 0.1437218,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st independent lifespan experiment",
+   "mean_lifespan_change_percent": "27.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 day; 1 mM mean lifespan 20.9 day, p<0.001, % effect 27.6",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Table 1] 1st experiment: 0 mM maximum lifespan 24 day; 1 mM maximum lifespan 26 day (computed (26-24)/24*100=8.33)",
+   "uncertainty": "Maximum lifespan % change was computed from the table's day values since the paper only reports % effect for mean lifespan."
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st independent lifespan experiment",
+   "mean_lifespan_change_percent": "25.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 day; 2.5 mM mean lifespan 20.6 day, p<0.001, % effect 25.9",
+   "maximum_lifespan_change_percent": "4.17",
+   "maximum_lifespan_evidence": "[Table 1] 1st experiment: 0 mM maximum lifespan 24 day; 2.5 mM maximum lifespan 25 day (computed (25-24)/24*100=4.17)",
+   "uncertainty": "Maximum lifespan % change was computed from the table's day values since the paper only reports % effect for mean lifespan."
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st independent lifespan experiment",
+   "mean_lifespan_change_percent": "35.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 day; 5 mM mean lifespan 22.2 day, p<0.001, % effect 35.9; also stated in text 'the mean lifespan was increased from 16.3 days... to... 22.2 days (35.9% increase) with 5 mM selenocysteine'",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Results] 'The maximum lifespan was also increased from 24 days to 27 days with 5 mM selenocysteine' (computed (27-24)/24*100=12.5), consistent with [Table 1] 1st experiment",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd independent lifespan experiment",
+   "mean_lifespan_change_percent": "33.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 day; 1 mM mean lifespan 23.9 day, p<0.001, % effect 33.3",
+   "maximum_lifespan_change_percent": "3.57",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 day; 1 mM maximum lifespan 29 day (computed (29-28)/28*100=3.57)",
+   "uncertainty": "Maximum lifespan % change was computed from the table's day values since the paper only reports % effect for mean lifespan."
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd independent lifespan experiment",
+   "mean_lifespan_change_percent": "21.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 day; 2.5 mM mean lifespan 21.9 day, p=0.002, % effect 21.7",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 day; 2.5 mM maximum lifespan 28 day (computed (28-28)/28*100=0)",
+   "uncertainty": "Maximum lifespan % change was computed from the table's day values since the paper only reports % effect for mean lifespan."
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd independent lifespan experiment",
+   "mean_lifespan_change_percent": "25.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 day; 5 mM mean lifespan 22.6 day, p<0.001, % effect 25.8",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 day; 5 mM maximum lifespan 28 day (computed (28-28)/28*100=0)",
+   "uncertainty": "Maximum lifespan % change was computed from the table's day values since the paper only reports % effect for mean lifespan."
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd independent lifespan experiment",
+   "mean_lifespan_change_percent": "7.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 day; 1 mM mean lifespan 21.5 day, p=0.003, % effect 7.0",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 day; 1 mM maximum lifespan 27 day (computed (27-24)/24*100=12.5)",
+   "uncertainty": "Maximum lifespan % change was computed from the table's day values since the paper only reports % effect for mean lifespan."
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd independent lifespan experiment",
+   "mean_lifespan_change_percent": "10.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 day; 2.5 mM mean lifespan 22.2 day, p<0.001, % effect 10.3",
+   "maximum_lifespan_change_percent": "20.83",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 day; 2.5 mM maximum lifespan 29 day (computed (29-24)/24*100=20.83)",
+   "uncertainty": "Maximum lifespan % change was computed from the table's day values since the paper only reports % effect for mean lifespan."
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd independent lifespan experiment",
+   "mean_lifespan_change_percent": "7.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 day; 5 mM mean lifespan 21.6 day, p=0.010, % effect 7.2",
+   "maximum_lifespan_change_percent": "20.83",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 day; 5 mM maximum lifespan 29 day (computed (29-24)/24*100=20.83)",
+   "uncertainty": "Maximum lifespan % change was computed from the table's day values since the paper only reports % effect for mean lifespan."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "1 16.3 20.9 28.22\n1 16.3 20.6 26.38\n1 16.3 22.2 36.2\n2 17.0 23.9 40.59\n2 17.0 21.9 28.82\n2 17.0 22.6 32.94\n3 20.1 21.5 6.97\n3 20.1 22.2 10.45\n3 20.1 21.6 7.46\nmax 1 24 26 8.33\nmax 1 24 25 4.17\nmax 1 24 27 12.5\nmax 2 28 29 3.57\nmax 2 28 28 0.0\nmax 2 28 28 0.0\nmax 3 24 27 12.5\nmax 3 24 29 20.83\nmax 3 24 29 20.83"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

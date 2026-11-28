@@ -1,0 +1,51 @@
+{
+ "pmcid": "PMC6197652",
+ "fed_pmcid": "PMC6197652",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "",
+ "chars": 50837,
+ "seconds": 27.1,
+ "prompt_tokens": 48424,
+ "output_tokens": 2364,
+ "cost_usd": 0.1293884,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 1,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Fisetin",
+   "species": "Mus musculus",
+   "strain": "WT f1 C57BL/6;FVB/n",
+   "dosage": "500 ppm (500 mg/kg) in diet",
+   "sex": "Mixed",
+   "condition": "Chronic dietary fisetin started at 85 weeks of age (~20 months) and continued until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text and Fig. 5A-B state fisetin extended median and maximum lifespan ('This resulted in an extension of median as well as maximal lifespan (Fig. 5A-B)') and show Kaplan-Meier/median lifespan plots with n=8-9 mice per group, but no numeric percent values or raw lifespan numbers are given in the text; figure values cannot be estimated per instructions."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {},
+  "n_tool_calls": 0,
+  "items_opened": [],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 2,
+  "timed_out": false
+ }
+}

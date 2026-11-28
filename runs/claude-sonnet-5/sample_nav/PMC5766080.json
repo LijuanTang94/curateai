@@ -1,0 +1,160 @@
+{
+ "pmcid": "PMC5766080",
+ "fed_pmcid": "PMC5766080",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "",
+ "chars": 132386,
+ "seconds": 196.2,
+ "prompt_tokens": 643391,
+ "output_tokens": 21130,
+ "cost_usd": 0.5556356,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 7,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.5 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, first (dose-response) experiment; live yeast paste with Torin1 on agar vials, 25°C",
+   "mean_lifespan_change_percent": "27.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival... > Survival] 'Females held on the carrier (DMSO) control diet had a mean lifespan of 22 days. This increased ... to a mean of 28 days (0.5 μM Torin1)...' Computed (28-22)/22*100=27.3%",
+   "maximum_lifespan_change_percent": "8.1",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls > sheet Longevity_once-mated females] Longest recorded longevity (death, not censor) was 37 days in control (C2) and 40 days in 0.5µM Torin1 group (A39). Computed (40-37)/37*100=8.1%",
+   "uncertainty": "Maximum lifespan is computed as the longest-lived individual death in the raw dataset, not a value explicitly labelled 'maximum lifespan' by the authors."
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, first (dose-response) experiment; live yeast paste with Torin1 on agar vials, 25°C",
+   "mean_lifespan_change_percent": "36.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival... > Survival] 'Females held on the carrier (DMSO) control diet had a mean lifespan of 22 days. This increased ... to a mean of ... 30 days (1 μM Torin1)...' Computed (30-22)/22*100=36.4%",
+   "maximum_lifespan_change_percent": "16.2",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls > sheet Longevity_once-mated females] Longest recorded longevity (death, not censor) was 37 days in control (C2) and 43 days in 1µM Torin1 group (B12). Computed (43-37)/37*100=16.2%",
+   "uncertainty": "Maximum lifespan is computed as the longest-lived individual death in the raw dataset, not a value explicitly labelled 'maximum lifespan' by the authors."
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "5 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, first (dose-response) experiment; live yeast paste with Torin1 on agar vials, 25°C",
+   "mean_lifespan_change_percent": "50.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival... > Survival] 'Females held on the carrier (DMSO) control diet had a mean lifespan of 22 days. This increased ... to a mean of ... 33 days (5 μM Torin1)...' Computed (33-22)/22*100=50.0%",
+   "maximum_lifespan_change_percent": "13.5",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls > sheet Longevity_once-mated females] Longest recorded longevity (death, not censor) was 37 days in control (C2) and 42 days in 5µM Torin1 group (D8/D34). Computed (42-37)/37*100=13.5%",
+   "uncertainty": "Maximum lifespan is computed as the longest-lived individual death in the raw dataset, not a value explicitly labelled 'maximum lifespan' by the authors."
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "10 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, first (dose-response) experiment; live yeast paste with Torin1 on agar vials, 25°C",
+   "mean_lifespan_change_percent": "59.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival... > Survival] 'Females held on the carrier (DMSO) control diet had a mean lifespan of 22 days. This increased ... to a mean of ... 35 days (10 μM Torin1).' Computed (35-22)/22*100=59.1%",
+   "maximum_lifespan_change_percent": "13.5",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls > sheet Longevity_once-mated females] Longest recorded longevity (death, not censor) was 37 days in control (C2) and 42 days in 10µM Torin1 group (E31). Computed (42-37)/37*100=13.5%",
+   "uncertainty": "Maximum lifespan is computed as the longest-lived individual death in the raw dataset, not a value explicitly labelled 'maximum lifespan' by the authors. The text separately states the control-to-10µM mean difference as '~60%' (rounded), while the exact computed value from the stated 22 and 35 day means is 59.1%."
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, second experiment (separate cohort tested alongside continually-mated females and once-mated males)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports only statistical test results (ANOVA F-statistics) for this experiment, not group mean/median/maximum lifespan values. Text states: 'This effect derived from lifespan extension in continually-mated females and in once-mated males, but not in the once-mated females as observed in the first experiment.' Raw per-fly longevity data exist in [Supplementary file pone.0190105.s005.xls > sheet Longevity_females&males] (groups C and T) but the authors do not themselves report aggregate mean/median/maximum values there, so no percent change is computed."
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Female",
+   "condition": "Continually mated females (males replaced every 7 days), second experiment",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports only statistical test results (ANOVA F-statistics) for this experiment, not group mean/median/maximum lifespan values. Text states: 'There was a significant overall lifespan extension following 1 μM Torin1 treatment in comparison to controls... This effect derived from lifespan extension in continually-mated females and in once-mated males.' Raw per-fly longevity data exist in [Supplementary file pone.0190105.s005.xls > sheet Longevity_females&males] (groups E and X) but the authors do not themselves report aggregate mean/median/maximum values there, so no percent change is computed."
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Male",
+   "condition": "Once-mated males, second experiment (survival only recorded)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports only statistical test results (ANOVA F-statistics) for this experiment, not group mean/median/maximum lifespan values. Text states: 'There was a significant overall lifespan extension following 1 μM Torin1 treatment in comparison to controls... This effect derived from lifespan extension in continually-mated females and in once-mated males.' Raw per-fly longevity data exist in [Supplementary file pone.0190105.s005.xls > sheet Longevity_females&males] (groups M and L) but the authors do not themselves report aggregate mean/median/maximum values there, so no percent change is computed."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 13,
+   "search": 2,
+   "python": 8
+  },
+  "n_tool_calls": 24,
+  "items_opened": [
+   "f04",
+   "s08",
+   "s09",
+   "s12",
+   "s15",
+   "s19",
+   "s21",
+   "s22",
+   "x06",
+   "x08"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "C 40 19.85\nT 40 19.95\nE 40 17.82\nX 40 19.25\nM 40 21.3\nL 40 22.4\nOnce-mated female torin vs control 0.5\nContinually mated female torin vs control 8.0\nOnce-mated male torin vs control 5.2",
+   "(no output; use print())",
+   "39",
+   "39",
+   "40 22.05 37",
+   "A 40 28.3 40\nB 40 29.975 43\nD 40 32.725 42\nE 40 34.5 42",
+   "mean 0.5uM 27.3\nmean 1uM 36.4\nmean 5uM 50.0\nmean 10uM 59.1\nmax 0.5uM 8.1\nmax 1uM 16.2\nmax 5uM 13.5\nmax 10uM 13.5",
+   "C2 40 19.85 27\nT2 40 19.95 27\nE2 40 17.82 27\nX2 40 19.25 27\nM2 40 21.3 27\nL2 40 22.4 27\nmean once-mated female 1uM vs ctrl 0.5\nmean cont-mated female 1uM vs ctrl 8.0\nmean once-mated male 1uM vs ctrl 5.2\nmax once-mated female 1uM vs ctrl 0.0\nmax cont-mated female 1uM vs ctrl 0.0\nmax once-mated male 1uM vs ctrl 0.0"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 27,
+  "timed_out": false
+ }
+}

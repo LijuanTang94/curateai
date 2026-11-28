@@ -1,0 +1,58 @@
+{
+ "pmcid": "PMC3954939",
+ "model": "baseline_regex",
+ "experiments": [
+  {
+   "compound": "17‐alpha‐estradiol",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "4.8 ppm",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17‐alpha‐estradiol",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "4.8 ppm",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17‐alpha‐estradiol",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "4.8 ppm",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17‐alpha‐estradiol",
+   "species": "not reported",
+   "strain": "not reported",
+   "dosage": "4.8 ppm",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

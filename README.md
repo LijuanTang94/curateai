@@ -60,6 +60,7 @@ python scripts/preprocess.py            # 论文 XML 和补充材料转成 data/
 ```
 
 - `fetch_data.py` **不会重新抽样**：样本划分文件在仓库里，已经存在就直接用。它会检查 DrugAge 是不是抽样时的 2024-11 版（3,423 条），不是就报警告：DrugAge 更新后，打分里"gold 区分不开"的判断（`EVAL_RULES.md` 第 8 节 A）会变
+- 带 PDF 补充材料的论文，换一台电脑预处理出来的文本可能不同（OCR 和 PDF 解析依赖本机环境；同一台电脑上重复跑结果相同）。跑实验用的输入的 sha256 在 `data/inputs_sha256.txt`，在 `data/inputs/` 里运行 `shasum -a 256 -c ../inputs_sha256.txt` 核对。重新打分不需要论文原文，不受影响
 - 三份样本（pilot、dev、test）的抽法写在 `fetch_data.py` 开头。`python scripts/fetch_data.py --check-splits` 用抽样那天的 PMCID 映射和 S3 清单快照（`data/idconv.json`、`data/s3_listing.json`，已提交）重新抽一遍，逐条核对仓库里的三个文件，不写任何文件
 - 在一台 Mac 上从新克隆走一遍：装依赖约 30 秒（pip 有缓存时）、下载约 1 分钟、预处理 135 篇约 12 分钟（PDF 补充材料用 Docling，最慢）
 - `preprocess.py` 也可以只处理几篇：`python scripts/preprocess.py PMC3090488 PMC5741975`

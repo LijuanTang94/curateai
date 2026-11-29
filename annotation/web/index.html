@@ -427,7 +427,7 @@ textarea { width: 100%; min-height: 4.5em; background: var(--panel); border: 1px
     const sel = $("setSel");
     for (const s of S.sets) sel.append(el("option", { value: s.id, text: s.id + "（" + s.rows + " 行）" }));
     const want = lsGet("ca-set");
-    sel.value = S.sets.some(s => s.id === want) ? want : S.sets[S.sets.length - 1].id;
+    sel.value = S.sets.some(s => s.id === want) ? want : S.sets[0].id;
     sel.addEventListener("change", () => loadSet(sel.value));
     for (const id of ["condSel", "fieldSel", "todoOnly"]) $(id).addEventListener("change", () => { renderRail(); renderCard(); });
     document.addEventListener("keydown", e => {

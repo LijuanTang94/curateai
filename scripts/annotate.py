@@ -1,6 +1,7 @@
 """Human error-taxonomy annotation: build identical sheets for two annotators, then measure agreement.
 
-make    <run dir>[,<run dir>...] <gold file> <name> [--rows N]  -> annotation/<name>_<annotator>.xlsx
+make|web <run dir>[,<run dir>...] <gold file> <name> [--numeric-wrong] [--rows N]  -> annotation/<name>_<annotator>.xlsx
+                                         (web: annotation/web/<name>.json; --numeric-wrong: the 9.7 scope)
                                          (one per annotator; --rows keeps N rows spread over conditions, for practice)
 kappa   <sheet A> <sheet B>           -> Cohen's kappa per label column + annotation/<name>_disagreements.csv
 summary <adjudicated sheet> [--en]    -> distribution of final categories, fault and failure stage by field,
@@ -345,6 +346,12 @@ def write_web(rows, name):
     print("web rows:", len(rows), "-> annotation/web/%s.json" % name)
 
 
+def numeric_wrong(rows):
+    """ANALYSIS_PLAN 9.7: avg/max rows where the agent answered but the primary pick is scored wrong."""
+    return [r for r in rows if r["field"] in ("avg", "max") and "audit sample" not in r["auto_status"]
+            and not r["auto_status"].startswith("not_found") and "primary=correct" not in r["auto_status"]]
+
+
 GUIDE_EXAMPLES = {"Quercetin", "Allantoin", "Nectarine extract", "Tanespimycin", "Chicoric acid", "Theobromine"}
 
 
@@ -550,6 +557,8 @@ if __name__ == "__main__":
         run_dirs = run_dirs.split(",")
         gold = E.load_gold(gold_path)
         rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
+        if "--numeric-wrong" in sys.argv:
+            rows = numeric_wrong(rows)
         if "--rows" in sys.argv:
             rows = practice_sample(rows, int(sys.argv[sys.argv.index("--rows") + 1]))
         os.makedirs(os.path.join(ROOT, "annotation"), exist_ok=True)
@@ -562,6 +571,8 @@ if __name__ == "__main__":
         run_dirs = run_dirs.split(",")
         gold = E.load_gold(gold_path)
         rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
+        if "--numeric-wrong" in sys.argv:
+            rows = numeric_wrong(rows)
         if "--rows" in sys.argv:
             rows = practice_sample(rows, int(sys.argv[sys.argv.index("--rows") + 1]))
         write_web(rows, name)

@@ -186,6 +186,16 @@
     "dev_nav",
     "dev_v3_clean"
    ]
+  },
+  {
+   "id": "test_numeric99",
+   "file": "test_numeric99.json",
+   "rows": 99,
+   "conditions": [
+    "sample_ft",
+    "sample_nav",
+    "sample_v3_clean"
+   ]
   }
  ]
 }

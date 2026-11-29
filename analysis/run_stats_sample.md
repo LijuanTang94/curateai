@@ -50,3 +50,18 @@ Cost is what the CLI reports at API list price; the runs used a subscription, so
 
 FT0 is checked after its single call and gets one retry call for the failing rows only; it cannot time out while fixing. FT and NAV must resubmit the whole list inside the same 600 s.
 
+## What changed in the rows sent back (9.4, exploratory, PROJECT_LOG 9zc)
+
+| | FT0 | FT | NAV |
+|---|---|---|---|
+| rows sent back and then fixed | 392 | 121 | 157 |
+| only the evidence quote changed, then passed | 57 | 83 | 120 |
+| only the evidence quote changed, still failing | 318 | 16 | 24 |
+| a value changed, then passed | 4 | 8 | 13 |
+| a value changed, still failing | 0 | 8 | 0 |
+| nothing changed (passed / still failing) | 0 / 13 | 0 / 6 | 0 / 0 |
+| of the changed values: a number became "not reported" | 4 | 0 | 9 |
+| rows not compared (row list changed length) | 0 | 0 | 0 |
+
+Each sent-back row is compared with the same position in the fixed submission (FT, NAV) or with its retried replacement (FT0). A value is a lifespan number or the dose. Rows of runs that timed out while fixing have no fixed version and are not counted. Passing the check means the quote now contains the number or the numbers to compute it; it does not mean the number is right (that needs 9.1).
+

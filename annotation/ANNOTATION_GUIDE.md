@@ -412,11 +412,21 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
    - 备注写各次实验的变化和显著性，以及"DrugAge 把无显著影响记为 0"
    - 不选 11 的理由：两个数含义不同（一次实验的原始数 vs 对几次实验的总结），要让机器判对得采用 DrugAge 的记法，不是修评分规则
 
-2. **"有歧义，主实验判对"，但主答案和 gold 不是同一个实验**（待确认）
+2. **同一剂量做了几次实验，DrugAge 只记了其中一次、没写是哪次**（11-29 练习时定，Yuemeng 提问后确认）
+
+   先看 agent 有没有把 gold 那一次实验列出来，这决定选 0 还是 2：
+
+   **(a) agent 列出了 gold 那一次**
    - 认法：机器判定是 `ambiguous; primary=correct`，gold 却和 agent 的主答案不一样。展开"agent 列出的其他行"，gold 在其中一行（同一剂量下的另一个实验，比如只在某段时间给药）
    - 原因：DrugAge 给同一篇、同一剂量记了好几条，区别只在数据库没记的信息上（给药时段、哪次实验），评分规则对这种"gold 区分不开"的条目用上限（`EVAL_RULES.md` 第 8 节 A）
    - 填：类别 **0** ／ fault **无** ／ stage 不适用 ／ gold_verifiable **能**（能在那个实验里找到或算出 gold）
    - 备注写 gold 对应哪个实验、数据库缺了什么信息；这样"为什么有歧义"留在备注里，不另选类别 2
+
+   **(b) agent 没有单独列出 gold 那一次**
+   - 认法：机器判 `wrong`。原文有几次单独实验和（或）合并结果，gold 等于其中某一次；agent 报的是合并结果或另一次，有出处，但没有把 gold 那一次单独列出来
+   - 填：类别 **2** ／ fault **gold** ／ stage 不适用 ／ gold_verifiable **能**（能在那一次实验里找到 gold）
+   - 理由：数据库没记是哪一次（非小鼠物种按 DrugAge 规则本来就不记，见 9c），只看记录一个认真的读者也不知道该报哪个数，所以不算 agent 漏了。如果正文的主要结论用的就是 agent 报的那个数（比如合并结果），备注里写上
+   - 备注写各次实验的值、合并值、gold 对应哪一次
 
 3. **怎么看表里的显著性**
    - 一般标准是 p < 0.05；`ns` 是不显著
@@ -442,7 +452,7 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 
 1. ~~DrugAge 把"无显著影响"记成 0~~：已定，见 9b 第 1 条（类别 1、fault gold、gold_verifiable 不确定）
 2. **agent 照抄正文里的区间**（如"14–22%"）：evidence 选"支持"还是"不支持"？
-3. **同一剂量做了几次实验，DrugAge 只记一次、没写是哪次**：agent 也列出了那一次 → 类别 0（9b 第 2 条）；agent 没单独列出那一次 → 类别 2 还是 5？fault 选 gold 还是 agent？
+3. ~~同一剂量做了几次实验，DrugAge 只记一次、没写是哪次~~：已定，见 9b 第 2 条（agent 列出了那一次 → 0；没列出 → 2、fault gold）
 4. **数在 agent 拿不到的材料里**（补充材料不在 PMC 开放获取库里）：类别用 12（其他）还是 5？fault 统一选"说不清"吗？
 5. **作者自己给了百分比时，DrugAge 照抄作者的数，不按"有中位数就填中位数"的规则**：例如作者表里写"平均寿命延长 19%"，同表也有中位寿命，DrugAge 填的是 19。这是观察，不是文档写的规则。判 gold 时怎么对待：先找作者自己写的百分比，再按中位数规则算？
 6. **gold 很可能是从图上估的数**（正文和表里都没有）：gold_verifiable 选"能"还是"不确定"？

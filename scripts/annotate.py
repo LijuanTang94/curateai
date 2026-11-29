@@ -1,6 +1,7 @@
 """Human error-taxonomy annotation: build identical sheets for two annotators, then measure agreement.
 
-make    <run dir>[,<run dir>...] <gold file> <name>  -> annotation/<name>_<annotator>.xlsx (one per annotator)
+make    <run dir>[,<run dir>...] <gold file> <name> [--rows N]  -> annotation/<name>_<annotator>.xlsx
+                                         (one per annotator; --rows keeps N rows spread over conditions, for practice)
 kappa   <sheet A> <sheet B>           -> Cohen's kappa per label column + annotation/<name>_disagreements.csv
 summary <adjudicated sheet> [--en]    -> distribution of final categories, fault and failure stage by field,
                                          and evidence by condition (--en prints English labels for figures)
@@ -326,6 +327,20 @@ def build_formal_rows(run_dirs, gold):
     return rows
 
 
+def practice_sample(rows, n):
+    """n rows spread evenly over conditions; in each, about half need `evidence` (seed 7380). Keeps sheet order."""
+    rng = random.Random(SEED)
+    conds = sorted({r["condition"] for r in rows})
+    keep = set()
+    for k, c in enumerate(conds):
+        quota = n // len(conds) + (k < n % len(conds))
+        ev = [r["id"] for r in rows if r["condition"] == c and r["evidence"] == ""]
+        other = [r["id"] for r in rows if r["condition"] == c and r["evidence"] != ""]
+        take_ev = min(len(ev), (quota + 1) // 2)
+        keep |= set(rng.sample(ev, take_ev)) | set(rng.sample(other, min(len(other), quota - take_ev)))
+    return [r for r in rows if r["id"] in keep]
+
+
 def write_sheet(rows, path, annotator):
     from openpyxl import Workbook
     from openpyxl.styles import Alignment, Font, PatternFill
@@ -512,6 +527,8 @@ if __name__ == "__main__":
         run_dirs = run_dirs.split(",")
         gold = E.load_gold(gold_path)
         rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
+        if "--rows" in sys.argv:
+            rows = practice_sample(rows, int(sys.argv[sys.argv.index("--rows") + 1]))
         os.makedirs(os.path.join(ROOT, "annotation"), exist_ok=True)
         for a in ANNOTATORS:
             write_sheet(rows, os.path.join(ROOT, "annotation", "%s_%s.xlsx" % (name, a)), a)

@@ -510,6 +510,7 @@ gold 区分不开的 25 条按上限算；只看区分得开的条目：avg FT0 
 - test 试生成（没提交表格）：**911 行**（FT0 336、FT 282、NAV 293），抽查 88 个格子（数字 20 / 59，其他 68 / 575），要填 evidence 的 335 行；超时运行去掉了 392 个字段。两个人全标太多，要先定：两人共同标多少行算 κ、其余怎么分
 - 练习表重新生成会是 47 行，而已提交的是 55 行：不是这次改的，是 11-26 冻结的 A、B 两条规则让 8 行从判错变成判对。已提交的练习表不动
 - 标注指南加了 7b 节（evidence 怎么选）和正式表的用法
+- 11-28 加 `make ... --rows N`：按条件平均抽 N 行，每个条件约一半要填 evidence（种子 7380），用于练习。生成了新练习表 `annotation/dev_practice2_{lijuan,yuemeng}.xlsx`：dev 三个条件各 5 行，共 15 行（7 行填 evidence，含 2 行判对抽查、not_found、wrong、missed、check、ambiguous；Chicoric acid 在 FT、NAV 都 not_found，可练按条目成批判）。旧的 `dev_practice_*.xlsx`（9 月、单条件、没有 evidence 列）不动
 
 ## 9zc. Yuemeng 对 agent 代码的 32 点核对（2026-11-28 晚，test 打分之后）
 读 `run_tool_agent.py`、`papers_server.py`、`run_agent.py` 列了 32 个设计细节；能用数据查的都在 test 全部运行记录（FT0、FT、NAV 各 97 篇）上查了。**不改冻结的实验、不重跑**，只影响统计口径和报告写法。两人 11-28 确认。

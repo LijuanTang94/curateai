@@ -33,6 +33,7 @@ Two annotators label the same sheet independently. Each row is one field the aut
 
 ```bash
 python scripts/annotate.py make runs/claude-sonnet-5/dev_v3_clean data/dev30.csv dev_practice
+python scripts/annotate.py make runs/claude-sonnet-5/dev_v3_clean,runs/claude-sonnet-5/dev_ft,runs/claude-sonnet-5/dev_nav data/dev30.csv dev_practice2 --rows 15
 python scripts/annotate.py kappa annotation/dev_practice_lijuan.xlsx annotation/dev_practice_yuemeng.xlsx
 python scripts/annotate.py summary annotation/dev_practice_final.xlsx --en
 ```

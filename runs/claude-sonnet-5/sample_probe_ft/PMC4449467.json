@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC4449467",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_probe",
+ "chars": 25215,
+ "seconds": 80.7,
+ "prompt_tokens": 49339,
+ "output_tokens": 8800,
+ "cost_usd": 0.17947600000000002,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; lifespan assay, 3-day-old worms treated throughout lifespan, standard NGM/OP50",
+   "mean_lifespan_change_percent": "28.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 day; NAC 1 mM mean lifespan 14.2 day, % increase 28.1",
+   "maximum_lifespan_change_percent": "23.53",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 day; NAC 1 mM maximum lifespan 21 day (computed (21-17)/17*100=23.53%)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; lifespan assay, 3-day-old worms treated throughout lifespan, standard NGM/OP50",
+   "mean_lifespan_change_percent": "27.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 day; NAC 2 mM mean lifespan 14.1 day, % increase 27.1",
+   "maximum_lifespan_change_percent": "17.65",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 day; NAC 2 mM maximum lifespan 20 day (computed (20-17)/17*100=17.65%)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; lifespan assay, 3-day-old worms treated throughout lifespan, standard NGM/OP50",
+   "mean_lifespan_change_percent": "30.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 day; NAC 5 mM mean lifespan 18.3 day, % increase 30.5; also stated in Results: 'The mean lifespan was extended up to 18.3 days with 5 mM NAC treatment... was 30.5% (p<0.001, Table 1)'",
+   "maximum_lifespan_change_percent": "47.06",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 day; NAC 5 mM maximum lifespan 25 day (computed (25-17)/17*100=47.06%); text states 'maximum lifespan was increased by 8 days'",
+   "uncertainty": "Table 1 and the Results text state a 30.5% increase in mean lifespan for 5 mM NAC (1st experiment, 11.1 to 18.3 days), but computing (18.3-11.1)/11.1*100 from these same stated values gives 64.9%, not 30.5%; the paper's stated percentage does not match its own stated raw values."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (repeat) experiment; lifespan assay, 3-day-old worms treated throughout lifespan, standard NGM/OP50",
+   "mean_lifespan_change_percent": "5.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 day; NAC 1 mM mean lifespan 14.9 day, % increase 5.2",
+   "maximum_lifespan_change_percent": "9.52",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 day; NAC 1 mM maximum lifespan 23 day (computed (23-21)/21*100=9.52%)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (repeat) experiment; lifespan assay, 3-day-old worms treated throughout lifespan, standard NGM/OP50",
+   "mean_lifespan_change_percent": "11.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 day; NAC 2 mM mean lifespan 15.0 day, % increase 11.1",
+   "maximum_lifespan_change_percent": "9.52",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 day; NAC 2 mM maximum lifespan 23 day (computed (23-21)/21*100=9.52%)",
+   "uncertainty": "Table 1 states an 11.1% increase in mean lifespan for 2 mM NAC (2nd experiment, 14.2 to 15.0 days), but computing (15.0-14.2)/14.2*100 from these same stated values gives 5.6%, not 11.1%; possible transcription error in the table's percentage column."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (repeat) experiment; lifespan assay, 3-day-old worms treated throughout lifespan, standard NGM/OP50",
+   "mean_lifespan_change_percent": "14.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 day; NAC 5 mM mean lifespan 16.2 day, % increase 14.6",
+   "maximum_lifespan_change_percent": "19.05",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 day; NAC 5 mM maximum lifespan 25 day (computed (25-21)/21*100=19.05%)",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "1st exp mean %: 27.93 27.03 64.86\n1st exp max %: 23.53 17.65 47.06\n2nd exp mean %: 4.93 5.63 14.08\n2nd exp max %: 9.52 9.52 19.05"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

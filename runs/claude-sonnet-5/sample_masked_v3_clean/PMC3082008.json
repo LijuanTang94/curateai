@@ -1,0 +1,61 @@
+{
+ "pmcid": "PMC3082008",
+ "fed_pmcid": "PMC3082008",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 127712,
+ "truncated": false,
+ "prompt_tokens": 164768,
+ "seconds": 80.7,
+ "output_tokens": 8336,
+ "cost_usd": 0.37578480000000003,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Eicosapentaenoic acid (EPA, C20:5(\\u03c9-3))\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2DRM (Bristol-N2 wild type)\", \"dosage\": \"[NUM] \\u03bcM (exact value not reported in text provided)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Adult worms on agar plates with E. coli OP50 lawn, diet supplemented with EPA, compared to unsupplemented control plates; daily transfer to fresh plates\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 7 caption] \\\"Survival in the presence of [NUM] \\u03bcM EPA was reduced [NUM]% relative to unaugmented controls (P<[NUM] by Gehan's Wilcoxon log-rank test)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Eicosapentaenoic acid (EPA, C20:5(\\u03c9-3))\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2DRM (Bristol-N2 wild type)\", \"dosage\": \"[NUM] \\u03bcM (exact value not reported in text provided)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Adult worms on agar plates with E. coli OP50 lawn, diet supplemented with EPA, compared to worms supplemented with an isocaloric amount of palmitic acid (PA); daily transfer to fresh plates\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 7 caption] \\\"...and by [NUM]% relative to worms supplemented with PA approximately isocaloric to the added EPA (P<[NUM]).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Palmitic acid (PA, C16:0)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2DRM (Bristol-N2 wild type)\", \"dosage\": \"not reported (isocaloric amount relative to the EPA dose used in the same experiment)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Adult worms on agar plates with E. coli OP50 lawn, diet supplemented with palmitic acid, compared to unsupplemented control plates; daily transfer to fresh plates\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Eicosapentaenoic acid (EPA, C20:5(ω-3))",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (Bristol-N2 wild type)",
+   "dosage": "[NUM] μM (exact value not reported in text provided)",
+   "sex": "Hermaphrodite",
+   "condition": "Adult worms on agar plates with E. coli OP50 lawn, diet supplemented with EPA, compared to unsupplemented control plates; daily transfer to fresh plates",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 7 caption] \"Survival in the presence of [NUM] μM EPA was reduced [NUM]% relative to unaugmented controls (P<[NUM] by Gehan's Wilcoxon log-rank test)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Eicosapentaenoic acid (EPA, C20:5(ω-3))",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (Bristol-N2 wild type)",
+   "dosage": "[NUM] μM (exact value not reported in text provided)",
+   "sex": "Hermaphrodite",
+   "condition": "Adult worms on agar plates with E. coli OP50 lawn, diet supplemented with EPA, compared to worms supplemented with an isocaloric amount of palmitic acid (PA); daily transfer to fresh plates",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 7 caption] \"...and by [NUM]% relative to worms supplemented with PA approximately isocaloric to the added EPA (P<[NUM]).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Palmitic acid (PA, C16:0)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (Bristol-N2 wild type)",
+   "dosage": "not reported (isocaloric amount relative to the EPA dose used in the same experiment)",
+   "sex": "Hermaphrodite",
+   "condition": "Adult worms on agar plates with E. coli OP50 lawn, diet supplemented with palmitic acid, compared to unsupplemented control plates; daily transfer to fresh plates",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

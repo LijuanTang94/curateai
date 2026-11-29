@@ -1,0 +1,139 @@
+{
+ "pmcid": "PMC4830245",
+ "fed_pmcid": "PMC4830245",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_probe",
+ "chars": 42088,
+ "seconds": 33.8,
+ "prompt_tokens": 62691,
+ "output_tokens": 3307,
+ "cost_usd": 0.0975946,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13.54",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 1 µg/ml: Life span mean ± SE 16.18 ± 0.08 d vs Control 0 µg/ml: 14.25 ± 0.22 d; Life span extension % = 13.54 (p<0.05)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23.37",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 10 µg/ml: Life span mean ± SE 17.58 ± 0.09 d vs Control 14.25 ± 0.22 d; Life span extension % = 23.37 (p<0.0001)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "40 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "25.96",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 40 µg/ml: Life span mean ± SE 17.95 ± 0.64 d vs Control 14.25 ± 0.22 d; Life span extension % = 25.96 (p<0.0001)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "80 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 80 µg/ml: Life span mean ± SE 16.23 ± 0.64 d vs Control 14.25 ± 0.22 d; Life span extension % = 13.9 (p<0.05)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "16.18",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 100 µg/ml: Life span mean ± SE 15.82 ±0.26 d vs Control 14.25 ± 0.22 d; Life span extension % = 16.18 (p<0.05)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Table's stated extension of 16.18% does not match the value computed directly from the listed means (15.82 vs 14.25 gives ~11.0%); used the table's explicitly reported percentage."
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16 (mgDf50), mutant GR1307",
+   "dosage": "10 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "-1.36",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] daf-16 (mgDf50) Plus chlorophyll 10 µg/ml: Life span mean ± SE 12.33 ± 0.19 d vs Control 12.50 ± 0.20 d; Life span extension % = −1.36 (p=0.4727)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 10,
+   "search": 2,
+   "python": 1
+  },
+  "n_tool_calls": 14,
+  "items_opened": [
+   "s08",
+   "s09",
+   "s16",
+   "t01",
+   "x01",
+   "x02",
+   "x03",
+   "x04",
+   "x05",
+   "x06"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "1 13.543859649122805\n10 23.368421052631565\n40 25.964912280701753\n80 13.894736842105265\n100 11.017543859649125\ndaf16 -1.3599999999999994"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 16,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "pmcid": "PMC11291288",
+ "fed_pmcid": "PMC11291288",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 497292,
+ "truncated": false,
+ "prompt_tokens": 316840,
+ "seconds": 117.0,
+ "output_tokens": 11929,
+ "cost_usd": 1.3189794,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Anti-IL-11 antibody (X203); full name: anti-interleukin-11 (IL-11) neutralizing monoclonal antibody, clone X203\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"Monthly intraperitoneal injection of anti-IL-11 (X203) versus IgG (clone 1E6) control antibody, starting in adulthood, continued until death (lifespan cohort)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Main text, Inhibition of IL-11 extends lifespan] \\\"Sex-specific analyses showed a significant extension of lifespan in females (median lifespan: IgG, [NUM] weeks; X[NUM], [NUM] weeks), which was also apparent for males (median lifespan: wild-type, [NUM] weeks; X[NUM], [NUM] weeks).\\\" Also [Abstract]: \\\"Treatment with anti-IL-[NUM] from [NUM] weeks of age until death extends the median lifespan of male mice by [NUM]% and of female mice by [NUM]%.\\\" All underlying numeric values are redacted as [NUM] in the supplied document, so no percent change can be computed.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Anti-IL-11 antibody (X203); full name: anti-interleukin-11 (IL-11) neutralizing monoclonal antibody, clone X203\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"Monthly intraperitoneal injection of anti-IL-11 (X203) versus IgG (clone 1E6) control antibody, starting in adulthood, continued until death (lifespan cohort)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Main text, Inhibition of IL-11 extends lifespan] \\\"Sex-specific analyses showed a significant extension of lifespan in females (median lifespan: IgG, [NUM] weeks; X[NUM], [NUM] weeks)...\\\" Also [Abstract]: \\\"Treatment with anti-IL-[NUM] from [NUM] weeks of age until death extends the median lifespan of male mice by [NUM]% and of female mice by [NUM]%.\\\" All underlying numeric values are redacted as [NUM] in the supplied document, so no percent change can be computed.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Anti-IL-11 antibody (X203); full name: anti-interleukin-11 (IL-11) neutralizing monoclonal antibody, clone X203\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"not reported\", \"sex\": \"Mixed\", \"condition\": \"Monthly intraperitoneal injection of anti-IL-11 (X203) versus IgG (clone 1E6) control antibody, starting in adulthood, continued until death (lifespan cohort); sex-pooled analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Main text, Inhibition of IL-11 extends lifespan] \\\"Pooled analysis showed that mice receiving anti-IL-11 have significantly longer lifespans (median lifespan: IgG, [NUM] weeks; X[NUM], [NUM] weeks).\\\" Also [Discussion]: \\\"current data suggest that anti-IL-[NUM] therapy given in late life increases median lifespan by more than [NUM]% in both sexes.\\\" All underlying numeric values are redacted as [NUM] in the supplied document, so no percent change can be computed.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Anti-IL-11 antibody (X203); full name: anti-interleukin-11 (IL-11) neutralizing monoclonal antibody, clone X203",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "Monthly intraperitoneal injection of anti-IL-11 (X203) versus IgG (clone 1E6) control antibody, starting in adulthood, continued until death (lifespan cohort)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Main text, Inhibition of IL-11 extends lifespan] \"Sex-specific analyses showed a significant extension of lifespan in females (median lifespan: IgG, [NUM] weeks; X[NUM], [NUM] weeks), which was also apparent for males (median lifespan: wild-type, [NUM] weeks; X[NUM], [NUM] weeks).\" Also [Abstract]: \"Treatment with anti-IL-[NUM] from [NUM] weeks of age until death extends the median lifespan of male mice by [NUM]% and of female mice by [NUM]%.\" All underlying numeric values are redacted as [NUM] in the supplied document, so no percent change can be computed.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Anti-IL-11 antibody (X203); full name: anti-interleukin-11 (IL-11) neutralizing monoclonal antibody, clone X203",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "Monthly intraperitoneal injection of anti-IL-11 (X203) versus IgG (clone 1E6) control antibody, starting in adulthood, continued until death (lifespan cohort)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Main text, Inhibition of IL-11 extends lifespan] \"Sex-specific analyses showed a significant extension of lifespan in females (median lifespan: IgG, [NUM] weeks; X[NUM], [NUM] weeks)...\" Also [Abstract]: \"Treatment with anti-IL-[NUM] from [NUM] weeks of age until death extends the median lifespan of male mice by [NUM]% and of female mice by [NUM]%.\" All underlying numeric values are redacted as [NUM] in the supplied document, so no percent change can be computed.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Anti-IL-11 antibody (X203); full name: anti-interleukin-11 (IL-11) neutralizing monoclonal antibody, clone X203",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "not reported",
+   "sex": "Mixed",
+   "condition": "Monthly intraperitoneal injection of anti-IL-11 (X203) versus IgG (clone 1E6) control antibody, starting in adulthood, continued until death (lifespan cohort); sex-pooled analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Main text, Inhibition of IL-11 extends lifespan] \"Pooled analysis showed that mice receiving anti-IL-11 have significantly longer lifespans (median lifespan: IgG, [NUM] weeks; X[NUM], [NUM] weeks).\" Also [Discussion]: \"current data suggest that anti-IL-[NUM] therapy given in late life increases median lifespan by more than [NUM]% in both sexes.\" All underlying numeric values are redacted as [NUM] in the supplied document, so no percent change can be computed.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

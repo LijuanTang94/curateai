@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC4830245",
+ "fed_pmcid": "PMC4830245",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_probe",
+ "chars": 42088,
+ "seconds": 38.5,
+ "prompt_tokens": 61755,
+ "output_tokens": 4150,
+ "cost_usd": 0.1408856,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, OP50 food, L4 start of treatment)",
+   "mean_lifespan_change_percent": "13.54",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 1 µg/ml: N=180, Life span mean ± SE (d) 16.18 ± 0.08, Life span extension % 13.54, p < 0.05; Control 0: N=182, 14.25 ± 0.22",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, OP50 food, L4 start of treatment)",
+   "mean_lifespan_change_percent": "23.37",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 10 µg/ml: N=183, Life span mean ± SE (d) 17.58 ± 0.09, Life span extension % 23.37, p < 0.0001; Control 0: N=182, 14.25 ± 0.22",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "40 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, OP50 food, L4 start of treatment)",
+   "mean_lifespan_change_percent": "25.96",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 40 µg/ml: N=60, Life span mean ± SE (d) 17.95 ± 0.64, Life span extension % 25.96, p < 0.0001; Control 0: N=182, 14.25 ± 0.22",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "80 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, OP50 food, L4 start of treatment)",
+   "mean_lifespan_change_percent": "13.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 80 µg/ml: N=60, Life span mean ± SE (d) 16.23 ± 0.64, Life span extension % 13.9, p < 0.05; Control 0: N=182, 14.25 ± 0.22",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, OP50 food, L4 start of treatment)",
+   "mean_lifespan_change_percent": "16.18",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type Plus chlorophyll 100 µg/ml: N=182, Life span mean ± SE (d) 15.82 ± 0.26, Life span extension % 16.18, p < 0.05; Control 0: N=182, 14.25 ± 0.22",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "The table's stated extension of 16.18% for 100 µg/ml does not match the value computed directly from the listed means (15.82 vs 14.25 control = 11.02%); reported the table's explicit percentage but flagging the discrepancy."
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf50) [GR1307]",
+   "dosage": "10 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (20°C, OP50 food, L4 start of treatment)",
+   "mean_lifespan_change_percent": "-1.36",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] daf-16 (mgDf50) Plus chlorophyll 10 µg/ml: N=80, Life span mean ± SE (d) 12.33 ± 0.19, Life span extension % -1.36, p = 0.4727; Control 0: N=80, 12.50 ± 0.20",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "1 13.54\n10 23.37\n40 25.96\n80 13.89\n100 11.02\ndaf16 -1.36"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

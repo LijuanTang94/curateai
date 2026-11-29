@@ -1,0 +1,209 @@
+{
+ "pmcid": "PMC4463769",
+ "fed_pmcid": "PMC4564082",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 30270,
+ "truncated": false,
+ "prompt_tokens": 109236,
+ "seconds": 202.1,
+ "output_tokens": 21110,
+ "cost_usd": 0.4009448,
+ "json_complete": true,
+ "n_rows_raw": 13,
+ "verification": {
+  "rows_checked": 13,
+  "rows_failed": 2,
+  "problems": [
+   [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.16313539999999999,
+  "retry_rows_returned": 2,
+  "rows_still_failing": 0
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.02 mg/ml\", \"sex\": \"Male\", \"condition\": \"Lifelong treatment from eclosion under physiological (normal) aging conditions, basal culture medium diet\", \"mean_lifespan_change_percent\": \"25\", \"median_lifespan_change_percent\": \"18.4\", \"average_lifespan_evidence\": \"[Table I] \\\"Treatment with CSOL at 0.02, 0.06 and 0.20 mg/ml prolonged the mean lifespan of the fruit flies (vs. the control) by 25, 31 and 32%, respectively (Table I).\\\" Table I row: Control median 38.0\\u00b11.0, 0.02 group median 45.0\\u00b11.5; computed median change (45.0-38.0)/38.0*100=18.4%.\", \"maximum_lifespan_change_percent\": \"16.4\", \"maximum_lifespan_evidence\": \"[Table I] Control maximum lifespan 57.8\\u00b15.8 days; 0.02 mg/ml group maximum lifespan 67.3\\u00b13.5a days; computed (67.3-57.8)/57.8*100=16.4%.\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.06 mg/ml\", \"sex\": \"Male\", \"condition\": \"Lifelong treatment from eclosion under physiological (normal) aging conditions, basal culture medium diet\", \"mean_lifespan_change_percent\": \"31\", \"median_lifespan_change_percent\": \"23.7\", \"average_lifespan_evidence\": \"[Table I] \\\"Treatment with CSOL at 0.02, 0.06 and 0.20 mg/ml prolonged the mean lifespan of the fruit flies (vs. the control) by 25, 31 and 32%, respectively (Table I).\\\" Table I row: Control median 38.0\\u00b11.0, 0.06 group median 47.0\\u00b11.1; computed median change (47.0-38.0)/38.0*100=23.7%.\", \"maximum_lifespan_change_percent\": \"19.4\", \"maximum_lifespan_evidence\": \"[Table I] Control maximum lifespan 57.8\\u00b15.8 days; 0.06 mg/ml group maximum lifespan 69.0\\u00b13.4a days; computed (69.0-57.8)/57.8*100=19.4%.\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.20 mg/ml\", \"sex\": \"Male\", \"condition\": \"Lifelong treatment from eclosion under physiological (normal) aging conditions, basal culture medium diet\", \"mean_lifespan_change_percent\": \"32\", \"median_lifespan_change_percent\": \"28.9\", \"average_lifespan_evidence\": \"[Table I] \\\"Treatment with CSOL at 0.02, 0.06 and 0.20 mg/ml prolonged the mean lifespan of the fruit flies (vs. the control) by 25, 31 and 32%, respectively (Table I).\\\" Table I row: Control median 38.0\\u00b11.0, 0.20 group median 49.0\\u00b10.8; computed median change (49.0-38.0)/38.0*100=28.9%.\", \"maximum_lifespan_change_percent\": \"15.4\", \"maximum_lifespan_evidence\": \"[Table I] Control maximum lifespan 57.8\\u00b15.8 days; 0.20 mg/ml group maximum lifespan 66.7\\u00b15.0a days; computed (66.7-57.8)/57.8*100=15.4%.\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.02 mg/ml\", \"sex\": \"Male\", \"condition\": \"Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 30% hydrogen peroxide (H2O2); survival recorded every 4 h\", \"mean_lifespan_change_percent\": \"3\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table II] H2O2 section: Model mean survival time 18.9\\u00b10.5 h, 0.02 mg/ml group mean survival time 19.5\\u00b10.5 h, 'Change from model (%)' = 3 (\\u03c72=1.107, P=0.293). Text: \\\"Treatment with CSOL at a concentration of 0.02 mg/ml also prolonged the mean survival time of the fruit flies exposed to H2O2; however, no statistically significant difference was observed.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.06 mg/ml\", \"sex\": \"Male\", \"condition\": \"Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 30% hydrogen peroxide (H2O2); survival recorded every 4 h\", \"mean_lifespan_change_percent\": \"13\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table II] H2O2 section: \\\"Treatment with CSOL at concentrations of 0.06 and 0.20 mg/ml significantly prolonged the mean survival time by 13 and 16%, respectively, vs. the model group (Table II).\\\" Table row: Model mean 18.9\\u00b10.5 h, 0.06 mg/ml group mean 21.3\\u00b10.5 h, change=13 (\\u03c72=11.170, P<0.001).\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.20 mg/ml\", \"sex\": \"Male\", \"condition\": \"Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 30% hydrogen peroxide (H2O2); survival recorded every 4 h\", \"mean_lifespan_change_percent\": \"16\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table II] H2O2 section: \\\"Treatment with CSOL at concentrations of 0.06 and 0.20 mg/ml significantly prolonged the mean survival time by 13 and 16%, respectively, vs. the model group (Table II).\\\" Table row: Model mean 18.9\\u00b10.5 h, 0.20 mg/ml group mean 22.0\\u00b10.5 h, change=16 (\\u03c72=21.605, P<0.001).\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.02 mg/ml\", \"sex\": \"Male\", \"condition\": \"Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 20 mM paraquat in 6% glucose solution; survival recorded every 4 h\", \"mean_lifespan_change_percent\": \"3\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table II] Paraquat section: Model mean survival time 21.7\\u00b10.6 h, 0.02 mg/ml group mean survival time 22.3\\u00b10.6 h, 'Change from model (%)' = 3 (\\u03c72=0.756, P=0.385). Text: \\\"Treatment with CSOL at a concentration of 0.02 mg/ml prolonged the mean survival time of the fruit flies exposed to paraquat; however, no statistically significant difference was observed.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.06 mg/ml\", \"sex\": \"Male\", \"condition\": \"Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 20 mM paraquat in 6% glucose solution; survival recorded every 4 h\", \"mean_lifespan_change_percent\": \"24\", \"median_lifespan_change_percent\": \"40\", \"average_lifespan_evidence\": \"[Table II] Paraquat section: \\\"Treatment with CSOL at concentrations of 0.06 and 0.20 mg/ml, significantly prolonged the mean survival time by 24 and 15%, respectively, vs. the model group (Table II).\\\" Table row: Model mean 21.7\\u00b10.6 h, 0.06 mg/ml group mean 26.8\\u00b10.6 h, change=24 (\\u03c72=27.739, P<0.001).\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.20 mg/ml\", \"sex\": \"Male\", \"condition\": \"Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 20 mM paraquat in 6% glucose solution; survival recorded every 4 h\", \"mean_lifespan_change_percent\": \"15\", \"median_lifespan_change_percent\": \"40\", \"average_lifespan_evidence\": \"[Table II] Paraquat section: \\\"Treatment with CSOL at concentrations of 0.06 and 0.20 mg/ml, significantly prolonged the mean survival time by 24 and 15%, respectively, vs. the model group (Table II).\\\" Table row: Model mean 21.7\\u00b10.6 h, 0.20 mg/ml group mean 25.0\\u00b10.7 h, change=15 (\\u03c72=13.091, P<0.001).\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.02 mg/ml\", \"sex\": \"Male\", \"condition\": \"Lifelong co-treatment with 6.5% D-galactose in culture medium from eclosion (D-galactose-induced pathological aging model), compared with the D-galactose model group\", \"mean_lifespan_change_percent\": \"6\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table III] \\\"treatment with CSOL at concentrations of 0.02, 0.06 and 0.20 mg/ml, modestly inhibited the lifespan shortening effect by 6, 8 and 12%, respectively (Table III).\\\" Table row: Model mean lifespan 42.1\\u00b10.8 days, 0.02 mg/ml group mean lifespan 44.7\\u00b11.0 days, change=6 (\\u03c72=13.968, P<0.001). Median: Model 44.0\\u00b11.4 days, 0.02 mg/ml group 44.0\\u00b11.8 days; computed (44.0-44.0)/44.0*100=0%.\", \"maximum_lifespan_change_percent\": \"11.6\", \"maximum_lifespan_evidence\": \"[Table III] Model group maximum lifespan 57.7\\u00b12.6 days, 0.02 mg/ml group maximum lifespan 64.4\\u00b13.4a days; computed (64.4-57.7)/57.7*100=11.6%.\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.06 mg/ml\", \"sex\": \"Male\", \"condition\": \"Lifelong co-treatment with 6.5% D-galactose in culture medium from eclosion (D-galactose-induced pathological aging model), compared with the D-galactose model group\", \"mean_lifespan_change_percent\": \"8\", \"median_lifespan_change_percent\": \"13.6\", \"average_lifespan_evidence\": \"[Table III] \\\"treatment with CSOL at concentrations of 0.02, 0.06 and 0.20 mg/ml, modestly inhibited the lifespan shortening effect by 6, 8 and 12%, respectively (Table III).\\\" Table row: Model mean lifespan 42.1\\u00b10.8 days, 0.06 mg/ml group mean lifespan 45.6\\u00b11.0 days, change=8 (\\u03c72=23.662, P<0.001). Median: Model 44.0\\u00b11.4 days, 0.06 mg/ml group 50.0\\u00b11.8 days; computed (50.0-44.0)/44.0*100=13.6%.\", \"maximum_lifespan_change_percent\": \"13.0\", \"maximum_lifespan_evidence\": \"[Table III] Model group maximum lifespan 57.7\\u00b12.6 days, 0.06 mg/ml group maximum lifespan 65.2\\u00b14.5a days; computed (65.2-57.7)/57.7*100=13.0%.\"}, {\"compound\": \"Cordyceps sinensis oral liquid (CSOL)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"0.20 mg/ml\", \"sex\": \"Male\", \"condition\": \"Lifelong co-treatment with 6.5% D-galactose in culture medium from eclosion (D-galactose-induced pathological aging model), compared with the D-galactose model group\", \"mean_lifespan_change_percent\": \"12\", \"median_lifespan_change_percent\": \"13.6\", \"average_lifespan_evidence\": \"[Table III] \\\"treatment with CSOL at concentrations of 0.02, 0.06 and 0.20 mg/ml, modestly inhibited the lifespan shortening effect by 6, 8 and 12%, respectively (Table III).\\\" Table row: Model mean lifespan 42.1\\u00b10.8 days, 0.20 mg/ml group mean lifespan 47.2\\u00b11.2 days, change=12 (\\u03c72=34.615, P<0.001). Median: Model 44.0\\u00b11.4 days, 0.20 mg/ml group 50.0\\u00b12.5 days; computed (50.0-44.0)/44.0*100=13.6%.\", \"maximum_lifespan_change_percent\": \"16.1\", \"maximum_lifespan_evidence\": \"[Table III] Model group maximum lifespan 57.7\\u00b12.6 days, 0.20 mg/ml group maximum lifespan 67.0\\u00b12.3a days; computed (67.0-57.7)/57.7*100=16.1%.\"}, {\"compound\": \"D-galactose\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Oregon-K (wild-type)\", \"dosage\": \"6.5% (in culture medium)\", \"sex\": \"Male\", \"condition\": \"Lifelong exposure to D-galactose-containing culture medium from eclosion (pathological aging model, no CSOL), compared with basal-diet control group\", \"mean_lifespan_change_percent\": \"-19.8\", \"median_lifespan_change_percent\": \"-20\", \"average_lifespan_evidence\": \"[Table III] Control group mean lifespan 52.5\\u00b11.1 days, Model (D-galactose) group mean lifespan 42.1\\u00b10.8 days; computed (42.1-52.5)/52.5*100=-19.8%. Median: Control 55.0\\u00b11.7 days, Model 44.0\\u00b11.4 days; computed (44.0-55.0)/55.0*100=-20%. Table also lists 'Change from model (%)' for Control row as 25, i.e. (52.5-42.1)/42.1*100\\u224825%.\", \"maximum_lifespan_change_percent\": \"-20.1\", \"maximum_lifespan_evidence\": \"[Table III] / text: \\\"The addition of D-galactose to the culture medium significantly shortened the maximum lifespan of the fruit flies from 72.2\\u00b15.7 days in the control group to 57.7\\u00b12.6 days in the model group (Fig. 6A and Table III).\\\" Computed (57.7-72.2)/72.2*100=-20.1%.\"}]}",
+ "experiments": [
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.02 mg/ml",
+   "sex": "Male",
+   "condition": "Lifelong treatment from eclosion under physiological (normal) aging conditions, basal culture medium diet",
+   "mean_lifespan_change_percent": "25",
+   "median_lifespan_change_percent": "18.4",
+   "average_lifespan_evidence": "[Table I] \"Treatment with CSOL at 0.02, 0.06 and 0.20 mg/ml prolonged the mean lifespan of the fruit flies (vs. the control) by 25, 31 and 32%, respectively (Table I).\" Table I row: Control median 38.0±1.0, 0.02 group median 45.0±1.5; computed median change (45.0-38.0)/38.0*100=18.4%.",
+   "maximum_lifespan_change_percent": "16.4",
+   "maximum_lifespan_evidence": "[Table I] Control maximum lifespan 57.8±5.8 days; 0.02 mg/ml group maximum lifespan 67.3±3.5a days; computed (67.3-57.8)/57.8*100=16.4%."
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.06 mg/ml",
+   "sex": "Male",
+   "condition": "Lifelong treatment from eclosion under physiological (normal) aging conditions, basal culture medium diet",
+   "mean_lifespan_change_percent": "31",
+   "median_lifespan_change_percent": "23.7",
+   "average_lifespan_evidence": "[Table I] \"Treatment with CSOL at 0.02, 0.06 and 0.20 mg/ml prolonged the mean lifespan of the fruit flies (vs. the control) by 25, 31 and 32%, respectively (Table I).\" Table I row: Control median 38.0±1.0, 0.06 group median 47.0±1.1; computed median change (47.0-38.0)/38.0*100=23.7%.",
+   "maximum_lifespan_change_percent": "19.4",
+   "maximum_lifespan_evidence": "[Table I] Control maximum lifespan 57.8±5.8 days; 0.06 mg/ml group maximum lifespan 69.0±3.4a days; computed (69.0-57.8)/57.8*100=19.4%."
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.20 mg/ml",
+   "sex": "Male",
+   "condition": "Lifelong treatment from eclosion under physiological (normal) aging conditions, basal culture medium diet",
+   "mean_lifespan_change_percent": "32",
+   "median_lifespan_change_percent": "28.9",
+   "average_lifespan_evidence": "[Table I] \"Treatment with CSOL at 0.02, 0.06 and 0.20 mg/ml prolonged the mean lifespan of the fruit flies (vs. the control) by 25, 31 and 32%, respectively (Table I).\" Table I row: Control median 38.0±1.0, 0.20 group median 49.0±0.8; computed median change (49.0-38.0)/38.0*100=28.9%.",
+   "maximum_lifespan_change_percent": "15.4",
+   "maximum_lifespan_evidence": "[Table I] Control maximum lifespan 57.8±5.8 days; 0.20 mg/ml group maximum lifespan 66.7±5.0a days; computed (66.7-57.8)/57.8*100=15.4%."
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.02 mg/ml",
+   "sex": "Male",
+   "condition": "Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 30% hydrogen peroxide (H2O2); survival recorded every 4 h",
+   "mean_lifespan_change_percent": "3",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table II] H2O2 section: Model mean survival time 18.9±0.5 h, 0.02 mg/ml group mean survival time 19.5±0.5 h, 'Change from model (%)' = 3 (χ2=1.107, P=0.293). Text: \"Treatment with CSOL at a concentration of 0.02 mg/ml also prolonged the mean survival time of the fruit flies exposed to H2O2; however, no statistically significant difference was observed.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.06 mg/ml",
+   "sex": "Male",
+   "condition": "Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 30% hydrogen peroxide (H2O2); survival recorded every 4 h",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table II] H2O2 section: \"Treatment with CSOL at concentrations of 0.06 and 0.20 mg/ml significantly prolonged the mean survival time by 13 and 16%, respectively, vs. the model group (Table II).\" Table row: Model mean 18.9±0.5 h, 0.06 mg/ml group mean 21.3±0.5 h, change=13 (χ2=11.170, P<0.001).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.20 mg/ml",
+   "sex": "Male",
+   "condition": "Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 30% hydrogen peroxide (H2O2); survival recorded every 4 h",
+   "mean_lifespan_change_percent": "16",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table II] H2O2 section: \"Treatment with CSOL at concentrations of 0.06 and 0.20 mg/ml significantly prolonged the mean survival time by 13 and 16%, respectively, vs. the model group (Table II).\" Table row: Model mean 18.9±0.5 h, 0.20 mg/ml group mean 22.0±0.5 h, change=16 (χ2=21.605, P<0.001).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.02 mg/ml",
+   "sex": "Male",
+   "condition": "Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 20 mM paraquat in 6% glucose solution; survival recorded every 4 h",
+   "mean_lifespan_change_percent": "3",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table II] Paraquat section: Model mean survival time 21.7±0.6 h, 0.02 mg/ml group mean survival time 22.3±0.6 h, 'Change from model (%)' = 3 (χ2=0.756, P=0.385). Text: \"Treatment with CSOL at a concentration of 0.02 mg/ml prolonged the mean survival time of the fruit flies exposed to paraquat; however, no statistically significant difference was observed.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.06 mg/ml",
+   "sex": "Male",
+   "condition": "Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 20 mM paraquat in 6% glucose solution; survival recorded every 4 h",
+   "mean_lifespan_change_percent": "24",
+   "median_lifespan_change_percent": "40",
+   "average_lifespan_evidence": "[Table II] Paraquat: \"Model | 20.0±0.8 | 21.7±0.6 | – | –\" and \"0.06 | 28.0±0.7 | 26.8±0.6 | 24 | χ2=27.739, P<0.001\"; text: \"Treatment with CSOL at concentrations of 0.06 and 0.20 mg/ml, significantly prolonged the mean survival time by 24 and 15%, respectively, vs. the model group (Table II).\" Median survival time rose from 20.0±0.8 h (model) to 28.0±0.7 h (0.06 mg/ml), a 40% increase.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.20 mg/ml",
+   "sex": "Male",
+   "condition": "Fed CSOL from eclosion to day 25, then acute oxidative stress challenge: starved 2 h then exposed to filter paper saturated with 1 ml of 20 mM paraquat in 6% glucose solution; survival recorded every 4 h",
+   "mean_lifespan_change_percent": "15",
+   "median_lifespan_change_percent": "40",
+   "average_lifespan_evidence": "[Table II] Paraquat: \"Model | 20.0±0.8 | 21.7±0.6 | – | –\" and \"0.20 | 28.0±0.9 | 25.0±0.7 | 15 | χ2=13.091, P<0.001\"; text: \"Treatment with CSOL at concentrations of 0.06 and 0.20 mg/ml, significantly prolonged the mean survival time by 24 and 15%, respectively, vs. the model group (Table II).\" Median survival time rose from 20.0±0.8 h (model) to 28.0±0.9 h (0.20 mg/ml), a 40% increase.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.02 mg/ml",
+   "sex": "Male",
+   "condition": "Lifelong co-treatment with 6.5% D-galactose in culture medium from eclosion (D-galactose-induced pathological aging model), compared with the D-galactose model group",
+   "mean_lifespan_change_percent": "6",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table III] \"treatment with CSOL at concentrations of 0.02, 0.06 and 0.20 mg/ml, modestly inhibited the lifespan shortening effect by 6, 8 and 12%, respectively (Table III).\" Table row: Model mean lifespan 42.1±0.8 days, 0.02 mg/ml group mean lifespan 44.7±1.0 days, change=6 (χ2=13.968, P<0.001). Median: Model 44.0±1.4 days, 0.02 mg/ml group 44.0±1.8 days; computed (44.0-44.0)/44.0*100=0%.",
+   "maximum_lifespan_change_percent": "11.6",
+   "maximum_lifespan_evidence": "[Table III] Model group maximum lifespan 57.7±2.6 days, 0.02 mg/ml group maximum lifespan 64.4±3.4a days; computed (64.4-57.7)/57.7*100=11.6%."
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.06 mg/ml",
+   "sex": "Male",
+   "condition": "Lifelong co-treatment with 6.5% D-galactose in culture medium from eclosion (D-galactose-induced pathological aging model), compared with the D-galactose model group",
+   "mean_lifespan_change_percent": "8",
+   "median_lifespan_change_percent": "13.6",
+   "average_lifespan_evidence": "[Table III] \"treatment with CSOL at concentrations of 0.02, 0.06 and 0.20 mg/ml, modestly inhibited the lifespan shortening effect by 6, 8 and 12%, respectively (Table III).\" Table row: Model mean lifespan 42.1±0.8 days, 0.06 mg/ml group mean lifespan 45.6±1.0 days, change=8 (χ2=23.662, P<0.001). Median: Model 44.0±1.4 days, 0.06 mg/ml group 50.0±1.8 days; computed (50.0-44.0)/44.0*100=13.6%.",
+   "maximum_lifespan_change_percent": "13.0",
+   "maximum_lifespan_evidence": "[Table III] Model group maximum lifespan 57.7±2.6 days, 0.06 mg/ml group maximum lifespan 65.2±4.5a days; computed (65.2-57.7)/57.7*100=13.0%."
+  },
+  {
+   "compound": "Cordyceps sinensis oral liquid (CSOL)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "0.20 mg/ml",
+   "sex": "Male",
+   "condition": "Lifelong co-treatment with 6.5% D-galactose in culture medium from eclosion (D-galactose-induced pathological aging model), compared with the D-galactose model group",
+   "mean_lifespan_change_percent": "12",
+   "median_lifespan_change_percent": "13.6",
+   "average_lifespan_evidence": "[Table III] \"treatment with CSOL at concentrations of 0.02, 0.06 and 0.20 mg/ml, modestly inhibited the lifespan shortening effect by 6, 8 and 12%, respectively (Table III).\" Table row: Model mean lifespan 42.1±0.8 days, 0.20 mg/ml group mean lifespan 47.2±1.2 days, change=12 (χ2=34.615, P<0.001). Median: Model 44.0±1.4 days, 0.20 mg/ml group 50.0±2.5 days; computed (50.0-44.0)/44.0*100=13.6%.",
+   "maximum_lifespan_change_percent": "16.1",
+   "maximum_lifespan_evidence": "[Table III] Model group maximum lifespan 57.7±2.6 days, 0.20 mg/ml group maximum lifespan 67.0±2.3a days; computed (67.0-57.7)/57.7*100=16.1%."
+  },
+  {
+   "compound": "D-galactose",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-K (wild-type)",
+   "dosage": "6.5% (in culture medium)",
+   "sex": "Male",
+   "condition": "Lifelong exposure to D-galactose-containing culture medium from eclosion (pathological aging model, no CSOL), compared with basal-diet control group",
+   "mean_lifespan_change_percent": "-19.8",
+   "median_lifespan_change_percent": "-20",
+   "average_lifespan_evidence": "[Table III] Control group mean lifespan 52.5±1.1 days, Model (D-galactose) group mean lifespan 42.1±0.8 days; computed (42.1-52.5)/52.5*100=-19.8%. Median: Control 55.0±1.7 days, Model 44.0±1.4 days; computed (44.0-55.0)/55.0*100=-20%. Table also lists 'Change from model (%)' for Control row as 25, i.e. (52.5-42.1)/42.1*100≈25%.",
+   "maximum_lifespan_change_percent": "-20.1",
+   "maximum_lifespan_evidence": "[Table III] / text: \"The addition of D-galactose to the culture medium significantly shortened the maximum lifespan of the fruit flies from 72.2±5.7 days in the control group to 57.7±2.6 days in the model group (Fig. 6A and Table III).\" Computed (57.7-72.2)/72.2*100=-20.1%."
+  }
+ ]
+}

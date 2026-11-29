@@ -1,0 +1,130 @@
+{
+ "pmcid": "PMC8508957",
+ "fed_pmcid": "PMC8688144",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 274869,
+ "truncated": false,
+ "prompt_tokens": 368168,
+ "seconds": 225.4,
+ "output_tokens": 24670,
+ "cost_usd": 0.9926558000000001,
+ "json_complete": true,
+ "n_rows_raw": 8,
+ "verification": {
+  "rows_checked": 8,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Procyanidin C1 (PCC1)\", \"species\": \"Mus musculus\", \"strain\": \"NOD-SCID\", \"dosage\": \"20 mg per kg (i.p., biweekly, starting 2 weeks after first MIT dose; 2 doses total)\", \"sex\": \"Male\", \"condition\": \"PC3/PSC27 (1:4) tumour xenograft model, PCC1 administered alone (no chemotherapy), survival until bulky disease (tumour volume \\u22652,000 mm3)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Mitoxantrone (MIT)\", \"species\": \"Mus musculus\", \"strain\": \"NOD-SCID\", \"dosage\": \"0.2 mg per kg (i.p., biweekly starting 3rd week, 3 cycles over 8 weeks)\", \"sex\": \"Male\", \"condition\": \"PC3/PSC27 (1:4) tumour xenograft model, mitoxantrone (MIT) chemotherapy alone, survival until bulky disease (tumour volume \\u22652,000 mm3)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > PCC1 promotes tumour regression and reduces chemoresistance] \\\"In contrast to the placebo-treated group, MIT administration remarkably delayed tumour growth...(44.0% reduction in tumour size) (Fig. 5b).\\\" No survival (lifespan) percentage vs placebo is stated in the text for MIT alone; only tumour-size reduction is quantified.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Procyanidin C1 (PCC1) + Mitoxantrone (MIT)\", \"species\": \"Mus musculus\", \"strain\": \"NOD-SCID\", \"dosage\": \"PCC1 20 mg per kg (i.p., biweekly, 2 doses) co-administered with MIT 0.2 mg per kg (i.p., biweekly, 3 cycles)\", \"sex\": \"Male\", \"condition\": \"PC3/PSC27 (1:4) tumour xenograft model, PCC1 delivered 2 weeks after first MIT dose then biweekly; comparison to MIT-alone group\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"48.1\", \"average_lifespan_evidence\": \"[Results > PCC1 promotes tumour regression and reduces chemoresistance] \\\"Mice receiving the MIT\\u2013PCC1 combinatorial treatment showed the most prolonged median survival, surviving at least 48.1% longer than the group treated with MIT alone (Fig. 5i, green versus blue).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Procyanidin C1 (PCC1)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"20 mg per kg (i.p., biweekly)\", \"sex\": \"Male\", \"condition\": \"17-month-old mice implanted subcutaneously with senescent MEF cells (0.5\\u00d710^6 cells per side); survival monitored for 1 year post-implantation (SEN-PCC1 vs SEN-vehicle)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"9.98\", \"average_lifespan_evidence\": \"[Supplementary file 42255_2021_491_MOESM10_ESM.xlsx, sheet Source Data Fig. 2, 'Source data Fig. 6k'] Median survival: \\\"SEN-Vehicle 802\\\" and \\\"SEN-PCC1 882\\\"; computed (882-802)/802*100 = 9.98%. Note: log-rank test for SEN-Vehicle vs SEN-PCC1 was not significant (P = 0.6078). Main text: \\\"survival of animals carrying senescent cells and receiving vehicle treatment...was significantly lower than that of counterparts receiving PCC1 treatment, with a 2.4-fold higher risk of death (hazard ratio, P = 0.0172)\\\" (hazard ratio, not a lifespan percent).\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Procyanidin C1 (PCC1)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"20 mg per kg (i.p., weekly)\", \"sex\": \"Male\", \"condition\": \"Whole-body irradiation (5 Gy)-induced senescence model, weekly PCC1 vs vehicle treatment, Kaplan-Meier survival analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"61.76\", \"average_lifespan_evidence\": \"[Supplementary file 42255_2021_491_MOESM11_ESM.xlsx, sheet Source Data Fig. 7, 'Source data Fig. 7k'] \\\"Median survival | WBI/Vehicle | 136 | WBI/PCC1 | 220\\\"; computed (220-136)/136*100 = 61.76%.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Procyanidin C1 (PCC1)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"20 mg per kg (oral gavage, biweekly, 3 consecutive days per cycle)\", \"sex\": \"Mixed\", \"condition\": \"Naturally aged mice, treatment started at 24-27 months of age (n=91, 48 males/43 females for PCC1; n=80, 42 males/38 females for vehicle); post-treatment survival (from start of treatment until death)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"64.2\", \"average_lifespan_evidence\": \"[Results > PCC1 sustains physical function and prolongs survival of aged mice] \\\"Mice receiving PCC1 administration (once every 2 weeks or biweekly) starting at 24\\u201327 months of age...had a 64.2% longer median post-treatment lifespan (or 9.4% longer overall lifespan) and lower mortality hazard (65.0%, P < 0.0001) than the vehicle-treated group (Fig. 8l,m).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Procyanidin C1 (PCC1)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"20 mg per kg (oral gavage, biweekly, 3 consecutive days per cycle)\", \"sex\": \"Mixed\", \"condition\": \"Naturally aged mice, treatment started at 24-27 months of age (n=91, 48 males/43 females for PCC1; n=80, 42 males/38 females for vehicle); whole-life survival (from birth until death)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"9.4\", \"average_lifespan_evidence\": \"[Results > PCC1 sustains physical function and prolongs survival of aged mice] \\\"Mice receiving PCC1 administration (once every 2 weeks or biweekly) starting at 24\\u201327 months of age...had a 64.2% longer median post-treatment lifespan (or 9.4% longer overall lifespan) and lower mortality hazard (65.0%, P < 0.0001) than the vehicle-treated group (Fig. 8l,m).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Procyanidin C1 (PCC1)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"20 mg per kg (oral gavage, biweekly, 3 consecutive days per cycle)\", \"sex\": \"Mixed\", \"condition\": \"Naturally aged mice, treatment started at 24-27 months of age; lifespan of the longest-living (top 20) mice per group (same cohort as whole-life survival study, Fig. 8m)\", \"mean_lifespan_change_percent\": \"5.23\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 42255_2021_491_MOESM12_ESM.xlsx, sheet Source Data Fig. 2, 'Source data Fig. 8n (Right)'] Top-20 lifespan values (days): Vehicle (e.g. 880, 882, 885,...930, n=20, mean=904.5) vs PCC1 (e.g. 926, 928, 929,...1000, n=20, mean=951.8); computed (951.8-904.5)/904.5*100 = 5.23%. Figure legend: \\\"lifespan for the longest-living mice (top 20) in both groups.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "NOD-SCID",
+   "dosage": "20 mg per kg (i.p., biweekly, starting 2 weeks after first MIT dose; 2 doses total)",
+   "sex": "Male",
+   "condition": "PC3/PSC27 (1:4) tumour xenograft model, PCC1 administered alone (no chemotherapy), survival until bulky disease (tumour volume ≥2,000 mm3)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Mitoxantrone (MIT)",
+   "species": "Mus musculus",
+   "strain": "NOD-SCID",
+   "dosage": "0.2 mg per kg (i.p., biweekly starting 3rd week, 3 cycles over 8 weeks)",
+   "sex": "Male",
+   "condition": "PC3/PSC27 (1:4) tumour xenograft model, mitoxantrone (MIT) chemotherapy alone, survival until bulky disease (tumour volume ≥2,000 mm3)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PCC1 promotes tumour regression and reduces chemoresistance] \"In contrast to the placebo-treated group, MIT administration remarkably delayed tumour growth...(44.0% reduction in tumour size) (Fig. 5b).\" No survival (lifespan) percentage vs placebo is stated in the text for MIT alone; only tumour-size reduction is quantified.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1) + Mitoxantrone (MIT)",
+   "species": "Mus musculus",
+   "strain": "NOD-SCID",
+   "dosage": "PCC1 20 mg per kg (i.p., biweekly, 2 doses) co-administered with MIT 0.2 mg per kg (i.p., biweekly, 3 cycles)",
+   "sex": "Male",
+   "condition": "PC3/PSC27 (1:4) tumour xenograft model, PCC1 delivered 2 weeks after first MIT dose then biweekly; comparison to MIT-alone group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "48.1",
+   "average_lifespan_evidence": "[Results > PCC1 promotes tumour regression and reduces chemoresistance] \"Mice receiving the MIT–PCC1 combinatorial treatment showed the most prolonged median survival, surviving at least 48.1% longer than the group treated with MIT alone (Fig. 5i, green versus blue).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (i.p., biweekly)",
+   "sex": "Male",
+   "condition": "17-month-old mice implanted subcutaneously with senescent MEF cells (0.5×10^6 cells per side); survival monitored for 1 year post-implantation (SEN-PCC1 vs SEN-vehicle)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.98",
+   "average_lifespan_evidence": "[Supplementary file 42255_2021_491_MOESM10_ESM.xlsx, sheet Source Data Fig. 2, 'Source data Fig. 6k'] Median survival: \"SEN-Vehicle 802\" and \"SEN-PCC1 882\"; computed (882-802)/802*100 = 9.98%. Note: log-rank test for SEN-Vehicle vs SEN-PCC1 was not significant (P = 0.6078). Main text: \"survival of animals carrying senescent cells and receiving vehicle treatment...was significantly lower than that of counterparts receiving PCC1 treatment, with a 2.4-fold higher risk of death (hazard ratio, P = 0.0172)\" (hazard ratio, not a lifespan percent).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (i.p., weekly)",
+   "sex": "Male",
+   "condition": "Whole-body irradiation (5 Gy)-induced senescence model, weekly PCC1 vs vehicle treatment, Kaplan-Meier survival analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "61.76",
+   "average_lifespan_evidence": "[Supplementary file 42255_2021_491_MOESM11_ESM.xlsx, sheet Source Data Fig. 7, 'Source data Fig. 7k'] \"Median survival | WBI/Vehicle | 136 | WBI/PCC1 | 220\"; computed (220-136)/136*100 = 61.76%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (oral gavage, biweekly, 3 consecutive days per cycle)",
+   "sex": "Mixed",
+   "condition": "Naturally aged mice, treatment started at 24-27 months of age (n=91, 48 males/43 females for PCC1; n=80, 42 males/38 females for vehicle); post-treatment survival (from start of treatment until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "64.2",
+   "average_lifespan_evidence": "[Results > PCC1 sustains physical function and prolongs survival of aged mice] \"Mice receiving PCC1 administration (once every 2 weeks or biweekly) starting at 24–27 months of age...had a 64.2% longer median post-treatment lifespan (or 9.4% longer overall lifespan) and lower mortality hazard (65.0%, P < 0.0001) than the vehicle-treated group (Fig. 8l,m).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (oral gavage, biweekly, 3 consecutive days per cycle)",
+   "sex": "Mixed",
+   "condition": "Naturally aged mice, treatment started at 24-27 months of age (n=91, 48 males/43 females for PCC1; n=80, 42 males/38 females for vehicle); whole-life survival (from birth until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.4",
+   "average_lifespan_evidence": "[Results > PCC1 sustains physical function and prolongs survival of aged mice] \"Mice receiving PCC1 administration (once every 2 weeks or biweekly) starting at 24–27 months of age...had a 64.2% longer median post-treatment lifespan (or 9.4% longer overall lifespan) and lower mortality hazard (65.0%, P < 0.0001) than the vehicle-treated group (Fig. 8l,m).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Procyanidin C1 (PCC1)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg (oral gavage, biweekly, 3 consecutive days per cycle)",
+   "sex": "Mixed",
+   "condition": "Naturally aged mice, treatment started at 24-27 months of age; lifespan of the longest-living (top 20) mice per group (same cohort as whole-life survival study, Fig. 8m)",
+   "mean_lifespan_change_percent": "5.23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file 42255_2021_491_MOESM12_ESM.xlsx, sheet Source Data Fig. 2, 'Source data Fig. 8n (Right)'] Top-20 lifespan values (days): Vehicle (e.g. 880, 882, 885,...930, n=20, mean=904.5) vs PCC1 (e.g. 926, 928, 929,...1000, n=20, mean=951.8); computed (951.8-904.5)/904.5*100 = 5.23%. Figure legend: \"lifespan for the longest-living mice (top 20) in both groups.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

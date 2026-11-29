@@ -1,0 +1,65 @@
+{
+ "pmcid": "PMC5841413",
+ "fed_pmcid": "PMC6008442",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 74395,
+ "truncated": false,
+ "prompt_tokens": 65047,
+ "seconds": 38.8,
+ "output_tokens": 3960,
+ "cost_usd": 0.2321174,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "verification": {
+  "rows_checked": 3,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"L2-Cmu (murinized anti-insulin-like growth factor-1 receptor [IGF-1R] monoclonal antibody)\", \"species\": \"Mus musculus\", \"strain\": \"CB6F1\", \"dosage\": \"20 mg/kg (weekly i.p. injection)\", \"sex\": \"Female\", \"condition\": \"Longevity study: lifelong i.p. injections once per week beginning at 18 mo (78 wks) of age until natural death; n=45 per group\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"9\", \"average_lifespan_evidence\": \"[Results > L2-Cmu reduces cancer and improves survival in females] \\\"late-life L2-Cmu treatment improved mean lifespan (P = 0.023) and increased median lifespan by 9% (P = 0.03) in females (Fig. 6d)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"L2-Cmu (murinized anti-insulin-like growth factor-1 receptor [IGF-1R] monoclonal antibody)\", \"species\": \"Mus musculus\", \"strain\": \"CB6F1\", \"dosage\": \"20 mg/kg (weekly i.p. injection)\", \"sex\": \"Female\", \"condition\": \"Interim intervention trial: 6 mo mAb treatment beginning at 18 mo of age, interim survival assessed to 24 mo of age; n=24 Control, n=36 mAb\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"L2-Cmu (murinized anti-insulin-like growth factor-1 receptor [IGF-1R] monoclonal antibody)\", \"species\": \"Mus musculus\", \"strain\": \"CB6F1\", \"dosage\": \"20 mg/kg (weekly i.p. injection)\", \"sex\": \"Male\", \"condition\": \"Interim intervention trial: 6 mo mAb treatment beginning at 18 mo of age, interim survival assessed to 24 mo of age; n=36 Control, n=38 mAb\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "L2-Cmu (murinized anti-insulin-like growth factor-1 receptor [IGF-1R] monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg (weekly i.p. injection)",
+   "sex": "Female",
+   "condition": "Longevity study: lifelong i.p. injections once per week beginning at 18 mo (78 wks) of age until natural death; n=45 per group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"late-life L2-Cmu treatment improved mean lifespan (P = 0.023) and increased median lifespan by 9% (P = 0.03) in females (Fig. 6d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-insulin-like growth factor-1 receptor [IGF-1R] monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg (weekly i.p. injection)",
+   "sex": "Female",
+   "condition": "Interim intervention trial: 6 mo mAb treatment beginning at 18 mo of age, interim survival assessed to 24 mo of age; n=24 Control, n=36 mAb",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-insulin-like growth factor-1 receptor [IGF-1R] monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg (weekly i.p. injection)",
+   "sex": "Male",
+   "condition": "Interim intervention trial: 6 mo mAb treatment beginning at 18 mo of age, interim survival assessed to 24 mo of age; n=36 Control, n=38 mAb",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

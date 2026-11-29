@@ -1,0 +1,74 @@
+{
+ "pmcid": "PMC8508957",
+ "fed_pmcid": "PMC8508957",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 52120,
+ "truncated": false,
+ "prompt_tokens": 119663,
+ "seconds": 83.8,
+ "output_tokens": 9034,
+ "cost_usd": 0.2878182,
+ "json_complete": true,
+ "n_rows_raw": 4,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Alpha-ketoglutarate (calcium salt, CaAKG; calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"not reported (text states \\\"[NUM]% CaAKG (w/w)\\\" supplemented diet; exact percentage value is redacted in the provided document)\", \"sex\": \"Female\", \"condition\": \"Cohort 1; dietary CaAKG supplementation started at ~18 months of age (exact age given as \\\"[NUM] months\\\" in text)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results] \\\"In the first cohort of females, median lifespan and survival (age at [NUM]th percentile mortality) were significantly extended by [NUM]% and [NUM]% from inception of CaAKG feeding.\\\" (the two percent values corresponding to median lifespan and 90th-percentile survival/maximum lifespan are both given as the redacted placeholder \\\"[NUM]%\\\" in the source text, so no numeric value can be extracted)\"}, {\"compound\": \"Alpha-ketoglutarate (calcium salt, CaAKG; calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"not reported (text states \\\"[NUM]% CaAKG (w/w)\\\" supplemented diet; exact percentage value is redacted in the provided document)\", \"sex\": \"Female\", \"condition\": \"Cohort 2; dietary CaAKG supplementation started at ~18 months of age (exact age given as \\\"[NUM] months\\\" in text)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results] \\\"In the second cohort of mice, lifespan and survival were significantly extended by [NUM]% and [NUM]% (Figures 1A and 1B; Table S1).\\\" (both percent values for median lifespan and survival/maximum lifespan are given as the redacted placeholder \\\"[NUM]%\\\" in the source text)\"}, {\"compound\": \"Alpha-ketoglutarate (calcium salt, CaAKG; calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"not reported (text states \\\"[NUM]% CaAKG (w/w)\\\" supplemented diet; exact percentage value is redacted in the provided document)\", \"sex\": \"Male\", \"condition\": \"Cohort 1; dietary CaAKG supplementation started at ~18 months of age (exact age given as \\\"[NUM] months\\\" in text)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] \\\"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for [NUM]% and [NUM]% from inception of treatment (Table S1).\\\" (median lifespan percent value for cohort 1 males is given as the redacted placeholder \\\"[NUM]%\\\")\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none (text states survival/maximum lifespan improvement for males \\\"was not significant in either cohort,\\\" with no percent value given)\"}, {\"compound\": \"Alpha-ketoglutarate (calcium salt, CaAKG; calcium alpha-ketoglutarate)\", \"species\": \"Mus musculus\", \"strain\": \"C57BL/6J\", \"dosage\": \"not reported (text states \\\"[NUM]% CaAKG (w/w)\\\" supplemented diet; exact percentage value is redacted in the provided document)\", \"sex\": \"Male\", \"condition\": \"Cohort 2; dietary CaAKG supplementation started at ~18 months of age (exact age given as \\\"[NUM] months\\\" in text)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] \\\"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for [NUM]% and [NUM]% from inception of treatment (Table S1).\\\" (median lifespan percent value for cohort 2 males is given as the redacted placeholder \\\"[NUM]%\\\")\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none (text states survival/maximum lifespan improvement for males \\\"was not significant in either cohort,\\\" with no percent value given)\"}]}",
+ "experiments": [
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG; calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "not reported (text states \"[NUM]% CaAKG (w/w)\" supplemented diet; exact percentage value is redacted in the provided document)",
+   "sex": "Female",
+   "condition": "Cohort 1; dietary CaAKG supplementation started at ~18 months of age (exact age given as \"[NUM] months\" in text)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"In the first cohort of females, median lifespan and survival (age at [NUM]th percentile mortality) were significantly extended by [NUM]% and [NUM]% from inception of CaAKG feeding.\" (the two percent values corresponding to median lifespan and 90th-percentile survival/maximum lifespan are both given as the redacted placeholder \"[NUM]%\" in the source text, so no numeric value can be extracted)"
+  },
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG; calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "not reported (text states \"[NUM]% CaAKG (w/w)\" supplemented diet; exact percentage value is redacted in the provided document)",
+   "sex": "Female",
+   "condition": "Cohort 2; dietary CaAKG supplementation started at ~18 months of age (exact age given as \"[NUM] months\" in text)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"In the second cohort of mice, lifespan and survival were significantly extended by [NUM]% and [NUM]% (Figures 1A and 1B; Table S1).\" (both percent values for median lifespan and survival/maximum lifespan are given as the redacted placeholder \"[NUM]%\" in the source text)"
+  },
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG; calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "not reported (text states \"[NUM]% CaAKG (w/w)\" supplemented diet; exact percentage value is redacted in the provided document)",
+   "sex": "Male",
+   "condition": "Cohort 1; dietary CaAKG supplementation started at ~18 months of age (exact age given as \"[NUM] months\" in text)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for [NUM]% and [NUM]% from inception of treatment (Table S1).\" (median lifespan percent value for cohort 1 males is given as the redacted placeholder \"[NUM]%\")",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none (text states survival/maximum lifespan improvement for males \"was not significant in either cohort,\" with no percent value given)"
+  },
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG; calcium alpha-ketoglutarate)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "not reported (text states \"[NUM]% CaAKG (w/w)\" supplemented diet; exact percentage value is redacted in the provided document)",
+   "sex": "Male",
+   "condition": "Cohort 2; dietary CaAKG supplementation started at ~18 months of age (exact age given as \"[NUM] months\" in text)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for [NUM]% and [NUM]% from inception of treatment (Table S1).\" (median lifespan percent value for cohort 2 males is given as the redacted placeholder \"[NUM]%\")",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none (text states survival/maximum lifespan improvement for males \"was not significant in either cohort,\" with no percent value given)"
+  }
+ ]
+}

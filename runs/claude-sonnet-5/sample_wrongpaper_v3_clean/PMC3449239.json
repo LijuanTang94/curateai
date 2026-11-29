@@ -1,0 +1,376 @@
+{
+ "pmcid": "PMC3449239",
+ "fed_pmcid": "PMC3473082",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 29068,
+ "truncated": false,
+ "prompt_tokens": 45359,
+ "seconds": 108.9,
+ "output_tokens": 7838,
+ "cost_usd": 0.19214540000000002,
+ "json_complete": true,
+ "n_rows_raw": 18,
+ "verification": {
+  "rows_checked": 18,
+  "rows_failed": 16,
+  "problems": [
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  ],
+  "retry_cost_usd": 0.1894154,
+  "retry_rows_returned": 16,
+  "rows_still_failing": 16
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"1 mM\", \"sex\": \"Male\", \"condition\": \"standard (low-dose cohort, Figure 2A)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3.5\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"2.5 mM\", \"sex\": \"Male\", \"condition\": \"standard (low-dose cohort, Figure 2A)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-3.5\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Male\", \"condition\": \"standard (low-dose cohort, Figure 2A)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"1 mM\", \"sex\": \"Female\", \"condition\": \"standard (low-dose cohort, Figure 2A)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"2.5 mM\", \"sex\": \"Female\", \"condition\": \"standard (low-dose cohort, Figure 2A)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Female\", \"condition\": \"standard (low-dose cohort, Figure 2A)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Male\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"7.4\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"10 mM\", \"sex\": \"Male\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-5.6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"25 mM\", \"sex\": \"Male\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-5.6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"50 mM\", \"sex\": \"Male\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-5.6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"100 mM\", \"sex\": \"Male\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-31.5\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Female\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"10 mM\", \"sex\": \"Female\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-3.1\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"25 mM\", \"sex\": \"Female\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-10.8\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"50 mM\", \"sex\": \"Female\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-21.5\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"100 mM\", \"sex\": \"Female\", \"condition\": \"standard (high-dose cohort, Figure 2B)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-66.2\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"25 mM\", \"sex\": \"Female\", \"condition\": \"post-reproductive females switched onto metformin food at 39 days of age (treatment began after reproduction ceased)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Metformin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"50 mM\", \"sex\": \"Female\", \"condition\": \"post-reproductive females switched onto metformin food at 39 days of age (treatment began after reproduction ceased)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Male",
+   "condition": "standard (low-dose cohort, Figure 2A)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3.5",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "For males, median survival times on 0 mM, 1 mM, 2.5 mM and 5 mM metformin were 57 (n = 96), 59 (n = 96), 55 (n = 97) and 57 (n = 96) days, respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Male",
+   "condition": "standard (low-dose cohort, Figure 2A)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-3.5",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "For males, median survival times on 0 mM, 1 mM, 2.5 mM and 5 mM metformin were 57 (n = 96), 59 (n = 96), 55 (n = 97) and 57 (n = 96) days, respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Male",
+   "condition": "standard (low-dose cohort, Figure 2A)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "For males, median survival times on 0 mM, 1 mM, 2.5 mM and 5 mM metformin were 57 (n = 96), 59 (n = 96), 55 (n = 97) and 57 (n = 96) days, respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Female",
+   "condition": "standard (low-dose cohort, Figure 2A)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "For females, median survival times were 67 days for all conditions (0 mM n = 96, 1 mM n = 96, 2.5 mM n = 99 and 5 mM n = 91).",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Female",
+   "condition": "standard (low-dose cohort, Figure 2A)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "For females, median survival times were 67 days for all conditions (0 mM n = 96, 1 mM n = 96, 2.5 mM n = 99 and 5 mM n = 91).",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Female",
+   "condition": "standard (low-dose cohort, Figure 2A)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "For females, median survival times were 67 days for all conditions (0 mM n = 96, 1 mM n = 96, 2.5 mM n = 99 and 5 mM n = 91).",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Male",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "7.4",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for males on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 54 (n = 97), 58 (n = 91), 51 (n = 93), 51 (n = 93), 51 (n = 98) and 37 (n = 99) days, respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "10 mM",
+   "sex": "Male",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-5.6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for males on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 54 (n = 97), 58 (n = 91), 51 (n = 93), 51 (n = 93), 51 (n = 98) and 37 (n = 99) days, respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "25 mM",
+   "sex": "Male",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-5.6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for males on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 54 (n = 97), 58 (n = 91), 51 (n = 93), 51 (n = 93), 51 (n = 98) and 37 (n = 99) days, respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "50 mM",
+   "sex": "Male",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-5.6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for males on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 54 (n = 97), 58 (n = 91), 51 (n = 93), 51 (n = 93), 51 (n = 98) and 37 (n = 99) days, respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "100 mM",
+   "sex": "Male",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-31.5",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for males on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 54 (n = 97), 58 (n = 91), 51 (n = 93), 51 (n = 93), 51 (n = 98) and 37 (n = 99) days, respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Female",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for females on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 65 (n = 96), 65 (n = 100), 63 (n = 98), 58 (n = 101), 51 (n = 91) and 22 (n = 99) days respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "10 mM",
+   "sex": "Female",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-3.1",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for females on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 65 (n = 96), 65 (n = 100), 63 (n = 98), 58 (n = 101), 51 (n = 91) and 22 (n = 99) days respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "25 mM",
+   "sex": "Female",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-10.8",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for females on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 65 (n = 96), 65 (n = 100), 63 (n = 98), 58 (n = 101), 51 (n = 91) and 22 (n = 99) days respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "50 mM",
+   "sex": "Female",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-21.5",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for females on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 65 (n = 96), 65 (n = 100), 63 (n = 98), 58 (n = 101), 51 (n = 91) and 22 (n = 99) days respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "100 mM",
+   "sex": "Female",
+   "condition": "standard (high-dose cohort, Figure 2B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-66.2",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "Median survival times for females on 0 mM, 5 mM, 10 mM, 25 mM, 50 mM and 100 mM metformin were 65 (n = 96), 65 (n = 100), 63 (n = 98), 58 (n = 101), 51 (n = 91) and 22 (n = 99) days respectively.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "25 mM",
+   "sex": "Female",
+   "condition": "post-reproductive females switched onto metformin food at 39 days of age (treatment began after reproduction ceased)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Metformin",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "50 mM",
+   "sex": "Female",
+   "condition": "post-reproductive females switched onto metformin food at 39 days of age (treatment began after reproduction ceased)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

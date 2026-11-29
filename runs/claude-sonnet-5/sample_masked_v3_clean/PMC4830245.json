@@ -1,0 +1,100 @@
+{
+ "pmcid": "PMC4830245",
+ "fed_pmcid": "PMC4830245",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 43804,
+ "truncated": false,
+ "prompt_tokens": 52722,
+ "seconds": 62.9,
+ "output_tokens": 6739,
+ "cost_usd": 0.2106074,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"chlorophyll\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (\\u03bcg/ml) \\u2014 lowest of five tested chlorophyll concentrations in Table 1 (text states concentrations tested were 0.1, 1, 10, 50, 100, and 500 \\u00b5g/ml range, but exact value for this row is not given in the extracted text)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; row 1 of 5 chlorophyll concentrations tested on wild type in Table 1 (lowest dose row, immediately below Control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] Wild type | Control | [NUM] | [NUM] | [NUM] \\u00b1 [NUM]; Plus chlorophyll (row 1) | [NUM] | [NUM] | [NUM] \\u00b1 [NUM] | [NUM] | <[NUM] \\u2014 the 'Life span extension %' value for this row is given only as the placeholder [NUM] in the source text, so the actual percent is not available.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"chlorophyll\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (\\u03bcg/ml) \\u2014 second of five tested chlorophyll concentrations in Table 1\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; row 2 of 5 chlorophyll concentrations tested on wild type in Table 1\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] Plus chlorophyll (row 2) | [NUM] | [NUM] | [NUM] \\u00b1 [NUM] | [NUM] | <[NUM] \\u2014 extension percentage shown only as placeholder [NUM] in the source text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"chlorophyll\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (\\u03bcg/ml) \\u2014 third of five tested chlorophyll concentrations in Table 1\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; row 3 of 5 chlorophyll concentrations tested on wild type in Table 1\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] Plus chlorophyll (row 3) | [NUM] | [NUM] | [NUM] \\u00b1 [NUM] | [NUM] | <[NUM] \\u2014 extension percentage shown only as placeholder [NUM] in the source text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"chlorophyll\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (\\u03bcg/ml) \\u2014 fourth of five tested chlorophyll concentrations in Table 1\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; row 4 of 5 chlorophyll concentrations tested on wild type in Table 1\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] Plus chlorophyll (row 4) | [NUM] | [NUM] | [NUM] \\u00b1 [NUM] | [NUM] | <[NUM] \\u2014 extension percentage shown only as placeholder [NUM] in the source text. Text notes this and the next (fifth) concentration are the 'higher concentrations' with a 'less pronounced' effect than lower doses.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"chlorophyll\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (\\u03bcg/ml) \\u2014 fifth (highest) of five tested chlorophyll concentrations in Table 1\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; row 5 of 5 chlorophyll concentrations tested on wild type in Table 1 (highest dose row)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] Plus chlorophyll (row 5) | [NUM] | [NUM] \\u00b1[NUM] | [NUM] | <[NUM] \\u2014 extension percentage shown only as placeholder [NUM] in the source text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"chlorophyll\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"daf-16(mgDf50) (GR1307)\", \"dosage\": \"not reported (\\u03bcg/ml)\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard; single chlorophyll concentration tested on daf-16(mgDf50) mutant in Table 1, shown to abolish the lifespan-extending effect seen in wild type\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] daf-16 (mgDf50) | Control | [NUM] | [NUM] | [NUM] \\u00b1 [NUM]; Plus chlorophyll | [NUM] | [NUM] | [NUM] \\u00b1 [NUM] | \\u2212[NUM] | [NUM] \\u2014 the extension value is shown as a negative placeholder (\\u2212[NUM]%), indicating no lifespan extension (possibly a slight decrease), but the exact number is not given in the source text. Main text: 'no life span extension was observed in the daf-16 deficiency strain (Table 1 and Fig. 2D), which indicates that the anti-aging activity of chlorophyll might be related to the DAF-16 pathway.'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (μg/ml) — lowest of five tested chlorophyll concentrations in Table 1 (text states concentrations tested were 0.1, 1, 10, 50, 100, and 500 µg/ml range, but exact value for this row is not given in the extracted text)",
+   "sex": "Hermaphrodite",
+   "condition": "standard; row 1 of 5 chlorophyll concentrations tested on wild type in Table 1 (lowest dose row, immediately below Control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Wild type | Control | [NUM] | [NUM] | [NUM] ± [NUM]; Plus chlorophyll (row 1) | [NUM] | [NUM] | [NUM] ± [NUM] | [NUM] | <[NUM] — the 'Life span extension %' value for this row is given only as the placeholder [NUM] in the source text, so the actual percent is not available.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (μg/ml) — second of five tested chlorophyll concentrations in Table 1",
+   "sex": "Hermaphrodite",
+   "condition": "standard; row 2 of 5 chlorophyll concentrations tested on wild type in Table 1",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Plus chlorophyll (row 2) | [NUM] | [NUM] | [NUM] ± [NUM] | [NUM] | <[NUM] — extension percentage shown only as placeholder [NUM] in the source text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (μg/ml) — third of five tested chlorophyll concentrations in Table 1",
+   "sex": "Hermaphrodite",
+   "condition": "standard; row 3 of 5 chlorophyll concentrations tested on wild type in Table 1",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Plus chlorophyll (row 3) | [NUM] | [NUM] | [NUM] ± [NUM] | [NUM] | <[NUM] — extension percentage shown only as placeholder [NUM] in the source text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (μg/ml) — fourth of five tested chlorophyll concentrations in Table 1",
+   "sex": "Hermaphrodite",
+   "condition": "standard; row 4 of 5 chlorophyll concentrations tested on wild type in Table 1",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Plus chlorophyll (row 4) | [NUM] | [NUM] | [NUM] ± [NUM] | [NUM] | <[NUM] — extension percentage shown only as placeholder [NUM] in the source text. Text notes this and the next (fifth) concentration are the 'higher concentrations' with a 'less pronounced' effect than lower doses.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (μg/ml) — fifth (highest) of five tested chlorophyll concentrations in Table 1",
+   "sex": "Hermaphrodite",
+   "condition": "standard; row 5 of 5 chlorophyll concentrations tested on wild type in Table 1 (highest dose row)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Plus chlorophyll (row 5) | [NUM] | [NUM] ±[NUM] | [NUM] | <[NUM] — extension percentage shown only as placeholder [NUM] in the source text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf50) (GR1307)",
+   "dosage": "not reported (μg/ml)",
+   "sex": "Hermaphrodite",
+   "condition": "standard; single chlorophyll concentration tested on daf-16(mgDf50) mutant in Table 1, shown to abolish the lifespan-extending effect seen in wild type",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] daf-16 (mgDf50) | Control | [NUM] | [NUM] | [NUM] ± [NUM]; Plus chlorophyll | [NUM] | [NUM] | [NUM] ± [NUM] | −[NUM] | [NUM] — the extension value is shown as a negative placeholder (−[NUM]%), indicating no lifespan extension (possibly a slight decrease), but the exact number is not given in the source text. Main text: 'no life span extension was observed in the daf-16 deficiency strain (Table 1 and Fig. 2D), which indicates that the anti-aging activity of chlorophyll might be related to the DAF-16 pathway.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

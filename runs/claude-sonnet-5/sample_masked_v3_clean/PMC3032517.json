@@ -1,0 +1,48 @@
+{
+ "pmcid": "PMC3032517",
+ "fed_pmcid": "PMC3032517",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 37642,
+ "truncated": false,
+ "prompt_tokens": 107954,
+ "seconds": 61.4,
+ "output_tokens": 6581,
+ "cost_usd": 0.2350266,
+ "json_complete": true,
+ "n_rows_raw": 2,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Resveratrol (Resv)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"10 \\u03bcg/ml\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (autophagy-proficient, bec-1 intact)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 5 caption] \\\"Bec-1 deficiency suppresses longevity conferred by treatment with 10 \\u03bcg/ml resveratrol (Resv) (lifespan values: WT control mean [NUM]\\u00b1[NUM], max [NUM]; WT grown on Resv mean [NUM]\\u00b1[NUM], max [NUM]; bec-1(RNAi) mean [NUM]\\u00b1[NUM], max [NUM]; bec-1(RNAi) grown on Resv mean [NUM]\\u00b1[NUM], max [NUM]).\\\" The paper states resveratrol increased lifespan relative to WT control, but the actual numeric mean\\u00b1S.E.M. values are redacted (shown as [NUM]) in the provided document text, so the percent change cannot be computed.\", \"maximum_lifespan_evidence\": \"[Figure 5 caption] \\\"Bec-1 deficiency suppresses longevity conferred by treatment with 10 \\u03bcg/ml resveratrol (Resv) (lifespan values: WT control mean [NUM]\\u00b1[NUM], max [NUM]; WT grown on Resv mean [NUM]\\u00b1[NUM], max [NUM]; ...).\\\" Maximum lifespan values are given in the figure caption but the digits are redacted as [NUM] in the provided text, so percent change cannot be computed.\"}, {\"compound\": \"Resveratrol (Resv)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"10 \\u03bcg/ml\", \"sex\": \"Hermaphrodite\", \"condition\": \"bec-1(RNAi) knockdown (autophagy-deficient background)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 5 caption] \\\"Bec-1 deficiency suppresses longevity conferred by treatment with 10 \\u03bcg/ml resveratrol (Resv) (lifespan values: ...; bec-1(RNAi) mean [NUM]\\u00b1[NUM], max [NUM]; bec-1(RNAi) grown on Resv mean [NUM]\\u00b1[NUM], max [NUM]).\\\" The text states this beneficial effect of Resv on longevity was curtailed by bec-1 knockdown, but exact mean\\u00b1S.E.M. values are redacted as [NUM] in the provided document text, so percent change cannot be computed.\", \"maximum_lifespan_evidence\": \"[Figure 5 caption] \\\"bec-1(RNAi) mean [NUM]\\u00b1[NUM], max [NUM]; bec-1(RNAi) grown on Resv mean [NUM]\\u00b1[NUM], max [NUM]).\\\" Maximum lifespan values are given in the figure caption but the digits are redacted as [NUM] in the provided text, so percent change cannot be computed.\"}]}",
+ "experiments": [
+  {
+   "compound": "Resveratrol (Resv)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 μg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (autophagy-proficient, bec-1 intact)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"Bec-1 deficiency suppresses longevity conferred by treatment with 10 μg/ml resveratrol (Resv) (lifespan values: WT control mean [NUM]±[NUM], max [NUM]; WT grown on Resv mean [NUM]±[NUM], max [NUM]; bec-1(RNAi) mean [NUM]±[NUM], max [NUM]; bec-1(RNAi) grown on Resv mean [NUM]±[NUM], max [NUM]).\" The paper states resveratrol increased lifespan relative to WT control, but the actual numeric mean±S.E.M. values are redacted (shown as [NUM]) in the provided document text, so the percent change cannot be computed.",
+   "maximum_lifespan_evidence": "[Figure 5 caption] \"Bec-1 deficiency suppresses longevity conferred by treatment with 10 μg/ml resveratrol (Resv) (lifespan values: WT control mean [NUM]±[NUM], max [NUM]; WT grown on Resv mean [NUM]±[NUM], max [NUM]; ...).\" Maximum lifespan values are given in the figure caption but the digits are redacted as [NUM] in the provided text, so percent change cannot be computed."
+  },
+  {
+   "compound": "Resveratrol (Resv)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 μg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "bec-1(RNAi) knockdown (autophagy-deficient background)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"Bec-1 deficiency suppresses longevity conferred by treatment with 10 μg/ml resveratrol (Resv) (lifespan values: ...; bec-1(RNAi) mean [NUM]±[NUM], max [NUM]; bec-1(RNAi) grown on Resv mean [NUM]±[NUM], max [NUM]).\" The text states this beneficial effect of Resv on longevity was curtailed by bec-1 knockdown, but exact mean±S.E.M. values are redacted as [NUM] in the provided document text, so percent change cannot be computed.",
+   "maximum_lifespan_evidence": "[Figure 5 caption] \"bec-1(RNAi) mean [NUM]±[NUM], max [NUM]; bec-1(RNAi) grown on Resv mean [NUM]±[NUM], max [NUM]).\" Maximum lifespan values are given in the figure caption but the digits are redacted as [NUM] in the provided text, so percent change cannot be computed."
+  }
+ ]
+}

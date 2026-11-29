@@ -1,0 +1,100 @@
+{
+ "pmcid": "PMC4449467",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 26149,
+ "truncated": false,
+ "prompt_tokens": 99307,
+ "seconds": 103.3,
+ "output_tokens": 10960,
+ "cost_usd": 0.2670134,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)\", \"dosage\": \"not reported (lowest of three NAC concentrations tested; exact mM value redacted in source text as '[NUM] mM')\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st Experiment (first lifespan trial); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)\", \"dosage\": \"not reported (middle of three NAC concentrations tested; exact mM value redacted in source text as '[NUM] mM')\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st Experiment (first lifespan trial); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)\", \"dosage\": \"not reported (highest of three NAC concentrations tested, described in text as the 'most effective concentration'; exact mM value redacted in source text as '[NUM] mM')\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st Experiment (first lifespan trial); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'The effect of NAC on the longevity calculated using the mean lifespan of untreated and [NUM] mM NAC-treated worms was [NUM]% (p<[NUM], Table 1).' \\u2014 underlying mean lifespan and percent-increase values are given only as redacted placeholders '[NUM]', so no numeric value can be extracted.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'maximum lifespan increased by [NUM] days' \\u2014 underlying day values are redacted as '[NUM]' in both text and table, so no numeric value can be extracted.\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)\", \"dosage\": \"not reported (lowest of three NAC concentrations tested; exact mM value redacted in source text as '[NUM] mM')\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd Experiment (independent repeat of the lifespan assay); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)\", \"dosage\": \"not reported (middle of three NAC concentrations tested; exact mM value redacted in source text as '[NUM] mM')\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd Experiment (independent repeat of the lifespan assay); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"N-acetyl-L-cysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)\", \"dosage\": \"not reported (highest of three NAC concentrations tested, described in text as the 'most effective concentration'; exact mM value redacted in source text as '[NUM] mM')\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd Experiment (independent repeat of the lifespan assay); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results] 'An independent repeat experiment also showed a significant lifespan-extending effect following supplementation with [NUM] mM NAC (Table 1).' \\u2014 underlying mean lifespan and percent values in this row of Table 1 are given only as redacted placeholders '[NUM]'.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)",
+   "dosage": "not reported (lowest of three NAC concentrations tested; exact mM value redacted in source text as '[NUM] mM')",
+   "sex": "Hermaphrodite",
+   "condition": "1st Experiment (first lifespan trial); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)",
+   "dosage": "not reported (middle of three NAC concentrations tested; exact mM value redacted in source text as '[NUM] mM')",
+   "sex": "Hermaphrodite",
+   "condition": "1st Experiment (first lifespan trial); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)",
+   "dosage": "not reported (highest of three NAC concentrations tested, described in text as the 'most effective concentration'; exact mM value redacted in source text as '[NUM] mM')",
+   "sex": "Hermaphrodite",
+   "condition": "1st Experiment (first lifespan trial); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'The effect of NAC on the longevity calculated using the mean lifespan of untreated and [NUM] mM NAC-treated worms was [NUM]% (p<[NUM], Table 1).' — underlying mean lifespan and percent-increase values are given only as redacted placeholders '[NUM]', so no numeric value can be extracted.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Table 1] 'maximum lifespan increased by [NUM] days' — underlying day values are redacted as '[NUM]' in both text and table, so no numeric value can be extracted."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)",
+   "dosage": "not reported (lowest of three NAC concentrations tested; exact mM value redacted in source text as '[NUM] mM')",
+   "sex": "Hermaphrodite",
+   "condition": "2nd Experiment (independent repeat of the lifespan assay); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)",
+   "dosage": "not reported (middle of three NAC concentrations tested; exact mM value redacted in source text as '[NUM] mM')",
+   "sex": "Hermaphrodite",
+   "condition": "2nd Experiment (independent repeat of the lifespan assay); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N[NUM] (CGC wild-type strain; exact strain number redacted in source text, commonly N2)",
+   "dosage": "not reported (highest of three NAC concentrations tested, described in text as the 'most effective concentration'; exact mM value redacted in source text as '[NUM] mM')",
+   "sex": "Hermaphrodite",
+   "condition": "2nd Experiment (independent repeat of the lifespan assay); worms age-synchronized and supplemented with NAC throughout lifespan with 5-fluoro-2'-deoxyuridine to prevent internal hatching",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'An independent repeat experiment also showed a significant lifespan-extending effect following supplementation with [NUM] mM NAC (Table 1).' — underlying mean lifespan and percent values in this row of Table 1 are given only as redacted placeholders '[NUM]'.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

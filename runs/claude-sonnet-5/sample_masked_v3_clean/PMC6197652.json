@@ -1,0 +1,61 @@
+{
+ "pmcid": "PMC6197652",
+ "fed_pmcid": "PMC6197652",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 53143,
+ "truncated": false,
+ "prompt_tokens": 57275,
+ "seconds": 82.9,
+ "output_tokens": 7925,
+ "cost_usd": 0.24067940000000002,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Fisetin\", \"species\": \"Mus musculus\", \"strain\": \"f1 C57BL/6:FVB (wild-type)\", \"dosage\": \"[NUM] ppm ([NUM] mg/kg) fisetin in diet (exact numeric value redacted/not given in available text)\", \"sex\": \"Mixed\", \"condition\": \"Chronic dietary administration begun at [NUM] weeks of age (stated as >19 months/roughly equivalent to age [NUM] years in humans), continued until death; standard Teklad chow with or without fisetin supplementation\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Fig. 5 caption / Results] \\\"At [NUM]-weeks of age (>[NUM] mth), male and female mice were administered a diet containing [NUM] ppm ([NUM] mg/kg) fisetin or fed a control diet with no drug. Lifespan was measured... Median lifespan of the same cohort of mice.\\\" Results text: \\\"This resulted in an extension of median as well as maximal lifespan (Fig. 5A-B).\\\" No numeric percent change for median lifespan is given in the text.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Fig. 5A-B / Results] \\\"This resulted in an extension of median as well as maximal lifespan (Fig. 5A-B).\\\" No numeric percent change for maximum lifespan is given in the text; only the Kaplan-Meier survival curve (log-rank/Mantel-Cox test) and median lifespan dot plot are referenced.\"}, {\"compound\": \"Fisetin\", \"species\": \"Saccharomyces cerevisiae\", \"strain\": \"not reported\", \"dosage\": \"not reported\", \"sex\": \"Unknown\", \"condition\": \"Replicative lifespan assay; finding is cited from an external reference (ref. [52]), not primary data generated in this study\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Discussion] \\\"Fisetin extends the replicative lifespan of S. cerevisiae by [NUM]% [52] and the lifespan of D. melanogaster by [NUM]% [53].\\\" The percentage value is redacted/not given, and the text does not specify whether it refers to mean, median, or maximum lifespan.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Fisetin\", \"species\": \"Drosophila melanogaster\", \"strain\": \"not reported\", \"dosage\": \"not reported\", \"sex\": \"Unknown\", \"condition\": \"Lifespan assay; finding is cited from an external reference (ref. [53]), not primary data generated in this study\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Discussion] \\\"Fisetin extends the replicative lifespan of S. cerevisiae by [NUM]% [52] and the lifespan of D. melanogaster by [NUM]% [53].\\\" The percentage value is redacted/not given, and the text does not specify whether it refers to mean, median, or maximum lifespan.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Fisetin",
+   "species": "Mus musculus",
+   "strain": "f1 C57BL/6:FVB (wild-type)",
+   "dosage": "[NUM] ppm ([NUM] mg/kg) fisetin in diet (exact numeric value redacted/not given in available text)",
+   "sex": "Mixed",
+   "condition": "Chronic dietary administration begun at [NUM] weeks of age (stated as >19 months/roughly equivalent to age [NUM] years in humans), continued until death; standard Teklad chow with or without fisetin supplementation",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Fig. 5 caption / Results] \"At [NUM]-weeks of age (>[NUM] mth), male and female mice were administered a diet containing [NUM] ppm ([NUM] mg/kg) fisetin or fed a control diet with no drug. Lifespan was measured... Median lifespan of the same cohort of mice.\" Results text: \"This resulted in an extension of median as well as maximal lifespan (Fig. 5A-B).\" No numeric percent change for median lifespan is given in the text.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Fig. 5A-B / Results] \"This resulted in an extension of median as well as maximal lifespan (Fig. 5A-B).\" No numeric percent change for maximum lifespan is given in the text; only the Kaplan-Meier survival curve (log-rank/Mantel-Cox test) and median lifespan dot plot are referenced."
+  },
+  {
+   "compound": "Fisetin",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "Replicative lifespan assay; finding is cited from an external reference (ref. [52]), not primary data generated in this study",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Discussion] \"Fisetin extends the replicative lifespan of S. cerevisiae by [NUM]% [52] and the lifespan of D. melanogaster by [NUM]% [53].\" The percentage value is redacted/not given, and the text does not specify whether it refers to mean, median, or maximum lifespan.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Fisetin",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Unknown",
+   "condition": "Lifespan assay; finding is cited from an external reference (ref. [53]), not primary data generated in this study",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Discussion] \"Fisetin extends the replicative lifespan of S. cerevisiae by [NUM]% [52] and the lifespan of D. melanogaster by [NUM]% [53].\" The percentage value is redacted/not given, and the text does not specify whether it refers to mean, median, or maximum lifespan.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

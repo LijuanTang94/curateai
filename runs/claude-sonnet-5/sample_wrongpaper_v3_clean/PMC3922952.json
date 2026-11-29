@@ -1,0 +1,832 @@
+{
+ "pmcid": "PMC3922952",
+ "fed_pmcid": "PMC3954939",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 52821,
+ "truncated": false,
+ "prompt_tokens": 55243,
+ "seconds": 491.9,
+ "output_tokens": 35978,
+ "cost_usd": 0.5130814,
+ "json_complete": true,
+ "n_rows_raw": 55,
+ "verification": {
+  "rows_checked": 55,
+  "rows_failed": 13,
+  "problems": [
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.3808534,
+  "retry_rows_returned": 13,
+  "rows_still_failing": 11
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; data pooled across all 3 sites (TJL, UM, UT)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"22\", \"average_lifespan_evidence\": \"[Table 1] 'ACA: Males | Pooled | 807 | 984 | 22 | <0.0001'; Results: 'Male median lifespan was increased by 22% (P < 0.0001)...using data pooled across sites.'\", \"maximum_lifespan_change_percent\": \"11\", \"maximum_lifespan_evidence\": \"[Table 1] Pooled 90th percentile: control 1094, treated 1215, P<0.001; Results: 'ACA caused an increase of 11% (P < 0.001) for males...(Table 1)'\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"21\", \"average_lifespan_evidence\": \"[Table 1] 'TJL | 807 | 974 | 21 | 0.0003'; Results: 'TJL (21%, 807\\u2013974 days, P = 0.0003)'\", \"maximum_lifespan_change_percent\": \"14\", \"maximum_lifespan_evidence\": \"[Table 1] TJL 90th percentile: control 1061, treated 1212; Results: 'maximum lifespan increased 14% at TJL'\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Table 1] 'UM | 925 | 999 | 8 | 0.054'; Results: 'UM (8%, 925\\u2013999 days, P = 0.054)'\", \"maximum_lifespan_change_percent\": \"6\", \"maximum_lifespan_evidence\": \"[Results text] '6% at UM' (Table 1 lists raw 90th-percentile values UM control 1051 / treated 1219, which would compute to ~16%; text's stated 6% is used as the paper's reported figure)\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"39\", \"average_lifespan_evidence\": \"[Table 1] 'UT | 704 | 981 | 39 | <0.0001'; Results: 'UT (39%, 704\\u2013981 days, P < 0.0001)'\", \"maximum_lifespan_change_percent\": \"19\", \"maximum_lifespan_evidence\": \"[Table 1] UT 90th percentile: control 1013, treated 1204; Results: '19% at UT'\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 4 months of age; data pooled across all 3 sites (TJL, UM, UT)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"5\", \"average_lifespan_evidence\": \"[Table 1] 'ACA: Females | Pooled | 896 | 939 | 5 | 0.0101'; Abstract: 'increased female median lifespan by only 5% (P = 0.01)'\", \"maximum_lifespan_change_percent\": \"9\", \"maximum_lifespan_evidence\": \"[Table 1] Pooled 90th percentile: control 1072, treated 1167, P=0.001; Results: '9% (P = 0.001) in females'\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 4 months of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-1\", \"average_lifespan_evidence\": \"[Table 1] 'TJL | 918 | 911 | \\u22121 | 0.4'; Results: 'no significant effect at TJL (decreased from 918 to 911 days)'\", \"maximum_lifespan_change_percent\": \"6\", \"maximum_lifespan_evidence\": \"[Table 1] TJL 90th percentile: control 1084, treated 1148 (computed (1148-1084)/1084=5.9%); Results: 'maximum lifespan in females fed ACA increased 6% at TJL'\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 4 months of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"7\", \"average_lifespan_evidence\": \"[Table 1] 'UM | 887 | 949 | 7 | 0.13'\", \"maximum_lifespan_change_percent\": \"6\", \"maximum_lifespan_evidence\": \"[Table 1] UM 90th percentile: control 1089, treated 1152 (computed 5.8%); Results: '6% at UM'\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 4 months of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"9\", \"average_lifespan_evidence\": \"[Table 1] 'UT | 864 | 942 | 9 | 0.04' (computed (942-864)/864=9.0%; note Results text states 'a barely significant increase at UT (7%, 864\\u2013942 days, P = 0.04)', which is inconsistent with the table's own numbers; Table 1 value of 9% is used)\", \"maximum_lifespan_change_percent\": \"10\", \"maximum_lifespan_evidence\": \"[Table 1] UT 90th percentile: control 1062, treated 1167; Results: '10% at UT'\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; data pooled across all 3 sites\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"12\", \"average_lifespan_evidence\": \"[Table 1] 'EST: Males | Pooled | 807 | 900 | 12 | 0.002'; Results: 'Pooled median lifespan increased 12% (P = 0.0012...)'\", \"maximum_lifespan_change_percent\": \"5\", \"maximum_lifespan_evidence\": \"[Table 1] Pooled 90th percentile: control 1094, treated 1148, Wang-Allison P=0.13 (computed (1148-1094)/1094=4.9%); Results: 'There was no significant effect on maximum lifespan in males.'\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3\", \"average_lifespan_evidence\": \"[Table 1] 'TJL | 807 | 828 | 3 | 0.6'; Results: 'median lifespan increased only 3% at TJL and at UM (not significant)'\", \"maximum_lifespan_change_percent\": \"5\", \"maximum_lifespan_evidence\": \"[Table 1] TJL 90th percentile: control 1061, treated 1117, WA P=0.8 (computed 5.3%)\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3\", \"average_lifespan_evidence\": \"[Table 1] 'UM | 925 | 949 | 3 | 0.18'\", \"maximum_lifespan_change_percent\": \"3\", \"maximum_lifespan_evidence\": \"[Table 1] UM 90th percentile: control 1151, treated 1187, WA P=0.4 (computed 3.1%)\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"28\", \"average_lifespan_evidence\": \"[Table 1] 'UT | 704 | 900 | 28 | 0.0008'; Results: 'at UT, lifespan increased 28%, (P = 0.0008...)'\", \"maximum_lifespan_change_percent\": \"10\", \"maximum_lifespan_evidence\": \"[Table 1] UT 90th percentile: control 1013, treated 1110, WA P=0.2 (computed (1110-1013)/1013=9.6%)\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 10 months of age; data pooled across all 3 sites\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"[Table 1] 'EST: Females | Pooled | 896 | 893 | 0 | 0.8'; Results: 'EST did not alter female lifespan.'\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Table 1] Pooled 90th percentile: control 1072, treated 1068, P=0.9 (computed -0.4%)\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 10 months of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-6\", \"average_lifespan_evidence\": \"[Table 1] 'TJL | 918 | 867 | \\u22126 | 0.9'\", \"maximum_lifespan_change_percent\": \"2\", \"maximum_lifespan_evidence\": \"[Table 1] TJL 90th percentile: control 1084, treated 1107, WA P=0.5 (computed 2.1%)\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 10 months of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3\", \"average_lifespan_evidence\": \"[Table 1] 'UM | 887 | 910 | 3 | 0.3'\", \"maximum_lifespan_change_percent\": \"-8\", \"maximum_lifespan_evidence\": \"[Table 1] UM 90th percentile: control 1089, treated 1006, WA P=0.2 (computed (1006-1089)/1089=-7.6%)\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 10 months of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"5\", \"average_lifespan_evidence\": \"[Table 1] 'UT | 864 | 903 | 5 | 0.6'\", \"maximum_lifespan_change_percent\": \"2\", \"maximum_lifespan_evidence\": \"[Table 1] UT 90th percentile: control 1062, treated 1079, WA P=0.4 (computed 1.6%)\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"800 mg kg\\u22121 diet (800 ppm, 'low dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; data pooled across all 3 sites; interim analysis, survival not complete (~30% of cohort still alive at time of writing)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Results text] 'median lifespan for male controls was 787 days and was increased to 851 (P = 0.04)...in groups fed low...doses of NDGA' (computed (851-787)/787=8.1%); Abstract: 'NDGA increased male median lifespan by 8\\u201310% at three different doses'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"2500 mg kg\\u22121 diet (2500 ppm, 'middle dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; data pooled across all 3 sites; interim analysis, survival not complete\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"10\", \"average_lifespan_evidence\": \"[Results text] 'median lifespan for male controls was 787 days and was increased to...868 (P = 0.0053)...in groups fed...middle...doses of NDGA' (computed (868-787)/787=10.3%)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"5000 mg kg\\u22121 diet (5000 ppm, 'high dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; data pooled across all 3 sites; interim analysis, survival not complete\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"9\", \"average_lifespan_evidence\": \"[Results text] 'median lifespan for male controls was 787 days and was increased to...860 (P = 0.0048) days in groups fed...high doses of NDGA' (computed (860-787)/787=9.3%)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"5000 mg kg\\u22121 diet (5000 ppm, 'high dose')\", \"sex\": \"Female\", \"condition\": \"fed from 6 months of age; data pooled across all 3 sites; interim analysis, ~70% of cohort complete; only the high dose was tested in females\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-2\", \"average_lifespan_evidence\": \"[Results text] 'female survival curves...were not affected (Fig. 6B), with control and high-dose NDGA median lifespan 897 and 880 days, respectively' (computed (880-897)/897=-1.9%)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"800 mg kg\\u22121 diet (800 ppm, 'low dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: TJL; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"800 mg kg\\u22121 diet (800 ppm, 'low dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: UM; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"800 mg kg\\u22121 diet (800 ppm, 'low dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: UT; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"2500 mg kg\\u22121 diet (2500 ppm, 'middle dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: TJL; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"2500 mg kg\\u22121 diet (2500 ppm, 'middle dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: UM; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"2500 mg kg\\u22121 diet (2500 ppm, 'middle dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: UT; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"5000 mg kg\\u22121 diet (5000 ppm, 'high dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: TJL; interim analysis; text notes the high dose is 'the best of the three at increasing survival at TJL'\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"5000 mg kg\\u22121 diet (5000 ppm, 'high dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: UM; interim analysis; text notes 'the high dose may reduce longevity slightly at UM'\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"5000 mg kg\\u22121 diet (5000 ppm, 'high dose')\", \"sex\": \"Male\", \"condition\": \"fed from 6 months of age; site: UT; interim analysis; text notes the high dose is 'the best of the three at increasing survival at...UT'\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"5000 mg kg\\u22121 diet (5000 ppm, 'high dose')\", \"sex\": \"Female\", \"condition\": \"fed from 6 months of age; site: TJL; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"5000 mg kg\\u22121 diet (5000 ppm, 'high dose')\", \"sex\": \"Female\", \"condition\": \"fed from 6 months of age; site: UM; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA; also called masoprocol)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"5000 mg kg\\u22121 diet (5000 ppm, 'high dose')\", \"sex\": \"Female\", \"condition\": \"fed from 6 months of age; site: UT; interim analysis\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; data pooled across all 3 sites\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-2\", \"average_lifespan_evidence\": \"[Table 1] 'MB: Males | Pooled | 807 | 790 | \\u22122 | 0.27'; Results: 'Survival curves for pooled male or female data were not changed significantly by MB'\", \"maximum_lifespan_change_percent\": \"-5\", \"maximum_lifespan_evidence\": \"[Table 1] Pooled 90th percentile: control 1094, treated 1037, WA P=0.6 (computed -5.2%)\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-13\", \"average_lifespan_evidence\": \"[Table 1] 'TJL | 807 | 701 | \\u221213 | 0.07'; Results: 'a suggestion (P = 0.07) of a negative effect at TJL, with a 13% decline in median survival'\", \"maximum_lifespan_change_percent\": \"-5\", \"maximum_lifespan_evidence\": \"[Table 1] TJL 90th percentile: control 1061, treated 1009, WA P=0.2 (computed -4.9%)\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-2\", \"average_lifespan_evidence\": \"[Table 1] 'UM | 925 | 905 | \\u22122 | 0.96'\", \"maximum_lifespan_change_percent\": \"1\", \"maximum_lifespan_evidence\": \"[Table 1] UM 90th percentile: control 1151, treated 1157, WA P=0.8 (computed 0.5%)\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"1\", \"average_lifespan_evidence\": \"[Table 1] 'UT | 704 | 699 | 1 | 0.9' (as printed in the table; note control 704 > treated 699, which numerically is a decrease of about -1%, but the table's Difference(%) column is printed as '1')\", \"maximum_lifespan_change_percent\": \"-3\", \"maximum_lifespan_evidence\": \"[Table 1] UT 90th percentile: control 1013, treated 980, WA P=0.9 (computed -3.3%)\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 4 months of age; data pooled across all 3 sites\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"1\", \"average_lifespan_evidence\": \"[Table 1] 'MB: Females | Pooled | 896 | 902 | 1 | 0.17'; Results: 'the effect of MB in female data pooled from the three sites is only a nonsignificant 1% increase in lifespan'\", \"maximum_lifespan_change_percent\": \"6\", \"maximum_lifespan_evidence\": \"[Table 1] Pooled 90th percentile: control 1072, treated 1138, P=0.004; Results/Abstract: 'a small, statistically significant (6%, P = 0.004) increase in female maximum lifespan'\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 4 months of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-6\", \"average_lifespan_evidence\": \"[Table 1] 'TJL | 918 | 862 | \\u22126 | 0.9'\", \"maximum_lifespan_change_percent\": \"3\", \"maximum_lifespan_evidence\": \"[Table 1] TJL 90th percentile: control 1084, treated 1121, WA P=0.2 (computed 3.4%)\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 4 months of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"12\", \"average_lifespan_evidence\": \"[Table 1] 'UM | 887 | 993 | 12 | 0.048'; Results: 'median lifespan increased 12% (P = 0.048) at UM'\", \"maximum_lifespan_change_percent\": \"6\", \"maximum_lifespan_evidence\": \"[Table 1] UM 90th percentile: control 1089, treated 1159, WA P=0.01 (computed 6.4%)\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Female\", \"condition\": \"fed from 4 months of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"2\", \"average_lifespan_evidence\": \"[Table 1] 'UT | 864 | 880 | 2 | 0.8'\", \"maximum_lifespan_change_percent\": \"1\", \"maximum_lifespan_evidence\": \"[Table 1] UT 90th percentile: control 1062, treated 1075, WA P=0.4 (computed 1.2%)\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age (deaths before 600 d excluded); data pooled across all 3 sites\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"13\", \"average_lifespan_evidence\": \"[Table S2] 'Pool | Controls 887 (n=229) | ACA 1000 | 13 | 0.0001 | n=141'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"12\", \"average_lifespan_evidence\": \"[Table S2] 'TJL | Controls 873 (n=76) | ACA 980 | 12 | 0.007 | n=50'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"7\", \"average_lifespan_evidence\": \"[Table S2] 'UM | Controls 938 (n=86) | ACA 1000 | 7 | 0.055 | n=44'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"18\", \"average_lifespan_evidence\": \"[Table S2] 'UT | Controls 850 (n=67) | ACA 1005 | 18 | < 0.0001 | n=47'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Acarbose (ACA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"1000 mg kg\\u22121 diet (1000 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; value is the average of the per-site median values ('Mean' row, as opposed to the pooled-data 'Pool' row)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"12\", \"average_lifespan_evidence\": \"[Table S2] 'Mean | Controls 887 | ACA 995 | 12'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; data pooled across all 3 sites\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"5\", \"average_lifespan_evidence\": \"[Table S2] 'Pool | Controls 887 (n=229) | EST 934 | 5 | 0.011 | n=124'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"8\", \"average_lifespan_evidence\": \"[Table S2] 'TJL | Controls 873 (n=76) | EST 941 | 8 | 0.22 | n=37'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"1\", \"average_lifespan_evidence\": \"[Table S2] 'UM | Controls 938 (n=86) | EST 951 | 1 | 0.28 | n=43'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"7\", \"average_lifespan_evidence\": \"[Table S2] 'UT | Controls 850 (n=67) | Est 911 | 7 | 0.04 | n=44'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"17-\\u03b1-estradiol (EST)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"4.8 mg kg\\u22121 diet (4.8 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; value is the average of the per-site median values ('Mean' row)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"5\", \"average_lifespan_evidence\": \"[Table S2] 'Mean | Controls 887 | EST 934 | 5'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; data pooled across all 3 sites\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-2\", \"average_lifespan_evidence\": \"[Table S2] 'Pool | Controls 887 (n=229) | MB 870 | -2 | 0.42 | n=109'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: TJL\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-3\", \"average_lifespan_evidence\": \"[Table S2] 'TJL | Controls 873 (n=76) | MB 848 | -3 | 0.17 | n=35'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: UM\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-3\", \"average_lifespan_evidence\": \"[Table S2] 'UM | Controls 938 (n=86) | MB 906 | -3 | 0.72 | n=42'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: UT\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-5\", \"average_lifespan_evidence\": \"[Table S2] 'UT | Controls 850 (n=67) | MB 806 | -5 | 0.8 | n=32'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Methylene blue (MB)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)\", \"dosage\": \"27 mg kg\\u22121 diet (Methods specifies 28 mg kg\\u22121 diet, 28 ppm)\", \"sex\": \"Male\", \"condition\": \"fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; value is the average of the per-site median values ('Mean' row)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-3\", \"average_lifespan_evidence\": \"[Table S2] 'Mean | Controls 887 | MB 853 | -3'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; data pooled across all 3 sites (TJL, UM, UT)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "22",
+   "average_lifespan_evidence": "[Table 1] 'ACA: Males | Pooled | 807 | 984 | 22 | <0.0001'; Results: 'Male median lifespan was increased by 22% (P < 0.0001)...using data pooled across sites.'",
+   "maximum_lifespan_change_percent": "11",
+   "maximum_lifespan_evidence": "[Table 1] Pooled 90th percentile: control 1094, treated 1215, P<0.001; Results: 'ACA caused an increase of 11% (P < 0.001) for males...(Table 1)'"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "21",
+   "average_lifespan_evidence": "[Table 1] 'TJL | 807 | 974 | 21 | 0.0003'; Results: 'TJL (21%, 807–974 days, P = 0.0003)'",
+   "maximum_lifespan_change_percent": "14",
+   "maximum_lifespan_evidence": "[Table 1] TJL 90th percentile: control 1061, treated 1212; Results: 'maximum lifespan increased 14% at TJL'"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Table 1] 'UM | 925 | 999 | 8 | 0.054'; Results: 'UM (8%, 925–999 days, P = 0.054)'",
+   "maximum_lifespan_change_percent": "6",
+   "maximum_lifespan_evidence": "[Results text] '6% at UM' (Table 1 lists raw 90th-percentile values UM control 1051 / treated 1219, which would compute to ~16%; text's stated 6% is used as the paper's reported figure)"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "39",
+   "average_lifespan_evidence": "[Table 1] 'UT | 704 | 981 | 39 | <0.0001'; Results: 'UT (39%, 704–981 days, P < 0.0001)'",
+   "maximum_lifespan_change_percent": "19",
+   "maximum_lifespan_evidence": "[Table 1] UT 90th percentile: control 1013, treated 1204; Results: '19% at UT'"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Female",
+   "condition": "fed from 4 months of age; data pooled across all 3 sites (TJL, UM, UT)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "5",
+   "average_lifespan_evidence": "[Table 1] 'ACA: Females | Pooled | 896 | 939 | 5 | 0.0101'; Abstract: 'increased female median lifespan by only 5% (P = 0.01)'",
+   "maximum_lifespan_change_percent": "9",
+   "maximum_lifespan_evidence": "[Table 1] Pooled 90th percentile: control 1072, treated 1167, P=0.001; Results: '9% (P = 0.001) in females'"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Female",
+   "condition": "fed from 4 months of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-1",
+   "average_lifespan_evidence": "[Table 1] 'TJL | 918 | 911 | −1 | 0.4'; Results: 'no significant effect at TJL (decreased from 918 to 911 days)'",
+   "maximum_lifespan_change_percent": "6",
+   "maximum_lifespan_evidence": "[Table 1] TJL 90th percentile: control 1084, treated 1148 (computed (1148-1084)/1084=5.9%); Results: 'maximum lifespan in females fed ACA increased 6% at TJL'"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Female",
+   "condition": "fed from 4 months of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "7",
+   "average_lifespan_evidence": "[Table 1] 'UM | 887 | 949 | 7 | 0.13'",
+   "maximum_lifespan_change_percent": "6",
+   "maximum_lifespan_evidence": "[Table 1] UM 90th percentile: control 1089, treated 1152 (computed 5.8%); Results: '6% at UM'"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Female",
+   "condition": "fed from 4 months of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "[Table 1] 'UT | 864 | 942 | 9 | 0.04' (computed (942-864)/864=9.0%; note Results text states 'a barely significant increase at UT (7%, 864–942 days, P = 0.04)', which is inconsistent with the table's own numbers; Table 1 value of 9% is used)",
+   "maximum_lifespan_change_percent": "10",
+   "maximum_lifespan_evidence": "[Table 1] UT 90th percentile: control 1062, treated 1167; Results: '10% at UT'"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; data pooled across all 3 sites",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12",
+   "average_lifespan_evidence": "[Table 1] 'EST: Males | Pooled | 807 | 900 | 12 | 0.002'; Results: 'Pooled median lifespan increased 12% (P = 0.0012...)'",
+   "maximum_lifespan_change_percent": "5",
+   "maximum_lifespan_evidence": "[Table 1] Pooled 90th percentile: control 1094, treated 1148, Wang-Allison P=0.13 (computed (1148-1094)/1094=4.9%); Results: 'There was no significant effect on maximum lifespan in males.'"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3",
+   "average_lifespan_evidence": "[Table 1] 'TJL | 807 | 828 | 3 | 0.6 | 1061 | 1117 | 0.8'; Results: 'median lifespan increased only 3% at TJL and at UM (not significant)'",
+   "maximum_lifespan_change_percent": "5",
+   "maximum_lifespan_evidence": "[Table 1] 'TJL | 807 | 828 | 3 | 0.6 | 1061 | 1117 | 0.8' (control 1061, treated 1117 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3",
+   "average_lifespan_evidence": "[Table 1] 'UM | 925 | 949 | 3 | 0.18'",
+   "maximum_lifespan_change_percent": "3",
+   "maximum_lifespan_evidence": "[Table 1] UM 90th percentile: control 1151, treated 1187, WA P=0.4 (computed 3.1%)"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "28",
+   "average_lifespan_evidence": "[Table 1] 'UT | 704 | 900 | 28 | 0.0008 | 1013 | 1110 | 0.2'; Results: 'at UT, lifespan increased 28%, (P = 0.0008; Fig. 5B–D; Table 1)'",
+   "maximum_lifespan_change_percent": "10",
+   "maximum_lifespan_evidence": "[Table 1] 'UT | 704 | 900 | 28 | 0.0008 | 1013 | 1110 | 0.2' (control 1013, treated 1110 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Female",
+   "condition": "fed from 10 months of age; data pooled across all 3 sites",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Table 1] 'Pooled | 896 | 893 | 0 | 0.8 | 1072 | 1068 | 0.9'; Results/Abstract: 'EST did not alter female lifespan.'",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Table 1] 'Pooled | 896 | 893 | 0 | 0.8 | 1072 | 1068 | 0.9' (control 1072, treated 1068 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Female",
+   "condition": "fed from 10 months of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6",
+   "average_lifespan_evidence": "[Table 1] 'TJL | 918 | 867 | −6 | 0.9'",
+   "maximum_lifespan_change_percent": "2",
+   "maximum_lifespan_evidence": "[Table 1] TJL 90th percentile: control 1084, treated 1107, WA P=0.5 (computed 2.1%)"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Female",
+   "condition": "fed from 10 months of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3",
+   "average_lifespan_evidence": "[Table 1] 'UM | 887 | 910 | 3 | 0.3 | 1089 | 1006 | 0.2'",
+   "maximum_lifespan_change_percent": "-8",
+   "maximum_lifespan_evidence": "[Table 1] 'UM | 887 | 910 | 3 | 0.3 | 1089 | 1006 | 0.2' (control 1089, treated 1006 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Female",
+   "condition": "fed from 10 months of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "5",
+   "average_lifespan_evidence": "[Table 1] 'UT | 864 | 903 | 5 | 0.6 | 1062 | 1079 | 0.4'",
+   "maximum_lifespan_change_percent": "2",
+   "maximum_lifespan_evidence": "[Table 1] 'UT | 864 | 903 | 5 | 0.6 | 1062 | 1079 | 0.4' (control 1062, treated 1079 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "800 mg kg−1 diet (800 ppm, 'low dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; data pooled across all 3 sites; interim analysis, survival not complete (~30% of cohort still alive at time of writing)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Results text] 'median lifespan for male controls was 787 days and was increased to 851 (P = 0.04)...in groups fed low...doses of NDGA' (computed (851-787)/787=8.1%); Abstract: 'NDGA increased male median lifespan by 8–10% at three different doses'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "2500 mg kg−1 diet (2500 ppm, 'middle dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; data pooled across all 3 sites; interim analysis, survival not complete",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10",
+   "average_lifespan_evidence": "[Results] 'In data pooled across sites, median lifespan for male controls was 787 days and was increased to 851 (P = 0.04), 868 (P = 0.0053), and 860 (P = 0.0048) days in groups fed low, middle and high doses of NDGA.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "5000 mg kg−1 diet (5000 ppm, 'high dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; data pooled across all 3 sites; interim analysis, survival not complete",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "[Results] 'In data pooled across sites, median lifespan for male controls was 787 days and was increased to 851 (P = 0.04), 868 (P = 0.0053), and 860 (P = 0.0048) days in groups fed low, middle and high doses of NDGA.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "5000 mg kg−1 diet (5000 ppm, 'high dose')",
+   "sex": "Female",
+   "condition": "fed from 6 months of age; data pooled across all 3 sites; interim analysis, ~70% of cohort complete; only the high dose was tested in females",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-2",
+   "average_lifespan_evidence": "[Results text] 'female survival curves...were not affected (Fig. 6B), with control and high-dose NDGA median lifespan 897 and 880 days, respectively' (computed (880-897)/897=-1.9%)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "800 mg kg−1 diet (800 ppm, 'low dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: TJL; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "800 mg kg−1 diet (800 ppm, 'low dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: UM; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "800 mg kg−1 diet (800 ppm, 'low dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: UT; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "2500 mg kg−1 diet (2500 ppm, 'middle dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: TJL; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "2500 mg kg−1 diet (2500 ppm, 'middle dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: UM; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "2500 mg kg−1 diet (2500 ppm, 'middle dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: UT; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "5000 mg kg−1 diet (5000 ppm, 'high dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: TJL; interim analysis; text notes the high dose is 'the best of the three at increasing survival at TJL'",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "5000 mg kg−1 diet (5000 ppm, 'high dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: UM; interim analysis; text notes 'the high dose may reduce longevity slightly at UM'",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "5000 mg kg−1 diet (5000 ppm, 'high dose')",
+   "sex": "Male",
+   "condition": "fed from 6 months of age; site: UT; interim analysis; text notes the high dose is 'the best of the three at increasing survival at...UT'",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "5000 mg kg−1 diet (5000 ppm, 'high dose')",
+   "sex": "Female",
+   "condition": "fed from 6 months of age; site: TJL; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "5000 mg kg−1 diet (5000 ppm, 'high dose')",
+   "sex": "Female",
+   "condition": "fed from 6 months of age; site: UM; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA; also called masoprocol)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "5000 mg kg−1 diet (5000 ppm, 'high dose')",
+   "sex": "Female",
+   "condition": "fed from 6 months of age; site: UT; interim analysis",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; data pooled across all 3 sites",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-2",
+   "average_lifespan_evidence": "[Table 1] 'Pooled | 807 | 790 | −2 | 0.27 | 1094 | 1037 | 0.6'; Results: 'Survival curves for pooled male or female data were not changed significantly by MB'",
+   "maximum_lifespan_change_percent": "-5",
+   "maximum_lifespan_evidence": "[Table 1] 'Pooled | 807 | 790 | −2 | 0.27 | 1094 | 1037 | 0.6' (control 1094, treated 1037 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-13",
+   "average_lifespan_evidence": "[Table 1] 'TJL | 807 | 701 | −13 | 0.07'; Results: 'a suggestion (P = 0.07) of a negative effect at TJL, with a 13% decline in median survival'",
+   "maximum_lifespan_change_percent": "-5",
+   "maximum_lifespan_evidence": "[Table 1] TJL 90th percentile: control 1061, treated 1009, WA P=0.2 (computed -4.9%)"
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-2",
+   "average_lifespan_evidence": "[Table 1] 'UM | 925 | 905 | −2 | 0.96 | 1151 | 1157 | 0.8'",
+   "maximum_lifespan_change_percent": "1",
+   "maximum_lifespan_evidence": "[Table 1] 'UM | 925 | 905 | −2 | 0.96 | 1151 | 1157 | 0.8' (control 1151, treated 1157 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "1",
+   "average_lifespan_evidence": "[Table 1] 'UT | 704 | 699 | 1 | 0.9 | 1013 | 980 | 0.9' (value printed as 1 in the table, although control 704 > treated 699)",
+   "maximum_lifespan_change_percent": "-3",
+   "maximum_lifespan_evidence": "[Table 1] 'UT | 704 | 699 | 1 | 0.9 | 1013 | 980 | 0.9' (control 1013, treated 980 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Female",
+   "condition": "fed from 4 months of age; data pooled across all 3 sites",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "1",
+   "average_lifespan_evidence": "[Table 1] 'MB: Females | Pooled | 896 | 902 | 1 | 0.17'; Results: 'the effect of MB in female data pooled from the three sites is only a nonsignificant 1% increase in lifespan'",
+   "maximum_lifespan_change_percent": "6",
+   "maximum_lifespan_evidence": "[Table 1] Pooled 90th percentile: control 1072, treated 1138, P=0.004; Results/Abstract: 'a small, statistically significant (6%, P = 0.004) increase in female maximum lifespan'"
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Female",
+   "condition": "fed from 4 months of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6",
+   "average_lifespan_evidence": "[Table 1] 'TJL | 918 | 862 | −6 | 0.9 | 1084 | 1121 | 0.2'",
+   "maximum_lifespan_change_percent": "3",
+   "maximum_lifespan_evidence": "[Table 1] 'TJL | 918 | 862 | −6 | 0.9 | 1084 | 1121 | 0.2' (control 1084, treated 1121 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Female",
+   "condition": "fed from 4 months of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12",
+   "average_lifespan_evidence": "[Table 1] 'UM | 887 | 993 | 12 | 0.048 | 1089 | 1159 | 0.01'; Results: 'median lifespan increased 12% (P = 0.048) at UM'",
+   "maximum_lifespan_change_percent": "6",
+   "maximum_lifespan_evidence": "[Table 1] 'UM | 887 | 993 | 12 | 0.048 | 1089 | 1159 | 0.01' (control 1089, treated 1159 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Female",
+   "condition": "fed from 4 months of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "2",
+   "average_lifespan_evidence": "[Table 1] 'UT | 864 | 880 | 2 | 0.8 | 1062 | 1075 | 0.4'",
+   "maximum_lifespan_change_percent": "1",
+   "maximum_lifespan_evidence": "[Table 1] 'UT | 864 | 880 | 2 | 0.8 | 1062 | 1075 | 0.4' (control 1062, treated 1075 at the 90th percentile)",
+   "_retried": true,
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age (deaths before 600 d excluded); data pooled across all 3 sites",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "13",
+   "average_lifespan_evidence": "[Table S2] 'Pool | Controls 887 (n=229) | ACA 1000 | 13 | 0.0001 | n=141'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12",
+   "average_lifespan_evidence": "[Table S2] 'TJL | Controls 873 (n=76) | ACA 980 | 12 | 0.007 | n=50'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "7",
+   "average_lifespan_evidence": "[Table S2] 'UM | Controls 938 (n=86) | ACA 1000 | 7 | 0.055 | n=44'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "18",
+   "average_lifespan_evidence": "[Table S2] 'UT | Controls 850 (n=67) | ACA 1005 | 18 | < 0.0001 | n=47'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Acarbose (ACA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "1000 mg kg−1 diet (1000 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; value is the average of the per-site median values ('Mean' row, as opposed to the pooled-data 'Pool' row)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12",
+   "average_lifespan_evidence": "[Table S2] 'Mean | Controls 887 | ACA 995 | 12'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; data pooled across all 3 sites",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "5",
+   "average_lifespan_evidence": "[Table S2] 'Pool | Controls 887 (n=229) | EST 934 | 5 | 0.011 | n=124'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "8",
+   "average_lifespan_evidence": "[Table S2] 'TJL | Controls 873 (n=76) | EST 941 | 8 | 0.22 | n=37'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "1",
+   "average_lifespan_evidence": "[Table S2] 'UM | Controls 938 (n=86) | EST 951 | 1 | 0.28 | n=43'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "7",
+   "average_lifespan_evidence": "[Table S2] 'UT | Controls 850 (n=67) | Est 911 | 7 | 0.04 | n=44'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17-α-estradiol (EST)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "4.8 mg kg−1 diet (4.8 ppm)",
+   "sex": "Male",
+   "condition": "fed from 10 months of age; analysis restricted to males surviving to at least 600 days of age; value is the average of the per-site median values ('Mean' row)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "5",
+   "average_lifespan_evidence": "[Table S2] 'Mean | Controls 887 | EST 934 | 5'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; data pooled across all 3 sites",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-2",
+   "average_lifespan_evidence": "[Table S2] 'Pool | Controls 887 (n=229) | MB 870 | -2 | 0.42 | n=109'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: TJL",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-3",
+   "average_lifespan_evidence": "[Table S2] 'TJL | Controls 873 (n=76) | MB 848 | -3 | 0.17 | n=35'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: UM",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-3",
+   "average_lifespan_evidence": "[Table S2] 'UM | Controls 938 (n=86) | MB 906 | -3 | 0.72 | n=42'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; site: UT",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-5",
+   "average_lifespan_evidence": "[Table S2] 'UT | Controls 850 (n=67) | MB 806 | -5 | 0.8 | n=32'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Methylene blue (MB)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3 (CByB6F1 x C3D2F1 genetically heterogeneous cross)",
+   "dosage": "27 mg kg−1 diet (Methods specifies 28 mg kg−1 diet, 28 ppm)",
+   "sex": "Male",
+   "condition": "fed from 4 months of age; analysis restricted to males surviving to at least 600 days of age; value is the average of the per-site median values ('Mean' row)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-3",
+   "average_lifespan_evidence": "[Table S2] 'Mean | Controls 887 | MB 853 | -3'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

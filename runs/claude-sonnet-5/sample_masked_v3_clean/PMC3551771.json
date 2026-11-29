@@ -1,0 +1,74 @@
+{
+ "pmcid": "PMC3551771",
+ "fed_pmcid": "PMC3551771",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 30422,
+ "truncated": false,
+ "prompt_tokens": 48397,
+ "seconds": 40.2,
+ "output_tokens": 3970,
+ "cost_usd": 0.1656174,
+ "json_complete": true,
+ "n_rows_raw": 4,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Protocatechuic aldehyde (PA; stated in paper as \\\"[NUM],[NUM]-dihydroxybenzaldehyde\\\", i.e. a dihydroxybenzaldehyde isomer \\u2014 likely 3,4-dihydroxybenzaldehyde, but the exact substitution numbers are redacted in the provided text)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y[redacted]w[redacted]c[redacted])\", \"dosage\": \"not reported (paper states three concentrations as \\\"[NUM], [NUM] and [NUM] mM\\\"; exact numeric values are redacted in the supplied text) \\u2014 this is the first (lowest) of the three doses tested\", \"sex\": \"Female\", \"condition\": \"standard (adults kept on glucose-based medium containing PA from eclosion; reared as larvae on standard medium containing PA or ethanol control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 3 caption / Results] \\\"The mean lifespan of female Drosophila kept on [NUM], [NUM] and [NUM] mM PA was increased by [NUM]%, [NUM]% and [NUM]%, respectively (p<[NUM]; log-rank test).\\\" \\u2014 the specific numeric values for dose and percent increase are masked as \\\"[NUM]\\\" in the document provided, so the actual percentage cannot be extracted.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Protocatechuic aldehyde (PA; stated in paper as \\\"[NUM],[NUM]-dihydroxybenzaldehyde\\\" \\u2014 exact substitution numbers redacted)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y[redacted]w[redacted]c[redacted])\", \"dosage\": \"not reported (second of the three doses tested; exact value redacted as \\\"[NUM] mM\\\")\", \"sex\": \"Female\", \"condition\": \"standard (adults kept on glucose-based medium containing PA from eclosion; reared as larvae on standard medium containing PA or ethanol control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 3 caption / Results] \\\"The mean lifespan of female Drosophila kept on [NUM], [NUM] and [NUM] mM PA was increased by [NUM]%, [NUM]% and [NUM]%, respectively (p<[NUM]; log-rank test).\\\" \\u2014 numeric values redacted in the document provided.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Protocatechuic aldehyde (PA; stated in paper as \\\"[NUM],[NUM]-dihydroxybenzaldehyde\\\" \\u2014 exact substitution numbers redacted)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y[redacted]w[redacted]c[redacted])\", \"dosage\": \"not reported (third/highest of the three doses tested; exact value redacted as \\\"[NUM] mM\\\")\", \"sex\": \"Female\", \"condition\": \"standard (adults kept on glucose-based medium containing PA from eclosion; reared as larvae on standard medium containing PA or ethanol control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 3 caption / Results] \\\"The mean lifespan of female Drosophila kept on [NUM], [NUM] and [NUM] mM PA was increased by [NUM]%, [NUM]% and [NUM]%, respectively (p<[NUM]; log-rank test).\\\" \\u2014 numeric values redacted in the document provided.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Protocatechuic aldehyde (PA; stated in paper as \\\"[NUM],[NUM]-dihydroxybenzaldehyde\\\" \\u2014 exact substitution numbers redacted)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"yw (y[redacted]w[redacted]c[redacted])\", \"dosage\": \"not reported (same set of concentrations as used for females, exact values redacted)\", \"sex\": \"Male\", \"condition\": \"standard (adults kept on glucose-based medium containing PA from eclosion; reared as larvae on standard medium containing PA or ethanol control)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure 3B caption / Results] \\\"However, no significant difference in lifespan was observed in male Drosophila (Figure 3B).\\\" / \\\"The survival curves of males revealed no effects of PA.\\\" No percentage change values are given for males.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Protocatechuic aldehyde (PA; stated in paper as \"[NUM],[NUM]-dihydroxybenzaldehyde\", i.e. a dihydroxybenzaldehyde isomer — likely 3,4-dihydroxybenzaldehyde, but the exact substitution numbers are redacted in the provided text)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y[redacted]w[redacted]c[redacted])",
+   "dosage": "not reported (paper states three concentrations as \"[NUM], [NUM] and [NUM] mM\"; exact numeric values are redacted in the supplied text) — this is the first (lowest) of the three doses tested",
+   "sex": "Female",
+   "condition": "standard (adults kept on glucose-based medium containing PA from eclosion; reared as larvae on standard medium containing PA or ethanol control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 3 caption / Results] \"The mean lifespan of female Drosophila kept on [NUM], [NUM] and [NUM] mM PA was increased by [NUM]%, [NUM]% and [NUM]%, respectively (p<[NUM]; log-rank test).\" — the specific numeric values for dose and percent increase are masked as \"[NUM]\" in the document provided, so the actual percentage cannot be extracted.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA; stated in paper as \"[NUM],[NUM]-dihydroxybenzaldehyde\" — exact substitution numbers redacted)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y[redacted]w[redacted]c[redacted])",
+   "dosage": "not reported (second of the three doses tested; exact value redacted as \"[NUM] mM\")",
+   "sex": "Female",
+   "condition": "standard (adults kept on glucose-based medium containing PA from eclosion; reared as larvae on standard medium containing PA or ethanol control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 3 caption / Results] \"The mean lifespan of female Drosophila kept on [NUM], [NUM] and [NUM] mM PA was increased by [NUM]%, [NUM]% and [NUM]%, respectively (p<[NUM]; log-rank test).\" — numeric values redacted in the document provided.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA; stated in paper as \"[NUM],[NUM]-dihydroxybenzaldehyde\" — exact substitution numbers redacted)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y[redacted]w[redacted]c[redacted])",
+   "dosage": "not reported (third/highest of the three doses tested; exact value redacted as \"[NUM] mM\")",
+   "sex": "Female",
+   "condition": "standard (adults kept on glucose-based medium containing PA from eclosion; reared as larvae on standard medium containing PA or ethanol control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 3 caption / Results] \"The mean lifespan of female Drosophila kept on [NUM], [NUM] and [NUM] mM PA was increased by [NUM]%, [NUM]% and [NUM]%, respectively (p<[NUM]; log-rank test).\" — numeric values redacted in the document provided.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA; stated in paper as \"[NUM],[NUM]-dihydroxybenzaldehyde\" — exact substitution numbers redacted)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y[redacted]w[redacted]c[redacted])",
+   "dosage": "not reported (same set of concentrations as used for females, exact values redacted)",
+   "sex": "Male",
+   "condition": "standard (adults kept on glucose-based medium containing PA from eclosion; reared as larvae on standard medium containing PA or ethanol control)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 3B caption / Results] \"However, no significant difference in lifespan was observed in male Drosophila (Figure 3B).\" / \"The survival curves of males revealed no effects of PA.\" No percentage change values are given for males.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

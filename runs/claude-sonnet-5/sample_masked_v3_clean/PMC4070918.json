@@ -1,0 +1,74 @@
+{
+ "pmcid": "PMC4070918",
+ "fed_pmcid": "PMC4070918",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 42111,
+ "truncated": false,
+ "prompt_tokens": 51827,
+ "seconds": 78.3,
+ "output_tokens": 8130,
+ "cost_usd": 0.2209374,
+ "json_complete": true,
+ "n_rows_raw": 4,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"Caffeic Acid Phenethylester (CAPE)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"[NUM] \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Caffeic Acid Phenethylester (CAPE)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"[NUM] \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"SKN-1 RNAi (HT115 SKN-1 RNAi bacteria as food source)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Caffeic Acid Phenethylester (CAPE)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 (daf-16(mu86) I., DAF-16 loss of function mutant)\", \"dosage\": \"[NUM] \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Caffeic Acid Phenethylester (CAPE)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"CF1038 (daf-16(mu86) I., DAF-16 loss of function mutant)\", \"dosage\": \"[NUM] \\u00b5M\", \"sex\": \"Hermaphrodite\", \"condition\": \"SKN-1 RNAi combined with DAF-16 loss of function (HT115 SKN-1 RNAi bacteria as food source)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Caffeic Acid Phenethylester (CAPE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "[NUM] µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Caffeic Acid Phenethylester (CAPE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "[NUM] µM",
+   "sex": "Hermaphrodite",
+   "condition": "SKN-1 RNAi (HT115 SKN-1 RNAi bacteria as food source)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Caffeic Acid Phenethylester (CAPE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86) I., DAF-16 loss of function mutant)",
+   "dosage": "[NUM] µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Caffeic Acid Phenethylester (CAPE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86) I., DAF-16 loss of function mutant)",
+   "dosage": "[NUM] µM",
+   "sex": "Hermaphrodite",
+   "condition": "SKN-1 RNAi combined with DAF-16 loss of function (HT115 SKN-1 RNAi bacteria as food source)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

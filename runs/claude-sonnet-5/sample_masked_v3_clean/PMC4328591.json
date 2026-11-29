@@ -1,0 +1,10 @@
+{
+ "pmcid": "PMC4328591",
+ "fed_pmcid": "PMC4328591",
+ "model": "claude-sonnet-5",
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "timed_out": true,
+ "error": "claude -p timed out twice (1800 s)",
+ "experiments": []
+}

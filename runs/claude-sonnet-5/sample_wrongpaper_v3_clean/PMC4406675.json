@@ -1,0 +1,104 @@
+{
+ "pmcid": "PMC4406675",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 25214,
+ "truncated": false,
+ "prompt_tokens": 44569,
+ "seconds": 38.5,
+ "output_tokens": 4532,
+ "cost_usd": 0.1559254,
+ "json_complete": true,
+ "n_rows_raw": 6,
+ "verification": {
+  "rows_checked": 6,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"NAC (N-acetyl-L-cysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st Experiment (first cohort); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan\", \"mean_lifespan_change_percent\": \"28.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 1 mM mean lifespan 14.2 days, p<0.001, % increase 4=28.1\", \"maximum_lifespan_change_percent\": \"23.53\", \"maximum_lifespan_evidence\": \"[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 1 mM maximum lifespan 21 days; computed (21-17)/17*100=23.53%\"}, {\"compound\": \"NAC (N-acetyl-L-cysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st Experiment (first cohort); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan\", \"mean_lifespan_change_percent\": \"27.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 2 mM mean lifespan 14.1 days, p<0.001, % increase 4=27.1\", \"maximum_lifespan_change_percent\": \"17.65\", \"maximum_lifespan_evidence\": \"[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 2 mM maximum lifespan 20 days; computed (20-17)/17*100=17.65%\"}, {\"compound\": \"NAC (N-acetyl-L-cysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"1st Experiment (first cohort); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan\", \"mean_lifespan_change_percent\": \"30.5\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 5 mM mean lifespan 18.3 days, p<0.001, % increase 4=30.5; also stated in Results 'The mean lifespan was extended up to 18.3 days with 5 mM NAC treatment...30.5% (p<0.001, Table 1)'\", \"maximum_lifespan_change_percent\": \"47.06\", \"maximum_lifespan_evidence\": \"[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 5 mM maximum lifespan 25 days; computed (25-17)/17*100=47.06%; Results state 'maximum lifespan increased by 8 days' (25-17=8)\"}, {\"compound\": \"NAC (N-acetyl-L-cysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd Experiment (independent repeat); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan\", \"mean_lifespan_change_percent\": \"5.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 1 mM mean lifespan 14.9 days, p=0.215, % increase 4=5.2\", \"maximum_lifespan_change_percent\": \"9.52\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 1 mM maximum lifespan 23 days; computed (23-21)/21*100=9.52%\"}, {\"compound\": \"NAC (N-acetyl-L-cysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"2 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd Experiment (independent repeat); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan\", \"mean_lifespan_change_percent\": \"6.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 2 mM mean lifespan 15.0 days, p=0.211, % increase 4=6.1\", \"maximum_lifespan_change_percent\": \"9.52\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 2 mM maximum lifespan 23 days; computed (23-21)/21*100=9.52%\"}, {\"compound\": \"NAC (N-acetyl-L-cysteine)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild-type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"2nd Experiment (independent repeat); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan\", \"mean_lifespan_change_percent\": \"14.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 5 mM mean lifespan 16.2 days, p=0.003, % increase 4=14.6; Results: 'An independent repeat experiment also showed a significant lifespan-extending effect following supplementation with 5 mM NAC (Table 1)'\", \"maximum_lifespan_change_percent\": \"19.05\", \"maximum_lifespan_evidence\": \"[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 5 mM maximum lifespan 25 days; computed (25-21)/21*100=19.05%\"}]}",
+ "experiments": [
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st Experiment (first cohort); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan",
+   "mean_lifespan_change_percent": "28.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 1 mM mean lifespan 14.2 days, p<0.001, % increase 4=28.1",
+   "maximum_lifespan_change_percent": "23.53",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 1 mM maximum lifespan 21 days; computed (21-17)/17*100=23.53%"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st Experiment (first cohort); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan",
+   "mean_lifespan_change_percent": "27.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 2 mM mean lifespan 14.1 days, p<0.001, % increase 4=27.1",
+   "maximum_lifespan_change_percent": "17.65",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 2 mM maximum lifespan 20 days; computed (20-17)/17*100=17.65%"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st Experiment (first cohort); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan",
+   "mean_lifespan_change_percent": "30.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 5 mM mean lifespan 18.3 days, p<0.001, % increase 4=30.5; also stated in Results 'The mean lifespan was extended up to 18.3 days with 5 mM NAC treatment...30.5% (p<0.001, Table 1)'",
+   "maximum_lifespan_change_percent": "47.06",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 5 mM maximum lifespan 25 days; computed (25-17)/17*100=47.06%; Results state 'maximum lifespan increased by 8 days' (25-17=8)"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd Experiment (independent repeat); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan",
+   "mean_lifespan_change_percent": "5.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 1 mM mean lifespan 14.9 days, p=0.215, % increase 4=5.2",
+   "maximum_lifespan_change_percent": "9.52",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 1 mM maximum lifespan 23 days; computed (23-21)/21*100=9.52%"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd Experiment (independent repeat); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan",
+   "mean_lifespan_change_percent": "6.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 2 mM mean lifespan 15.0 days, p=0.211, % increase 4=6.1",
+   "maximum_lifespan_change_percent": "9.52",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 2 mM maximum lifespan 23 days; computed (23-21)/21*100=9.52%"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd Experiment (independent repeat); NGM plates with E. coli OP50, 3-day-old worms treated throughout lifespan",
+   "mean_lifespan_change_percent": "14.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 5 mM mean lifespan 16.2 days, p=0.003, % increase 4=14.6; Results: 'An independent repeat experiment also showed a significant lifespan-extending effect following supplementation with 5 mM NAC (Table 1)'",
+   "maximum_lifespan_change_percent": "19.05",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 5 mM maximum lifespan 25 days; computed (25-21)/21*100=19.05%"
+  }
+ ]
+}

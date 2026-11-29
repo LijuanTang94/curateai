@@ -1,0 +1,143 @@
+{
+ "pmcid": "PMC8001597",
+ "fed_pmcid": "PMC8216986",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 124742,
+ "truncated": false,
+ "prompt_tokens": 194101,
+ "seconds": 89.4,
+ "output_tokens": 11583,
+ "cost_usd": 0.4697496,
+ "json_complete": true,
+ "n_rows_raw": 9,
+ "verification": {
+  "rows_checked": 9,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Caffeine\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"50 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); caffeine dissolved in deionized water, compared to Control-DI\", \"mean_lifespan_change_percent\": \"-2.23\", \"median_lifespan_change_percent\": \"-3.33\", \"average_lifespan_evidence\": \"[Table 1] 'Caffeine | 50 | 100 | 58.00 | 2.49 | 54.70 | 1.79' vs 'Control-DI | 100 | 60.00 | 1.54 | 55.95 | 1.81'. Computed: median (58.00-60.00)/60.00*100=-3.33%; mean (54.70-55.95)/55.95*100=-2.23%.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Caffeine\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"100 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); caffeine dissolved in deionized water, compared to Control-DI\", \"mean_lifespan_change_percent\": \"-6.88\", \"median_lifespan_change_percent\": \"-11.67\", \"average_lifespan_evidence\": \"[Table 1] 'Caffeine | 100 | 100 | 53.00 | 3.00 | 52.10 | 1.77' vs 'Control-DI | 100 | 60.00 | 1.54 | 55.95 | 1.81'. Computed: median (53.00-60.00)/60.00*100=-11.67%; mean (52.10-55.95)/55.95*100=-6.88%. Text: 'higher concentrations (100 ppm and 200 ppm) of caffeine significantly reduced female Ae. albopictus survival time'.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Caffeine\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"200 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); caffeine dissolved in deionized water, compared to Control-DI\", \"mean_lifespan_change_percent\": \"-8.62\", \"median_lifespan_change_percent\": \"-15.00\", \"average_lifespan_evidence\": \"[Table 1] 'Caffeine | 200 | 100 | 51.00 | 2.73 | 51.13 | 1.61' vs 'Control-DI | 100 | 60.00 | 1.54 | 55.95 | 1.81'. Computed: median (51.00-60.00)/60.00*100=-15.00%; mean (51.13-55.95)/55.95*100=-8.62%. Text: 'higher concentrations (100 ppm and 200 ppm) of caffeine significantly reduced female Ae. albopictus survival time'.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"p-Coumaric acid\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"50 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); p-coumaric acid dissolved in DMSO, compared to Control-DMSO\", \"mean_lifespan_change_percent\": \"12.98\", \"median_lifespan_change_percent\": \"20.69\", \"average_lifespan_evidence\": \"[Table 1] 'p-Coumaric acid | 50 | 100 | 70.00 | 1.25 | 61.73 | 2.32' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (70.00-58.00)/58.00*100=20.69%; mean (61.73-54.64)/54.64*100=12.98%. Text: 'mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p-coumaric acid... followed by...50 ppm p-coumaric acid...'.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"p-Coumaric acid\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"100 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); p-coumaric acid dissolved in DMSO, compared to Control-DMSO\", \"mean_lifespan_change_percent\": \"20.39\", \"median_lifespan_change_percent\": \"27.59\", \"average_lifespan_evidence\": \"[Table 1] 'p-Coumaric acid | 100 | 100 | 74.00 | 2.50 | 65.78 | 2.39' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (74.00-58.00)/58.00*100=27.59%; mean (65.78-54.64)/54.64*100=20.39%. Text: 'mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p-coumaric acid (median = 74 days)'.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"p-Coumaric acid\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"200 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); p-coumaric acid dissolved in DMSO, compared to Control-DMSO\", \"mean_lifespan_change_percent\": \"23.26\", \"median_lifespan_change_percent\": \"27.59\", \"average_lifespan_evidence\": \"[Table 1] 'p-Coumaric acid | 200 | 100 | 74.00 | 2.86 | 67.35 | 2.42' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (74.00-58.00)/58.00*100=27.59%; mean (67.35-54.64)/54.64*100=23.26%. Text: 'mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p-coumaric acid (median = 74 days)'.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"100 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); quercetin dissolved in DMSO, compared to Control-DMSO\", \"mean_lifespan_change_percent\": \"19.01\", \"median_lifespan_change_percent\": \"24.14\", \"average_lifespan_evidence\": \"[Table 1] 'Quercetin | 100 | 100 | 72.00 | 2.73 | 65.03 | 2.35' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (72.00-58.00)/58.00*100=24.14%; mean (65.03-54.64)/54.64*100=19.01%. Text: 'followed by 100 ppm quercetin, 50 ppm p-coumaric acid... controls... in decreasing order (median = 72...days)'.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"200 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); quercetin dissolved in DMSO, compared to Control-DMSO\", \"mean_lifespan_change_percent\": \"20.88\", \"median_lifespan_change_percent\": \"18.97\", \"average_lifespan_evidence\": \"[Table 1] 'Quercetin | 200 | 100 | 69.00 | 2.69 | 66.05 | 2.37' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (69.00-58.00)/58.00*100=18.97%; mean (66.05-54.64)/54.64*100=20.88%.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Quercetin\", \"species\": \"Aedes albopictus\", \"strain\": \"Lab colony originally collected from Jacksonville, Florida (not otherwise named)\", \"dosage\": \"400 ppm\", \"sex\": \"Female\", \"condition\": \"Standard (10% sucrose ad libitum, females 1\\u20133 days old at start, 28\\u00b0C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); quercetin dissolved in DMSO, compared to Control-DMSO\", \"mean_lifespan_change_percent\": \"20.54\", \"median_lifespan_change_percent\": \"18.97\", \"average_lifespan_evidence\": \"[Table 1] 'Quercetin | 400 | 100 | 69.00 | 4.50 | 65.86 | 2.43' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (69.00-58.00)/58.00*100=18.97%; mean (65.86-54.64)/54.64*100=20.54%. Text: '200 and 400 ppm quercetin, controls, and caffeine in decreasing order (median = ...69, 60, 58, and 51 days, respectively)'.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); caffeine dissolved in deionized water, compared to Control-DI",
+   "mean_lifespan_change_percent": "-2.23",
+   "median_lifespan_change_percent": "-3.33",
+   "average_lifespan_evidence": "[Table 1] 'Caffeine | 50 | 100 | 58.00 | 2.49 | 54.70 | 1.79' vs 'Control-DI | 100 | 60.00 | 1.54 | 55.95 | 1.81'. Computed: median (58.00-60.00)/60.00*100=-3.33%; mean (54.70-55.95)/55.95*100=-2.23%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); caffeine dissolved in deionized water, compared to Control-DI",
+   "mean_lifespan_change_percent": "-6.88",
+   "median_lifespan_change_percent": "-11.67",
+   "average_lifespan_evidence": "[Table 1] 'Caffeine | 100 | 100 | 53.00 | 3.00 | 52.10 | 1.77' vs 'Control-DI | 100 | 60.00 | 1.54 | 55.95 | 1.81'. Computed: median (53.00-60.00)/60.00*100=-11.67%; mean (52.10-55.95)/55.95*100=-6.88%. Text: 'higher concentrations (100 ppm and 200 ppm) of caffeine significantly reduced female Ae. albopictus survival time'.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); caffeine dissolved in deionized water, compared to Control-DI",
+   "mean_lifespan_change_percent": "-8.62",
+   "median_lifespan_change_percent": "-15.00",
+   "average_lifespan_evidence": "[Table 1] 'Caffeine | 200 | 100 | 51.00 | 2.73 | 51.13 | 1.61' vs 'Control-DI | 100 | 60.00 | 1.54 | 55.95 | 1.81'. Computed: median (51.00-60.00)/60.00*100=-15.00%; mean (51.13-55.95)/55.95*100=-8.62%. Text: 'higher concentrations (100 ppm and 200 ppm) of caffeine significantly reduced female Ae. albopictus survival time'.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); p-coumaric acid dissolved in DMSO, compared to Control-DMSO",
+   "mean_lifespan_change_percent": "12.98",
+   "median_lifespan_change_percent": "20.69",
+   "average_lifespan_evidence": "[Table 1] 'p-Coumaric acid | 50 | 100 | 70.00 | 1.25 | 61.73 | 2.32' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (70.00-58.00)/58.00*100=20.69%; mean (61.73-54.64)/54.64*100=12.98%. Text: 'mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p-coumaric acid... followed by...50 ppm p-coumaric acid...'.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); p-coumaric acid dissolved in DMSO, compared to Control-DMSO",
+   "mean_lifespan_change_percent": "20.39",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] 'p-Coumaric acid | 100 | 100 | 74.00 | 2.50 | 65.78 | 2.39' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (74.00-58.00)/58.00*100=27.59%; mean (65.78-54.64)/54.64*100=20.39%. Text: 'mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p-coumaric acid (median = 74 days)'.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); p-coumaric acid dissolved in DMSO, compared to Control-DMSO",
+   "mean_lifespan_change_percent": "23.26",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] 'p-Coumaric acid | 200 | 100 | 74.00 | 2.86 | 67.35 | 2.42' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (74.00-58.00)/58.00*100=27.59%; mean (67.35-54.64)/54.64*100=23.26%. Text: 'mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p-coumaric acid (median = 74 days)'.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); quercetin dissolved in DMSO, compared to Control-DMSO",
+   "mean_lifespan_change_percent": "19.01",
+   "median_lifespan_change_percent": "24.14",
+   "average_lifespan_evidence": "[Table 1] 'Quercetin | 100 | 100 | 72.00 | 2.73 | 65.03 | 2.35' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (72.00-58.00)/58.00*100=24.14%; mean (65.03-54.64)/54.64*100=19.01%. Text: 'followed by 100 ppm quercetin, 50 ppm p-coumaric acid... controls... in decreasing order (median = 72...days)'.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); quercetin dissolved in DMSO, compared to Control-DMSO",
+   "mean_lifespan_change_percent": "20.88",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] 'Quercetin | 200 | 100 | 69.00 | 2.69 | 66.05 | 2.37' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (69.00-58.00)/58.00*100=18.97%; mean (66.05-54.64)/54.64*100=20.88%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Lab colony originally collected from Jacksonville, Florida (not otherwise named)",
+   "dosage": "400 ppm",
+   "sex": "Female",
+   "condition": "Standard (10% sucrose ad libitum, females 1–3 days old at start, 28°C/80% RH/16:8 LD, 25 mosquitoes/cage x4 replicates, censored at day 100); quercetin dissolved in DMSO, compared to Control-DMSO",
+   "mean_lifespan_change_percent": "20.54",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] 'Quercetin | 400 | 100 | 69.00 | 4.50 | 65.86 | 2.43' vs 'Control-DMSO | 100 | 58.00 | 1.67 | 54.64 | 1.93'. Computed: median (69.00-58.00)/58.00*100=18.97%; mean (65.86-54.64)/54.64*100=20.54%. Text: '200 and 400 ppm quercetin, controls, and caffeine in decreasing order (median = ...69, 60, 58, and 51 days, respectively)'.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

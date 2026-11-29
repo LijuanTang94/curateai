@@ -1,0 +1,415 @@
+{
+ "pmcid": "PMC3651519",
+ "fed_pmcid": "PMC3663447",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 61171,
+ "truncated": false,
+ "prompt_tokens": 63495,
+ "seconds": 407.9,
+ "output_tokens": 30167,
+ "cost_usd": 0.48797939999999995,
+ "json_complete": true,
+ "n_rows_raw": 21,
+ "verification": {
+  "rows_checked": 21,
+  "rows_failed": 16,
+  "problems": [
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.45776359999999994,
+  "retry_rows_returned": 16,
+  "rows_still_failing": 16
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Carbenicillin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"30 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Full-life treatment with heat-killed OP50 bacteria; used as antibiotic (bacterial cell-wall-targeting) control compared to vehicle in the doxycycline full-life experiment (Fig. 5a)\", \"mean_lifespan_change_percent\": \"-12.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] Computed from rows: \\\"carbenicillin 30g/ml * | 15,9 \\u00b1 0,43 | | | | 130(2)\\\" and \\\"vehicle | 18,1 \\u00b1 1,027 | +13,8 | 0,03 | | 35(1)\\\": (15.9-18.1)/18.1*100 = -12.2%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Doxycycline\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"30 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Full-life treatment with heat-killed OP50 bacteria; compared to carbenicillin 30 \\u03bcg/mL control (Fig. 5a); also significant vs vehicle (p=0.001)\", \"mean_lifespan_change_percent\": \"36.5\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"doxycycline 30g/ml * | 21,7 \\u00b1 0,68 | + 36,5 | <10-3 | 0,001 d | 78 (2)\\\" (d = versus vehicle); control row \\\"carbenicillin 30g/ml * | 15,9 \\u00b1 0,43 | 130(2)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Carbenicillin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"30 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Full-life treatment; reference control cohort for the doxycycline dose-response experiment (Fig. 5b), distinct replicate from the Fig. 5a cohort\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Doxycycline\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"6 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Full-life treatment, dose-response experiment (Fig. 5b); compared to carbenicillin 30 \\u03bcg/mL control\", \"mean_lifespan_change_percent\": \"12.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"doxycycline 6g/ml * | 20,3 \\u00b1 0,81 | + 12,1 | 0,03 | | 42 (1)\\\"; control \\\"carbenicillin 30g/ml * | 18.1 \\u00b1 0,78 | 38 (1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Doxycycline\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"30 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Full-life treatment, dose-response experiment (Fig. 5b), separate replicate from the Fig. 5a cohort; compared to carbenicillin 30 \\u03bcg/mL control\", \"mean_lifespan_change_percent\": \"25.4\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"doxycycline 30g/ml * | 22,7 \\u00b1 0,72 | + 25,4 | 0,005 | | 28 (1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Doxycycline\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"60 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Full-life treatment, dose-response experiment (Fig. 5b); caused developmental delay similar to mrps-5 RNAi; compared to carbenicillin 30 \\u03bcg/mL control\", \"mean_lifespan_change_percent\": \"23.7\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"doxycycline 60g/ml * | 22,4 \\u00b1 1,09 | + 23,7 | 0,0002 | | 29 (1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Carbenicillin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"6 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Reference control cohort for larval-only doxycycline/chloramphenicol treatment (Fig. 5f-k)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Doxycycline\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"6 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Treatment restricted to larval development only (Fig. 5f-h); compared to carbenicillin 6 \\u03bcg/mL control\", \"mean_lifespan_change_percent\": \"17.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"doxycycline 6g/ml | 26,7 \\u00b1 1,22 | + 17,6 | 0,01 | | 27(1)\\\"; control \\\"carbenicillin 6g/ml | 22,7 \\u00b1 0,94 | 31(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Chloramphenicol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"100 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Treatment restricted to larval development only (Fig. 5i-k); compared to carbenicillin 6 \\u03bcg/mL control\", \"mean_lifespan_change_percent\": \"15.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"chloramphenicol 100g/ml | 26,3 \\u00b1 0,95 | + 15,8 | 0,008 | | 37(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Ethidium bromide\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"5 \\u03bcg/mL\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard full-life treatment, low concentration inhibiting mtDNA transcription; compared to water control\", \"mean_lifespan_change_percent\": \"30.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"water | 16,6 \\u00b1 0,79 | 45(1)\\\" and \\\"ethidium bromide 5g/ml | 21,6 \\u00b1 0,92 | + 30,1 | <10-3 | | 36(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"1 nM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard full-life treatment (Fig. 6a); compared to water control\", \"mean_lifespan_change_percent\": \"16.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"water | 21,9 \\u00b1 0,49 | 136(2)\\\" and \\\"rapamycin 1nM | 25,3 \\u00b1 0,46 | +16,2 | <10-3 | | 109(2)\\\"; matches text 'Rapamycin also increased mean worm lifespan (by 16%)'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2; empty-vector (control RNAi) background\", \"dosage\": \"1 nM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Separate cohort, part of ubl-5 epistasis experiment (Fig. 6b, Supplementary Fig. 9a); compared to water/empty-vector control\", \"mean_lifespan_change_percent\": \"15.5\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"water | ev | 19,4 \\u00b1 0,58 | 67(1)\\\" and \\\"rapa. 1nM | ev | 22,4 \\u00b1 0,63 | +15,5 | <10-3 | | 48(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2; ubl-5(RNAi) knockdown background\", \"dosage\": \"1 nM\", \"sex\": \"Hermaphrodite\", \"condition\": \"ubl-5 RNAi knockdown background; rapamycin's lifespan extension lost/reversed, demonstrating ubl-5-dependence (p<10-3 vs rapamycin in empty-vector background); compared to water/ubl-5(RNAi) control\", \"mean_lifespan_change_percent\": \"-10.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] control \\\"| ubl-5 | 18,1 \\u00b1 0,53 | -6,7 | 0,04 | | 59(1)\\\" and \\\"rapa. 1nM | ubl-5 | 17,3 \\u00b1 0,44 | -10,8 | 0,0009 | <10-3 e | 64(1)\\\" (e = versus rapa. 1nM empty vector)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"1 nM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Separate cohort, vehicle (no NAC) arm of the NAC-supplementation experiment (Supplementary Fig. 10d,f); compared to water/vehicle control\", \"mean_lifespan_change_percent\": \"20.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"water | vehicle | 17,9 \\u00b1 0,86 | 57(1)\\\" and \\\"rapa. 1nM | vehicle | 21,6 \\u00b1 0,78 | +20,6 | 0,01 | | 51(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"1 nM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Co-treated with 5 mM N-acetylcysteine (NAC) (Supplementary Fig. 10d,f); NAC did not suppress the rapamycin-induced lifespan extension; compared to water/vehicle control\", \"mean_lifespan_change_percent\": \"16.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"rapa. 1nM | NAC | 20,8 \\u00b1 0,84 | +16,2 | 0,05 | <10-3 h | 50(1)\\\" (h = versus water +NAC); control \\\"water | vehicle | 17,9 \\u00b1 0,86 | 57(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Resveratrol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Standard full-life treatment (Supplementary Fig. 9b); compared to DMSO control\", \"mean_lifespan_change_percent\": \"11.3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"DMSO | 22,9 \\u00b1 0,70 | 56(1)\\\" and \\\"resveratrol 100M | 25,5 \\u00b1 0,71 | +11,3 | 0,0001 | | 47(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Resveratrol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2; empty-vector (control RNAi) background\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Separate cohort, part of ubl-5 epistasis experiment (Supplementary Fig. 9b-c); compared to DMSO/empty-vector control\", \"mean_lifespan_change_percent\": \"11.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"DMSO | ev | 21,1 \\u00b1 0,75 | 49(1)\\\" and \\\"resv. 100M | ev | 23,6 \\u00b1 0,72 | +11,8 | 0,008 | | 33(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Resveratrol\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2; ubl-5(RNAi) knockdown background\", \"dosage\": \"100 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"ubl-5 RNAi knockdown background; resveratrol's lifespan extension lost (not significant, p=0.07; also p<10-3 vs resveratrol in empty-vector background, confirming ubl-5-dependence); compared to DMSO/ubl-5(RNAi) control\", \"mean_lifespan_change_percent\": \"-2.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] control \\\"| ubl-5 | 19,3 \\u00b1 0,54 | -8,5 | 0,01 | | 48(1)\\\" and \\\"resv. 100M | ubl-5 | 20,5 \\u00b1 0,46 | -2,8 | 0,07 | <10-3 f | 56(1)\\\" (f = versus resv. 100\\u00b5M empty vector)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"N-acetylcysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2; empty-vector (control RNAi) background\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Paired with the mrps-5 RNAi/NAC experiment (Supplementary Fig. 10c,e); compared to empty-vector/vehicle control\", \"mean_lifespan_change_percent\": \"-7.7\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"empty vector | vehicle | 24,7 \\u00b1 0,54 | 57(1)\\\" and \\\"| NAC | 22,8 \\u00b1 0,65 | -7,7 | 0,1 | | 71(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"N-acetylcysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2 (wild type)\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"Paired with the rapamycin/NAC experiment (Supplementary Fig. 10d,f); compared to water/vehicle control\", \"mean_lifespan_change_percent\": \"-5.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] \\\"water | vehicle | 17,9 \\u00b1 0,86 | 57(1)\\\" and \\\"| NAC | 16,9 \\u00b1 0,63 | -5,6 | 0,1 | | 54(1)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"N-acetylcysteine (NAC)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"Bristol N2; mrps-5(RNAi) knockdown background\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"mrps-5 RNAi knockdown background (Supplementary Fig. 10c,e); NAC did not abrogate or suppress the mrps-5 RNAi-induced lifespan extension; compared to mrps-5(RNAi)/vehicle control\", \"mean_lifespan_change_percent\": \"2.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Table 2] Computed from \\\"mrps-5 | vehicle | 32,4 \\u00b1 0,77 | +31,2 | <10-3 | | 54(1)\\\" and \\\"| NAC | 33,1 \\u00b1 0,79 | +34,0 | <10-3 | <10-3 g | 55(1)\\\" (g = versus empty vector +NAC): (33.1-32.4)/32.4*100 = 2.2%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Carbenicillin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "30 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment with heat-killed OP50 bacteria; used as antibiotic (bacterial cell-wall-targeting) control compared to vehicle in the doxycycline full-life experiment (Fig. 5a)",
+   "mean_lifespan_change_percent": "-12.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] Computed from rows: \"carbenicillin 30g/ml * | 15,9 ± 0,43 | | | | 130(2)\" and \"vehicle | 18,1 ± 1,027 | +13,8 | 0,03 | | 35(1)\": (15.9-18.1)/18.1*100 = -12.2%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "30 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment with heat-killed OP50 bacteria; compared to carbenicillin 30 μg/mL control (Fig. 5a); also significant vs vehicle (p=0.001)",
+   "mean_lifespan_change_percent": "36.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"doxycycline 30g/ml * | doxycycline 30g/ml * | 21,7  0,68 | + 36,5 | <10-3 | 0,001 d | 78 (2)\" (d = versus vehicle); control \"carbenicillin 30g/ml * | carbenicillin 30g/ml * | 15,9  0,43 |  |  |  | 130 (2)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Carbenicillin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "30 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment; reference control cohort for the doxycycline dose-response experiment (Fig. 5b), distinct replicate from the Fig. 5a cohort",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "6 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment, dose-response experiment (Fig. 5b); compared to carbenicillin 30 μg/mL control",
+   "mean_lifespan_change_percent": "12.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"doxycycline 6g/ml * | doxycycline 6g/ml * | 20,3  0,81 | + 12,1 | 0,03 |  | 42 (1)\"; control \"carbenicillin 30g/ml * | carbenicillin 30g/ml * | 18.1  0,78 |  |  |  | 38 (1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "30 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment, dose-response experiment (Fig. 5b), separate replicate from the Fig. 5a cohort; compared to carbenicillin 30 μg/mL control",
+   "mean_lifespan_change_percent": "25.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"doxycycline 30g/ml * | doxycycline 30g/ml * | 22,7  0,72 | + 25,4 | 0,005 |  | 28 (1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "60 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment, dose-response experiment (Fig. 5b); caused developmental delay similar to mrps-5 RNAi; compared to carbenicillin 30 μg/mL control",
+   "mean_lifespan_change_percent": "23.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"doxycycline 60g/ml * | doxycycline 60g/ml * | 22,4  1,09 | + 23,7 | 0,0002 |  | 29 (1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Carbenicillin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "6 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Reference control cohort for larval-only doxycycline/chloramphenicol treatment (Fig. 5f-k)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "6 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Treatment restricted to larval development only (Fig. 5f-h); compared to carbenicillin 6 μg/mL control",
+   "mean_lifespan_change_percent": "17.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"doxycycline 6g/ml | doxycycline 6g/ml | 26,7  1,22 | + 17,6 | 0,01 |  | 27(1)\"; control \"carbenicillin 6g/ml | carbenicillin 6g/ml | 22,7  0,94 |  |  |  | 31(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Chloramphenicol",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "100 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Treatment restricted to larval development only (Fig. 5i-k); compared to carbenicillin 6 μg/mL control",
+   "mean_lifespan_change_percent": "15.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"chloramphenicol 100g/ml | chloramphenicol 100g/ml | 26,3  0,95 | + 15,8 | 0,008 |  | 37(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Ethidium bromide",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "5 μg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Standard full-life treatment, low concentration inhibiting mtDNA transcription; compared to water control",
+   "mean_lifespan_change_percent": "30.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"water | water | 16,6  0,79 |  |  |  | 45(1)\" and \"ethidium bromide 5g/ml | ethidium bromide 5g/ml | 21,6  0,92 | + 30,1 | <10-3 |  | 36(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard full-life treatment (Fig. 6a); compared to water control",
+   "mean_lifespan_change_percent": "16.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"water | water | 21,9  0,49 |  |  |  | 136(2)\" and \"rapamycin 1nM | rapamycin 1nM | 25,3  0,46 | +16,2 | <10-3 |  | 109(2)\"; matches text 'Rapamycin also increased mean worm lifespan (by 16%)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2; empty-vector (control RNAi) background",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "Separate cohort, part of ubl-5 epistasis experiment (Fig. 6b, Supplementary Fig. 9a); compared to water/empty-vector control",
+   "mean_lifespan_change_percent": "15.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"water | ev | 19,4 ± 0,58 | 67(1)\" and \"rapa. 1nM | ev | 22,4 ± 0,63 | +15,5 | <10-3 | | 48(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2; ubl-5(RNAi) knockdown background",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "ubl-5 RNAi knockdown background; rapamycin's lifespan extension lost/reversed, demonstrating ubl-5-dependence (p<10-3 vs rapamycin in empty-vector background); compared to water/ubl-5(RNAi) control",
+   "mean_lifespan_change_percent": "-10.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] control \"|  | ubl-5 | 18,1  0,53 | -6,7 | 0,04 |  | 59(1)\" and \"|  | ubl-5 | 17,3  0,44 | -10,8 | 0,0009 | <10-3 e | 64(1)\" under the \"rapa. 1nM\" row heading (e = versus rapa. 1nM empty vector); empty-vector arms \"water | ev | 19,4  0,58 |  |  |  | 67(1)\" and \"rapa. 1nM | ev | 22,4  0,63 | +15,5 | <10-3 |  | 48(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "Separate cohort, vehicle (no NAC) arm of the NAC-supplementation experiment (Supplementary Fig. 10d,f); compared to water/vehicle control",
+   "mean_lifespan_change_percent": "20.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"water | vehicle | 17,9  0,86 |  |  |  | 57(1)\" and \"rapa. 1nM | vehicle | 21,6  0,78 | +20,6 | 0,01 |  | 51(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "Co-treated with 5 mM N-acetylcysteine (NAC) (Supplementary Fig. 10d,f); NAC did not suppress the rapamycin-induced lifespan extension; compared to water/vehicle control",
+   "mean_lifespan_change_percent": "16.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"|  | NAC | 20,8  0,84 | +16,2 | 0,05 | <10-3 h | 50(1)\" listed under the \"rapa. 1nM\" row heading (h = versus water +NAC); control \"water | vehicle | 17,9  0,86 |  |  |  | 57(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard full-life treatment (Supplementary Fig. 9b); compared to DMSO control",
+   "mean_lifespan_change_percent": "11.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"DMSO | DMSO | 22,9  0,70 |  |  |  | 56(1)\" and \"resveratrol 100M | resveratrol 100M | 25,5  0,71 | +11,3 | 0,0001 |  | 47(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2; empty-vector (control RNAi) background",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Separate cohort, part of ubl-5 epistasis experiment (Supplementary Fig. 9b-c); compared to DMSO/empty-vector control",
+   "mean_lifespan_change_percent": "11.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"DMSO | ev | 21,1  0,75 |  |  |  | 49(1)\" and \"resv. 100M | ev | 23,6  0,72 | +11,8 | 0,008 |  | 33(1)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2; ubl-5(RNAi) knockdown background",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "ubl-5 RNAi knockdown background; resveratrol's lifespan extension lost (not significant, p=0.07; also p<10-3 vs resveratrol in empty-vector background, confirming ubl-5-dependence); compared to DMSO/ubl-5(RNAi) control",
+   "mean_lifespan_change_percent": "-2.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] control \"|  | ubl-5 | 19,3  0,54 | -8,5 | 0,01 |  | 48(1)\" and \"|  | ubl-5 | 20,5  0,46 | -2,8 | 0,07 | <10-3 f | 56(1)\" listed under the \"resv. 100M\" row heading (f = versus resv. 100µM empty vector)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "N-acetylcysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2; empty-vector (control RNAi) background",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Paired with the mrps-5 RNAi/NAC experiment (Supplementary Fig. 10c,e); compared to empty-vector/vehicle control",
+   "mean_lifespan_change_percent": "-7.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"empty vector | vehicle | 24,7  0,54 |  |  |  | 57(1)\" and \"|  | NAC | 22,8  0,65 | -7,7 | 0,1 |  | 71(1)\" listed under the \"empty vector\" row heading",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "N-acetylcysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "Paired with the rapamycin/NAC experiment (Supplementary Fig. 10d,f); compared to water/vehicle control",
+   "mean_lifespan_change_percent": "-5.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] \"water | vehicle | 17,9  0,86 |  |  |  | 57(1)\" and \"|  | NAC | 16,9  0,63 | -5,6 | 0,1 |  | 54(1)\" listed under the \"water\" row heading",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "N-acetylcysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2; mrps-5(RNAi) knockdown background",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "mrps-5 RNAi knockdown background (Supplementary Fig. 10c,e); NAC did not abrogate or suppress the mrps-5 RNAi-induced lifespan extension; compared to mrps-5(RNAi)/vehicle control",
+   "mean_lifespan_change_percent": "2.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary Table 2] Computed from \"mrps-5 | vehicle | 32,4 ± 0,77 | +31,2 | <10-3 | | 54(1)\" and \"| NAC | 33,1 ± 0,79 | +34,0 | <10-3 | <10-3 g | 55(1)\" (g = versus empty vector +NAC): (33.1-32.4)/32.4*100 = 2.2%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

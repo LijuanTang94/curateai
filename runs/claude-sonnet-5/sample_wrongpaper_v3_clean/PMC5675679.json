@@ -1,0 +1,162 @@
+{
+ "pmcid": "PMC5675679",
+ "fed_pmcid": "PMC5766080",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 132386,
+ "truncated": false,
+ "prompt_tokens": 249225,
+ "seconds": 322.3,
+ "output_tokens": 20431,
+ "cost_usd": 0.6921198,
+ "json_complete": true,
+ "n_rows_raw": 9,
+ "verification": {
+  "rows_checked": 9,
+  "rows_failed": 3,
+  "problems": [
+   [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ],
+   [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ],
+   [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  ],
+  "retry_cost_usd": 0.5639714,
+  "retry_rows_returned": 3,
+  "rows_still_failing": 0
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Torin1\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"0.5 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"Once-mated females (separated from males 3 days post-eclosion); first (dose-response) experiment; fed live yeast paste with Torin1/DMSO carrier on agar base, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"27.27\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of Torin1 (0\\u201310\\u03bcM) on once-mated female survival, fecundity and fertility > Survival] \\\"Females held on the carrier (dimethyl sulfoxide, DMSO) control diet had a mean lifespan of 22 days. This increased with the amount of Torin1 added to the diet to a mean of 28 days (0.5 \\u03bcM Torin1)...\\\" Computed: (28-22)/22*100=27.27%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Torin1\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"Once-mated females (separated from males 3 days post-eclosion); first (dose-response) experiment; fed live yeast paste with Torin1/DMSO carrier on agar base, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"36.36\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of Torin1 (0\\u201310\\u03bcM) on once-mated female survival, fecundity and fertility > Survival] \\\"...a mean of 28 days (0.5 \\u03bcM Torin1), 30 days (1 \\u03bcM Torin1), 33 days (5 \\u03bcM Torin1) and 35 days (10 \\u03bcM Torin1).\\\" Control=22 days. Computed: (30-22)/22*100=36.36%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Torin1\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"5 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"Once-mated females (separated from males 3 days post-eclosion); first (dose-response) experiment; fed live yeast paste with Torin1/DMSO carrier on agar base, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"50\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of Torin1 (0\\u201310\\u03bcM) on once-mated female survival, fecundity and fertility > Survival] \\\"...33 days (5 \\u03bcM Torin1)...\\\" Control=22 days. Computed: (33-22)/22*100=50%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Torin1\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"Once-mated females (separated from males 3 days post-eclosion); first (dose-response) experiment; fed live yeast paste with Torin1/DMSO carrier on agar base, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"59.09\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > Effect of Torin1 (0\\u201310\\u03bcM) on once-mated female survival, fecundity and fertility > Survival] \\\"Hence the greatest extension of lifespan (of 13 days, ~60% extension over the control) was observed between the control females and those held on the 10 \\u03bcM Torin1 diet.\\\" Control=22, 10\\u03bcM=35. Computed: (35-22)/22*100=59.09% (paper states ~60%)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Torin1\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"Once-mated females (collected from mixed-sex cultures 3 days post-eclosion, weekly CO2 anaesthesia); second experiment (single-dose comparison also including continually-mated females and once-mated males)\", \"mean_lifespan_change_percent\": \"0.50\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file pone.0190105.s005.xls, sheet Longevity_females&males] Computed from raw individual longevity values: Once-mated female Control (n=40, C1-C40): sum=794, mean=19.85 days; Once-mated female 1\\u00b5M Torin1 (n=40, T1-T40): sum=798, mean=19.95 days. Computed: (19.95-19.85)/19.85*100=0.50%. Consistent with text: \\\"...not in the once-mated females as observed in the first experiment.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Torin1\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"Continually-mated females (males replaced with fresh 4-day-old males every 7 days); second experiment (single-dose comparison also including once-mated females and once-mated males)\", \"mean_lifespan_change_percent\": \"8.00\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file pone.0190105.s005.xls, sheet Longevity_females&males] Computed from raw individual longevity values: Continually-mated female Control (n=40, E1-E40): sum=713, mean=17.825 days; Continually-mated female 1\\u00b5M Torin1 (n=40, X1-X40): sum=770, mean=19.25 days. Computed: (19.25-17.825)/17.825*100=8.00%. Text: \\\"This effect derived from lifespan extension in continually-mated females and in once-mated males...\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Torin1\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Male\", \"condition\": \"Once-mated males (collected from mixed-sex cultures 3 days post-eclosion, weekly CO2 anaesthesia); second experiment (single-dose comparison also including once- and continually-mated females); survival only recorded\", \"mean_lifespan_change_percent\": \"5.16\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file pone.0190105.s005.xls, sheet Longevity_females&males] Computed from raw individual longevity values: Once-mated male Control (n=40, M1-M40): sum=852, mean=21.3 days; Once-mated male 1\\u00b5M Torin1 (n=40, L1-L40): sum=896, mean=22.4 days. Computed: (22.4-21.3)/21.3*100=5.16%. Text: \\\"This effect derived from lifespan extension in continually-mated females and in once-mated males...\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"DMSO (dimethyl sulfoxide)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type), presumed (same rearing protocol as main experiments)\", \"dosage\": \"1 \\u03bcL DMSO (in live yeast paste droplet)\", \"sex\": \"Female\", \"condition\": \"Once-mated females; pilot experiment testing carrier (DMSO) toxicity per se on lifespan, compared to 0 \\u03bcL DMSO control; agar vial + yeast droplet\", \"mean_lifespan_change_percent\": \"11.14\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file pone.0190105.s003.pdf, S3 Methods] \\\"There were no significant differences in once mated female survivorship in the 0, 1 and 5 \\u00b5L treatments (mean survival 36.8, 40.9, 33.7, respectively; Log Rank tests, all pairwise comparisons p > 0.05; S3 Fig).\\\" Computed: (40.9-36.8)/36.8*100=11.14%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"DMSO (dimethyl sulfoxide)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Dahomey (wild-type), presumed (same rearing protocol as main experiments)\", \"dosage\": \"5 \\u03bcL DMSO (in live yeast paste droplet)\", \"sex\": \"Female\", \"condition\": \"Once-mated females; pilot experiment testing carrier (DMSO) toxicity per se on lifespan, compared to 0 \\u03bcL DMSO control; agar vial + yeast droplet (this dose matches the carrier amount used in the main Torin1 experiments)\", \"mean_lifespan_change_percent\": \"-8.42\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file pone.0190105.s003.pdf, S3 Methods] \\\"There were no significant differences in once mated female survivorship in the 0, 1 and 5 \\u00b5L treatments (mean survival 36.8, 40.9, 33.7, respectively; Log Rank tests, all pairwise comparisons p > 0.05; S3 Fig).\\\" Computed: (33.7-36.8)/36.8*100=-8.42%\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.5 μM",
+   "sex": "Female",
+   "condition": "Once-mated females (separated from males 3 days post-eclosion); first (dose-response) experiment; fed live yeast paste with Torin1/DMSO carrier on agar base, 25°C",
+   "mean_lifespan_change_percent": "27.27",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival, fecundity and fertility > Survival] \"Females held on the carrier (dimethyl sulfoxide, DMSO) control diet had a mean lifespan of 22 days. This increased with the amount of Torin1 added to the diet to a mean of 28 days (0.5 μM Torin1)...\" Computed: (28-22)/22*100=27.27%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 μM",
+   "sex": "Female",
+   "condition": "Once-mated females (separated from males 3 days post-eclosion); first (dose-response) experiment; fed live yeast paste with Torin1/DMSO carrier on agar base, 25°C",
+   "mean_lifespan_change_percent": "36.36",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival, fecundity and fertility > Survival] \"...a mean of 28 days (0.5 μM Torin1), 30 days (1 μM Torin1), 33 days (5 μM Torin1) and 35 days (10 μM Torin1).\" Control=22 days. Computed: (30-22)/22*100=36.36%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "5 μM",
+   "sex": "Female",
+   "condition": "Once-mated females (separated from males 3 days post-eclosion); first (dose-response) experiment; fed live yeast paste with Torin1/DMSO carrier on agar base, 25°C",
+   "mean_lifespan_change_percent": "50",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival, fecundity and fertility > Survival] \"...33 days (5 μM Torin1)...\" Control=22 days. Computed: (33-22)/22*100=50%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "10 μM",
+   "sex": "Female",
+   "condition": "Once-mated females (separated from males 3 days post-eclosion); first (dose-response) experiment; fed live yeast paste with Torin1/DMSO carrier on agar base, 25°C",
+   "mean_lifespan_change_percent": "59.09",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival, fecundity and fertility > Survival] \"Hence the greatest extension of lifespan (of 13 days, ~60% extension over the control) was observed between the control females and those held on the 10 μM Torin1 diet.\" Control=22, 10μM=35. Computed: (35-22)/22*100=59.09% (paper states ~60%)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 μM",
+   "sex": "Female",
+   "condition": "Once-mated females (collected from mixed-sex cultures 3 days post-eclosion, weekly CO2 anaesthesia); second experiment (single-dose comparison also including continually-mated females and once-mated males)",
+   "mean_lifespan_change_percent": "0.50",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet Longevity_females&males, column 'Longevity (days)'] Once-mated female Control (identities C1-C40), longevity values in order: 19, 22, 22, 17, 19, 27, 22, 9, 21, 14, 17, 27, 18, 14, 20, 18, 17, 24, 14, 18, 22, 18, 21, 19, 23, 24, 16, 24, 20, 20, 22, 21, 24, 15, 21, 21, 23, 19, 22, 20 (sum=794, mean=19.85). Once-mated female 1µM torin1 (identities T1-T40), longevity values in order: 18, 27, 19, 24, 27, 20, 22, 27, 10, 7, 22, 22, 17, 21, 22, 17, 18, 14, 19, 20, 20, 23, 22, 21, 27, 14, 24, 19, 19, 20, 17, 21, 16, 17, 20, 21, 21, 23, 21, 19 (sum=798, mean=19.95). Computed: (19.95-19.85)/19.85*100=0.50%. Consistent with main text: \"This effect derived from lifespan extension in continually-mated females and in once-mated males, but not in the once-mated females as observed in the first experiment.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 μM",
+   "sex": "Female",
+   "condition": "Continually-mated females (males replaced with fresh 4-day-old males every 7 days); second experiment (single-dose comparison also including once-mated females and once-mated males)",
+   "mean_lifespan_change_percent": "8.00",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet Longevity_females&males, column 'Longevity (days)'] Continually mated female Control (identities E1-E40), longevity values in order: 27, 7, 15, 18, 14, 18, 19, 9, 24, 21, 16, 21, 19, 22, 14, 14, 14, 27, 20, 15, 20, 14, 16, 17, 20, 17, 21, 15, 22, 21, 14, 19, 17, 7, 14, 20, 19, 27, 17, 22 (sum=713, mean=17.825). Continually mated female 1µM torin1 (identities X1-X40), longevity values in order: 14, 16, 9, 25, 24, 16, 19, 21, 17, 17, 18, 20, 17, 18, 9, 21, 19, 16, 24, 16, 20, 27, 23, 17, 18, 21, 22, 20, 25, 18, 22, 23, 17, 20, 17, 24, 17, 21, 23, 19 (sum=770, mean=19.25). Computed: (19.25-17.825)/17.825*100=8.00%. Consistent with main text: \"This effect derived from lifespan extension in continually-mated females and in once-mated males, but not in the once-mated females as observed in the first experiment.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 μM",
+   "sex": "Male",
+   "condition": "Once-mated males (collected from mixed-sex cultures 3 days post-eclosion, weekly CO2 anaesthesia); second experiment (single-dose comparison also including once- and continually-mated females); survival only recorded",
+   "mean_lifespan_change_percent": "5.16",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet Longevity_females&males, column 'Longevity (days)'] Once-mated male Control (identities M1-M40), longevity values in order: 20, 19, 21, 25, 25, 17, 25, 17, 21, 19, 18, 20, 25, 20, 20, 19, 8, 20, 23, 21, 25, 24, 26, 22, 21, 19, 24, 25, 22, 27, 18, 23, 24, 21, 21, 21, 23, 19, 22, 22 (sum=852, mean=21.3). Once-mated male 1µM torin1 (identities L1-L40), longevity values in order: 27, 21, 22, 21, 19, 25, 27, 20, 27, 21, 20, 26, 18, 22, 20, 22, 26, 22, 21, 19, 22, 21, 26, 22, 22, 22, 27, 25, 23, 23, 24, 19, 20, 18, 25, 20, 24, 27, 21, 19 (sum=896, mean=22.4). Computed: (22.4-21.3)/21.3*100=5.16%. Consistent with main text: \"This effect derived from lifespan extension in continually-mated females and in once-mated males, but not in the once-mated females as observed in the first experiment.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "DMSO (dimethyl sulfoxide)",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type), presumed (same rearing protocol as main experiments)",
+   "dosage": "1 μL DMSO (in live yeast paste droplet)",
+   "sex": "Female",
+   "condition": "Once-mated females; pilot experiment testing carrier (DMSO) toxicity per se on lifespan, compared to 0 μL DMSO control; agar vial + yeast droplet",
+   "mean_lifespan_change_percent": "11.14",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s003.pdf, S3 Methods] \"There were no significant differences in once mated female survivorship in the 0, 1 and 5 µL treatments (mean survival 36.8, 40.9, 33.7, respectively; Log Rank tests, all pairwise comparisons p > 0.05; S3 Fig).\" Computed: (40.9-36.8)/36.8*100=11.14%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "DMSO (dimethyl sulfoxide)",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type), presumed (same rearing protocol as main experiments)",
+   "dosage": "5 μL DMSO (in live yeast paste droplet)",
+   "sex": "Female",
+   "condition": "Once-mated females; pilot experiment testing carrier (DMSO) toxicity per se on lifespan, compared to 0 μL DMSO control; agar vial + yeast droplet (this dose matches the carrier amount used in the main Torin1 experiments)",
+   "mean_lifespan_change_percent": "-8.42",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s003.pdf, S3 Methods] \"There were no significant differences in once mated female survivorship in the 0, 1 and 5 µL treatments (mean survival 36.8, 40.9, 33.7, respectively; Log Rank tests, all pairwise comparisons p > 0.05; S3 Fig).\" Computed: (33.7-36.8)/36.8*100=-8.42%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "pmcid": "PMC4637296",
+ "fed_pmcid": "PMC4741552",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 29412,
+ "truncated": false,
+ "prompt_tokens": 46533,
+ "seconds": 43.3,
+ "output_tokens": 4193,
+ "cost_usd": 0.1603914,
+ "json_complete": true,
+ "n_rows_raw": 2,
+ "verification": {
+  "rows_checked": 2,
+  "rows_failed": 0,
+  "problems": []
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"EGCG (epigallocatechin-3-gallate; green tea extract >90% EGCG)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"W1118\", \"dosage\": \"10 mg/ml\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results / Figure 1a] \\\"The application of 10 mg/ml EGCG increased the mean lifespan (+ 3.3 days) and the 50% survival (+ 4.3 days) compared to control flies (Figure 1a).\\\" Only the absolute day differences are given; the control group's absolute mean/median lifespan values are not reported in the paper, so a percent change could not be computed.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"EGCG (epigallocatechin-3-gallate; green tea extract >90% EGCG)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"W1118\", \"dosage\": \"10 mg/ml\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "EGCG (epigallocatechin-3-gallate; green tea extract >90% EGCG)",
+   "species": "Drosophila melanogaster",
+   "strain": "W1118",
+   "dosage": "10 mg/ml",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results / Figure 1a] \"The application of 10 mg/ml EGCG increased the mean lifespan (+ 3.3 days) and the 50% survival (+ 4.3 days) compared to control flies (Figure 1a).\" Only the absolute day differences are given; the control group's absolute mean/median lifespan values are not reported in the paper, so a percent change could not be computed.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "EGCG (epigallocatechin-3-gallate; green tea extract >90% EGCG)",
+   "species": "Drosophila melanogaster",
+   "strain": "W1118",
+   "dosage": "10 mg/ml",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

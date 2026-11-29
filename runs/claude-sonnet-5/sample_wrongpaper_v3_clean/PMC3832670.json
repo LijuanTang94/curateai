@@ -1,0 +1,288 @@
+{
+ "pmcid": "PMC3832670",
+ "fed_pmcid": "PMC3922952",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 43821,
+ "truncated": false,
+ "prompt_tokens": 50856,
+ "seconds": 282.4,
+ "output_tokens": 17855,
+ "cost_usd": 0.3143034,
+ "json_complete": true,
+ "n_rows_raw": 15,
+ "verification": {
+  "rows_checked": 15,
+  "rows_failed": 9,
+  "problems": [
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.2812734,
+  "retry_rows_returned": 9,
+  "rows_still_failing": 9
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"2.5 mg/ml\", \"sex\": \"Female\", \"condition\": \"standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"6.8\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"-2.9\", \"maximum_lifespan_evidence\": \"[Table 1] Females: control max lifespan 61.3 \\u00b1 0.5 days; 2.5 mg/ml max lifespan 59.5 \\u00b1 0.7 days. Computed: (59.5-61.3)/61.3*100 = -2.9%\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5.0 mg/ml\", \"sex\": \"Female\", \"condition\": \"standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"13.6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"3.4\", \"maximum_lifespan_evidence\": \"[Table 1] Females: control max lifespan 61.3 \\u00b1 0.5 days; 5.0 mg/ml max lifespan 63.4 \\u00b1 0.6** days. Computed: (63.4-61.3)/61.3*100 = 3.4%\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"10.0 mg/ml\", \"sex\": \"Female\", \"condition\": \"standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"13.6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"3.9\", \"maximum_lifespan_evidence\": \"[Table 1] Females: control max lifespan 61.3 \\u00b1 0.5 days; 10.0 mg/ml max lifespan 63.7 \\u00b1 0.5** days. Computed: (63.7-61.3)/61.3*100 = 3.9%\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"30.0 mg/ml\", \"sex\": \"Female\", \"condition\": \"standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-9.1\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"-12.2\", \"maximum_lifespan_evidence\": \"[Table 1] Females: control max lifespan 61.3 \\u00b1 0.5 days; 30.0 mg/ml max lifespan 53.8 \\u00b1 0.4** days. Computed: (53.8-61.3)/61.3*100 = -12.2%\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"2.5 mg/ml\", \"sex\": \"Male\", \"condition\": \"standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"2.4\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"-6.0\", \"maximum_lifespan_evidence\": \"[Table 1] Males: control max lifespan 60.3 \\u00b1 0.6 days; 2.5 mg/ml max lifespan 56.7 \\u00b1 0.6 days. Computed: (56.7-60.3)/60.3*100 = -6.0%\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5.0 mg/ml\", \"sex\": \"Male\", \"condition\": \"standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"16.7\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"6.6\", \"maximum_lifespan_evidence\": \"[Table 1] Males: control max lifespan 60.3 \\u00b1 0.6 days; 5.0 mg/ml max lifespan 64.3 \\u00b1 0.5** days. Computed: (64.3-60.3)/60.3*100 = 6.6%\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"10.0 mg/ml\", \"sex\": \"Male\", \"condition\": \"standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"14.3\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"6.0\", \"maximum_lifespan_evidence\": \"[Table 1] Males: control max lifespan 60.3 \\u00b1 0.6 days; 10.0 mg/ml max lifespan 63.9 \\u00b1 0.4** days. Computed: (63.9-60.3)/60.3*100 = 6.0%\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"30.0 mg/ml\", \"sex\": \"Male\", \"condition\": \"standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25\\u00b0C\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-11.9\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"-16.4\", \"maximum_lifespan_evidence\": \"[Table 1] Males: control max lifespan 60.3 \\u00b1 0.6 days; 30.0 mg/ml max lifespan 50.4 \\u00b1 0.8** days. Computed: (50.4-60.3)/60.3*100 = -16.4%\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5 mg/ml\", \"sex\": \"Female\", \"condition\": \"mortality-cage dietary response assay; diet with protein-to-carbohydrate (P:C) ratio 0.011 (lowest-protein diet of the 8 tested)\", \"mean_lifespan_change_percent\": \"21\", \"average_lifespan_evidence\": \"[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \\\"Rhizome powder of R. rosea added to the diet at a concentration of 5 mg/ml extended mean lifespan by up to 11% to 15% on diets with P:C ratios of 0.044, 0.2, and 0.36, except the diet with 15% yeast and sucrose (15Y:15S), and up to 21% on the diet with P:C ratio 0.011 (Figure 9C).\\\"\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5 mg/ml\", \"sex\": \"Female\", \"condition\": \"mortality-cage dietary response assay; diet with P:C ratio 0.044\", \"mean_lifespan_change_percent\": \"11 to 15\", \"average_lifespan_evidence\": \"[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \\\"Rhizome powder of R. rosea added to the diet at a concentration of 5 mg/ml extended mean lifespan by up to 11% to 15% on diets with P:C ratios of 0.044, 0.2, and 0.36, except the diet with 15% yeast and sucrose (15Y:15S)...\\\"\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5 mg/ml\", \"sex\": \"Female\", \"condition\": \"mortality-cage dietary response assay; diet with P:C ratio 0.2\", \"mean_lifespan_change_percent\": \"11 to 15\", \"average_lifespan_evidence\": \"[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \\\"Rhizome powder of R. rosea added to the diet at a concentration of 5 mg/ml extended mean lifespan by up to 11% to 15% on diets with P:C ratios of 0.044, 0.2, and 0.36, except the diet with 15% yeast and sucrose (15Y:15S)...\\\"\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5 mg/ml\", \"sex\": \"Female\", \"condition\": \"mortality-cage dietary response assay; diet with P:C ratio 0.36 (not the 15Y:15S diet)\", \"mean_lifespan_change_percent\": \"11 to 15\", \"average_lifespan_evidence\": \"[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \\\"Rhizome powder of R. rosea added to the diet at a concentration of 5 mg/ml extended mean lifespan by up to 11% to 15% on diets with P:C ratios of 0.044, 0.2, and 0.36, except the diet with 15% yeast and sucrose (15Y:15S)...\\\"\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5 mg/ml\", \"sex\": \"Female\", \"condition\": \"mortality-cage dietary response assay; diet 15% yeast : 15% sucrose (15Y:15S), P:C ratio 0.36\", \"mean_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \\\"...there was no significant extension on the diets with P:C ratios 1 (less than 9%) and 0.36 (15Y:15S)...\\\"; also [Abstract] \\\"for the diet with 15% yeast and 15% sucrose there was no lifespan extension\\\"\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5 mg/ml\", \"sex\": \"Female\", \"condition\": \"mortality-cage dietary response assay; diet with P:C ratio 1\", \"mean_lifespan_change_percent\": \"<9\", \"average_lifespan_evidence\": \"[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \\\"However, there was no significant extension on the diets with P:C ratios 1 (less than 9%) and 0.36 (15Y:15S)...\\\"\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"R. rosea rhizome powder (Rhodiola rosea)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)\", \"dosage\": \"5 mg/ml\", \"sex\": \"Female\", \"condition\": \"mortality-cage dietary response assay; diet 5% yeast : 0.25% sucrose (5Y:0.25S), P:C ratio 1.5\", \"mean_lifespan_change_percent\": \"-10\", \"average_lifespan_evidence\": \"[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \\\"...while on the diet with a P:C ratio 1.5 (5Y:0.25S) R. rosea supplementation decreased lifespan by about 10%.\\\"\", \"median_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "2.5 mg/ml",
+   "sex": "Female",
+   "condition": "standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "6.8",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "-2.9",
+   "maximum_lifespan_evidence": "[Table 1] \"|  | 0 (control) | 44 |  | 61.3 ± 0.5 |\" and \"|  | 2.5 | 47 | +6.8 | 59.5 ± 0.7 |\". Computed: (59.5-61.3)/61.3*100 = -2.9%",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5.0 mg/ml",
+   "sex": "Female",
+   "condition": "standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "13.6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "3.4",
+   "maximum_lifespan_evidence": "[Table 1] \"|  | 0 (control) | 44 |  | 61.3 ± 0.5 |\" and \"|  | 5.0 | 50* | +13.6 | 63.4 ± 0.6** |\". Computed: (63.4-61.3)/61.3*100 = 3.4%",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "10.0 mg/ml",
+   "sex": "Female",
+   "condition": "standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "13.6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "3.9",
+   "maximum_lifespan_evidence": "[Table 1] \"|  | 0 (control) | 44 |  | 61.3 ± 0.5 |\" and \"|  | 10.0 | 50* | +13.6 | 63.7 ± 0.5** |\". Computed: (63.7-61.3)/61.3*100 = 3.9%",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "30.0 mg/ml",
+   "sex": "Female",
+   "condition": "standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-9.1",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "-12.2",
+   "maximum_lifespan_evidence": "[Table 1] \"|  | 0 (control) | 44 |  | 61.3 ± 0.5 |\" and \"|  | 30.0 | 40* | −9.1 | 53.8 ± 0.4** |\". Computed: (53.8-61.3)/61.3*100 = -12.2%",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "2.5 mg/ml",
+   "sex": "Male",
+   "condition": "standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "2.4",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "-6.0",
+   "maximum_lifespan_evidence": "[Table 1] \"|  | 0 (control) | 42 |  | 60.3 ± 0.6 |\" and \"|  | 2.5 | 43 | +2.4 | 56.7 ± 0.6 |\". Computed: (56.7-60.3)/60.3*100 = -6.0%",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5.0 mg/ml",
+   "sex": "Male",
+   "condition": "standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "16.7",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "6.6",
+   "maximum_lifespan_evidence": "[Table 1] \"|  | 0 (control) | 42 |  | 60.3 ± 0.6 |\" and \"|  | 5.0 | 49* | +16.7 | 64.3 ± 0.5** |\". Computed: (64.3-60.3)/60.3*100 = 6.6%",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "10.0 mg/ml",
+   "sex": "Male",
+   "condition": "standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "14.3",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "6.0",
+   "maximum_lifespan_evidence": "[Table 1] \"|  | 0 (control) | 42 |  | 60.3 ± 0.6 |\" and \"|  | 10.0 | 48* | +14.3 | 63.9 ± 0.4** |\". Computed: (63.9-60.3)/60.3*100 = 6.0%",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "30.0 mg/ml",
+   "sex": "Male",
+   "condition": "standard diet (5% yeast, 5% sucrose, ~6.25% carbohydrate/2.25% protein), vial lifespan assay, 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-11.9",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "-16.4",
+   "maximum_lifespan_evidence": "[Table 1] \"|  | 0 (control) | 42 |  | 60.3 ± 0.6 |\" and \"|  | 30.0 | 37* | −11.9 | 50.4 ± 0.8** |\". Computed: (50.4-60.3)/60.3*100 = -16.4%",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5 mg/ml",
+   "sex": "Female",
+   "condition": "mortality-cage dietary response assay; diet with protein-to-carbohydrate (P:C) ratio 0.011 (lowest-protein diet of the 8 tested)",
+   "mean_lifespan_change_percent": "21",
+   "average_lifespan_evidence": "[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \"Rhizome powder of R. rosea added to the diet at a concentration of 5 mg/ml extended mean lifespan by up to 11% to 15% on diets with P:C ratios of 0.044, 0.2, and 0.36, except the diet with 15% yeast and sucrose (15Y:15S), and up to 21% on the diet with P:C ratio 0.011 (Figure 9C).\"",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5 mg/ml",
+   "sex": "Female",
+   "condition": "mortality-cage dietary response assay; diet with P:C ratio 0.044",
+   "mean_lifespan_change_percent": "11 to 15",
+   "average_lifespan_evidence": "[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \"Rhizome powder of R. rosea added to the diet at a concentration of 5 mg/ml extended mean lifespan by up to 11% to 15% on diets with P:C ratios of 0.044, 0.2, and 0.36, except the diet with 15% yeast and sucrose (15Y:15S)...\"",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5 mg/ml",
+   "sex": "Female",
+   "condition": "mortality-cage dietary response assay; diet with P:C ratio 0.2",
+   "mean_lifespan_change_percent": "11 to 15",
+   "average_lifespan_evidence": "[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \"Rhizome powder of R. rosea added to the diet at a concentration of 5 mg/ml extended mean lifespan by up to 11% to 15% on diets with P:C ratios of 0.044, 0.2, and 0.36, except the diet with 15% yeast and sucrose (15Y:15S)...\"",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5 mg/ml",
+   "sex": "Female",
+   "condition": "mortality-cage dietary response assay; diet with P:C ratio 0.36 (not the 15Y:15S diet)",
+   "mean_lifespan_change_percent": "11 to 15",
+   "average_lifespan_evidence": "[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \"Rhizome powder of R. rosea added to the diet at a concentration of 5 mg/ml extended mean lifespan by up to 11% to 15% on diets with P:C ratios of 0.044, 0.2, and 0.36, except the diet with 15% yeast and sucrose (15Y:15S)...\"",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5 mg/ml",
+   "sex": "Female",
+   "condition": "mortality-cage dietary response assay; diet 15% yeast : 15% sucrose (15Y:15S), P:C ratio 0.36",
+   "mean_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \"...there was no significant extension on the diets with P:C ratios 1 (less than 9%) and 0.36 (15Y:15S)...\"; also [Abstract] \"for the diet with 15% yeast and 15% sucrose there was no lifespan extension\"",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5 mg/ml",
+   "sex": "Female",
+   "condition": "mortality-cage dietary response assay; diet with P:C ratio 1",
+   "mean_lifespan_change_percent": "<9",
+   "average_lifespan_evidence": "[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \"However, there was no significant extension on the diets with P:C ratios 1 (less than 9%) and 0.36 (15Y:15S)...\"",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "R. rosea rhizome powder (Rhodiola rosea)",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-caught 'IF' line (collected Ivano-Frankivsk, Western Ukraine, 2007; 20th+ generation)",
+   "dosage": "5 mg/ml",
+   "sex": "Female",
+   "condition": "mortality-cage dietary response assay; diet 5% yeast : 0.25% sucrose (5Y:0.25S), P:C ratio 1.5",
+   "mean_lifespan_change_percent": "-10",
+   "average_lifespan_evidence": "[Results and discussion > Effects of protein-to-carbohydrate ratio on the lifespan extension by Rhodiola] \"...while on the diet with a P:C ratio 1.5 (5Y:0.25S) R. rosea supplementation decreased lifespan by about 10%.\"",
+   "median_lifespan_change_percent": "not reported",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  }
+ ]
+}

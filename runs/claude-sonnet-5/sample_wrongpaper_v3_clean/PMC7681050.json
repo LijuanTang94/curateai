@@ -1,0 +1,391 @@
+{
+ "pmcid": "PMC7681050",
+ "fed_pmcid": "PMC7710304",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 46078,
+ "truncated": false,
+ "prompt_tokens": 118207,
+ "seconds": 284.9,
+ "output_tokens": 22070,
+ "cost_usd": 0.4316886,
+ "json_complete": true,
+ "n_rows_raw": 24,
+ "verification": {
+  "rows_checked": 24,
+  "rows_failed": 7,
+  "problems": [
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  ],
+  "retry_cost_usd": 0.29179140000000003,
+  "retry_rows_returned": 7,
+  "rows_still_failing": 7
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"180 ppm\", \"sex\": \"Male\", \"condition\": \"pooled across 3 test sites (TJL, UM, UT); treatment from 7 months of age until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"14\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"9\", \"maximum_lifespan_evidence\": \"[Results > Survival] \\\"For male mice, Cana increased median survival age by 14%... Age at the 90th percentile survival point was taken as a prespecified index of long-term (\\u201cmaximal\\u201d) survival, and this increased by 9% in the pooled male mice\\\"\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"180 ppm\", \"sex\": \"Male\", \"condition\": \"site-specific: The Jackson Laboratory (TJL); treatment from 7 months of age until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"15\", \"maximum_lifespan_evidence\": \"[Results > Survival] \\\"with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\\\" (median P-value per site reported as P<0.001 at TJL, no percent given for median)\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"180 ppm\", \"sex\": \"Male\", \"condition\": \"site-specific: University of Michigan (UM); treatment from 7 months of age until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"9\", \"maximum_lifespan_evidence\": \"[Results > Survival] \\\"with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\\\" (median P-value per site reported as P<0.001 at UM, no percent given for median)\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"180 ppm\", \"sex\": \"Male\", \"condition\": \"site-specific: University of Texas Health Science Center San Antonio (UT); treatment from 7 months of age until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"3\", \"maximum_lifespan_evidence\": \"[Results > Survival] \\\"with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\\\" (median P-value per site reported as P=0.06 at UT, no percent given for median)\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"180 ppm\", \"sex\": \"Female\", \"condition\": \"pooled across 3 test sites (TJL, UM, UT); treatment from 7 months of age until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"1\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"1 (not significant)\", \"maximum_lifespan_evidence\": \"[Results > Survival] \\\"the median survival age increased by only 1% (site-specific changes of 3%, 4%, and \\u20134%), and age at the 90th percentile survival was increased by 1% (NS).\\\"\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"180 ppm\", \"sex\": \"Female\", \"condition\": \"site-specific: The Jackson Laboratory (TJL); treatment from 7 months of age until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"180 ppm\", \"sex\": \"Female\", \"condition\": \"site-specific: University of Michigan (UM); treatment from 7 months of age until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"4\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"180 ppm\", \"sex\": \"Female\", \"condition\": \"site-specific: University of Texas Health Science Center San Antonio (UT); treatment from 7 months of age until death\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-4\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Acarbose\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"treatment started at 4 months of age (cited from ref. 15)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"22\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported (significant)\", \"maximum_lifespan_evidence\": \"[Introduction] \\\"Acarbose, started at 4 months of age, led to a 22% increase in median life span in UM-HET3 male mice... A test for effects on maximum life span (proportion alive at the 90th percentile) was significant in both sexes.\\\"\"}, {\"compound\": \"Acarbose\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"treatment started at 4 months of age (cited from ref. 15)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"5\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported (significant)\", \"maximum_lifespan_evidence\": \"[Introduction] \\\"a significant but much smaller 5% increase in female mice (15). A test for effects on maximum life span (proportion alive at the 90th percentile) was significant in both sexes.\\\"\"}, {\"compound\": \"Acarbose\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"treatment started at 16 months of age (cited from ref. 14)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (significant)\", \"average_lifespan_evidence\": \"[Introduction] \\\"When initiated at 16 months, acarbose leads to significant life span extension in male mice but a smaller effect in female mice (14).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Acarbose\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"treatment started at 16 months of age (cited from ref. 14)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (smaller effect than male)\", \"average_lifespan_evidence\": \"[Introduction] \\\"When initiated at 16 months, acarbose leads to significant life span extension in male mice but a smaller effect in female mice (14).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Aspirin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"original ITP study (cited from ref. 16)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (significant extension)\", \"average_lifespan_evidence\": \"[Introduction] \\\"a seventh agent, aspirin, produced significant life span extension in male mice (16)\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Aspirin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"2 higher doses (values not reported)\", \"sex\": \"Unknown\", \"condition\": \"follow-up study, unpublished data\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (no benefit)\", \"average_lifespan_evidence\": \"[Introduction] \\\"but failed to show a benefit at 2 higher doses in a follow-up study (unpublished data).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Nordihydroguaiaretic acid (NDGA)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"ITP study, replicated in independent study (cited refs 14-16)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"up to 12\", \"average_lifespan_evidence\": \"[Discussion] \\\"NDGA, an antioxidant with antiinflammatory properties, led to male-specific life span increase of up to 12% (P = 0.006 by log-rank test)\\\"\", \"maximum_lifespan_change_percent\": \"not reported (no significant increase)\", \"maximum_lifespan_evidence\": \"[Discussion] \\\"although without a significant increase in maximal life span\\\"\"}, {\"compound\": \"Protandim\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"cited from ref. 14\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (increased)\", \"average_lifespan_evidence\": \"[Discussion] \\\"Protandim, a mixture of botanical extracts known to activate the Nrf2 stress-response pathway, also led to increased life span in male mice only (14).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Glycine\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"pooled across 3 ITP test sites (cited from ref. 17)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"less than 5\", \"average_lifespan_evidence\": \"[Discussion] \\\"the amino acid glycine, produced significant life span extension in both male and female mice, and the effect, though seen at each of the 3 ITP test sites, was quite small, yielding less than a 5% increase in median longevity (17).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Glycine\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"pooled across 3 ITP test sites (cited from ref. 17)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"less than 5\", \"average_lifespan_evidence\": \"[Discussion] \\\"the amino acid glycine, produced significant life span extension in both male and female mice, and the effect, though seen at each of the 3 ITP test sites, was quite small, yielding less than a 5% increase in median longevity (17).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"17\\u03b1-estradiol (17aE2)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"cited from refs 14, 15\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (benefit present)\", \"average_lifespan_evidence\": \"[Discussion] \\\"The nonfeminizing steroid 17aE2, in contrast, produced benefits only in male mice; 17aE2-treated male mice lived significantly longer than female mice whether or not the female mice had received this agent (14, 15).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"17\\u03b1-estradiol (17aE2)\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"cited from refs 14, 15\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (no benefit)\", \"average_lifespan_evidence\": \"[Discussion] \\\"The nonfeminizing steroid 17aE2, in contrast, produced benefits only in male mice\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"multiple doses (values not reported)\", \"sex\": \"Female\", \"condition\": \"cited from ref. 11\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (higher percentage benefit than males)\", \"average_lifespan_evidence\": \"[Discussion] \\\"The percentage benefit of rapamycin, at each tested dose, is higher in female mice than in male mice, although this seems likely to reflect the higher blood rapamycin levels, in female mice, at matched doses in food (11).\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Rapamycin\", \"species\": \"Mus musculus\", \"strain\": \"UM-HET3\", \"dosage\": \"multiple doses (values not reported)\", \"sex\": \"Male\", \"condition\": \"cited from ref. 11\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (lower percentage benefit than females)\", \"average_lifespan_evidence\": \"[Discussion] \\\"The percentage benefit of rapamycin, at each tested dose, is higher in female mice than in male mice\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Rattus norvegicus\", \"strain\": \"not reported\", \"dosage\": \"dose-dependent (specific doses not reported)\", \"sex\": \"Male\", \"condition\": \"long-term administration, cited from ref. 38\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (much greater effect than females)\", \"average_lifespan_evidence\": \"[Discussion] \\\"our results are consistent with prior studies of long-term Cana administration in rats (38). In these studies, Cana, in a dose-dependent manner, extended rat life span, with a much greater effect observed in male mice than in female mice.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Canagliflozin (Cana)\", \"species\": \"Rattus norvegicus\", \"strain\": \"not reported\", \"dosage\": \"dose-dependent (specific doses not reported)\", \"sex\": \"Female\", \"condition\": \"long-term administration, cited from ref. 38\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported (smaller effect than males)\", \"average_lifespan_evidence\": \"[Discussion] \\\"Cana, in a dose-dependent manner, extended rat life span, with a much greater effect observed in male mice than in female mice.\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "180 ppm",
+   "sex": "Male",
+   "condition": "pooled across 3 test sites (TJL, UM, UT); treatment from 7 months of age until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "14",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "9",
+   "maximum_lifespan_evidence": "[Results > Survival] \"For male mice, Cana increased median survival age by 14%; the log-rank test yielded P < 0.001. ... Age at the 90th percentile survival point was taken as a prespecified index of long-term (“maximal”) survival, and this increased by 9% in the pooled male mice, with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "180 ppm",
+   "sex": "Male",
+   "condition": "site-specific: The Jackson Laboratory (TJL); treatment from 7 months of age until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "15",
+   "maximum_lifespan_evidence": "[Results > Survival] \"with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\" (median P-value per site reported as P<0.001 at TJL, no percent given for median)"
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "180 ppm",
+   "sex": "Male",
+   "condition": "site-specific: University of Michigan (UM); treatment from 7 months of age until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "9",
+   "maximum_lifespan_evidence": "[Results > Survival] \"with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\" (median P-value per site reported as P<0.001 at UM, no percent given for median)"
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "180 ppm",
+   "sex": "Male",
+   "condition": "site-specific: University of Texas Health Science Center San Antonio (UT); treatment from 7 months of age until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "3",
+   "maximum_lifespan_evidence": "[Results > Survival] \"with site-specific values of 15%, 9%, and 3% for TJL, UM, and UT, respectively.\" (median P-value per site reported as P=0.06 at UT, no percent given for median)"
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "180 ppm",
+   "sex": "Female",
+   "condition": "pooled across 3 test sites (TJL, UM, UT); treatment from 7 months of age until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "1",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "1 (not significant)",
+   "maximum_lifespan_evidence": "[Results > Survival] \"None of these indices of improved survival were noted in female mice, for which the median survival age increased by only 1% (site-specific changes of 3%, 4%, and –4%), and age at the 90th percentile survival was increased by 1% (NS).\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "180 ppm",
+   "sex": "Female",
+   "condition": "site-specific: The Jackson Laboratory (TJL); treatment from 7 months of age until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > Survival] \"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and –4%)...\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "180 ppm",
+   "sex": "Female",
+   "condition": "site-specific: University of Michigan (UM); treatment from 7 months of age until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "4",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > Survival] \"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and –4%)...\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "180 ppm",
+   "sex": "Female",
+   "condition": "site-specific: University of Texas Health Science Center San Antonio (UT); treatment from 7 months of age until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-4",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > Survival] \"...the median survival age increased by only 1% (site-specific changes of 3%, 4%, and –4%)...\"",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Acarbose",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "treatment started at 4 months of age (cited from ref. 15)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "22",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Acarbose",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "treatment started at 4 months of age (cited from ref. 15)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "5",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Acarbose",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "treatment started at 16 months of age (cited from ref. 14)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (significant)",
+   "average_lifespan_evidence": "[Introduction] \"When initiated at 16 months, acarbose leads to significant life span extension in male mice but a smaller effect in female mice (14).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Acarbose",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "treatment started at 16 months of age (cited from ref. 14)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (smaller effect than male)",
+   "average_lifespan_evidence": "[Introduction] \"When initiated at 16 months, acarbose leads to significant life span extension in male mice but a smaller effect in female mice (14).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Aspirin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "original ITP study (cited from ref. 16)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (significant extension)",
+   "average_lifespan_evidence": "[Introduction] \"a seventh agent, aspirin, produced significant life span extension in male mice (16)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Aspirin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "2 higher doses (values not reported)",
+   "sex": "Unknown",
+   "condition": "follow-up study, unpublished data",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (no benefit)",
+   "average_lifespan_evidence": "[Introduction] \"but failed to show a benefit at 2 higher doses in a follow-up study (unpublished data).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "ITP study, replicated in independent study (cited refs 14-16)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "up to 12",
+   "average_lifespan_evidence": "[Discussion] \"NDGA, an antioxidant with antiinflammatory properties, led to male-specific life span increase of up to 12% (P = 0.006 by log-rank test)\"",
+   "maximum_lifespan_change_percent": "not reported (no significant increase)",
+   "maximum_lifespan_evidence": "[Discussion] \"although without a significant increase in maximal life span\""
+  },
+  {
+   "compound": "Protandim",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "cited from ref. 14",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (increased)",
+   "average_lifespan_evidence": "[Discussion] \"Protandim, a mixture of botanical extracts known to activate the Nrf2 stress-response pathway, also led to increased life span in male mice only (14).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Glycine",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "pooled across 3 ITP test sites (cited from ref. 17)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "less than 5",
+   "average_lifespan_evidence": "[Discussion] \"the amino acid glycine, produced significant life span extension in both male and female mice, and the effect, though seen at each of the 3 ITP test sites, was quite small, yielding less than a 5% increase in median longevity (17).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Glycine",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "pooled across 3 ITP test sites (cited from ref. 17)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "less than 5",
+   "average_lifespan_evidence": "[Discussion] \"the amino acid glycine, produced significant life span extension in both male and female mice, and the effect, though seen at each of the 3 ITP test sites, was quite small, yielding less than a 5% increase in median longevity (17).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17α-estradiol (17aE2)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "cited from refs 14, 15",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (benefit present)",
+   "average_lifespan_evidence": "[Discussion] \"The nonfeminizing steroid 17aE2, in contrast, produced benefits only in male mice; 17aE2-treated male mice lived significantly longer than female mice whether or not the female mice had received this agent (14, 15).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "17α-estradiol (17aE2)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "cited from refs 14, 15",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (no benefit)",
+   "average_lifespan_evidence": "[Discussion] \"The nonfeminizing steroid 17aE2, in contrast, produced benefits only in male mice\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "multiple doses (values not reported)",
+   "sex": "Female",
+   "condition": "cited from ref. 11",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (higher percentage benefit than males)",
+   "average_lifespan_evidence": "[Discussion] \"The percentage benefit of rapamycin, at each tested dose, is higher in female mice than in male mice, although this seems likely to reflect the higher blood rapamycin levels, in female mice, at matched doses in food (11).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "multiple doses (values not reported)",
+   "sex": "Male",
+   "condition": "cited from ref. 11",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (lower percentage benefit than females)",
+   "average_lifespan_evidence": "[Discussion] \"The percentage benefit of rapamycin, at each tested dose, is higher in female mice than in male mice\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Rattus norvegicus",
+   "strain": "not reported",
+   "dosage": "dose-dependent (specific doses not reported)",
+   "sex": "Male",
+   "condition": "long-term administration, cited from ref. 38",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (much greater effect than females)",
+   "average_lifespan_evidence": "[Discussion] \"our results are consistent with prior studies of long-term Cana administration in rats (38). In these studies, Cana, in a dose-dependent manner, extended rat life span, with a much greater effect observed in male mice than in female mice.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Canagliflozin (Cana)",
+   "species": "Rattus norvegicus",
+   "strain": "not reported",
+   "dosage": "dose-dependent (specific doses not reported)",
+   "sex": "Female",
+   "condition": "long-term administration, cited from ref. 38",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported (smaller effect than males)",
+   "average_lifespan_evidence": "[Discussion] \"Cana, in a dose-dependent manner, extended rat life span, with a much greater effect observed in male mice than in female mice.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

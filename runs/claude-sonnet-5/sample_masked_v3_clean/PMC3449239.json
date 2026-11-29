@@ -1,0 +1,113 @@
+{
+ "pmcid": "PMC3449239",
+ "fed_pmcid": "PMC3449239",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 54366,
+ "truncated": false,
+ "prompt_tokens": 150039,
+ "seconds": 270.4,
+ "output_tokens": 26355,
+ "cost_usd": 0.5572546,
+ "json_complete": true,
+ "n_rows_raw": 7,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"FAC (ferric ammonium citrate)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (mM, exact concentration redacted in source document)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L4 stage, 20\\u00b0C, standard NGM culture with E. coli OP50; dose level 1 of 5 in the Table S3 FAC dose-series (lowest dose tested)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"FAC (ferric ammonium citrate)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (mM, exact concentration redacted in source document)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L4 stage, 20\\u00b0C, standard NGM culture with E. coli OP50; dose level 2 of 5 in the Table S3 FAC dose-series\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"FAC (ferric ammonium citrate)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (mM, exact concentration redacted in source document)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L4 stage, 20\\u00b0C, standard NGM culture with E. coli OP50; dose level 3 of 5 in the Table S3 FAC dose-series\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"FAC (ferric ammonium citrate)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (mM, exact concentration redacted in source document)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L4 stage, 20\\u00b0C, standard NGM culture with E. coli OP50; dose level 4 of 5 in the Table S3 FAC dose-series; this is the dose referenced in the main text as reducing lifespan (Fig. S2F, Table S3: 'we exposed worms to [NUM] mM FAC throughout their life. This resulted in a [NUM]% decrease (p < [NUM]) in lifespan relative to non-supplemented controls')\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"FAC (ferric ammonium citrate)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (mM, exact concentration redacted in source document)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L4 stage, 20\\u00b0C, standard NGM culture with E. coli OP50; dose level 5 of 5 (single-replicate trial) in the Table S3 FAC dose-series (highest dose tested)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"FAC (ferric ammonium citrate)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"not reported (mM, exact concentration redacted in source document)\", \"sex\": \"Hermaphrodite\", \"condition\": \"Lifelong exposure from L4 stage, 20\\u00b0C, standard NGM culture with E. coli OP50; 'moderate'/probe dose shown to increase oxidative stress and protein oxidation without shortening lifespan (Table S5, Fig. 1G): 'However, [NUM] mM FAC did not shorten lifespan (Fig. 1G, Table S5)'\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Deferoxamine (DF, Desferal; iron chelator)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"SS104 glp-4(bn2)\", \"dosage\": \"not reported (\\u03bcM, exact concentration redacted in source document)\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, glp-4(bn2) sterile background used to avoid progeny production (no FUdR needed); treatment from late L4 stage onwards (Table S7, Fig. 2D): 'neither treatment produced any effect on lifespan (Fig. 2D, J; Table S7 and S9)'\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "FAC (ferric ammonium citrate)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (mM, exact concentration redacted in source document)",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L4 stage, 20°C, standard NGM culture with E. coli OP50; dose level 1 of 5 in the Table S3 FAC dose-series (lowest dose tested)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "FAC (ferric ammonium citrate)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (mM, exact concentration redacted in source document)",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L4 stage, 20°C, standard NGM culture with E. coli OP50; dose level 2 of 5 in the Table S3 FAC dose-series",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "FAC (ferric ammonium citrate)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (mM, exact concentration redacted in source document)",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L4 stage, 20°C, standard NGM culture with E. coli OP50; dose level 3 of 5 in the Table S3 FAC dose-series",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "FAC (ferric ammonium citrate)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (mM, exact concentration redacted in source document)",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L4 stage, 20°C, standard NGM culture with E. coli OP50; dose level 4 of 5 in the Table S3 FAC dose-series; this is the dose referenced in the main text as reducing lifespan (Fig. S2F, Table S3: 'we exposed worms to [NUM] mM FAC throughout their life. This resulted in a [NUM]% decrease (p < [NUM]) in lifespan relative to non-supplemented controls')",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "FAC (ferric ammonium citrate)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (mM, exact concentration redacted in source document)",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L4 stage, 20°C, standard NGM culture with E. coli OP50; dose level 5 of 5 (single-replicate trial) in the Table S3 FAC dose-series (highest dose tested)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "FAC (ferric ammonium citrate)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "not reported (mM, exact concentration redacted in source document)",
+   "sex": "Hermaphrodite",
+   "condition": "Lifelong exposure from L4 stage, 20°C, standard NGM culture with E. coli OP50; 'moderate'/probe dose shown to increase oxidative stress and protein oxidation without shortening lifespan (Table S5, Fig. 1G): 'However, [NUM] mM FAC did not shorten lifespan (Fig. 1G, Table S5)'",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Deferoxamine (DF, Desferal; iron chelator)",
+   "species": "Caenorhabditis elegans",
+   "strain": "SS104 glp-4(bn2)",
+   "dosage": "not reported (μM, exact concentration redacted in source document)",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, glp-4(bn2) sterile background used to avoid progeny production (no FUdR needed); treatment from late L4 stage onwards (Table S7, Fig. 2D): 'neither treatment produced any effect on lifespan (Fig. 2D, J; Table S7 and S9)'",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

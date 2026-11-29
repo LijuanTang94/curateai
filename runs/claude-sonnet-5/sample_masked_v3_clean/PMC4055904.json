@@ -1,0 +1,48 @@
+{
+ "pmcid": "PMC4055904",
+ "fed_pmcid": "PMC4055904",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 43583,
+ "truncated": false,
+ "prompt_tokens": 50972,
+ "seconds": 23.1,
+ "output_tokens": 2066,
+ "cost_usd": 0.1568774,
+ "json_complete": true,
+ "n_rows_raw": 2,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"fluvastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (Bristol)\", \"dosage\": \"not reported (lower of two doses tested; exact value redacted as [NUM] \\u03bcM in source text)\", \"sex\": \"Hermaphrodite\", \"condition\": \"lower dose tested; full-life exposure from hatching, plates changed twice weekly, standard NGM/HT115 bacteria\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"fluvastatin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (Bristol)\", \"dosage\": \"not reported (higher of two doses tested; exact value redacted as [NUM] \\u03bcM in source text)\", \"sex\": \"Hermaphrodite\", \"condition\": \"higher dose tested; full-life exposure from hatching, plates changed twice weekly, standard NGM/HT115 bacteria\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "fluvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (Bristol)",
+   "dosage": "not reported (lower of two doses tested; exact value redacted as [NUM] μM in source text)",
+   "sex": "Hermaphrodite",
+   "condition": "lower dose tested; full-life exposure from hatching, plates changed twice weekly, standard NGM/HT115 bacteria",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "fluvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (Bristol)",
+   "dosage": "not reported (higher of two doses tested; exact value redacted as [NUM] μM in source text)",
+   "sex": "Hermaphrodite",
+   "condition": "higher dose tested; full-life exposure from hatching, plates changed twice weekly, standard NGM/HT115 bacteria",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

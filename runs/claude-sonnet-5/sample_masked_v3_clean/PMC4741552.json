@@ -1,0 +1,61 @@
+{
+ "pmcid": "PMC4741552",
+ "fed_pmcid": "PMC4741552",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 30523,
+ "truncated": false,
+ "prompt_tokens": 47533,
+ "seconds": 91.7,
+ "output_tokens": 8520,
+ "cost_usd": 0.2076614,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"EGCG (epigallocatechin gallate); full name as given in paper: epigallocatechin-[NUM]-gallate, from a standardized green tea extract (>[NUM]% EGCG)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"W[NUM] wild-type (strain number given in paper as a masked numeral)\", \"dosage\": \"not reported (stated in paper as \\\"[NUM] mg/ml\\\" EGCG-supplemented diet; exact numeral not given in provided text)\", \"sex\": \"Male\", \"condition\": \"standard (reared on EGCG-supplemented vs control medium under standard conditions; one representative experiment out of two shown; n = [NUM] flies per group)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Figure NUM caption] + [Results text]: \\\"Effect of EGCG ([NUM] mg/ml) supplementation on lifespan in male W[NUM] Drosophila melanogaster. One representative experiment out of two is shown. n = [NUM] flies per group, p < [NUM] log-rank test.\\\" and \\\"The application of [NUM] mg/ml EGCG increased the mean lifespan (+ [NUM] days) and the [NUM]% survival (+ [NUM] days) compared to control flies (Figure [NUM]a).\\\" Only an absolute day increase is given (numeral masked); no treated/control absolute values are provided to compute a percent change, and median lifespan value is not stated in the text though it was calculated per Methods.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"EGCG (epigallocatechin gallate); full name as given in paper: epigallocatechin-[NUM]-gallate, from a standardized green tea extract (>[NUM]% EGCG)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"W[NUM] wild-type\", \"dosage\": \"not reported\", \"sex\": \"Male\", \"condition\": \"replicate 2 of 2 (second lifespan trial mentioned as performed but not shown; only one representative experiment's data presented in the figure)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"EGCG (epigallocatechin gallate); full name as given in paper: epigallocatechin-[NUM]-gallate, from a standardized green tea extract (>[NUM]% EGCG)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"W[NUM] wild-type\", \"dosage\": \"not reported\", \"sex\": \"Female\", \"condition\": \"standard (data not shown)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "EGCG (epigallocatechin gallate); full name as given in paper: epigallocatechin-[NUM]-gallate, from a standardized green tea extract (>[NUM]% EGCG)",
+   "species": "Drosophila melanogaster",
+   "strain": "W[NUM] wild-type (strain number given in paper as a masked numeral)",
+   "dosage": "not reported (stated in paper as \"[NUM] mg/ml\" EGCG-supplemented diet; exact numeral not given in provided text)",
+   "sex": "Male",
+   "condition": "standard (reared on EGCG-supplemented vs control medium under standard conditions; one representative experiment out of two shown; n = [NUM] flies per group)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure NUM caption] + [Results text]: \"Effect of EGCG ([NUM] mg/ml) supplementation on lifespan in male W[NUM] Drosophila melanogaster. One representative experiment out of two is shown. n = [NUM] flies per group, p < [NUM] log-rank test.\" and \"The application of [NUM] mg/ml EGCG increased the mean lifespan (+ [NUM] days) and the [NUM]% survival (+ [NUM] days) compared to control flies (Figure [NUM]a).\" Only an absolute day increase is given (numeral masked); no treated/control absolute values are provided to compute a percent change, and median lifespan value is not stated in the text though it was calculated per Methods.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "EGCG (epigallocatechin gallate); full name as given in paper: epigallocatechin-[NUM]-gallate, from a standardized green tea extract (>[NUM]% EGCG)",
+   "species": "Drosophila melanogaster",
+   "strain": "W[NUM] wild-type",
+   "dosage": "not reported",
+   "sex": "Male",
+   "condition": "replicate 2 of 2 (second lifespan trial mentioned as performed but not shown; only one representative experiment's data presented in the figure)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "EGCG (epigallocatechin gallate); full name as given in paper: epigallocatechin-[NUM]-gallate, from a standardized green tea extract (>[NUM]% EGCG)",
+   "species": "Drosophila melanogaster",
+   "strain": "W[NUM] wild-type",
+   "dosage": "not reported",
+   "sex": "Female",
+   "condition": "standard (data not shown)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

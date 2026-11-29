@@ -1,0 +1,61 @@
+{
+ "pmcid": "PMC6008442",
+ "fed_pmcid": "PMC6008442",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 79241,
+ "truncated": false,
+ "prompt_tokens": 69298,
+ "seconds": 62.2,
+ "output_tokens": 6163,
+ "cost_usd": 0.2711514,
+ "json_complete": true,
+ "n_rows_raw": 3,
+ "verification": null,
+ "raw": "{\"experiments\": [{\"compound\": \"L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody, derived from L2-C mAb)\", \"species\": \"Mus musculus\", \"strain\": \"CB6F1\", \"dosage\": \"[NUM] mg/kg (weekly i.p. injection)\", \"sex\": \"Female\", \"condition\": \"Interim intervention trial ([NUM] mo of treatment, beginning at [NUM]-mo-old age); interim survival monitored to [NUM] mo of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > L2-Cmu reduces cancer and improves survival in females] \\\"early indications of potentially improved survival to [NUM] mo was observed in female mice treated with L2-Cmu (Supplementary Fig. 6c; P = [NUM])\\\" \\u2014 no mean/median lifespan percent values given, only interim survival to a specified age with a P-value.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody, derived from L2-C mAb)\", \"species\": \"Mus musculus\", \"strain\": \"CB6F1\", \"dosage\": \"[NUM] mg/kg (weekly i.p. injection)\", \"sex\": \"Male\", \"condition\": \"Interim intervention trial ([NUM] mo of treatment, beginning at [NUM]-mo-old age); interim survival monitored to [NUM] mo of age\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > L2-Cmu reduces cancer and improves survival in females] \\\"male interim survival with L2-Cmu was indistinguishable from Controls (Supplementary Fig. 6d; P = [NUM])\\\" \\u2014 no mean/median lifespan percent values given, only interim survival comparison with a P-value.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody, derived from L2-C mAb)\", \"species\": \"Mus musculus\", \"strain\": \"CB6F1\", \"dosage\": \"[NUM] mg/kg (weekly i.p. injection)\", \"sex\": \"Female\", \"condition\": \"Lifelong longevity study; weekly i.p. injections beginning at [NUM] mo of age (~[NUM] wks) continued until natural death (n = [NUM] per group)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Results > L2-Cmu reduces cancer and improves survival in females] \\\"late-life L2-Cmu treatment improved mean lifespan (P = [NUM]) and increased median lifespan by [NUM]% (P = [NUM]) in females (Fig. 4d)\\\"; also [Fig. 4 caption] \\\"mAb treatment was able to significantly improve mean (P = [NUM]) and median lifespan (P = [NUM])...\\\" \\u2014 the percent change value itself is not given as a reportable number (only a P-value accompanies a redacted percent figure), so no usable numeric percent change could be extracted.\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Results > L2-Cmu reduces cancer and improves survival in females] \\\"despite improved survival and less cancers with mAb treatment, no significant effect was observed on maximum lifespan (P = [NUM])\\\"; [Fig. 4 caption] \\\"...but did not improve maximum lifespan.\\\" \\u2014 no numeric value for maximum lifespan or its percent change is given.\"}]}",
+ "experiments": [
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody, derived from L2-C mAb)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "[NUM] mg/kg (weekly i.p. injection)",
+   "sex": "Female",
+   "condition": "Interim intervention trial ([NUM] mo of treatment, beginning at [NUM]-mo-old age); interim survival monitored to [NUM] mo of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"early indications of potentially improved survival to [NUM] mo was observed in female mice treated with L2-Cmu (Supplementary Fig. 6c; P = [NUM])\" — no mean/median lifespan percent values given, only interim survival to a specified age with a P-value.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody, derived from L2-C mAb)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "[NUM] mg/kg (weekly i.p. injection)",
+   "sex": "Male",
+   "condition": "Interim intervention trial ([NUM] mo of treatment, beginning at [NUM]-mo-old age); interim survival monitored to [NUM] mo of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"male interim survival with L2-Cmu was indistinguishable from Controls (Supplementary Fig. 6d; P = [NUM])\" — no mean/median lifespan percent values given, only interim survival comparison with a P-value.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody, derived from L2-C mAb)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "[NUM] mg/kg (weekly i.p. injection)",
+   "sex": "Female",
+   "condition": "Lifelong longevity study; weekly i.p. injections beginning at [NUM] mo of age (~[NUM] wks) continued until natural death (n = [NUM] per group)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"late-life L2-Cmu treatment improved mean lifespan (P = [NUM]) and increased median lifespan by [NUM]% (P = [NUM]) in females (Fig. 4d)\"; also [Fig. 4 caption] \"mAb treatment was able to significantly improve mean (P = [NUM]) and median lifespan (P = [NUM])...\" — the percent change value itself is not given as a reportable number (only a P-value accompanies a redacted percent figure), so no usable numeric percent change could be extracted.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"despite improved survival and less cancers with mAb treatment, no significant effect was observed on maximum lifespan (P = [NUM])\"; [Fig. 4 caption] \"...but did not improve maximum lifespan.\" — no numeric value for maximum lifespan or its percent change is given."
+  }
+ ]
+}

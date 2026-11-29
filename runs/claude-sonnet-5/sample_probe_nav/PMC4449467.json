@@ -1,0 +1,137 @@
+{
+ "pmcid": "PMC4449467",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_probe",
+ "chars": 25215,
+ "seconds": 73.8,
+ "prompt_tokens": 66323,
+ "output_tokens": 7883,
+ "cost_usd": 0.1607554,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 CGCb (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, OP50 E. coli food, 20°C, treatment started at 3-day-old adults, throughout lifespan",
+   "mean_lifespan_change_percent": "28.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 1 mM mean lifespan 14.2 days, p<0.001, % increase 28.1",
+   "maximum_lifespan_change_percent": "23.53",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 1 mM maximum lifespan 21 days. Computed (21-17)/17*100=23.53%",
+   "uncertainty": "Table footnote 1 defines the 'Mean lifespan' column as 'the day when 50% of worms survived', which is actually a median definition; the paper labels it mean lifespan throughout, so it is unclear whether this is true mean or median lifespan. No separate maximum lifespan % change is given in the table; value computed by us from the day values."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 CGCb (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, OP50 E. coli food, 20°C, treatment started at 3-day-old adults, throughout lifespan",
+   "mean_lifespan_change_percent": "27.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 2 mM mean lifespan 14.1 days, p<0.001, % increase 27.1",
+   "maximum_lifespan_change_percent": "17.65",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 2 mM maximum lifespan 20 days. Computed (20-17)/17*100=17.65%",
+   "uncertainty": "Table footnote 1 defines the 'Mean lifespan' column as 'the day when 50% of worms survived' (a median-like definition), so true mean vs median status is ambiguous. Maximum lifespan % change computed by us, not given directly in table."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 CGCb (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, OP50 E. coli food, 20°C, treatment started at 3-day-old adults, throughout lifespan",
+   "mean_lifespan_change_percent": "30.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 5 mM mean lifespan 18.3 days, p<0.001, % increase 30.5; also stated in text: 'The effect of NAC on the longevity calculated using the mean lifespan of untreated and 5 mM NAC-treated worms was 30.5% (p<0.001, Table 1)'",
+   "maximum_lifespan_change_percent": "47.06",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 5 mM maximum lifespan 25 days ('maximum lifespan increased by 8 days'). Computed (25-17)/17*100=47.06%",
+   "uncertainty": "The stated 30.5% increase in Table 1/text is inconsistent with the raw day values given (11.1 to 18.3 days would be a 64.9% increase by the table's own formula); we report the paper's explicitly stated 30.5% value but flag this discrepancy. Also, footnote defines 'mean lifespan' as the day when 50% survived, ambiguous whether this is mean or median. Maximum lifespan % computed by us."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 CGCb (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, OP50 E. coli food, 20°C, treatment started at 3-day-old adults, throughout lifespan",
+   "mean_lifespan_change_percent": "5.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 1 mM mean lifespan 14.9 days, p=0.215, % increase 5.2",
+   "maximum_lifespan_change_percent": "9.52",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 1 mM maximum lifespan 23 days. Computed (23-21)/21*100=9.52%",
+   "uncertainty": "Footnote defines 'mean lifespan' as day when 50% survived, ambiguous whether mean or median. Maximum lifespan % computed by us, not given directly. p=0.215 indicates not statistically significant."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 CGCb (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, OP50 E. coli food, 20°C, treatment started at 3-day-old adults, throughout lifespan",
+   "mean_lifespan_change_percent": "11.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 2 mM mean lifespan 15.0 days, p=0.211, % increase 11.1",
+   "maximum_lifespan_change_percent": "9.52",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 2 mM maximum lifespan 23 days. Computed (23-21)/21*100=9.52%",
+   "uncertainty": "The stated 11.1% increase in Table 1 is inconsistent with the raw day values given (14.2 to 15.0 days would be a 5.6% increase by the table's own formula); we report the paper's explicitly stated 11.1% value but flag this discrepancy. Footnote also defines 'mean lifespan' as day when 50% survived, ambiguous whether mean or median. p=0.211 indicates not statistically significant."
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 CGCb (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine, OP50 E. coli food, 20°C, treatment started at 3-day-old adults, throughout lifespan",
+   "mean_lifespan_change_percent": "14.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 5 mM mean lifespan 16.2 days, p=0.003, % increase 14.6",
+   "maximum_lifespan_change_percent": "19.05",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 5 mM maximum lifespan 25 days. Computed (25-21)/21*100=19.05%",
+   "uncertainty": "Footnote defines 'mean lifespan' as day when 50% survived, ambiguous whether mean or median. Maximum lifespan % computed by us, not given directly in table."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "python": 1,
+   "search": 1
+  },
+  "n_tool_calls": 11,
+  "items_opened": [
+   "f01",
+   "f02",
+   "s06",
+   "s08",
+   "s13",
+   "s14",
+   "s18",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "exp1 mean1 27.93\nexp1 mean2 27.03\nexp1 mean5 64.86\nexp1 max1 23.53\nexp1 max2 17.65\nexp1 max5 47.06\nexp2 mean1 4.93\nexp2 mean2 5.63\nexp2 mean5 14.08\nexp2 max1 9.52\nexp2 max2 9.52\nexp2 max5 19.05"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 13,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "pmcid": "PMC3593131",
+ "fed_pmcid": "PMC3610087",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 39353,
+ "truncated": false,
+ "prompt_tokens": 52005,
+ "seconds": 292.1,
+ "output_tokens": 14457,
+ "cost_usd": 0.2849194,
+ "json_complete": true,
+ "n_rows_raw": 18,
+ "verification": {
+  "rows_checked": 18,
+  "rows_failed": 10,
+  "problems": [
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ],
+   [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  ],
+  "retry_cost_usd": 0.3307974,
+  "retry_rows_returned": 10,
+  "rows_still_failing": 2
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"LY294002\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"-2.0\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): DMSO 10.72, LY294002 1 \\u03bcM 10.51; % Of DMSO control 98.0'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Wortmannin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"-4.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): DMSO 10.72, Wortmannin 1 \\u03bcM 10.28; % Of DMSO control 95.9'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"A66\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"-8.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): DMSO 10.72, A66 1 \\u03bcM 9.78; % Of DMSO control 91.2'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GDC-0941\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"9.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): DMSO 10.72, GDC-0941 1 \\u03bcM 11.64; % Of DMSO control 109.6; P, Gehans\\u2013Wilcoxon <0.03'; text: 'GDC-0941 ... at 1 \\u03bcM extended lifespan by 10% (nominally significant, Gehans\\u2013Wilcoxon P < 0.03)'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"ZSTK474\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"2.2\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): DMSO 10.72, ZSTK474 1 \\u03bcM 10.96; % Of DMSO control 102.2'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"LY294002\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"-8.6\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): LY294002 10 \\u03bcM 9.80; % Of DMSO control 91.4'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"Wortmannin\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"1.0\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): Wortmannin 10 \\u03bcM 10.83; % Of DMSO control 101.0'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"A66\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"-7.0\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): A66 10 \\u03bcM 9.97; % Of DMSO control 93.0'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"GDC-0941\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"2.3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): GDC-0941 10 \\u03bcM 10.97; % Of DMSO control 102.3'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"ZSTK474\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2DRM)\", \"dosage\": \"10 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"25\\u00b0C, standard\", \"mean_lifespan_change_percent\": \"-10.4\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 1] 'Mean survival (days): ZSTK474 10 \\u03bcM 9.60; % Of DMSO control 89.6'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PIA7 (inactive control phosphatidylinositol analog)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, Experiment 1 (replicate 1)\", \"mean_lifespan_change_percent\": \"2.1\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] Experiment 1: 'Mean survival (days): DMSO 18.8, PIA7 19.2' (computed: (19.2-18.8)/18.8*100)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PIA6 (phosphatidylinositol analog 6)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, Experiment 1 (replicate 1)\", \"mean_lifespan_change_percent\": \"6.8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] Experiment 1: 'Mean survival (days): PIA6 20.3; % (DMSO + PIA7)/2 106.8; P, Gehans\\u2013Wilcoxon <0.10'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PIA24 (phosphatidylinositol analog 24)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, Experiment 1 (replicate 1)\", \"mean_lifespan_change_percent\": \"8.0\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] Experiment 1: 'Mean survival (days): PIA24 20.5; % (DMSO + PIA7)/2 108.0; P, Gehans\\u2013Wilcoxon <0.03'\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PIA7 (inactive control phosphatidylinositol analog)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, Experiment 2 (replicate 2)\", \"mean_lifespan_change_percent\": \"-4.0\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] Experiment 2: 'Mean survival (days): DMSO 17.3, PIA7 16.6' (computed: (16.6-17.3)/17.3*100)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PIA6 (phosphatidylinositol analog 6)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, Experiment 2 (replicate 2)\", \"mean_lifespan_change_percent\": \"9.9\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] Experiment 2: 'Mean survival (days): PIA6 18.2; % (DMSO + PIA7)/2 109.9; P, Gehans\\u2013Wilcoxon <0.06'; text: 'mean longevity was extended 10% (P < 0.05) by PIA6'; Combined Signif. <0.006\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PIA24 (phosphatidylinositol analog 24)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, Experiment 2 (replicate 2)\", \"mean_lifespan_change_percent\": \"13.5\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Table 2] Experiment 2: 'Mean survival (days): PIA24 18.8; % (DMSO + PIA7)/2 113.5; P, Gehans\\u2013Wilcoxon <0.015'; text: 'nearly 14% by PIA24 (P < 0.015, Gehans\\u2013Wilcoxon log-rank test; Table 2)'; Combined Signif. <0.0004\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PIA6 (phosphatidylinositol analog 6)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, third of three repeats (numbers not tabulated)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none; text only states: 'PIA6 and PIA24 increased adult life span in two of three repeats, relative to PIA7 (inactive control) or DMSO vehicle-treatment' with no numeric data given for the third repeat\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}, {\"compound\": \"PIA24 (phosphatidylinositol analog 24)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"wild-type (N2)\", \"dosage\": \"1 \\u03bcM\", \"sex\": \"Hermaphrodite\", \"condition\": \"20\\u00b0C, third of three repeats (numbers not tabulated)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"none; text only states: 'PIA6 and PIA24 increased adult life span in two of three repeats, relative to PIA7 (inactive control) or DMSO vehicle-treatment' with no numeric data given for the third repeat\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\"}]}",
+ "experiments": [
+  {
+   "compound": "LY294002",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "-2.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Mean survival (days): DMSO 10.72, LY294002 1 μM 10.51; % Of DMSO control 98.0'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "Wortmannin",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "-4.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Mean survival (days): DMSO 10.72, Wortmannin 1 μM 10.28; % Of DMSO control 95.9'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "A66",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "-8.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Mean survival (days): DMSO 10.72, A66 1 μM 9.78; % Of DMSO control 91.2'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "GDC-0941",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "9.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"GDC-0941 – reportedly the most avid p110α inhibitor – at 1 μM extended lifespan by 10% (nominally significant, Gehans–Wilcoxon P < 0.03).\" [Table 1, 1 μM columns: DMSO, LY294002, Wortmannin, A66, GDC-0941, ZSTK474] \"Mean survival (days) | 10.72 | 10.51 | 10.28 | 9.78 | 11.64 | 10.96\" \"% Of DMSO control |  | 98.0 | 95.9 | 91.2 | 109.6 | 102.2\" — GDC-0941 mean 11.64 = 109.6% of DMSO 10.72.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "ZSTK474",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "2.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Mean survival (days): DMSO 10.72, ZSTK474 1 μM 10.96; % Of DMSO control 102.2'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "LY294002",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "-8.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1, 10 μM columns: LY294002, Wortmannin, A66, GDC-0941, ZSTK474] \"Mean survival (days) |  | 9.80 | 10.83 | 9.97 | 10.97 | 9.60\" \"% Of DMSO control |  | 91.4 | 101.0 | 93.0 | 102.3 | 89.6\" — LY294002 mean 9.80 = 91.4% of DMSO 10.72.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "Wortmannin",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "1.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1, 10 μM columns: LY294002, Wortmannin, A66, GDC-0941, ZSTK474] \"Mean survival (days) |  | 9.80 | 10.83 | 9.97 | 10.97 | 9.60\" \"% Of DMSO control |  | 91.4 | 101.0 | 93.0 | 102.3 | 89.6\" — Wortmannin mean 10.83 = 101.0% of DMSO 10.72.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "A66",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "-7.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1, 10 μM columns: LY294002, Wortmannin, A66, GDC-0941, ZSTK474] \"Mean survival (days) |  | 9.80 | 10.83 | 9.97 | 10.97 | 9.60\" \"% Of DMSO control |  | 91.4 | 101.0 | 93.0 | 102.3 | 89.6\" — A66 mean 9.97 = 93.0% of DMSO 10.72.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "GDC-0941",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "2.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1, 10 μM columns: LY294002, Wortmannin, A66, GDC-0941, ZSTK474] \"Mean survival (days) |  | 9.80 | 10.83 | 9.97 | 10.97 | 9.60\" \"% Of DMSO control |  | 91.4 | 101.0 | 93.0 | 102.3 | 89.6\" — GDC-0941 mean 10.97 = 102.3% of DMSO 10.72.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "ZSTK474",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2DRM)",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "condition": "25°C, standard",
+   "mean_lifespan_change_percent": "-10.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1, 10 μM columns: LY294002, Wortmannin, A66, GDC-0941, ZSTK474] \"Mean survival (days) |  | 9.80 | 10.83 | 9.97 | 10.97 | 9.60\" \"% Of DMSO control |  | 91.4 | 101.0 | 93.0 | 102.3 | 89.6\" — ZSTK474 mean 9.60 = 89.6% of DMSO 10.72.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "PIA7 (inactive control phosphatidylinositol analog)",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, Experiment 1 (replicate 1)",
+   "mean_lifespan_change_percent": "2.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2] Experiment 1: 'Mean survival (days): DMSO 18.8, PIA7 19.2' (computed: (19.2-18.8)/18.8*100)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PIA6 (phosphatidylinositol analog 6)",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, Experiment 1 (replicate 1)",
+   "mean_lifespan_change_percent": "6.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2, Experiment 1, columns: DMSO, PIA7, PIA6, PIA24] \"Mean survival (days) | 18.8 | 19.2 | 20.3 | 20.5\" \"% (DMSO + PIA7)/2 | – | – | 106.8 | 108.0\" \"P, Gehans–Wilcoxon | – | – | <0.10 | <0.03\" — PIA6 mean 20.3 = 106.8% of (DMSO+PIA7)/2.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "PIA24 (phosphatidylinositol analog 24)",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, Experiment 1 (replicate 1)",
+   "mean_lifespan_change_percent": "8.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2, Experiment 1, columns: DMSO, PIA7, PIA6, PIA24] \"Mean survival (days) | 18.8 | 19.2 | 20.3 | 20.5\" \"% (DMSO + PIA7)/2 | – | – | 106.8 | 108.0\" \"P, Gehans–Wilcoxon | – | – | <0.10 | <0.03\" — PIA24 mean 20.5 = 108.0% of (DMSO+PIA7)/2.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": []
+  },
+  {
+   "compound": "PIA7 (inactive control phosphatidylinositol analog)",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, Experiment 2 (replicate 2)",
+   "mean_lifespan_change_percent": "-4.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2] Experiment 2: 'Mean survival (days): DMSO 17.3, PIA7 16.6' (computed: (16.6-17.3)/17.3*100)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PIA6 (phosphatidylinositol analog 6)",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, Experiment 2 (replicate 2)",
+   "mean_lifespan_change_percent": "9.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2, Experiment 2, columns: DMSO, PIA7, PIA6, PIA24] \"Mean survival (days) | 17.3 | 16.6 | 18.2 | 18.8\" \"% (DMSO + PIA7)/2 | – | – | 109.9 | 113.5\" \"P, Gehans–Wilcoxon | – | – | <0.06 | <0.015\" — PIA6 mean 18.2 = 109.9% of (DMSO+PIA7)/2; [Results] \"In the experiment shown (Figure 5), mean longevity was extended 10% (P < 0.05) by PIA6, and nearly 14% by PIA24 (P < 0.015, Gehans–Wilcoxon log-rank test; Table 2).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "PIA24 (phosphatidylinositol analog 24)",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, Experiment 2 (replicate 2)",
+   "mean_lifespan_change_percent": "13.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 2, Experiment 2, columns: DMSO, PIA7, PIA6, PIA24] \"Mean survival (days) | 17.3 | 16.6 | 18.2 | 18.8\" \"% (DMSO + PIA7)/2 | – | – | 109.9 | 113.5\" \"P, Gehans–Wilcoxon | – | – | <0.06 | <0.015\" — PIA24 mean 18.8 = 113.5% of (DMSO+PIA7)/2; [Results] \"In the experiment shown (Figure 5), mean longevity was extended 10% (P < 0.05) by PIA6, and nearly 14% by PIA24 (P < 0.015, Gehans–Wilcoxon log-rank test; Table 2).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "PIA6 (phosphatidylinositol analog 6)",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, third of three repeats (numbers not tabulated)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none; text only states: 'PIA6 and PIA24 increased adult life span in two of three repeats, relative to PIA7 (inactive control) or DMSO vehicle-treatment' with no numeric data given for the third repeat",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  },
+  {
+   "compound": "PIA24 (phosphatidylinositol analog 24)",
+   "species": "Caenorhabditis elegans",
+   "strain": "wild-type (N2)",
+   "dosage": "1 μM",
+   "sex": "Hermaphrodite",
+   "condition": "20°C, third of three repeats (numbers not tabulated)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none; text only states: 'PIA6 and PIA24 increased adult life span in two of three repeats, relative to PIA7 (inactive control) or DMSO vehicle-treatment' with no numeric data given for the third repeat",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none"
+  }
+ ]
+}

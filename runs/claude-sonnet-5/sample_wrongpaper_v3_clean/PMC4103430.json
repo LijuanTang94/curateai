@@ -1,0 +1,470 @@
+{
+ "pmcid": "PMC4103430",
+ "fed_pmcid": "PMC4267107",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3",
+ "system_prompt": "clean",
+ "chars": 33134,
+ "truncated": false,
+ "prompt_tokens": 47329,
+ "seconds": 235.4,
+ "output_tokens": 14613,
+ "cost_usd": 0.2677754,
+ "json_complete": true,
+ "n_rows_raw": 22,
+ "verification": {
+  "rows_checked": 22,
+  "rows_failed": 22,
+  "problems": [
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ],
+   [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  ],
+  "retry_cost_usd": 0.2738214,
+  "retry_rows_returned": 22,
+  "rows_still_failing": 22
+ },
+ "raw": "{\"experiments\": [{\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"0.1% v/v\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3.7\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Male Control | 110 | 40.5' vs 'PJ 0.1 | 108 | 42.0 | 3.7 | 0.7 | p = 0.396 | p \\u2264 0.6421' \\u2014 only the Wilcoxon p-value for maximum life-span is given, no absolute maximum lifespan values.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"1% v/v\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3.7\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Male Control | 110 | 40.5' vs 'PJ 1 | 112 | 42.0 | 3.7 | 1.6 | p = 0.207 | p \\u2264 0.5322' \\u2014 only Wilcoxon p-value given, no absolute maximum lifespan values.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"5% v/v\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"3.7\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Male Control | 110 | 40.5' vs 'PJ 5 | 108 | 42.0 | 3.7 | 3.9 | p = 0.047 | p \\u2264 0.6208' \\u2014 only Wilcoxon p-value given, no absolute maximum lifespan values.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Male\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"18.51\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Male Control | 110 | 40.5' vs 'PJ 10 | 108 | 48.0 | 18.51 | 46.2 | p < 0.00001* | p \\u2264 0.2545'; text states 'Last fly survival day was also enhanced by 2 days in the 10% PJ group' but gives no absolute control value to compute a percent.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"0.1% v/v\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"-1.14\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Female Control | 104 | 43.5' vs 'PJ 0.1 | 106 | 43 | \\u22121.14 | 0.1 | p = 0.699 | p \\u2264 0.6861' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"1% v/v\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Female Control | 104 | 43.5' vs 'PJ 1 | 112 | 43.5 | 0 | 0.1 | p = 0.720 | p \\u2264 0.5084' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"5% v/v\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"1.14\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Female Control | 104 | 43.5' vs 'PJ 5 | 112 | 44 | 1.14 | 0.1 | p = 0.758 | p \\u2264 0.5392' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Female\", \"condition\": \"standard\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"8.0\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Female Control | 104 | 43.5' vs 'PJ 10 | 108 | 47 | 8.0 | 19 | p < 0.00001* | p \\u2264 0.3439' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Mixed\", \"condition\": \"mixed-sex culture for longevity/fecundity analysis (10 vials, 14-20 flies/vial, equal sex ratio)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"19.23\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"0\", \"maximum_lifespan_evidence\": \"[Results] 'The maximum life-span observed in the control and PJ groups was 61 days while in the RV group, the last fly survived till 62nd day.' Computed: (61-61)/61*100 = 0%. Also [Table 1] 'Control | 247 | 20.8' vs 'PJ | 164 | 24.8 | 19.23 | 48.7 | p < 0.00001* | p \\u22640.3506'.\"}, {\"compound\": \"Resveratrol (RV)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"200 \\u03bcM\", \"sex\": \"Mixed\", \"condition\": \"mixed-sex culture for longevity/fecundity analysis (10 vials, 14-20 flies/vial, equal sex ratio)\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"11.05\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"1.64\", \"average_lifespan_evidence2\": \"\", \"maximum_lifespan_evidence\": \"[Results] 'The maximum life-span observed in the control and PJ groups was 61 days while in the RV group, the last fly survived till 62nd day.' Computed: (62-61)/61*100 = 1.64%. Also [Table 1] 'Control | 247 | 20.8' vs 'RV | 167 | 23.1 | 11.05 | 16.2 | p < 0.00001* | p \\u22640.6016'.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Male\", \"condition\": \"20-day-old flies challenged with 5% H2O2 (hydroxyl radical oxidative stress) after pre-feeding\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"55.5\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'H2O2 stress survival, Male: Control | 50 | 18.0' vs 'PJ | 50 | 28.0 | 55.5 | 1.6 | p < 0.00001* | p \\u2264 0.2602' \\u2014 only Wilcoxon p-value for maximum life-span given, no absolute values.\"}, {\"compound\": \"Resveratrol (RV)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"200 \\u03bcM\", \"sex\": \"Male\", \"condition\": \"20-day-old flies challenged with 5% H2O2 (hydroxyl radical oxidative stress) after pre-feeding\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"36.1\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'H2O2 stress survival, Male: Control | 50 | 18.0' vs 'RV | 50 | 24.5 | 36.1 | 29.3 | p < 0.00001* | p \\u2264 0.4705' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Female\", \"condition\": \"20-day-old flies challenged with 5% H2O2 (hydroxyl radical oxidative stress) after pre-feeding\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"55.2\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'H2O2 stress survival, Female: Control | 50 | 19.0' vs 'PJ | 50 | 29.5 | 55.2 | 49.4 | p < 0.00001* | p \\u2264 0.1824' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Resveratrol (RV)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"200 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"20-day-old flies challenged with 5% H2O2 (hydroxyl radical oxidative stress) after pre-feeding\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"39.4\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'H2O2 stress survival, Female: Control | 50 | 19.0' vs 'RV | 50 | 26.5 | 39.4 | 22.5 | p < 0.00001* | p \\u2264 0.4237' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Male\", \"condition\": \"20-day-old flies challenged with 20 mM paraquat (superoxide radical oxidative stress) after pre-feeding\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"54.8\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Paraquat stress survival, Male: Control | 50 | 15.5' vs 'PJ | 50 | 24.0 | 54.8 | 19.2 | p < 0.00001* | p \\u2264 0.4907' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Resveratrol (RV)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"200 \\u03bcM\", \"sex\": \"Male\", \"condition\": \"20-day-old flies challenged with 20 mM paraquat (superoxide radical oxidative stress) after pre-feeding\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"9.6\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Paraquat stress survival, Male: Control | 50 | 15.5' vs 'RV | 50 | 17.0 | 9.6 | 7.4 | p = 0.0066* | p \\u2264 0.6295' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Female\", \"condition\": \"20-day-old flies challenged with 20 mM paraquat (superoxide radical oxidative stress) after pre-feeding\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"45.9\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Paraquat stress survival, Female: Control | 50 | 18.5' vs 'PJ | 50 | 27.0 | 45.9 | 30.3 | p < 0.00001* | p \\u2264 0.2856' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Resveratrol (RV)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"200 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"20-day-old flies challenged with 20 mM paraquat (superoxide radical oxidative stress) after pre-feeding\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \"32.4\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Paraquat stress survival, Female: Control | 50 | 18.5' vs 'RV | 50 | 24.5 | 32.4 | 8.7 | p = 0.0032* | p \\u2264 0.4553' \\u2014 only Wilcoxon p-value given.\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Male\", \"condition\": \"20-day-old flies infected with Candida albicans (thoracic pricking) after pre-feeding; survival measured as median survival time (MST) post-infection\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \">23\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Resistance against infection, Male: Control | 50 | 4.88 | | 41 | p = 0.0013*' vs 'PJ | 50 | >6 | >23 | 64 | | p \\u2264 0.05*' \\u2014 no maximum lifespan value reported, only median survival time (MST).\"}, {\"compound\": \"Resveratrol (RV)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"200 \\u03bcM\", \"sex\": \"Male\", \"condition\": \"20-day-old flies infected with Candida albicans (thoracic pricking) after pre-feeding; survival measured as median survival time (MST) post-infection\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \">23\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Resistance against infection, Male: Control | 50 | 4.88 | | 41 | p = 0.0013*' vs 'RV | 50 | >6 | >23 | 55 | | p \\u2264 0.05*' \\u2014 no maximum lifespan value reported, only median survival time (MST).\"}, {\"compound\": \"Pomegranate juice (PJ)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"10% v/v\", \"sex\": \"Female\", \"condition\": \"20-day-old flies infected with Candida albicans (thoracic pricking) after pre-feeding; survival measured as median survival time (MST) post-infection\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \">31\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Resistance against infection, Female: Control | 50 | 3.82 | | 38 | p = 0.0012*' vs 'PJ | 50 | >5 | >31 | 78 | | p \\u2264 0.05*' \\u2014 no maximum lifespan value reported, only median survival time (MST).\"}, {\"compound\": \"Resveratrol (RV)\", \"species\": \"Drosophila melanogaster\", \"strain\": \"Canton-S\", \"dosage\": \"200 \\u03bcM\", \"sex\": \"Female\", \"condition\": \"20-day-old flies infected with Candida albicans (thoracic pricking) after pre-feeding; survival measured as median survival time (MST) post-infection\", \"mean_lifespan_change_percent\": \"not reported\", \"median_lifespan_change_percent\": \">31\", \"average_lifespan_evidence\": \"none\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"[Table 1] 'Resistance against infection, Female: Control | 50 | 3.82 | | 38 | p = 0.0012*' vs 'RV | 50 | >5 | >31 | 59 | | p \\u2264 0.05*' \\u2014 no maximum lifespan value reported, only median survival time (MST).\"}]}",
+ "experiments": [
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "0.1% v/v",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3.7",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "1% v/v",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3.7",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "5% v/v",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "3.7",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "18.51",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "0.1% v/v",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-1.14",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "1% v/v",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "5% v/v",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "1.14",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "8.0",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Mixed",
+   "condition": "mixed-sex culture for longevity/fecundity analysis (10 vials, 14-20 flies/vial, equal sex ratio)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "19.23",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Results] 'The maximum life-span observed in the control and PJ groups was 61 days while that in the RV group, the last fly survived till 62nd day.' Computed: (61-61)/61*100 = 0%.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Resveratrol (RV)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "200 μM",
+   "sex": "Mixed",
+   "condition": "mixed-sex culture for longevity/fecundity analysis (10 vials, 14-20 flies/vial, equal sex ratio)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "11.05",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "1.64",
+   "maximum_lifespan_evidence": "[Results] 'The maximum life-span observed in the control and PJ groups was 61 days while that in the RV group, the last fly survived till 62nd day.' Computed: (62-61)/61*100 = 1.64%.",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Male",
+   "condition": "20-day-old flies challenged with 5% H2O2 (hydroxyl radical oxidative stress) after pre-feeding",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "55.5",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Resveratrol (RV)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "condition": "20-day-old flies challenged with 5% H2O2 (hydroxyl radical oxidative stress) after pre-feeding",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "36.1",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Female",
+   "condition": "20-day-old flies challenged with 5% H2O2 (hydroxyl radical oxidative stress) after pre-feeding",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "55.2",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Resveratrol (RV)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "200 μM",
+   "sex": "Female",
+   "condition": "20-day-old flies challenged with 5% H2O2 (hydroxyl radical oxidative stress) after pre-feeding",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "39.4",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Male",
+   "condition": "20-day-old flies challenged with 20 mM paraquat (superoxide radical oxidative stress) after pre-feeding",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "54.8",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Resveratrol (RV)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "condition": "20-day-old flies challenged with 20 mM paraquat (superoxide radical oxidative stress) after pre-feeding",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.6",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Female",
+   "condition": "20-day-old flies challenged with 20 mM paraquat (superoxide radical oxidative stress) after pre-feeding",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "45.9",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Resveratrol (RV)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "200 μM",
+   "sex": "Female",
+   "condition": "20-day-old flies challenged with 20 mM paraquat (superoxide radical oxidative stress) after pre-feeding",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "32.4",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Male",
+   "condition": "20-day-old flies infected with Candida albicans (thoracic pricking) after pre-feeding; survival measured as median survival time (MST) post-infection",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": ">23",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Resveratrol (RV)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "200 μM",
+   "sex": "Male",
+   "condition": "20-day-old flies infected with Candida albicans (thoracic pricking) after pre-feeding; survival measured as median survival time (MST) post-infection",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": ">23",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Pomegranate juice (PJ)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "10% v/v",
+   "sex": "Female",
+   "condition": "20-day-old flies infected with Candida albicans (thoracic pricking) after pre-feeding; survival measured as median survival time (MST) post-infection",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": ">31",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Resveratrol (RV)",
+   "species": "Drosophila melanogaster",
+   "strain": "Canton-S",
+   "dosage": "200 μM",
+   "sex": "Female",
+   "condition": "20-day-old flies infected with Candida albicans (thoracic pricking) after pre-feeding; survival measured as median survival time (MST) post-infection",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": ">31",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "_retried": true,
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  }
+ ]
+}

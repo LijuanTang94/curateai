@@ -20,8 +20,9 @@ Can an Agent Reproduce a Hand-Curated Scientific Database?（CSYE 7380 期末项
 ## 目录
 
 - `scripts/`：下载数据、预处理、跑模型、基线、评估、生成标注表
-- `data/`：不提交，只保留样本划分文件（`pilot10.json`、`dev30.csv`、`sample150.csv`）
-- `runs/`：各模型、各版本提示在 dev 上的输出
+- `data/`：不提交，只保留样本划分文件（`pilot10.json`、`dev30.csv`、`sample150.csv`）和分层、探针清单
+- `runs/`：每次运行的原始输出。`claude-sonnet-5/` 下 `dev_*` 是 dev，`sample_*` 是 test（FT0 = `*_v3_clean`，FT = `*_ft`，NAV = `*_nav`）；`baseline_prior/`、`baseline_regex/` 是两个 baseline
+- `tests/`：不调用 Claude 的单元测试（见下面"测试"）
 - `annotation/`：标注指南和两人的练习表；`annotation/sealed/` 不进仓库
 
 ## 失败类型标注 / Error annotation
@@ -47,13 +48,57 @@ python scripts/trace_view.py seen runs/claude-sonnet-5/dev_nav PMC2603168 "Where
 
 ## 复现
 
+分两层：**重新打分**只用仓库里已有的原始输出，不调用模型；**重新跑模型**要已登录的 `claude` 命令行，会占用额度，而且 Claude 命令行设不了温度和种子，重跑的输出不会逐字相同。报告里的数字都来自第一层。
+
+### 1. 环境和数据
+
 ```bash
 python3.13 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-python scripts/fetch_data.py            # 下载 DrugAge 和论文到 data/
-python scripts/preprocess.py            # 论文 XML 和补充材料转成文本
-CURATEAI_MODEL=claude-sonnet-5 python scripts/run_agent.py dev
-python scripts/evaluate.py runs/claude-sonnet-5/dev_v3_clean data/dev30.csv
+pip install -r requirements.txt         # 含 Docling（会装 torch），要几分钟
+python scripts/fetch_data.py            # 下载 DrugAge 和 pilot、dev、test 三组论文到 data/
+python scripts/preprocess.py            # 论文 XML 和补充材料转成 data/inputs/<PMCID>.md
 ```
 
-跑 Claude 需要已登录的 `claude` 命令行；默认模型是本地 Ollama 的 `qwen3:8b`。
+- `fetch_data.py` **不会重新抽样**：样本划分文件在仓库里，已经存在就直接用。它会检查 DrugAge 是不是抽样时的 2024-11 版（3,423 条），不是就报警告：DrugAge 更新后，打分里"gold 区分不开"的判断（`EVAL_RULES.md` 第 8 节 A）会变
+- 在一台 Mac 上从新克隆走一遍：装依赖约 30 秒（pip 有缓存时）、下载约 1 分钟、预处理 135 篇约 12 分钟（PDF 补充材料用 Docling，最慢）
+- `preprocess.py` 也可以只处理几篇：`python scripts/preprocess.py PMC3090488 PMC5741975`
+
+### 2. 重新打分（不调用模型）
+
+```bash
+# dev：FT0 / FT / NAV
+python scripts/evaluate.py runs/claude-sonnet-5/dev_v3_clean data/dev30.csv
+python scripts/evaluate.py runs/claude-sonnet-5/dev_ft data/dev30.csv
+python scripts/evaluate.py runs/claude-sonnet-5/dev_nav data/dev30.csv
+# test：把 dev 换成 sample，gold 换成 data/sample150.csv
+python scripts/evaluate.py runs/claude-sonnet-5/sample_v3_clean data/sample150.csv
+python scripts/evaluate.py runs/claude-sonnet-5/sample_ft data/sample150.csv
+python scripts/evaluate.py runs/claude-sonnet-5/sample_nav data/sample150.csv
+# baseline（不用大模型）的输出也在仓库里，用同一个 evaluate.py 打分
+python scripts/evaluate.py runs/baseline_prior/sample_v1 data/sample150.csv
+python scripts/evaluate.py runs/baseline_regex/sample_v1 data/sample150.csv
+```
+
+打分只需要 `data/drugage.csv`（`fetch_data.py` 下载）和 `runs/` 里的输出，不需要论文全文。baseline 的输出可以重新生成：`python scripts/baseline.py prior|regex dev|sample`（regex 要先跑完第 1 步）。
+
+### 3. 重新跑模型（可选）
+
+```bash
+CURATEAI_MODEL=claude-sonnet-5 python scripts/run_agent.py dev     # FT0 -> runs/claude-sonnet-5/dev_v3_clean/
+python scripts/run_tool_agent.py ft dev                            # FT  -> runs/claude-sonnet-5/dev_ft/
+python scripts/run_tool_agent.py nav dev                           # NAV -> runs/claude-sonnet-5/dev_nav/
+```
+
+- `run_agent.py` **必须设 `CURATEAI_MODEL=claude-sonnet-5`**，不设的话用的是本地 Ollama 的 `qwen3:8b`。`run_tool_agent.py` 固定用 Claude Sonnet 5
+- 要在普通终端里跑：Claude Code 的沙箱里读不到 `claude` 的登录凭证
+- 已经存在的输出会跳过，想重跑某篇先删掉它的 `<PMCID>.json`
+- test 用 `sample` 代替 `dev`。对照和探针是 split 加后缀：`sample_masked`、`sample_wrongpaper`（`run_agent.py`），`sample_probe`（`run_tool_agent.py`，先跑 `python scripts/make_probe.py data/sample150.csv`）
+- test 一共要跑好几个小时，会撞订阅额度；`python scripts/run_test_batch.py <ft0|tools|controls|probes>` 会排队跑完，撞额度就等
+
+## 测试
+
+```bash
+python -m pytest            # 10 个测试，不调用 Claude，约 10 秒
+```
+
+测试要用两篇 dev 论文的预处理结果：先跑第 1 步，或者至少 `python scripts/preprocess.py PMC3090488 PMC5741975`。

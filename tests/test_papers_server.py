@@ -9,7 +9,7 @@ import papers_server as P  # noqa: E402
 import run_agent as R  # noqa: E402
 
 NECTARINE = "PMC3090488"
-DEV_PAPERS = [NECTARINE, "PMC3922952"]
+DEV_PAPERS = [NECTARINE, "PMC5741975"]  # both dev; PMC5741975 also has supplementary tables (7 xls)
 
 
 def paper(pmcid):

@@ -1,0 +1,11 @@
+9.4 sensitivity: first submission instead of a timeout while fixing (ANALYSIS_PLAN 9.4). Exploratory.
+Entries in the replaced papers only; numeric = avg + max (primary), names = compound + species.
+
+FT  7 papers, 14 entries, numeric n=25   FT0 13/25   FT first submission 12/25   (main result 0: not_found)
+FT  7 papers, 14 entries, names   n=28   FT0 25/28   FT first submission 19/28   (main result 0: not_found)
+    still no output (timed out before any checked submission): 3 papers PMC3135594 PMC6548519 PMC6925072
+
+NAV 6 papers, 12 entries, numeric n=24   FT0 14/24   NAV first submission 14/24   (main result 0: not_found)
+NAV 6 papers, 12 entries, names   n=24   FT0 23/24   NAV first submission 21/24   (main result 0: not_found)
+    still no output (timed out before any checked submission): 5 papers PMC3135594 PMC4328591 PMC5242296 PMC6548519 PMC6925072
+

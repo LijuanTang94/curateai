@@ -245,7 +245,7 @@ def main():
     rows = collect(split)
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "run_stats_%s.csv" % split), "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=COLUMNS)
+        w = csv.DictWriter(f, fieldnames=COLUMNS, lineterminator="\n")  # LF, as git stores it
         w.writeheader()
         w.writerows({k: r.get(k) for k in COLUMNS} for r in rows)
     md = summary(rows, split)

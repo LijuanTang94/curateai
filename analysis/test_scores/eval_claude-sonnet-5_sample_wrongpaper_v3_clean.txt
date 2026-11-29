@@ -1,0 +1,168 @@
+21364612 Resveratrol            compound=correct species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25643626 Glutamate              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+19587680 Rapamycin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+21765926 Naphthazarin           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+33145977 MitoQ                  compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27076081 Paraquat               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30319772 Beta-santalol          compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24245565 17‐alpha‐estradiol     compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+38041783 Astaxanthin            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27514077 Salicylamine           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27484416 Hydralazine            compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+21765926 Plumbagin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+28066251 Quercetin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27732590 Genistein              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30911178 KC03                   compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30911178 JJH322                 compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+34188892 Quercetin              compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+32990681 Canagliflozin          compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24964141 Caffeic acid phenethyl compound=not_found species=not_found dosage=gold_empty sex=not_found strain=gold_empty avg=not_found max=not_found
+21765926 Plumbagin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24134630 4-phenyl-3-furoxancarb compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+21296648 Diallyl trisulfide     compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+31820364 NP1                    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26375250 Epigallocatechin-3-gal compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+30970250 Monorden               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26136617 Sodium butyrate        compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+31185582 Cyclic adenosine monop compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+33809299 6,7-Dihydroxyflavone   compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24134630 Chlorprothixene hydroc compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+24096697 N-(3-(aminomethyl)benz compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23077661 Metformin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26305987 Aspirin                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+32832002 Naringin               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24096697 Pyrrolidine dithiocarb compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+34267196 Acivicin               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27683245 N-acetyl-L-cysteine    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25521617 Ibuprofen              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23543623 Phosphatidylinositol e compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25643626 Leucine                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22493606 Quercetin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25643626 Cysteine               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+32901024 Inositol               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30061824 3-methylxanthine       compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23698443 Doxycycline            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+37289866 Taurine                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+33809299 6-Hydroxyflavone       compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+33809299 Baicalein              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24260346 GYY4137                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30192051 5-octanoyl salicylic a compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30688027 INT-767d (FXR/TGR5 ago compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29375370 Luteolin               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26579191 Sorbitol               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22363408 SB203580               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+33145977 MitoQ                  compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30061824 Xanthine               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24245565 17‐alpha‐estradiol     compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+32550518 Obeticholic acid       compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+28622510 Colanic acid           compound=not_found species=not_found dosage=gold_empty sex=not_found strain=not_found avg=not_found max=not_found
+26764305 Glucose                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+19264118 Resveratrol            compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+22529848 HuminFeed              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22493606 Tannic acid            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+33471780 Sulforaphane           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23698443 Doxycycline            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27683245 Paraquat               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+18949032 Ethosuximide           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30911178 JW1039                 compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24472572 Rhodiola rosea extract compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+33145977 17-dimethylaminoethyla compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+28622510 Colanic acid           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+38041783 SG1002 (hydrogen sulfi compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29988547 Thapsigargin           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22809229 3,4-dihydroxybenzaldeh compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24134630 Vinpocetine            compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+19264118 Resveratrol            compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+30365103 Selenocysteine         compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24133070 Resveratrol            compound=correct species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+27077003 Chlorophyll            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+28727758 Chlorophytum borivilia compound=not_found species=not_found dosage=gold_empty sex=not_found strain=not_found avg=not_found max=not_found
+21151885 Paraquat               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25720500 Rifampicin             compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26854551 Potassium Chloride     compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22363408 Erbstatin analog       compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23603800 Bezafibrate            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25566518 Pomegrenate juice      compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24714520 D-glucosamine          compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+31089188 Anisomycin             compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22445852 Ferric ammonium citrat compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+28992589 Epigallocatechin-3-gal compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22844336 Cynomorium songaricum  compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+31998863 Beta-guanidinopropioni compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22493606 Quercetin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29152127 Minocycline            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30916479 Inulin                 compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26854551 Sodium Chloride        compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26239097 Cordyceps sinensis ora compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+19264118 Resveratrol            compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+30479271 Minocycline            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30243020 N-acetyl-L-cysteine    compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+28622510 Colanic acid           compound=not_found species=not_found dosage=gold_empty sex=not_found strain=not_found avg=not_found max=not_found
+31820364 Thioflavin T           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26764305 Glucose                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27484416 Naproxen               compound=not_found species=not_found dosage=not_found sex=not_found strain=gold_empty avg=not_found max=not_found
+29515102 Tert-butyl hydroperoxi compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30319772 Sandalwood oil         compound=not_found species=not_found dosage=gold_empty sex=not_found strain=not_found avg=not_found max=not_found
+22363408 Quercetin dihydrate    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23077661 Metformin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27077003 Chlorophyll            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25456850 Cinnamon extract       compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29375370 Naringin               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+32877690 Alpha-ketoglutarate    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+36179270 Syringaresinol         compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+38041783 Meclizine              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24341993 Rapamycin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+31281576 Cucurbitacin B         compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27683245 N-acetyl-L-cysteine    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24714520 D-glucosamine          compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22844336 Cynomorium songaricum  compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30243020 N-acetyl-L-cysteine    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29340835 Pravastatin            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+32901024 IP6                    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+31820364 Resveratrol            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26039957 N-acetyl-L-cysteine    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+21386131 Eicosapentaenoic acid  compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+34873338 Procyanidin C1         compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26535084 Vitexin                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29329306 Torin 1                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+21928072 Rosa damascena extract compound=not_found species=not_found dosage=gold_empty sex=not_found strain=not_found avg=not_found max=not_found
+27068460 Lithium Chloride       compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30279143 Fisetin                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+32566245 FW1256                 compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26579191 Sorbitol               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22844336 Cynomorium songaricum  compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+28954009 Selenocysteine         compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+36179270 (R/S)-1,3-butanediol   compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+31773901 Berberine              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24341993 Rapamycin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23543623 Phosphatidylinositol e compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29921922 L2-Cmu (IGF-1R antagon compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+39020175 X203 (anti-IL-11)      compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30243020 N-acetyl-L-cysteine    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+27068460 Lithium Chloride       compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30319772 Alpha-santalol         compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23698443 Rapamycin              compound=correct species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+28066251 Epicatechin            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30688027 Acarbose               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25720500 Rifampicin             compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25380600 Nordihydroguaiaretic a compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+23526170 Fish oil               compound=not_found species=not_found dosage=gold_empty sex=not_found strain=not_found avg=not_found max=not_found
+24923838 Fluvastatin            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+
+| field | n scored | correct: lower | **primary** | upper | 95% CI of primary | not found | wrong | missed | ambiguous |
+|---|---|---|---|---|---|---|---|---|---|
+| compound | 150 | 2% | **2%** | 2% | 0–5% | 147 | 0 | 0 | 0 |
+| species | 150 | 0% | **0%** | 0% | 0–0% | 150 | 0 | 0 | 0 |
+| dosage | 143 | 0% | **0%** | 0% | 0–0% | 143 | 0 | 0 | 0 |
+| sex | 150 | 0% | **0%** | 0% | 0–0% | 150 | 0 | 0 | 0 |
+| strain | 136 | 0% | **0%** | 0% | 0–0% | 136 | 0 | 0 | 0 |
+| avg | 149 | 0% | **0%** | 0% | 0–0% | 149 | 0 | 0 | 0 |
+| max | 65 | 0% | **0%** | 0% | 0–0% | 65 | 0 | 0 | 0 |
+
+gold indistinguishable within DrugAge: 25/150 entries (primary = upper). avg: distinguishable only 0% (n 124), first-row primary on all 0%; max: distinguishable only 0% (n 51), first-row primary on all 0%
+
+marginal (compound-only alignment, lenient): species 0%, dosage 0%, sex 1%, strain 0%, avg 1%, max 0%
+
+gold empty, entry found: abstained 0, gave a number (to check by hand) 0
+entries found (compound+species+dosage+sex): 0/150
+agent rows giving a lifespan number: 3356 of 4324 rows (in a *_masked run every such number is invented)

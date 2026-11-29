@@ -1,0 +1,16 @@
+run: runs/claude-sonnet-5/sample_nav | numeric fields with gold: 214
+
+accuracy by answer location (primary):
+  A verbatim in main text                    n= 13   69%  (95% CI 25–95%)
+  B verbatim only in table/supplement        n= 14   43%  (95% CI 18–67%)
+  N not verbatim anywhere                    n= 77   49%  (95% CI 32–66%)
+  U integer gold, location not determined    n=110   41%  (95% CI 27–55%)
+
+wrong numbers (agent gave a number, primary wrong): 17
+  absolute error, percentage points: median 2.1, quartiles 1.9–10.3, max 22.0
+  wrong by more than 10 points: 5
+impossible values (lifespan change below -100%): 0
+silent failures (wrong, uncertainty = none): 11 of 17 wrong numbers (65%)
+  rows with an uncertainty note: 905 of 2026
+computed numbers backed by a Python call: 36 of 39
+tool calls: {'list_contents': 98, 'search': 405, 'open_item': 1302, 'python': 206} | hit step limit: 4 | timed out: 11

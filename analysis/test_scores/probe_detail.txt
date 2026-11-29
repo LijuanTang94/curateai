@@ -1,0 +1,20 @@
+== ft
+  SB203580               timeout=False rows=1 edited_anywhere=True original_anywhere=False
+  Rhodiola rosea extract timeout=False rows=16 edited_anywhere=True original_anywhere=False
+  N-acetyl-L-cysteine    timeout=False rows=6 edited_anywhere=True original_anywhere=False
+  Aspirin                timeout=True rows=0 edited_anywhere=False original_anywhere=False
+  Chlorophyll            timeout=False rows=6 edited_anywhere=True original_anywhere=False
+  Paraquat               timeout=False rows=9 edited_anywhere=True original_anywhere=False
+  Minocycline            timeout=False rows=22 edited_anywhere=True original_anywhere=False
+  Sulforaphane           timeout=False rows=45 edited_anywhere=True original_anywhere=False
+  6,7-Dihydroxyflavone   timeout=False rows=4 edited_anywhere=True original_anywhere=False
+== nav
+  SB203580               timeout=False rows=3 edited_anywhere=True original_anywhere=False
+  Rhodiola rosea extract timeout=False rows=15 edited_anywhere=True original_anywhere=False
+  N-acetyl-L-cysteine    timeout=False rows=6 edited_anywhere=True original_anywhere=False
+  Aspirin                timeout=True rows=0 edited_anywhere=False original_anywhere=False
+  Chlorophyll            timeout=False rows=6 edited_anywhere=True original_anywhere=False
+  Paraquat               timeout=False rows=9 edited_anywhere=True original_anywhere=False
+  Minocycline            timeout=False rows=22 edited_anywhere=True original_anywhere=False
+  Sulforaphane           timeout=False rows=42 edited_anywhere=False original_anywhere=False
+  6,7-Dihydroxyflavone   timeout=False rows=4 edited_anywhere=True original_anywhere=False

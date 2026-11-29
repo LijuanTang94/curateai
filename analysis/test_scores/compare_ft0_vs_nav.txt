@@ -1,0 +1,2 @@
+numeric (avg, max)               n=214  A 60%  B 46%  B-A -14.0 points (95% CI -23.2 to -5.9): difference
+categorical (compound, species)  n=300  A 85%  B 68%  B-A -17.0 points (95% CI -25.8 to -8.6): difference

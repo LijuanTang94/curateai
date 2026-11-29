@@ -439,6 +439,15 @@ Lijuan 同意按草案的建议改，**等 Yuemeng 确认后冻结**；在那之
 - PR #2（复现和 README）审过：`fetch_data.py` 不再重抽 test、下载三组论文、DrugAge 不是 2024-11 版时警告；测试论文换成 dev 的 PMC5741975。Yuemeng 在新克隆里走通，dev 打分 24 / 25 / 25
 - 加了 `data/inputs_sha256.txt`：跑实验用的 135 个 `data/inputs/*.md` 的 sha256（文件都是 9-25 生成，之后没改过），重新预处理后可以逐个核对
 
+## 9y. Python 工具没有隔离文件访问（2026-11-28，Yuemeng 读代码时发现；test 还没打分）
+- **问题**：`papers_server.py` 里 `python` 工具的说明写着 "No file or network access"，但 `run_python()` 只做了三件事：`-I` 隔离模式、空的临时工作目录、`PATH` 只留 `/usr/bin:/bin`。它不挡文件读写，也不挡网络。实测：在这个工具里 `os.path.exists("<仓库>/data/sample150.csv")` 返回 True，也就是说 agent 理论上能读到 gold
+- **查了实际发生了什么**：所有运行（dev、dev 探针、test FT、test NAV）的 `.tools.jsonl` 里一共 498 次 Python 调用，逐条查代码：**没有一次出现仓库路径、`drugage` / `sample150` / `dev30` / `pilot10`、`/Users/`，也没有网络调用**（`urllib`、`requests`、`socket`、`http`）
+- **但模型确实在用文件**：92 次调用用了 `open()`（dev NAV 3 次、test FT 55 次、test NAV 34 次），做法都是把拼好的实验列表写进 Claude 命令行给的临时 scratchpad 目录，下一次调用再读回来。这绕开了说明里"每次调用互不相通"的设定，读写的都是它自己写的中间文件
+  - test 上 FT、NAV 各有 14 篇这样做，其中各 6 篇最后超时（全部 97 篇里 FT 超时 10 篇、NAV 11 篇）。这些多是实验行很多的长论文，是不是"用文件"拖长了时间，从日志看不出来，不作因果判断
+- **处理**：agent 已经冻结、test 已经跑完，**不改代码，也不重跑**。说明和实际不一致这件事写进报告的局限和 Next steps（下一版用真正的沙箱：禁止文件访问和网络，或者至少只允许写临时目录）
+- 答辩时被问"怎么保证 agent 没偷看 gold"：服务器只读 `data/inputs/` 里这一篇；遮数字对照、敏感性探针；再加上这里对 498 次 Python 调用的逐条检查
+- 检查方法：对每个 `runs/claude-sonnet-5/*/*.tools.jsonl` 里 `tool == "python"` 的行，在 `args.code` 里搜上面这些关键词
+
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |
 |---|---|

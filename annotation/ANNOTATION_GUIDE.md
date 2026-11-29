@@ -8,12 +8,13 @@ This guide tells the two annotators how to label every field that the automatic 
 
 **Why humans label.** The scorer can only say that the agent's value and the DrugAge value (the *gold*) disagree. It cannot say why. That "where and why it breaks" taxonomy is a core deliverable. Two annotators label the same sheet **independently**, and we report Cohen's κ.
 
-**Rows.** Each row is one field of one DrugAge entry: compound, species, strain, dosage, sex, average or maximum lifespan change. A sheet contains every field the scorer marked wrong, missed, not found or ambiguous, every gold-empty field where the agent gave a number, and a random 10% of correct fields to audit the scorer.
+**Rows.** Each row is one field of one DrugAge entry: compound, species, strain, dosage, sex, average or maximum lifespan change. A sheet contains every field the scorer marked wrong, missed, not found or ambiguous, every gold-empty field where the agent gave a number, and an audit sample of correct fields to check the scorer. The formal test sheet puts all three conditions in one sheet (column `condition`); its audit sample is 10% of the (entry, field) cells correct in any condition, topped up to at least 20 number cells, each shown once under one condition. Runs that timed out have no output and are not in the sheet.
 
-**The five columns to fill** (yellow headers):
+**The columns to fill** (yellow headers):
 
 | Column | Question | Options |
 |---|---|---|
+| `evidence` | avg/max rows where the agent gave a number: does the paper support the agent's primary value, with matching dose, sex, strain and statistic? Fill it **first**, from the paper and the agent columns only, before looking at the gold. Other rows are pre-filled N/A | Supported / Contradicted / Insufficient / N/A |
 | `category` | What does the error look like? | 13 categories (below) |
 | `fault` | Whose error is it? | None / agent / gold / Paper / Scoring rule / Unclear |
 | `stage` | If it is the agent's error, at which step did it first go wrong? | Locate / Read / Compute / Report / Unclear, or N/A when fault is not agent |
@@ -55,12 +56,13 @@ The instructor's three questions map onto stages: right compound but wrong dose 
 **Commands:**
 
 ```
-python3 scripts/annotate.py make    <run dir> <gold csv> <name>       # build one sheet per annotator
+python3 scripts/annotate.py make    <run dir> <gold csv> <name>       # practice sheet, one condition
+python3 scripts/annotate.py make    <dir>,<dir>,<dir> <gold csv> <name>  # formal sheet, all conditions
 python3 scripts/annotate.py kappa   <sheet A> <sheet B>               # κ per column + disagreement list
 python3 scripts/annotate.py summary <adjudicated sheet> [--en]        # counts; --en prints English labels
 ```
 
-The κ for `stage` is computed only on rows where both annotators chose fault = agent. Rows where `stage` and `fault` are out of step are listed first and must be fixed.
+The κ for `stage` is computed only on rows where both annotators chose fault = agent; the κ for `evidence` only on rows neither marked N/A. Rows where `stage` and `fault` are out of step are listed first and must be fixed.
 
 ---
 
@@ -99,13 +101,14 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 
 ## 2. 表格里每一列是什么
 
-表格分两部分。**白色表头的列是我预先填好的，只看不改；黄色表头的 5 列是你要填的。**下拉选项写成"中文 | English"，选哪一个都一样，下面的指南只写中文部分。
+表格分两部分。**白色表头的列是我预先填好的，只看不改；黄色表头的 6 列是你要填的。**下拉选项写成"中文 | English"，选哪一个都一样，下面的指南只写中文部分。
 
 ### 预先填好的列
 
 | 列名 | 意思 |
 |---|---|
-| `id` | 这一行的编号，格式是"PMID-序号-字段"，比如 `26676933-02-avg` |
+| `id` | 这一行的编号，格式是"PMID-序号-字段"，比如 `26676933-02-avg`；正式表前面多一个条件名，比如 `sample_ft-26676933-02-avg` |
+| `condition` | 这一行来自哪个条件：`*_v3_clean` 是 FT0（全文、没有工具），`*_ft` 是 FT，`*_nav` 是 NAV |
 | `pmid` | 论文在 PubMed 里的编号 |
 | `paper_link` | **论文原文的网址**，点一下就能在浏览器里打开 |
 | `local_files` | 本地文件路径：整理好的全文文本、原始补充材料所在的文件夹（见第 3 节） |
@@ -119,6 +122,9 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 | `gold_key` | gold 这条记录的关键信息：物种 \| 品系 \| 剂量 \| 性别 |
 | `hint_gold_in_text` | **程序帮你找的线索**：gold 的数字（或名称）在 agent 读到的文本里出现在哪（见下面说明） |
 | `hint_agent_in_text` | 同上，找的是 agent 的数字 |
+| `weight` | 抽样权重，算加权估计用，不用管 |
+
+正式表里 agent 的几列排在 gold 的几列**前面**，方便先只看 agent 和原文填 `evidence`。
 
 `auto_status` 的几种值：
 
@@ -144,10 +150,11 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 
 **提示只是线索，不是结论。**最后的判断要你自己做。大部分行看提示加上 `agent_evidence`，1 到 2 分钟就能判断；只有"没找到"的行，才需要真正去翻原文。
 
-### 你要填的 5 列（黄色表头）
+### 你要填的 6 列（黄色表头）
 
 | 列名 | 填什么 |
 |---|---|
+| `evidence` | **先填这一列**：agent 主答案的数有没有原文支持（下拉菜单，见第 7b 节）。只有 avg / max 行、agent 给了数时要填，其余已预填"不适用" |
 | `category` | **错误类别**（下拉菜单，13 选 1，见第 5 节） |
 | `fault` | **错在哪一方**（下拉菜单，6 选 1，见第 6 节） |
 | `stage` | **agent 在哪一步出的错**（下拉菜单，6 选 1，见第 6b 节）。只有 `fault` 选 `agent` 时才选具体阶段，其余一律选"不适用" |
@@ -315,6 +322,21 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 | **不确定** | 可能在图上；或者补充材料打不开；或者找到了接近但不完全一样的数 |
 
 **这一列很重要**：最后报告里要单独算"排除核实不了的条目后，agent 的准确率"。只有两个人**都**选了"不能"的条目，才会被排除。
+
+## 7b. 证据正确性（`evidence`）怎么选
+
+和 gold 一致只说明和数据库一样，不说明原文支持；和 gold 不一致也可能是 gold 错了。这一列只回答：**agent 主答案那一行的数，原文支不支持？**（`ANALYSIS_PLAN.md` 9.1）
+
+**顺序很重要**：先只看 `agent_primary`、`agent_evidence`、`hint_agent_in_text` 和原文，把 `evidence` 填好，**再**看右边的 `gold_value` 和 `auto_status`，免得被 gold 带偏。
+
+| 选项 | 什么时候选 |
+|---|---|
+| **原文支持** | 原文里有这个数（或能用原文的数算出来，四舍五入的差别可以），而且实验条件（剂量、性别、品系）和统计量（mean / median / max）都对得上 |
+| **原文不支持** | 原文明显不是这个数，或者数对、但条件或统计量配错了（比如把另一个剂量、另一个性别的数挪过来，或者把最大寿命报成平均寿命） |
+| **判断不了** | 只在图上、补充材料打不开、原文含义不清，判断不了 |
+| **不适用** | 程序预填的：这一行不是 avg / max，或者 agent 没给数。不用改 |
+
+"原文支持"不等于生物学结论正确，只说明 agent 没有读错、没有编数。
 
 ---
 

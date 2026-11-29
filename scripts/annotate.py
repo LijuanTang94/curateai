@@ -1,12 +1,17 @@
 """Human error-taxonomy annotation: build identical sheets for two annotators, then measure agreement.
 
-make    <run dir> <gold file> <name>  -> annotation/<name>_<annotator>.xlsx (one per annotator)
+make    <run dir>[,<run dir>...] <gold file> <name>  -> annotation/<name>_<annotator>.xlsx (one per annotator)
 kappa   <sheet A> <sheet B>           -> Cohen's kappa per label column + annotation/<name>_disagreements.csv
-summary <adjudicated sheet> [--en]    -> distribution of final categories, fault and failure stage by field
-                                         (--en prints English labels, for the report and figures)
+summary <adjudicated sheet> [--en]    -> distribution of final categories, fault and failure stage by field,
+                                         and evidence by condition (--en prints English labels for figures)
 
 Rows = every field the scorer did NOT mark correct, every gold-empty field where the agent gave a number,
-plus a random 10% of fields scored correct (seed 7380) to audit the scorer itself.
+plus an audit sample of fields scored correct (seed 7380) to check the scorer itself.
+One run dir (practice sheets): 10% of that run's correct fields, as before.
+Several run dirs (formal sheets, ANALYSIS_PLAN 9.1-9.2): one sheet for all conditions. The audit unit is a cell
+(entry, field): 10% of the cells correct in any condition, topped up with the same seed to at least 20 number
+cells; each sampled cell is shown once, under one condition picked at random among those that got it right.
+Runs that timed out have no output and are left out (counted in ANALYSIS_PLAN 9.4 instead).
 """
 import csv
 import json
@@ -21,6 +26,7 @@ import run_agent as R  # noqa: E402
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 ANNOTATORS = ["lijuan", "yuemeng"]
 AUDIT_FRACTION = 0.10
+MIN_NUMBER_AUDIT = 20  # ANALYSIS_PLAN 9.2
 SEED = 7380
 
 # Each option: (Chinese for annotators, short English for the repo, report and figures).
@@ -50,17 +56,26 @@ STAGE_OPTS = [("不适用（不是 agent 的错）", "N/A (not an agent error)")
               ("报告：编了数、报了区间或没弃答", "Report: invented a value, gave a range, or did not abstain"),
               ("说不清", "Unclear")]
 VERIFIABLE_OPTS = [("能", "Yes"), ("不能", "No"), ("不确定", "Unsure")]
+# ANALYSIS_PLAN 9.1: judged on the agent's primary row only, from the paper alone, before looking at the gold.
+EVIDENCE_OPTS = [("原文支持：数和条件、统计量都对得上", "Supported"),
+                 ("原文不支持", "Contradicted"),
+                 ("判断不了：材料不够或含义不清", "Insufficient"),
+                 ("不适用（不是 avg/max 行，或 agent 没给数）", "N/A")]
 
 
 def _both(opts):
     return [zh if zh == en else "%s | %s" % (zh, en) for zh, en in opts]
 
 
-CATEGORIES, FAULT, STAGE, VERIFIABLE = (_both(o) for o in (CATEGORY_OPTS, FAULT_OPTS, STAGE_OPTS, VERIFIABLE_OPTS))
+CATEGORIES, FAULT, STAGE, VERIFIABLE, EVIDENCE = (_both(o) for o in (CATEGORY_OPTS, FAULT_OPTS, STAGE_OPTS,
+                                                                     VERIFIABLE_OPTS, EVIDENCE_OPTS))
 STAGE_NA = STAGE[0]
+EVIDENCE_NA = EVIDENCE[-1]
 AGENT = FAULT[1]
-LABELS = {"category": CATEGORIES, "fault": FAULT, "stage": STAGE, "gold_verifiable": VERIFIABLE}
-OPTS = {"category": CATEGORY_OPTS, "fault": FAULT_OPTS, "stage": STAGE_OPTS, "gold_verifiable": VERIFIABLE_OPTS}
+LABELS = {"category": CATEGORIES, "fault": FAULT, "stage": STAGE, "gold_verifiable": VERIFIABLE,
+          "evidence": EVIDENCE}
+OPTS = {"category": CATEGORY_OPTS, "fault": FAULT_OPTS, "stage": STAGE_OPTS, "gold_verifiable": VERIFIABLE_OPTS,
+        "evidence": EVIDENCE_OPTS}
 
 
 def canon(col, value):
@@ -90,9 +105,11 @@ PRED_COL = {"species": ["species"], "dosage": ["dosage"], "sex": ["sex"], "strai
             "max": ["maximum_lifespan_change_percent"]}
 EVIDENCE_COL = {"avg": "average_lifespan_evidence", "max": "maximum_lifespan_evidence"}
 FIELDS = ["compound", "species", "dosage", "sex", "strain", "avg", "max"]
-PREFILLED = ["id", "pmid", "paper_link", "local_files", "compound", "field", "gold_value", "agent_primary", "agent_other_rows",
-             "agent_evidence", "auto_status", "gold_key", "hint_gold_in_text", "hint_agent_in_text"]
-TO_FILL = ["category", "fault", "stage", "gold_verifiable", "note"]
+# Agent columns come before the gold ones: `evidence` is filled from the paper and the agent's row first.
+PREFILLED = ["id", "condition", "pmid", "paper_link", "local_files", "compound", "field", "agent_primary",
+             "agent_other_rows", "agent_evidence", "hint_agent_in_text", "gold_value", "gold_key", "auto_status",
+             "hint_gold_in_text", "weight"]
+TO_FILL = ["evidence", "category", "fault", "stage", "gold_verifiable", "note"]
 
 
 import re  # noqa: E402
@@ -199,51 +216,113 @@ def fmt_row(e, field):
     return "%s  [%s]" % (", ".join(vals) or E.NR, key)
 
 
+def needs_review(rf):
+    st = rf["status"]
+    return (st in ("wrong", "missed", "not_found", "ambiguous") and rf.get("scored", True)) or st == "check"
+
+
+def make_row(cond, row_id, g, rf, f, exps, doc_lines, audit, weight):
+    st = rf["status"]
+    if f == "compound":
+        primary, others = "", "; ".join(sorted({e.get("compound", "") for e in exps}))[:1500]
+        gold_v, ev, prim = g["compound_name"], "", None
+    else:
+        cands = E.picked(g, exps, E.ALIGN_ON[f])
+        if f in ("avg", "max") and g["strain"].strip():
+            cands = [e for e in cands if E.strain_match(g["strain"], e.get("strain"))] or cands
+        if not cands:  # not found: show what the agent listed for this compound instead
+            cands = [e for e in exps if E.compound_match(g["compound_name"], e.get("compound"))]
+        prim = E.primary_row(g, cands) if cands else None
+        primary = fmt_row(prim, f) if prim else "(agent 没有这个化合物的行)"
+        others = "\n".join(fmt_row(e, f) for e in cands if e is not prim)[:3000]
+        gold_v = g[GOLD_COL[f]] or "(空)"
+        ev = (prim or {}).get(EVIDENCE_COL.get(f, ""), "") if prim else ""
+    has_number = f in ("avg", "max") and prim is not None and any(E.is_num(prim.get(c)) for c in PRED_COL[f])
+    h_gold, h_agent = hints(g, f, prim, doc_lines)
+    return {
+        "id": row_id, "condition": cond, "pmid": g["pubmed_id"],
+        "paper_link": "https://pmc.ncbi.nlm.nih.gov/articles/%s/" % g["pmcid"],
+        "local_files": "data/inputs/%s.md ; data/supp/%s/" % (g["pmcid"], g["pmcid"]),
+        "compound": g["compound_name"], "field": f, "gold_value": gold_v,
+        "agent_primary": primary, "agent_other_rows": others, "agent_evidence": ev,
+        "auto_status": st + ("; primary=%s" % ("correct" if rf.get("primary") else "wrong")
+                             if f in ("avg", "max") and "primary" in rf else "")
+                       + (" (audit sample)" if audit else ""),
+        "gold_key": "%s | %s | %s | %s" % (g["species"], g["strain"], g["dosage"], g["gender"]),
+        "hint_gold_in_text": h_gold, "hint_agent_in_text": h_agent,
+        "weight": round(weight, 2), "evidence": "" if has_number else EVIDENCE_NA,
+    }
+
+
+def load_run(run_dir, gold):
+    """(eval rows, {pmcid: experiments}, {pmcid: timed out})"""
+    exps, timed = {}, {}
+    for g in gold:
+        if g["pmcid"] not in exps:
+            d = json.load(open(os.path.join(run_dir, g["pmcid"] + ".json")))
+            exps[g["pmcid"]] = d.get("experiments") or []
+            timed[g["pmcid"]] = bool(d.get("timed_out") or (d.get("agent") or {}).get("timed_out"))
+    return E.evaluate(gold, run_dir), exps, timed
+
+
 def build_rows(run_dir, gold):
+    """Practice sheets: one run, 10% of its correct fields audited (row selection unchanged since 2026-09)."""
     rng = random.Random(SEED)
-    rows = []
-    doc_cache = {}
-    for i, (g, r) in enumerate(zip(gold, E.evaluate(gold, run_dir))):
-        exps = json.load(open(os.path.join(run_dir, g["pmcid"] + ".json"))).get("experiments") or []
+    rows, doc_cache = [], {}
+    evals, exps, _ = load_run(run_dir, gold)
+    cond = os.path.basename(os.path.normpath(run_dir))
+    for i, (g, r) in enumerate(zip(gold, evals)):
         if g["pmcid"] not in doc_cache:
             doc_cache = {g["pmcid"]: _labelled_lines(R.paper_text(g["pmcid"]))}
-        doc_lines = doc_cache[g["pmcid"]]
         for f in FIELDS:
-            st = r[f]["status"]
-            need = st in ("wrong", "missed", "not_found", "ambiguous") and r[f].get("scored", True)
-            need = need or st == "check"
-            audit = st == "correct" and rng.random() < AUDIT_FRACTION
-            if not (need or audit):
-                continue
-            if f == "compound":
-                cands = [e for e in exps if E.compound_match(g["compound_name"], e.get("compound"))]
-                primary, others = "", "; ".join(sorted({e.get("compound", "") for e in exps}))[:1500]
-                gold_v, ev = g["compound_name"], ""
-                prim = None
-            else:
-                cands = E.picked(g, exps, E.ALIGN_ON[f])
-                if f in ("avg", "max") and g["strain"].strip():
-                    cands = [e for e in cands if E.strain_match(g["strain"], e.get("strain"))] or cands
-                if not cands:  # not found: show what the agent listed for this compound instead
-                    cands = [e for e in exps if E.compound_match(g["compound_name"], e.get("compound"))]
-                prim = E.primary_row(g, cands) if cands else None
-                primary = fmt_row(prim, f) if prim else "(agent 没有这个化合物的行)"
-                others = "\n".join(fmt_row(e, f) for e in cands if e is not prim)[:3000]
-                gold_v = g[GOLD_COL[f]] or "(空)"
-                ev = (prim or {}).get(EVIDENCE_COL.get(f, ""), "") if prim else ""
-            h_gold, h_agent = hints(g, f, prim, doc_lines)
-            rows.append({
-                "id": "%s-%02d-%s" % (g["pubmed_id"], i, f), "pmid": g["pubmed_id"],
-                "paper_link": "https://pmc.ncbi.nlm.nih.gov/articles/%s/" % g["pmcid"],
-                "local_files": "data/inputs/%s.md ; data/supp/%s/" % (g["pmcid"], g["pmcid"]),
-                "compound": g["compound_name"], "field": f, "gold_value": gold_v,
-                "agent_primary": primary, "agent_other_rows": others, "agent_evidence": ev,
-                "auto_status": st + ("; primary=%s" % ("correct" if r[f].get("primary") else "wrong")
-                                     if f in ("avg", "max") and "primary" in r[f] else "")
-                               + (" (audit sample)" if audit else ""),
-                "gold_key": "%s | %s | %s | %s" % (g["species"], g["strain"], g["dosage"], g["gender"]),
-                "hint_gold_in_text": h_gold, "hint_agent_in_text": h_agent,
-            })
+            audit = r[f]["status"] == "correct" and rng.random() < AUDIT_FRACTION
+            if needs_review(r[f]) or audit:
+                rows.append(make_row(cond, "%s-%02d-%s" % (g["pubmed_id"], i, f), g, r[f], f, exps[g["pmcid"]],
+                                     doc_cache[g["pmcid"]], audit, 1 / AUDIT_FRACTION if audit else 1))
+    return rows
+
+
+def build_formal_rows(run_dirs, gold):
+    """Formal sheets: all conditions in one sheet, audit sampled by cell across conditions (ANALYSIS_PLAN 9.2)."""
+    conds = [os.path.basename(os.path.normpath(d)) for d in run_dirs]
+    runs = {c: load_run(d, gold) for c, d in zip(conds, run_dirs)}
+    correct, flagged, skipped = {}, [], 0
+    for i, g in enumerate(gold):
+        for f in FIELDS:
+            for c in conds:
+                evals, _, timed = runs[c]
+                rf = evals[i][f]
+                if timed[g["pmcid"]]:
+                    skipped += 1
+                elif rf["status"] == "correct":
+                    correct.setdefault((i, f), []).append(c)
+                elif needs_review(rf):
+                    flagged.append((i, f, c))
+    rng = random.Random(SEED)
+    cells = sorted(correct, key=lambda k: (k[0], FIELDS.index(k[1])))
+    sampled = [k for k in cells if rng.random() < AUDIT_FRACTION]
+    is_num = lambda k: k[1] in ("avg", "max")
+    rest = [k for k in cells if is_num(k) and k not in sampled]
+    rng.shuffle(rest)
+    sampled += rest[:max(0, MIN_NUMBER_AUDIT - sum(map(is_num, sampled)))]
+    # weight = 1 / P(this cell shown under this condition): cells drawn at n of N, then one of k conditions
+    n = {t: sum(1 for k in sampled if is_num(k) == t) for t in (True, False)}
+    N = {t: sum(1 for k in cells if is_num(k) == t) for t in (True, False)}
+    audit = {(i, f, rng.choice(correct[(i, f)])): N[is_num((i, f))] / n[is_num((i, f))] * len(correct[(i, f)])
+             for i, f in sampled}
+    print("audit cells: %d (number fields %d of %d correct, other fields %d of %d); flagged rows %d; "
+          "left out %d field-runs from timed-out runs" % (len(sampled), n[True], N[True], n[False], N[False],
+                                                          len(flagged), skipped))
+    keys = sorted([(i, f, c, False) for i, f, c in flagged] + [(i, f, c, True) for i, f, c in audit],
+                  key=lambda k: (k[0], FIELDS.index(k[1]), conds.index(k[2])))
+    rows, doc_cache = [], {}
+    for i, f, c, is_audit in keys:
+        g = gold[i]
+        if g["pmcid"] not in doc_cache:
+            doc_cache = {g["pmcid"]: _labelled_lines(R.paper_text(g["pmcid"]))}
+        evals, exps, _ = runs[c]
+        rows.append(make_row(c, "%s-%s-%02d-%s" % (c, g["pubmed_id"], i, f), g, evals[i][f], f, exps[g["pmcid"]],
+                             doc_cache[g["pmcid"]], is_audit, audit[(i, f, c)] if is_audit else 1))
     return rows
 
 
@@ -263,15 +342,16 @@ def write_sheet(rows, path, annotator):
         lists.cell(1, j, name)
         for k, o in enumerate(opts, start=2):
             lists.cell(k, j, o)
-        letter = "ABCD"[j - 1]
+        letter = lists.cell(1, j).column_letter
         dv = DataValidation(type="list", formula1="=lists!$%s$2:$%s$%d" % (letter, letter, len(opts) + 1),
                             allow_blank=True)
         ws.add_data_validation(dv)
         col = cols.index(name) + 1
         dv.add("%s2:%s%d" % (ws.cell(1, col).column_letter, ws.cell(1, col).column_letter, len(rows) + 1))
-    widths = {"id": 18, "pmid": 10, "paper_link": 22, "local_files": 24, "compound": 22, "field": 8, "gold_value": 18,
-              "agent_primary": 45, "agent_other_rows": 45, "agent_evidence": 50, "auto_status": 14,
-              "gold_key": 35, "hint_gold_in_text": 55, "hint_agent_in_text": 55, "category": 45, "fault": 18, "stage": 45, "gold_verifiable": 14, "note": 40}
+    widths = {"id": 18, "condition": 14, "pmid": 10, "paper_link": 22, "local_files": 24, "compound": 22, "field": 8,
+              "gold_value": 18, "agent_primary": 45, "agent_other_rows": 45, "agent_evidence": 50, "auto_status": 14,
+              "gold_key": 35, "hint_gold_in_text": 55, "hint_agent_in_text": 55, "weight": 8, "evidence": 30,
+              "category": 45, "fault": 18, "stage": 45, "gold_verifiable": 14, "note": 40}
     fill = PatternFill("solid", fgColor="FFF2CC")
     for j, c in enumerate(cols, start=1):
         ws.column_dimensions[ws.cell(1, j).column_letter].width = widths.get(c, 15)
@@ -282,12 +362,18 @@ def write_sheet(rows, path, annotator):
         for cell in row:
             cell.alignment = Alignment(wrap_text=True, vertical="top")
         row[cols.index("paper_link")].hyperlink = row[cols.index("paper_link")].value
-    ws.freeze_panes = "G2"
+    ws.freeze_panes = "H2"
     info = wb.create_sheet("README")
     for line in ["标注人 Annotator: " + annotator,
-                 "只填黄色表头的 5 列：category / fault / stage / gold_verifiable / note（下拉选择）。",
+                 "先填 evidence（只有 avg/max 行、agent 给了数时要填，其余已预填“不适用”）：只看原文和 agent 的列"
+                 "（agent_primary、agent_evidence），判 agent 主答案那一行的数和条件、统计量有没有原文支持；"
+                 "填完再看右边的 gold_value 和 auto_status。",
+                 "Fill `evidence` first, from the paper and the agent columns only; look at gold_value and auto_status after.",
+                 "再填 category / fault / stage / gold_verifiable / note（下拉选择）。",
                  "stage 只在 fault 选 agent 时选具体阶段，其余一律选“不适用”。",
-                 "Fill only the 5 yellow columns. Pick a stage only when fault = agent; otherwise pick N/A.",
+                 "Fill only the yellow columns. Pick a stage only when fault = agent; otherwise pick N/A.",
+                 "condition 是这一行来自哪个条件（FT0 = *_v3_clean，FT = *_ft，NAV = *_nav）；"
+                 "FT0 没有工具日志，stage 只按原文和输出判断，判断不了就选“说不清”。weight 是抽样权重，不用管。",
                  "Guide: annotation/ANNOTATION_GUIDE.md (English summary at the top).",
                  "标完之前不要和另一位标注人讨论，也不要看对方的表格。",
                  "可以点 paper_link 打开原文核对；agent_evidence 是 agent 自己给的出处。",
@@ -350,13 +436,16 @@ def kappa(path_a, path_b):
         use = ids
         if col == "stage":  # agreement on "不适用" would inflate kappa; compare only rows both blame on the agent
             use = [i for i in ids if A[i].get("fault") == B[i].get("fault") == AGENT]
+        elif col == "evidence":  # pre-filled N/A rows are not judgements
+            use = [i for i in ids if EVIDENCE_NA not in (A[i].get(col), B[i].get(col))]
         pairs = [(A[i].get(col), B[i].get(col)) for i in use if A[i].get(col) and B[i].get(col)]
         missing = sum(1 for i in use if not (A[i].get(col) and B[i].get(col)))
         k = cohen_kappa([x for x, _ in pairs], [y for _, y in pairs])
         agree = sum(x == y for x, y in pairs)
         print("%-16s n=%-3d agree=%d (%.0f%%)  kappa=%s  unfilled=%d%s" % (
             col, len(pairs), agree, 100 * agree / max(1, len(pairs)), "%.2f" % k if k is not None else "-", missing,
-            "  (rows where both chose fault=agent)" if col == "stage" else ""))
+            "  (rows where both chose fault=agent)" if col == "stage" else
+            "  (avg/max rows with an agent number)" if col == "evidence" else ""))
         rows += [{"id": i, "column": col, ANNOTATORS[0]: A[i].get(col), ANNOTATORS[1]: B[i].get(col)}
                  for i in use if A[i].get(col) and B[i].get(col) and A[i].get(col) != B[i].get(col)]
     with open(out_path, "w", newline="") as f:
@@ -386,13 +475,43 @@ def summary(path, en=False):
         print("\n%s — %s (n=%d)" % (grp, col, tot))
         for k, v in c.most_common():
             print("  %-48s %3d  %4.0f%%" % (k, v, 100 * v / tot))
+    evidence_table(S, en)
+
+
+def evidence_table(S, en=False):
+    """ANALYSIS_PLAN 9.1: gold agreement x evidence per condition, flagged and audit rows apart, plus a weighted
+    estimate of the share of agent numbers the paper supports (audit rows weighted by 1 / sampling probability)."""
+    import collections
+    rows = [r for r in S.values() if r["field"] in ("avg", "max") and r.get("evidence")
+            and r["evidence"] != EVIDENCE_NA]
+    if not rows:
+        return
+    label = (lambda v: english("evidence", v)) if en else (lambda v: v.split(" | ")[0].split("：")[0])
+    print("\nevidence on avg/max rows with an agent number (ANALYSIS_PLAN 9.1)")
+    for cond in sorted({r.get("condition") or "-" for r in rows}):
+        rs = [r for r in rows if (r.get("condition") or "-") == cond]
+        print("\n  %s" % cond)
+        tab = collections.Counter()
+        for r in rs:
+            st = str(r.get("auto_status") or "")
+            kind = "audit" if "audit sample" in st else "flagged"
+            agree = st.startswith("correct") or "primary=correct" in st
+            tab[(kind, "gold agrees" if agree else "gold disagrees", label(r["evidence"]))] += 1
+        for (kind, agree, ev), v in sorted(tab.items()):
+            print("    %-8s %-15s %-14s %3d" % (kind, agree, ev, v))
+        w = [(float(r.get("weight") or 1), r["evidence"] == EVIDENCE[0]) for r in rs]
+        tot = sum(x for x, _ in w)
+        print("    weighted share supported (estimate): %.0f%% of %d rows" % (100 * sum(x for x, s in w if s) / tot,
+                                                                            len(rs)))
 
 
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "make":
-        run_dir, gold_path, name = sys.argv[2:5]
-        rows = build_rows(run_dir, E.load_gold(gold_path))
+        run_dirs, gold_path, name = sys.argv[2:5]
+        run_dirs = run_dirs.split(",")
+        gold = E.load_gold(gold_path)
+        rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
         os.makedirs(os.path.join(ROOT, "annotation"), exist_ok=True)
         for a in ANNOTATORS:
             write_sheet(rows, os.path.join(ROOT, "annotation", "%s_%s.xlsx" % (name, a)), a)

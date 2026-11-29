@@ -562,6 +562,12 @@ gold 区分不开的 25 条按上限算；只看区分得开的条目：avg FT0 
 - 9.2 抽查保留（Lijuan 11-29 定）：`annotate.py --numeric-audit 20` 生成 `test_audit20`，130 个判对的数字格子里随机抽 20 个，单独一张表，不进 99 行的 κ。见 9.7
 - 报告初稿 `report/REPORT_DRAFT.md`；分字段准确率图 `scripts/plot_fields.py` → `analysis/figures/field_accuracy_sample.{png,pdf,md}`，用 `evaluate.py` 自己的 rate() 和 cluster_ci()，数字和 9z 的汇总表逐个一致。配色是三个分类色（蓝、橙、青绿），色盲验证通过；青绿对背景对比度 2.74，靠图例、数字字段直接标值和表 1 补足
 
+## 9ze. 标注时怎么用 AI 助手（2026-11-29）
+- Lijuan 标练习表时请 Claude Code 陪着看。练习表前两行（Propyl gallate 最大寿命、Caffeine 平均寿命）Claude 给过选法建议，所以 Lijuan 这两行不算独立判断，算练习 κ 时单独注明
+- 之后的约定（练习表其余各行和正式表都适用）：Claude 只帮助理解，包括解释每一栏、在原文里定位 agent 和 gold 的出处、解释表格和统计术语、带着算百分比、把事实摆清楚；**不给类别、fault、stage 等选法的建议，所有标签由标注者自己决定**。理由：κ 要衡量两个人的独立判断；被测模型就是 Claude，不能由 Claude 判 Claude 的对错
+- Yuemeng 也可以同样使用 Claude Code。报告的 AI 使用声明里如实写这一条
+- 练习中遇到的情况整理成规则，写进 `ANNOTATION_GUIDE.md` 第 9b 节，标"待确认"；**等 Yuemeng 标完练习表再推送**，因为其中两条正好是练习表两行的答案
+
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |
 |---|---|

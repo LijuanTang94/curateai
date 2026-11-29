@@ -1,0 +1,15 @@
+## FT -> FT with first submission (B-A = what the 7 timeouts hid)
+numeric (avg, max)               n=214  A 49%  B 56%  B-A +6.5 points (95% CI +0.9 to +14.1): difference
+categorical (compound, species)  n=300  A 71%  B 78%  B-A +7.0 points (95% CI +1.9 to +13.8): difference
+## NAV -> NAV with first submission (6 timeouts)
+numeric (avg, max)               n=214  A 46%  B 52%  B-A +6.5 points (95% CI +0.0 to +14.5): no difference found
+categorical (compound, species)  n=300  A 68%  B 75%  B-A +7.3 points (95% CI +1.9 to +14.1): difference
+## FT0 vs FT(first submission)
+numeric (avg, max)               n=214  A 60%  B 56%  B-A -4.2 points (95% CI -9.6 to +0.4): no difference found
+categorical (compound, species)  n=300  A 85%  B 78%  B-A -6.7 points (95% CI -13.8 to -0.7): difference
+## FT0 vs NAV(first submission)
+numeric (avg, max)               n=214  A 60%  B 52%  B-A -7.5 points (95% CI -13.6 to -2.1): difference
+categorical (compound, species)  n=300  A 85%  B 75%  B-A -9.7 points (95% CI -16.7 to -3.7): difference
+## FT(first) vs NAV(first)
+numeric (avg, max)               n=214  A 56%  B 52%  B-A -3.3 points (95% CI -7.2 to +0.0): no difference found
+categorical (compound, species)  n=300  A 78%  B 75%  B-A -3.0 points (95% CI -6.0 to -0.6): difference

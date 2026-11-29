@@ -31,9 +31,9 @@ Cost is what the CLI reports at API list price; the runs used a subscription, so
 
 | | FT0 | FT | NAV |
 |---|---|---|---|
-| tool calls, median [IQR] | 0.00 [0.00–0.00] | 1.00 [1.00–1.00] | 18 [14–24] |
-| open_item calls, median [IQR] | 0.00 [0.00–0.00] | 0.00 [0.00–0.00] | 10 [7.25–16] |
-| search calls, median [IQR] | 0.00 [0.00–0.00] | 0.00 [0.00–0.00] | 3.50 [2.00–6.00] |
+| tool calls, median [IQR] | 0 [0–0] | 1 [1–1] | 18 [14–24] |
+| open_item calls, median [IQR] | 0 [0–0] | 0 [0–0] | 10 [7.25–16] |
+| search calls, median [IQR] | 0 [0–0] | 0 [0–0] | 3.50 [2–6] |
 | used Python at least once | 0/28 (0%) | 23/28 (82%) | 18/28 (64%) |
 
 ## Evidence check (9.4)

@@ -1,0 +1,168 @@
+21364612 Resveratrol            compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+25643626 Glutamate              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+19587680 Rapamycin              compound=correct species=correct dosage=correct sex=correct strain=wrong avg=ambiguous max=ambiguous
+21765926 Naphthazarin           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+33145977 MitoQ                  compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+27076081 Paraquat               compound=correct species=not_found dosage=not_found sex=wrong strain=not_found avg=not_found max=not_found
+30319772 Beta-santalol          compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+24245565 17‐alpha‐estradiol     compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+38041783 Astaxanthin            compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+27514077 Salicylamine           compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+27484416 Hydralazine            compound=correct species=not_found dosage=not_found sex=wrong strain=gold_empty avg=not_found max=not_found
+21765926 Plumbagin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+28066251 Quercetin              compound=correct species=not_found dosage=not_found sex=wrong strain=not_found avg=not_found max=not_found
+27732590 Genistein              compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+30911178 KC03                   compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+30911178 JJH322                 compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+34188892 Quercetin              compound=correct species=correct dosage=correct sex=correct strain=gold_empty avg=wrong max=abstain_ok
+32990681 Canagliflozin          compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=ambiguous
+24964141 Caffeic acid phenethyl compound=correct species=correct dosage=gold_empty sex=correct strain=gold_empty avg=ambiguous max=correct
+21765926 Plumbagin              compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24134630 4-phenyl-3-furoxancarb compound=correct species=not_found dosage=wrong sex=not_found strain=gold_empty avg=not_found max=not_found
+21296648 Diallyl trisulfide     compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+31820364 NP1                    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26375250 Epigallocatechin-3-gal compound=correct species=not_found dosage=not_found sex=wrong strain=gold_empty avg=not_found max=not_found
+30970250 Monorden               compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+26136617 Sodium butyrate        compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=ambiguous
+31185582 Cyclic adenosine monop compound=correct species=not_found dosage=not_found sex=wrong strain=gold_empty avg=not_found max=not_found
+33809299 6,7-Dihydroxyflavone   compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+24134630 Chlorprothixene hydroc compound=correct species=not_found dosage=wrong sex=not_found strain=gold_empty avg=not_found max=not_found
+24096697 N-(3-(aminomethyl)benz compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+23077661 Metformin              compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+26305987 Aspirin                compound=correct species=correct dosage=correct sex=correct strain=wrong avg=correct max=abstain_ok
+32832002 Naringin               compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=abstain_ok
+24096697 Pyrrolidine dithiocarb compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=check
+34267196 Acivicin               compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=abstain_ok
+27683245 N-acetyl-L-cysteine    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25521617 Ibuprofen              compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+23543623 Phosphatidylinositol e compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+25643626 Leucine                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+22493606 Quercetin              compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+25643626 Cysteine               compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+32901024 Inositol               compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+30061824 3-methylxanthine       compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+23698443 Doxycycline            compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+37289866 Taurine                compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+33809299 6-Hydroxyflavone       compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+33809299 Baicalein              compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+24260346 GYY4137                compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+30192051 5-octanoyl salicylic a compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+30688027 INT-767d (FXR/TGR5 ago compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29375370 Luteolin               compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=wrong
+26579191 Sorbitol               compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+22363408 SB203580               compound=correct species=not_found dosage=not_found sex=wrong strain=not_found avg=not_found max=not_found
+33145977 MitoQ                  compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+30061824 Xanthine               compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+24245565 17‐alpha‐estradiol     compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+32550518 Obeticholic acid       compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+28622510 Colanic acid           compound=correct species=correct dosage=gold_empty sex=correct strain=correct avg=missed max=abstain_ok
+26764305 Glucose                compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+19264118 Resveratrol            compound=correct species=correct dosage=correct sex=correct strain=gold_empty avg=ambiguous max=ambiguous
+22529848 HuminFeed              compound=correct species=correct dosage=correct sex=correct strain=correct avg=missed max=abstain_ok
+22493606 Tannic acid            compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+33471780 Sulforaphane           compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+23698443 Doxycycline            compound=correct species=correct dosage=correct sex=correct strain=wrong avg=correct max=abstain_ok
+27683245 Paraquat               compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+18949032 Ethosuximide           compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=check
+30911178 JW1039                 compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24472572 Rhodiola rosea extract compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+33145977 17-dimethylaminoethyla compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+28622510 Colanic acid           compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+38041783 SG1002 (hydrogen sulfi compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+29988547 Thapsigargin           compound=correct species=correct dosage=correct sex=correct strain=wrong avg=correct max=abstain_ok
+22809229 3,4-dihydroxybenzaldeh compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+24134630 Vinpocetine            compound=correct species=not_found dosage=wrong sex=not_found strain=gold_empty avg=not_found max=not_found
+19264118 Resveratrol            compound=correct species=correct dosage=correct sex=correct strain=gold_empty avg=ambiguous max=ambiguous
+30365103 Selenocysteine         compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+24133070 Resveratrol            compound=correct species=not_found dosage=not_found sex=wrong strain=gold_empty avg=not_found max=not_found
+27077003 Chlorophyll            compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+28727758 Chlorophytum borivilia compound=correct species=correct dosage=gold_empty sex=correct strain=correct avg=wrong max=abstain_ok
+21151885 Paraquat               compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+25720500 Rifampicin             compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+26854551 Potassium Chloride     compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+22363408 Erbstatin analog       compound=correct species=not_found dosage=not_found sex=wrong strain=not_found avg=not_found max=not_found
+23603800 Bezafibrate            compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=check
+25566518 Pomegrenate juice      compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=abstain_ok
+24714520 D-glucosamine          compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+31089188 Anisomycin             compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=correct
+22445852 Ferric ammonium citrat compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+28992589 Epigallocatechin-3-gal compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+22844336 Cynomorium songaricum  compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=check
+31998863 Beta-guanidinopropioni compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+22493606 Quercetin              compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+29152127 Minocycline            compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+30916479 Inulin                 compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+26854551 Sodium Chloride        compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=missed
+26239097 Cordyceps sinensis ora compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+19264118 Resveratrol            compound=correct species=correct dosage=correct sex=correct strain=gold_empty avg=ambiguous max=ambiguous
+30479271 Minocycline            compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=abstain_ok
+30243020 N-acetyl-L-cysteine    compound=correct species=correct dosage=correct sex=correct strain=gold_empty avg=correct max=correct
+28622510 Colanic acid           compound=correct species=correct dosage=gold_empty sex=correct strain=correct avg=missed max=abstain_ok
+31820364 Thioflavin T           compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26764305 Glucose                compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+27484416 Naproxen               compound=correct species=not_found dosage=not_found sex=wrong strain=gold_empty avg=not_found max=not_found
+29515102 Tert-butyl hydroperoxi compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+30319772 Sandalwood oil         compound=correct species=correct dosage=gold_empty sex=correct strain=correct avg=ambiguous max=ambiguous
+22363408 Quercetin dihydrate    compound=correct species=not_found dosage=not_found sex=wrong strain=not_found avg=not_found max=not_found
+23077661 Metformin              compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+27077003 Chlorophyll            compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+25456850 Cinnamon extract       compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+29375370 Naringin               compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=wrong
+32877690 Alpha-ketoglutarate    compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+36179270 Syringaresinol         compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+38041783 Meclizine              compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+24341993 Rapamycin              compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+31281576 Cucurbitacin B         compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+27683245 N-acetyl-L-cysteine    compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+24714520 D-glucosamine          compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+22844336 Cynomorium songaricum  compound=correct species=correct dosage=correct sex=correct strain=correct avg=missed max=abstain_ok
+30243020 N-acetyl-L-cysteine    compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+29340835 Pravastatin            compound=correct species=not_found dosage=not_found sex=wrong strain=not_found avg=not_found max=not_found
+32901024 IP6                    compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+31820364 Resveratrol            compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26039957 N-acetyl-L-cysteine    compound=correct species=correct dosage=correct sex=correct strain=wrong avg=wrong max=ambiguous
+21386131 Eicosapentaenoic acid  compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+34873338 Procyanidin C1         compound=correct species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+26535084 Vitexin                compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+29329306 Torin 1                compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+21928072 Rosa damascena extract compound=correct species=correct dosage=gold_empty sex=correct strain=correct avg=correct max=correct
+27068460 Lithium Chloride       compound=correct species=correct dosage=correct sex=correct strain=wrong avg=missed max=missed
+30279143 Fisetin                compound=correct species=not_found dosage=not_found sex=wrong strain=not_found avg=not_found max=not_found
+32566245 FW1256                 compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+26579191 Sorbitol               compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+22844336 Cynomorium songaricum  compound=correct species=correct dosage=correct sex=correct strain=correct avg=missed max=abstain_ok
+28954009 Selenocysteine         compound=correct species=correct dosage=correct sex=correct strain=correct avg=wrong max=wrong
+36179270 (R/S)-1,3-butanediol   compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+31773901 Berberine              compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+24341993 Rapamycin              compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=ambiguous
+23543623 Phosphatidylinositol e compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+29921922 L2-Cmu (IGF-1R antagon compound=not_found species=not_found dosage=not_found sex=not_found strain=not_found avg=not_found max=not_found
+39020175 X203 (anti-IL-11)      compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+30243020 N-acetyl-L-cysteine    compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+27068460 Lithium Chloride       compound=correct species=correct dosage=correct sex=correct strain=wrong avg=missed max=missed
+30319772 Alpha-santalol         compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=correct
+23698443 Rapamycin              compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=abstain_ok
+28066251 Epicatechin            compound=correct species=not_found dosage=not_found sex=wrong strain=not_found avg=not_found max=not_found
+30688027 Acarbose               compound=correct species=correct dosage=correct sex=correct strain=correct avg=ambiguous max=correct
+25720500 Rifampicin             compound=correct species=correct dosage=correct sex=correct strain=wrong avg=wrong max=abstain_ok
+25380600 Nordihydroguaiaretic a compound=correct species=not_found dosage=wrong sex=not_found strain=not_found avg=not_found max=not_found
+23526170 Fish oil               compound=correct species=correct dosage=gold_empty sex=correct strain=correct avg=ambiguous max=abstain_ok
+24923838 Fluvastatin            compound=correct species=correct dosage=correct sex=correct strain=correct avg=correct max=abstain_ok
+
+| field | n scored | correct: lower | **primary** | upper | 95% CI of primary | not found | wrong | missed | ambiguous |
+|---|---|---|---|---|---|---|---|---|---|
+| compound | 150 | 87% | **87%** | 87% | 79–95% | 19 | 0 | 0 | 0 |
+| species | 150 | 69% | **69%** | 69% | 59–78% | 47 | 0 | 0 | 0 |
+| dosage | 143 | 67% | **67%** | 67% | 56–77% | 33 | 14 | 0 | 0 |
+| sex | 150 | 69% | **69%** | 69% | 59–78% | 34 | 13 | 0 | 0 |
+| strain | 136 | 65% | **65%** | 65% | 55–76% | 39 | 8 | 0 | 0 |
+| avg | 149 | 25% | **51%** | 55% | 41–62% | 46 | 14 | 7 | 45 |
+| max | 65 | 23% | **66%** | 66% | 51–80% | 16 | 3 | 3 | 28 |
+
+gold indistinguishable within DrugAge: 25/150 entries (primary = upper). avg: distinguishable only 53% (n 124), first-row primary on all 47%; max: distinguishable only 69% (n 51), first-row primary on all 57%
+
+marginal (compound-only alignment, lenient): species 87%, dosage 76%, sex 78%, strain 79%, avg 71%, max 72%
+
+gold empty, entry found: abstained 50, gave a number (to check by hand) 4
+entries found (compound+species+dosage+sex): 103/150
+agent rows giving a lifespan number: 3503 of 4354 rows (in a *_masked run every such number is invented)

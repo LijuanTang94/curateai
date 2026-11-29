@@ -560,6 +560,7 @@ gold 区分不开的 25 条按上限算；只看区分得开的条目：avg FT0 
 - `annotate.py` 加 `--numeric-wrong`，正式表 `test_numeric99` 放进网页标注台
 - 练习集的 κ 可能偏高：其中 5 个化合物在 9q 有初判（Yuemeng 指出），练习只用来统一口径
 - 9.2 抽查保留（Lijuan 11-29 定）：`annotate.py --numeric-audit 20` 生成 `test_audit20`，130 个判对的数字格子里随机抽 20 个，单独一张表，不进 99 行的 κ。见 9.7
+- 报告初稿 `report/REPORT_DRAFT.md`；分字段准确率图 `scripts/plot_fields.py` → `analysis/figures/field_accuracy_sample.{png,pdf,md}`，用 `evaluate.py` 自己的 rate() 和 cluster_ci()，数字和 9z 的汇总表逐个一致。配色是三个分类色（蓝、橙、青绿），色盲验证通过；青绿对背景对比度 2.74，靠图例、数字字段直接标值和表 1 补足
 
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |

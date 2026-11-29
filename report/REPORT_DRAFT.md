@@ -24,25 +24,19 @@ Both authors used Claude Code as a working assistant; details are in the README.
 
 ## Problem
 
-DrugAge is a hand-curated database of compounds that extend lifespan in model organisms: experts read each paper and record the compound, species, strain, dose, sex, and the percent change in average and maximum lifespan. Automated literature mining is being proposed to scale such curation, on the assumption that an agent that finds the right passage reports the right value. That assumption is untested: a language model writes a number that looks right, with its source quoted and to the decimal place, and nothing in the output says when it is wrong. We ask:
+DrugAge is a hand-curated database of lifespan-extending compounds: experts read each paper and record the compound, species, strain, dose, sex, and the percent change in average and maximum lifespan. Automated literature mining is proposed to scale such curation, on the untested assumption that an agent that finds the right passage reports the right value. A language model writes a number that looks right, quoted and to the decimal, and nothing in its output says when it is wrong. The instructor predicted an asymmetry: names nearly right, the numbers that decide whether an intervention works unreliable. We ask:
 
 > On 150 randomly sampled DrugAge entries with open-access source papers, how much lower is an LLM's agreement with the curated database on quantitative lifespan fields than on categorical fields, and does a tool-using agent that navigates the paper itself narrow or widen that gap compared with reading the full text at once?
 
-The instructor predicted an asymmetry: names would be nearly right, while the numbers that decide whether an intervention works would not be.
+**Setup.** We drew 150 test entries from 97 open-access papers at random (DrugAge 2024-11; seed 7380; at most 3 per paper), plus a 30-entry dev set for tuning. The agent reads only the paper and its supplements, never the web. All conditions use Claude Sonnet 5: **FT0**, the full text in one call; **FT**, the full text plus Python and a submit tool; **NAV**, only the paper ID, with tools to list, open and search sections (40 tool calls, 600 s per paper for FT and NAV). Each number must quote its evidence; a check sends back numbers it cannot match to the quote once.
 
-**Setup.** From DrugAge (2024-11 release; 3,423 entries, 664 papers) we kept the 260 papers in the PMC open-access subset (39%) and drew a random test sample of 150 entries from 97 papers (seed 7380, at most 3 per paper), plus a separate 30-entry dev set for tuning. The agent sees only the preprocessed paper and its supplements, never the web. Three conditions use the same model (Claude Sonnet 5) and the same text:
-
-- **FT0**: full text in one call, no tools;
-- **FT**: full text plus Python and a submit tool;
-- **NAV**: only the paper ID; the agent lists sections, opens and searches them, uses Python, and submits.
-
-FT and NAV have 40 tool calls and 600 s per paper; all three must quote the evidence for each number, and a heuristic check sends back numbers it cannot match to the quote once. Scoring rules and the analysis plan were frozen before the test set was scored, and the test was scored once.
+**Scoring.** Each field is matched on the entry's other fields, so a wrong dose counts against the dose rather than hiding the entry; numbers have a tolerance of at most 0.5 points. When the agent lists conflicting values, its own main experiment is scored, chosen without looking at the answer. Of the 150 entries, 25 (17%) share every recorded field with another entry from the same paper (DrugAge records treatment timing only for mice), so the database cannot say which experiment they describe; for these, any matching listed value counts. All rules were frozen before the test set was scored, and it was scored once.
 
 ## Accomplishments
 
-**Asymmetry holds in all three conditions** (Table 1). Numeric fields (avg + max, n = 214) were 22–25 points below categorical fields (compound + species, n = 300): FT0 60% vs 85%, difference −24.9 points (95% paired bootstrap CI −33.0 to −17.4); FT −21.9; NAV −21.9. Non-LLM baselines reach at most 2% on numeric fields.
+**The asymmetry holds; navigating did not help** (Table 1). In every condition, numeric fields (average and maximum lifespan, n = 214) were 22–25 points below categorical fields (compound and species, n = 300): FT0 60% vs 85%, difference −24.9 points (95% paired bootstrap CI −33.0 to −17.4). Non-LLM baselines reach at most 2% on numeric fields. NAV and FT did not differ (numeric −3.3 points, −11.8 to +4.5).
 
-<!-- 表 1：从 analysis/test_scores/eval_*.txt 取；可以只留 compound、species、dosage、avg、max 五行省篇幅 -->
+<!-- 表 1：从 analysis/test_scores/eval_*.txt 取；篇幅不够时用图 1 代替 -->
 
 | Field | FT0 | FT | NAV | regex |
 |---|---|---|---|---|
@@ -54,13 +48,11 @@ FT and NAV have 40 tool calls and 600 s per paper; all three must quote the evid
 
 *Table 1. Agreement with DrugAge on 150 test entries (primary scoring; 95% CI by paper bootstrap).*
 
-**Navigating did not help.** NAV vs FT on numeric fields: −3.3 points (−11.8 to +4.5), no difference found.
+**The tool-using agents lost mainly to the time limit, not to reading.** FT0 scored higher than FT (numeric −10.7, −18.8 to −3.8), but FT and NAV timed out on 10 and 11 papers, whose 25 and 28 entries count as not found. On the 84 papers all three finished, numeric agreement was 62%, 60% and 57%. FT0 had no comparable time limit, so this compares whole pipelines, not the Python tool alone. <!-- Yuemeng 的 9.4/9.5 段落和图放这里：第一次提交代替超时后 FT − FT0 缩到 −4.2（−9.6 到 +0.4）；准确率和开销 -->
 
-**The tool-using agents lost mainly to the time limit, not to reading.** FT0 scored higher than FT (−10.7, −18.8 to −3.8), but FT and NAV timed out on 10 and 11 papers (25 and 28 entries), which count as not found. On the 84 papers all three finished, numeric accuracy was 62% / 60% / 57%. Substituting the first submission for the 13 runs that timed out while fixing a rejected answer narrows FT − FT0 to −4.2 (−9.6 to +0.4). FT0 had no comparable time limit, so this comparison is of whole pipelines, not of the Python tool alone. <!-- Yuemeng 的 9.4/9.5 段落和图 1 放这里 -->
+**Controls behave as they should.** Given the wrong paper, agreement was 0% on every field. With every number masked, 1 of 4,390 rows gave a lifespan number. When the gold number was edited in the paper, the original value never reappeared (0/9), and the edited value appeared in 8 of 8 completed FT and 7 of 8 NAV runs.
 
-**Controls behave as they should.** Given the wrong paper, agreement was 0% on every field. With every number masked, 1 of 4,390 rows gave a lifespan number. When the gold number was edited in the paper, the original value never reappeared in any output (0/9), and the edited value appeared in 8/8 completed FT and 7/8 NAV runs.
-
-**Passing the evidence check is not the same as being right.** About a third of first submissions were sent back; most fixed rows passed by rewording the quote with the number unchanged (FT 83 of 121, NAV 120 of 157). Wrong numbers were usually close (median error 2–3 points), and half or more came with no stated uncertainty (FT 9/18, NAV 11/17). When a value had to be computed, the agents almost always ran code for it (FT 38/39, NAV 36/39). Results were insensitive to the check's empirical thresholds: moving them one step changed the rows sent back by at most 14 in any condition (under 1 point).
+**Passing the evidence check is not the same as being right.** About a third of first submissions were sent back, and most fixed rows passed by changing the quote, not the number (FT 83 of 121, NAV 120 of 157). Wrong numbers were close (median error 2–3 points), and half or more carried no stated uncertainty (FT 9 of 18, NAV 11 of 17). When a value had to be computed, the agents almost always ran code (FT 38 of 39, NAV 36 of 39). The check's empirical thresholds did not matter: moving each one step changed the rows sent back by at most 14 per condition.
 
 **Why the numbers disagree.** Two annotators independently labelled the 99 numeric cells where the agent answered but disagreed with DrugAge (44 distinct cells across conditions): error category, whose error it is (agent, database, paper, scoring rule), the first step that failed (locating the passage, reading the value and its condition, computing, or reporting), and whether the paper supports the agent's number. Agreement: κ = [TBD]. [TBD: main categories with counts; share blamed on the agent vs the database; failing step for agent errors; share of agent numbers the paper supports; result of the 20-cell audit of numbers scored correct; accuracy on entries both annotators could verify in the paper.]
 

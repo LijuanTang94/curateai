@@ -3,14 +3,21 @@
 1. Download DrugAge (HAGR) CSV and check it is the 2024-11 release the splits were drawn from.
 2. Keep the committed split files (data/pilot10.json, data/dev30.csv, data/sample150.csv). They are in git, so a
    fresh clone has them and nothing is redrawn: a newer DrugAge release must not silently change the test set.
-   Only if data/sample150.csv is missing is the test sample drawn again (steps 3-5); dev30 and pilot10 cannot be
-   redrawn by any script.
+   Only if data/sample150.csv is missing is the test sample drawn again (steps 3-5).
 3. Map every PubMed ID to a PMCID (PMC ID Converter API).
 4. List which PMCIDs exist in the PMC Open Access S3 bucket (pmc-oa-opendata).
 5. Draw the sample: seed 7380, max 3 entries per paper, pilot papers excluded.
 6. Download each split paper's JATS XML + supplementary tables (pdf/xlsx/xls/docx/doc/csv) from that bucket.
 
-Usage: python scripts/fetch_data.py   (writes to data/, which is git-ignored apart from the split files)
+How the three splits were drawn on 2026-09-23 (all from DrugAge 2024-11, shuffle entries with a seed, walk the list):
+  pilot  entries whose PMID has any PMCID;          seed 7380, 1 per paper, first 10
+  test   ... whose paper is in the S3 bucket, pilot papers excluded;          seed 7380, max 3 per paper, first 150
+  dev    ... whose paper is in the S3 bucket, pilot and test papers excluded; seed 7381, max 3 per paper, first 30
+PMC changes over time, so the PMCID map and bucket listing of that day are kept in data/idconv.json and
+data/s3_listing.json (committed); --check-splits uses them and fetches only if they are missing.
+
+Usage: python scripts/fetch_data.py                  (writes to data/, git-ignored apart from the split files)
+       python scripts/fetch_data.py --check-splits   (redraws all three splits and compares; writes nothing)
 """
 import collections
 import concurrent.futures as cf
@@ -28,6 +35,8 @@ DRUGAGE_ROWS = 3423  # the 2024-11 release every split was drawn from
 SEED = 7380
 N = 150
 CAP_PER_PAPER = 3
+DEV_SEED, DEV_N = 7381, 30
+PILOT_N = 10
 DATA = os.path.join(os.path.dirname(__file__), "..", "data")
 DRUGAGE_URL = "https://genomics.senescence.info/drugs/dataset.zip"
 IDCONV = "https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?tool=curateai&format=json&ids="
@@ -77,19 +86,61 @@ def s3_listing(pmcid):
     return pmcid, [k for k in keys if k.startswith(latest + "/")]
 
 
-def draw_sample(rows, pm2pmc):
-    frame = [r for r in rows if r["pubmed_id"] in pm2pmc and r["pubmed_id"] not in PILOT_PMIDS]
-    random.seed(SEED)
+def draw(rows, pm2pmc, seed, n, cap, exclude=()):
+    frame = [r for r in rows if r["pubmed_id"] in pm2pmc and r["pubmed_id"] not in exclude]
+    random.seed(seed)
     random.shuffle(frame)
     per_paper, sample = collections.Counter(), []
     for r in frame:
-        if per_paper[r["pubmed_id"]] >= CAP_PER_PAPER:
+        if per_paper[r["pubmed_id"]] >= cap:
             continue
         per_paper[r["pubmed_id"]] += 1
         sample.append(dict(r, pmcid=pm2pmc[r["pubmed_id"]]))
-        if len(sample) == N:
+        if len(sample) == n:
             break
     return sample
+
+
+def draw_sample(rows, pm2pmc):
+    return draw(rows, pm2pmc, SEED, N, CAP_PER_PAPER, PILOT_PMIDS)
+
+
+def frame_maps(rows):
+    """(PMID -> PMCID for any PMC record, PMID -> PMCID for papers in the S3 bucket), from the 2026-09-23 snapshots."""
+    idc_path, lst_path = os.path.join(DATA, "idconv.json"), os.path.join(DATA, "s3_listing.json")
+    if os.path.exists(idc_path):
+        any_pmc = {p: r["pmcid"] for p, r in json.load(open(idc_path)).items() if r.get("pmcid")}
+    else:
+        print("no data/idconv.json: asking the PMC ID Converter today, which may differ from 2026-09-23",
+              file=sys.stderr)
+        any_pmc = pmid_to_pmcid(sorted({r["pubmed_id"] for r in rows}))
+    if os.path.exists(lst_path):
+        listing = json.load(open(lst_path))
+    else:
+        print("no data/s3_listing.json: listing the S3 bucket today", file=sys.stderr)
+        with cf.ThreadPoolExecutor(8) as ex:
+            listing = dict(ex.map(s3_listing, sorted(set(any_pmc.values()))))
+    return any_pmc, {p: c for p, c in any_pmc.items() if listing.get(c)}
+
+
+def check_splits(rows):
+    """Redraw pilot, test and dev from the snapshots and compare entry by entry with the committed files."""
+    any_pmc, in_s3 = frame_maps(rows)
+    row_of = {(r["pubmed_id"], r["compound_name"], r["species"], r["strain"], r["dosage"], r["gender"],
+               r["avg_lifespan_change_percent"]): r["row_id"] for r in rows}
+    pilot = draw(rows, any_pmc, SEED, PILOT_N, 1)
+    test = draw_sample(rows, in_s3)
+    dev = draw(rows, in_s3, DEV_SEED, DEV_N, CAP_PER_PAPER, PILOT_PMIDS | {r["pubmed_id"] for r in test})
+    ok = True
+    for name, drawn in (("pilot10.json", pilot), ("sample150.csv", test), ("dev30.csv", dev)):
+        path = os.path.join(DATA, name)
+        kept = json.load(open(path)) if name.endswith(".json") else list(csv.DictReader(open(path)))
+        kept_ids = [row_of.get((r["pubmed_id"], r["compound_name"], r["species"], r["strain"], r["dosage"],
+                                r["gender"], r["avg_lifespan_change_percent"])) for r in kept]
+        same = kept_ids == [r["row_id"] for r in drawn]
+        ok &= same
+        print("%-14s %s (%d entries)" % (name, "same entries, same order" if same else "DIFFERENT", len(kept)))
+    return ok
 
 
 def download(pmcid, keys):
@@ -127,7 +178,7 @@ def split_papers():
     for name in ("pilot10.json", "dev30.csv", "sample150.csv"):
         path = os.path.join(DATA, name)
         if not os.path.exists(path):
-            print("missing %s (no script can rebuild it; restore it from git)" % name, file=sys.stderr)
+            print("missing %s (restore it from git; --check-splits shows how it was drawn)" % name, file=sys.stderr)
             continue
         entries = json.load(open(path)) if name.endswith(".json") else list(csv.DictReader(open(path)))
         out[name] = sorted({r["pmcid"] for r in entries})
@@ -160,4 +211,6 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--check-splits" in sys.argv[1:]:
+        sys.exit(0 if check_splits(load_drugage()) else 1)
     main()

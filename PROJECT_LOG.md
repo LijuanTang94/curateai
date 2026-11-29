@@ -559,6 +559,7 @@ gold 区分不开的 25 条按上限算；只看区分得开的条目：avg FT0 
 - 改成只标"数字字段里 agent 给了数、但主实验口径判错"的 99 行（FT0 39、FT 31、NAV 29，44 个不同格子），两人都标全部、直接算 κ。细节见 `ANALYSIS_PLAN.md` 9.7。Yuemeng 同意
 - `annotate.py` 加 `--numeric-wrong`，正式表 `test_numeric99` 放进网页标注台
 - 练习集的 κ 可能偏高：其中 5 个化合物在 9q 有初判（Yuemeng 指出），练习只用来统一口径
+- 9.2 抽查保留（Lijuan 11-29 定）：`annotate.py --numeric-audit 20` 生成 `test_audit20`，130 个判对的数字格子里随机抽 20 个，单独一张表，不进 99 行的 κ。见 9.7
 
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |

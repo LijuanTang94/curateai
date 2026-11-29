@@ -1,7 +1,7 @@
 """Human error-taxonomy annotation: build identical sheets for two annotators, then measure agreement.
 
 make|web <run dir>[,<run dir>...] <gold file> <name> [--numeric-wrong] [--rows N]  -> annotation/<name>_<annotator>.xlsx
-                                         (web: annotation/web/<name>.json; --numeric-wrong: the 9.7 scope)
+                                         (web: annotation/web/<name>.json; --numeric-wrong: the 9.7 scope; --numeric-audit N: 9.2 kept in 9.7)
                                          (one per annotator; --rows keeps N rows spread over conditions, for practice)
 kappa   <sheet A> <sheet B>           -> Cohen's kappa per label column + annotation/<name>_disagreements.csv
 summary <adjudicated sheet> [--en]    -> distribution of final categories, fault and failure stage by field,
@@ -346,6 +346,36 @@ def write_web(rows, name):
     print("web rows:", len(rows), "-> annotation/web/%s.json" % name)
 
 
+def build_numeric_audit(run_dirs, gold, n):
+    """ANALYSIS_PLAN 9.2 as kept in 9.7: n avg/max cells whose primary pick is scored correct in some condition
+    (status correct, or ambiguous with the primary correct), drawn once each with seed 7380, then shown under one
+    of those conditions picked at random. weight = cells / n x conditions that got the cell right."""
+    conds = [os.path.basename(os.path.normpath(d)) for d in run_dirs]
+    runs = {c: load_run(d, gold) for c, d in zip(conds, run_dirs)}
+    right = {}
+    for i, g in enumerate(gold):
+        for f in ("avg", "max"):
+            for c in conds:
+                evals, _, timed = runs[c]
+                rf = evals[i][f]
+                if not timed[g["pmcid"]] and rf.get("scored", True) and (rf["status"] == "correct" or rf.get("primary")):
+                    right.setdefault((i, f), []).append(c)
+    rng = random.Random(SEED)
+    cells = sorted(right, key=lambda k: (k[0], FIELDS.index(k[1])))
+    picked = sorted(rng.sample(cells, min(n, len(cells))), key=lambda k: (k[0], FIELDS.index(k[1])))
+    print("numeric cells scored right in some condition: %d; audited %d" % (len(cells), len(picked)))
+    rows, doc_cache = [], {}
+    for i, f in picked:
+        c = rng.choice(right[(i, f)])
+        g = gold[i]
+        if g["pmcid"] not in doc_cache:
+            doc_cache = {g["pmcid"]: _labelled_lines(R.paper_text(g["pmcid"]))}
+        evals, exps, _ = runs[c]
+        rows.append(make_row(c, "%s-%s-%02d-%s" % (c, g["pubmed_id"], i, f), g, evals[i][f], f, exps[g["pmcid"]],
+                             doc_cache[g["pmcid"]], True, len(cells) / len(picked) * len(right[(i, f)])))
+    return rows
+
+
 def numeric_wrong(rows):
     """ANALYSIS_PLAN 9.7: avg/max rows where the agent answered but the primary pick is scored wrong."""
     return [r for r in rows if r["field"] in ("avg", "max") and "audit sample" not in r["auto_status"]
@@ -556,7 +586,10 @@ if __name__ == "__main__":
         run_dirs, gold_path, name = sys.argv[2:5]
         run_dirs = run_dirs.split(",")
         gold = E.load_gold(gold_path)
-        rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
+        if "--numeric-audit" in sys.argv:
+            rows = build_numeric_audit(run_dirs, gold, int(sys.argv[sys.argv.index("--numeric-audit") + 1]))
+        else:
+            rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
         if "--numeric-wrong" in sys.argv:
             rows = numeric_wrong(rows)
         if "--rows" in sys.argv:
@@ -570,7 +603,10 @@ if __name__ == "__main__":
         run_dirs, gold_path, name = sys.argv[2:5]
         run_dirs = run_dirs.split(",")
         gold = E.load_gold(gold_path)
-        rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
+        if "--numeric-audit" in sys.argv:
+            rows = build_numeric_audit(run_dirs, gold, int(sys.argv[sys.argv.index("--numeric-audit") + 1]))
+        else:
+            rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
         if "--numeric-wrong" in sys.argv:
             rows = numeric_wrong(rows)
         if "--rows" in sys.argv:

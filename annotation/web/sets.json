@@ -196,6 +196,16 @@
     "sample_nav",
     "sample_v3_clean"
    ]
+  },
+  {
+   "id": "test_audit20",
+   "file": "test_audit20.json",
+   "rows": 20,
+   "conditions": [
+    "sample_ft",
+    "sample_nav",
+    "sample_v3_clean"
+   ]
   }
  ]
 }

@@ -105,3 +105,30 @@ python -m pytest            # 10 个测试，不调用 Claude，约 10 秒
 ```
 
 测试要用两篇 dev 论文的预处理结果：先跑第 1 步，或者至少 `python scripts/preprocess.py PMC3090488 PMC5741975`。
+
+## 分工 / Contributions
+
+> 草稿（2026-11-28，Yuemeng 起草，等 Lijuan 修改确认）。标"进行中"的在交之前更新。
+
+| | Lijuan Tang | Yuemeng Zheng |
+|---|---|---|
+| 研究问题和设计 | 向老师要题、pilot、研究问题、三个条件和对照的设计（`REQUIREMENTS.md`、`ANALYSIS_PLAN.md`） | 审阅设计；提出 FT0 vs FT 不只差 Python、时间上限不对称等问题（`PROJECT_LOG.md` 9za），改成报告里的写法 |
+| 数据 | 抽样、下载、预处理（`fetch_data.py`、`preprocess.py`），输入哈希清单；三份样本可从 9/23 的快照重抽、逐条核对（`fetch_data.py --check-splits`） | 修复复现：不重新抽样、下载三组论文、测试换 dev 论文；在干净环境照 README 验证（PR #2） |
+| 模型运行 | FT0 流程（`run_agent.py`）；工具 agent 原型和运行脚本（`papers_server.py`、`run_tool_agent.py`、`run_test_batch.py`）；dev 和 test 的全部运行 | 读代码核对 agent 设计 32 点，发现 dev FT 被截断、Python 工具没有隔离（9y、9zc） |
+| 评分和对照 | 评分规则和代码（`EVAL_RULES.md`、`evaluate.py`、`metrics.py`）、baseline、换错文章、遮数字、敏感性探针；test 打分、三个条件的配对比较、超时影响分析（9z） | 确认评分改法 D1–D4（9x） |
+| agent 可靠性和开销分析（ANALYSIS_PLAN 9.4、9.5） | 复跑核对 | 完成率、超时、开销、校验退回（`run_stats.py`）；"第一次提交代替超时"的敏感性分析；NAV 撞调用上限的案例；准确率–开销图（`plot_tradeoff.py`）；退回后改了什么；校验器阈值敏感性（`checker_sensitivity.py`，Lijuan 补跑全部 96 篇）；发现 FT0 费用漏算重试 |
+| 人工标注（9.1–9.3） | 标注工具和指南（`annotate.py`、`annotation/ANNOTATION_GUIDE.md`）；网页标注台和标注教程（`annotation/web/`、`annotation/tutorial/`）；标注范围（`ANALYSIS_PLAN.md` 9.7） | 进行中：两人各自独立标注、算 κ、失败阶段分析 |
+| 报告、slides、展示 | 进行中 | 进行中：9.4、9.5 段落和图；agent 设计、超时和校验部分的 slides |
+| 过程记录 | `PROJECT_LOG.md`、进展网页、研究过程文档 | `PROJECT_LOG.md` 9y、9zc |
+
+## AI 工具使用声明 / Use of AI tools
+
+> 草稿，交之前再核对一遍。
+
+**被研究的对象**：Claude Sonnet 5 是本项目测量的模型（FT0、FT、NAV 三个条件）。本地 Qwen3 8B 只在 pilot 里试过。Claude 给自己的运行做的错误标注只封存作第三方参照，不进入结果（`annotation/sealed/` 不提交）；报告里的标注全部由两位作者人工完成。
+
+**作为工作助手**：
+- **Yuemeng**：用 Claude Code（Claude Opus 5.5）帮忙读懂代码、写分析脚本（`run_stats.py`、`plot_tradeoff.py`、`checker_sensitivity.py`）、修改 `fetch_data.py`、测试和 README、核对代码和运行日志、起草日志条目和报告段落。这些 commit 都带 `Co-Authored-By: Claude` 标记。所有数字都对照运行记录核对过，脚本由 Lijuan 复跑确认（PR #4、#5）
+- **Lijuan**：用 Claude Code（Claude Opus 5.5）写和调试数据管线、三个实验条件、评分、标注工具和网页标注台的代码（`fetch_data.py`、`preprocess.py`、`run_agent.py`、`papers_server.py`、`run_tool_agent.py`、`run_test_batch.py`、`evaluate.py`、`metrics.py`、`annotate.py` 等）；在后台跑 dev 和 test 并监控运行；核对运行记录和打分输出；起草项目日志、分析计划、标注指南和教程、进展网页。研究问题、实验设计和评分规则的取舍由作者决定，所有数字都对照运行记录核对过。Lijuan 的 commit 没有加 `Co-Authored-By` 标记，但上述工作都用了 Claude Code
+
+两位作者对提交的全部内容负责，能解释其中每个设计决定。

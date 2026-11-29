@@ -1,0 +1,281 @@
+<title>CurateAI 标注教程</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap"><style>/* 霞鹜文楷 + 暖米色底，左侧栏目、右侧正文 */
+:root{
+  --bg:#f2f1ea; --side:#ebeae2; --panel:#f8f7f2;
+  --ink:#151613; --text:#57615a; --muted:#868f88; --line:#e2e0d6;
+  --accent:#2e7a6e; --accent-soft:#e1ebe5; --warn:#a4532b; --warn-soft:#f5e9df;
+  --inline-code:#e7e6dd; --code-bg:#272822; --code-ink:#f8f8f2;
+  --mark-bg:#f3d36b; --mark-fg:#151613;
+  --font-body:"LXGW WenKai","Noto Serif SC","Source Han Serif SC","Songti SC",serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#161917; --side:#1b1f1c; --panel:#1f2420;
+    --ink:#ecebe4; --text:#bcc5be; --muted:#8b948d; --line:#2e3430;
+    --accent:#6cc3ad; --accent-soft:#1e2e29; --warn:#e39a6f; --warn-soft:#33261f;
+    --inline-code:#2a302c; --code-bg:#111412; --code-ink:#e8ece9;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#161917; --side:#1b1f1c; --panel:#1f2420;
+  --ink:#ecebe4; --text:#bcc5be; --muted:#8b948d; --line:#2e3430;
+  --accent:#6cc3ad; --accent-soft:#1e2e29; --warn:#e39a6f; --warn-soft:#33261f;
+  --inline-code:#2a302c; --code-bg:#111412; --code-ink:#e8ece9;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.8 var(--font-body)}
+a{color:var(--accent)}
+h1,h2,h3{color:var(--ink);font-weight:400;text-wrap:balance}
+h1{font-size:2.3rem;line-height:1.25;margin:6px 0 14px}
+h2{font-size:1.7rem;line-height:1.35;margin:48px 0 14px;scroll-margin-top:20px}
+h3{font-size:1.22rem;line-height:1.45;margin:28px 0 8px;scroll-margin-top:20px}
+p{margin:0 0 14px}
+strong{color:var(--ink);font-weight:700}
+:not(pre)>code{font-family:var(--font-mono);font-size:.84em;background:var(--inline-code);color:var(--ink);padding:1px 6px;border-radius:4px;overflow-wrap:anywhere}
+pre{font-family:var(--font-mono)}
+mark{background:var(--mark-bg);color:var(--mark-fg);border-radius:2px}
+img{max-width:100%;height:auto}
+
+/* 骨架 */
+.shell{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--side);border-right:1px solid var(--line);
+  padding:28px 16px 48px;font-size:14.5px;line-height:1.55;overscroll-behavior:contain}
+.side .brand{display:block;font-size:21px;color:var(--ink);text-decoration:none;padding:0 10px;margin-bottom:6px}
+.side .tagline{padding:0 10px;font-size:12.5px;color:var(--muted);margin-bottom:12px}
+.side .sec{margin:20px 0 6px;padding:0 10px;font-size:12px;letter-spacing:.14em;color:var(--muted)}
+.side a.it{display:block;padding:5px 10px;border-radius:6px;color:var(--text);text-decoration:none}
+.side a.it:hover{background:var(--accent-soft);color:var(--ink)}
+.side a.it.on{background:var(--accent-soft);color:var(--accent)}
+.side details>summary{cursor:pointer;padding:5px 10px;border-radius:6px;color:var(--ink);list-style:none}
+.side details>summary::-webkit-details-marker{display:none}
+.side details>summary::before{content:"▸";display:inline-block;width:14px;color:var(--muted);transition:transform .15s}
+.side details[open]>summary::before{transform:rotate(90deg)}
+.side details>summary:hover{background:var(--accent-soft)}
+.side details a.it{padding-left:26px;font-size:13.8px}
+.side .gn{float:right;color:var(--muted);font-size:12px}
+#page-toc a{display:block;padding:3px 10px;margin-left:4px;border-left:2px solid var(--line);color:var(--muted);font-size:13.5px;line-height:1.5;text-decoration:none}
+#page-toc a.sub{padding-left:22px;font-size:13px}
+#page-toc a:hover,#page-toc a.on{color:var(--accent);border-left-color:var(--accent)}
+.content{min-width:0;padding:44px clamp(20px,5vw,72px) 96px}
+.page{max-width:880px;margin:0 auto}
+.crumbs{font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--accent)}
+.kicker{margin-top:22px;font-size:14px;color:var(--accent);letter-spacing:.06em}
+.menu{display:none}
+.top{position:fixed;right:max(18px, env(safe-area-inset-right, 0px));bottom:20px;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:5px 13px;font-size:13px;color:var(--muted);text-decoration:none;z-index:20}
+
+/* 文章组件 */
+.bmeta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--muted);font-size:14px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.bmeta .tag{border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:0 12px;font-size:13px}
+.lede{font-size:1.12rem;color:var(--ink)}
+.article ul,.article ol{padding-left:1.3em;margin:0 0 16px}
+.article li{margin-bottom:6px}
+.sum,.last,.callout{background:var(--panel);border-left:10px solid var(--accent);border-radius:8px;padding:12px 22px;color:var(--ink);margin:6px 0 22px}
+.sum p:last-child,.last p:last-child,.pain p:last-child,.tip p:last-child{margin-bottom:0}
+.last{font-size:1.25rem;padding:14px 22px}
+.pain{background:var(--warn-soft);border-radius:8px;padding:10px 18px;margin:0 0 18px;color:var(--ink)}
+.pain b.lb{color:var(--warn);font-weight:400}
+.tip{background:var(--accent-soft);border-radius:8px;padding:10px 18px;margin:0 0 18px;color:var(--ink)}
+.tip b.lb{color:var(--accent);font-weight:400}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:6px 0 18px}
+.fig .cap{margin:0 0 8px;color:var(--muted);font-size:15px}
+.fig .mermaid{overflow-x:auto;text-align:center;margin:0;background:none;color:inherit;padding:0}
+ul.can{list-style:none;padding-left:0}
+ul.can li{padding-left:1.6em;position:relative}
+ul.can li::before{content:"✓";position:absolute;left:0;color:var(--accent)}
+details.q{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+details.q summary{cursor:pointer;padding:10px 16px;color:var(--ink)}
+details.q .a{padding:0 16px 12px}
+details.q .a p:last-child{margin-bottom:0}
+.article pre:not(.mermaid){background:var(--code-bg);color:var(--code-ink);border-radius:10px;padding:14px 18px;overflow-x:auto;font-size:14px;line-height:1.6;margin:0 0 18px}
+.article blockquote{margin:0 0 16px;padding:2px 18px;border-left:3px solid var(--line);color:var(--muted)}
+.article table{border-collapse:collapse;display:block;overflow-x:auto;margin:0 0 18px;font-size:15.5px}
+.article th,.article td{border:1px solid var(--line);padding:6px 12px;text-align:left;vertical-align:top}
+.article th{background:var(--panel);color:var(--ink);font-weight:400}
+.cards{list-style:none;padding:0;margin:0}
+.cards li{border-bottom:1px dashed var(--line);padding:14px 0}
+.cards a{font-size:1.25rem;text-decoration:none}
+.cards p{margin:4px 0 0}
+
+@media (max-width:960px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  .side{position:fixed;inset:0 auto 0 0;width:min(86vw,320px);z-index:60;transform:translateX(-102%);transition:transform .2s;
+    padding-top:max(28px, env(safe-area-inset-top, 0px));box-shadow:0 0 0 100vmax transparent}
+  body.nav-open .side{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.35)}
+  .menu{display:inline-flex;position:fixed;left:max(14px, env(safe-area-inset-left, 0px));top:max(12px, env(safe-area-inset-top, 0px));z-index:50;
+    border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:4px 12px;font:inherit;font-size:14px;cursor:pointer}
+  .content{padding:64px max(16px, env(safe-area-inset-right, 0px)) 80px max(16px, env(safe-area-inset-left, 0px))}
+  h1{font-size:1.85rem}
+  h2{font-size:1.45rem}
+}
+@media (prefers-reduced-motion: reduce){.side,.side details>summary::before{transition:none}}
+</style>
+<div class="shell">
+<button class="menu" type="button">☰ 栏目</button>
+<aside class="side">
+<a class="brand" href="#">技术笔记</a>
+<div class="sec" id="toc-h" hidden>本页目录</div>
+<nav id="page-toc"></nav>
+</aside>
+<main class="content" data-toc=".page h2, .page h3">
+<div class="page">
+<div class="kicker">一行标注，按顺序回答五个问题</div><h1>CurateAI 标注教程</h1><div class="bmeta"><span class="tag">evidence</span><span class="tag">category</span><span class="tag">fault</span><span class="tag">stage</span><span class="tag">gold_verifiable</span><span>· 约 15 分钟</span></div><div class="sum">每一行先只看 agent 和原文判 evidence，再看 gold 判&quot;错没错、错在谁、错在哪一步、gold 能不能核实&quot;。默认 gold 是对的，判 gold 错要有原文证据。</div><div class="article"><p class="lede">你打开标注台，看到一行：Theobromine，平均寿命变化。数据库写 −0.85，agent 写 −5.06，机器判"错"。这时候最容易犯的错，是直接认定 agent 读错了。</p>
+<p>其实这一行 agent 很可能是对的。它的出处是补充表 1：对照组平均 16.80 天，给药组 15.95 天，(15.95 − 16.80) ÷ 16.80 × 100 正好是 −5.06。反倒是 −0.85 从这张表里算不出来。</p>
+<p>所以标注不是给 agent 改卷子。每一行要回答的是：<strong>机器说的"错"，到底错在谁、错在哪一步。</strong>这一篇用标注指南第 8 节的 6 个例子，把这个判断拆成五个固定的问题。</p>
+<div class="tip"><p><b class="lb">小提示：</b>这一篇的例子全部来自指南第 8 节。练习表里特意去掉了这几个条目，你们练习时遇到的都是没讲过的新例子。</p></div>
+<h2>每一行都按同一个顺序问五个问题</h2>
+<p>先把顺序记住，后面每一节讲一个问题。顺序本身很重要：先填的会影响后填的。</p>
+<div class="fig"><p class="cap">每一行的判断顺序。gold 在第一步之后才看</p><pre class="mermaid">flowchart TD
+  A[&quot;1 evidence：agent 的数有原文支持吗&quot;] --&gt; B[&quot;2 category：到底错没错，像哪一类&quot;]
+  B --&gt; C[&quot;3 fault：错在谁&quot;]
+  C --&gt;|错在 agent| D[&quot;4 stage：最早错在哪一步&quot;]
+  C --&gt;|不是 agent| E[&quot;stage 选 不适用&quot;]
+  D --&gt; F[&quot;5 gold_verifiable：gold 能在原文核实吗&quot;]
+  E --&gt; F</pre></div>
+<p>标注台上，第 1 步做完之前，gold 是藏起来的。这不是摆设，是为了让你先独立判断 agent 的数，不被数据库带着走。</p>
+<h2>第一步只看 agent 和原文，判它的数有没有出处</h2>
+<p>evidence 只回答一件事：<strong>agent 主答案那一行的数，原文支不支持。</strong>它和"跟 gold 一不一致"是两回事。</p>
+<p>判"原文支持"要三样都对上：数（允许四舍五入）、实验条件（剂量、性别、品系）、统计量（mean、median 还是 max）。</p>
+<p>拿指南里的几个例子试一下：</p>
+<ul>
+<li><strong>Allantoin</strong>：agent 填 mean 21.86，出处是 Table 3 那一行，图注也写着 "21.9% increase"。数和条件都对得上 → <strong>原文支持</strong>。</li>
+<li><strong>Tanespimycin</strong>：agent 填 median 23，出处是讨论部分的 "extended median (23%)"。原文确实这么写 → <strong>原文支持</strong>。</li>
+<li><strong>Theobromine</strong>：agent 的 −5.06 能用补充表 1 的两个天数算出来 → <strong>原文支持</strong>。注意这一行 gold 和它不一致，但 evidence 照样选"支持"。</li>
+</ul>
+<p>"原文不支持"是数对不上，或者数对但条件挪了。举一个<strong>虚构的</strong>例子：agent 引用的是雄性那一行的数，填进了雌性的实验，这就是不支持。"判断不了"留给只在图上、补充材料打不开、原文含义不清的情况。</p>
+<div class="pain"><p><b class="lb">容易卡住的地方：</b>卡点：Nectarine 那行 agent 填的是 "14-22"，照抄了正文 "approximately 14–22%"。原文确实这么写，但它是个区间，不是一个数。选"支持"还是"不支持"，指南没有写死。这正是练习时你们俩要先商量统一的地方，统一后补进指南。</p></div>
+<h2>第二步先问"到底错没错"，很多错是机器没认出来</h2>
+<p>看到 gold 以后，先别急着找罪魁祸首。先比一比 gold、agent 的主答案和其他行，问：<strong>两边说的是不是同一件事？</strong></p>
+<ul>
+<li><strong>Quercetin 的品系</strong>：gold 写 <code>s</code>，agent 写 <code>wild type "s"</code>。<code>s</code> 就是这种真菌野生型的名字，两边是同一个东西。这是机器判对的抽查行 → <strong>0 无错误</strong>。</li>
+<li><strong>Tanespimycin 的平均寿命</strong>：gold 23.52，agent 23。用图注的天数算，(21 − 17) ÷ 17 × 100 = 23.53，正是 gold。agent 引用的是正文四舍五入后的 23%。两边都来自论文，只是差了 0.52，超过了 0.5 的容差 → <strong>11 评分规则误判</strong>。</li>
+</ul>
+<p>确实对不上，才进入下一步，按"错误看起来像什么"挑 category。13 类的定义看指南第 5 节，最常用的几类是：3 mean 和 median 混用、4 答案只在图上、5 漏了实验行、6 读表错误、9 报了区间。</p>
+<div class="tip"><p><b class="lb">小提示：</b>一行像好几类时，选你认为最主要的原因，其他写进备注。</p></div>
+<h2>第三步判错在谁：默认 gold 是对的</h2>
+<p>这是最容易标偏的一步。规则只有一条：<strong>gold 默认是对的，判 gold 错必须在原文里有具体证据。</strong></p>
+<p>什么算证据？论文里搜遍了没有这个化合物；论文写 126 ppm、gold 写 128 ppm；用论文的天数怎么也算不出 gold 的百分比。拿不准就按 gold 对来标，备注里写你查过哪里。</p>
+<ul>
+<li><strong>Chicoric acid</strong>：agent 只列出了 Glycine 和 Serine。论文标题讲的是甘氨酸，正文和所有补充材料里搜 "chicoric" 一次都没有。很可能数据库挂错了论文 → <strong>1 gold 与论文不一致 / fault 选 gold</strong>。agent 没有凭空编出这个化合物，是对的。</li>
+<li><strong>Theobromine</strong>：要去原文找有没有别的实验（另一次重复、另一个温度）能算出 −0.85。找到了 → <strong>2 gold 的实验条件没记录</strong>；找不到 → <strong>1</strong>，备注写"查了正文和补充表 1，没找到 −0.85"。</li>
+</ul>
+<p>fault 的六个选项里，"评分规则"配类别 11，"论文本身"配类别 7（正文和表格写的不一样），"无"配类别 0。真判断不了就选"说不清"，不要空着。</p>
+<h2>第四步只有错在 agent，才问它最早错在哪一步</h2>
+<p>stage 是报告里最重要的一张图的来源：数字字段的错，主要出在哪个阶段。只在 fault 选 agent 时选具体阶段，其余一律"不适用"。标注台会帮你自动填，你选错了它会标红提醒。</p>
+<p>按顺序问，停在第一个"否"：</p>
+<ol>
+<li>它看了有答案的那个地方吗？否 → <strong>定位</strong></li>
+<li>看对了地方，取的数和条件对吗？否 → <strong>读取</strong></li>
+<li>取对了数，算出来的值对吗？否 → <strong>计算</strong></li>
+<li>前面都对，答案还是有问题（编数、给区间、该弃答没弃答）→ <strong>报告</strong></li>
+</ol>
+<p><strong>Nectarine</strong> 是最好的练手例子。假设 Table 1 里能算出 gold 的 17.6，而 agent 的出处只指向正文那句话：它没去看有精确数字的那张表 → <strong>9 报了区间 / agent / 定位</strong>。如果它的出处就是 Table 1，却还是报了区间，阶段就是<strong>报告</strong>。同一个类别，阶段可以不同。</p>
+<p>"它看了哪里"怎么知道，三个条件不一样：</p>
+<ul>
+<li><strong>FT0</strong>：没有工具日志，只能看出处标记。判断不了就选"说不清"，不要猜模型怎么想的。</li>
+<li><strong>FT、NAV</strong>：看运行日志里它打开了哪一节、搜了什么、有没有调 Python。在仓库目录里运行：</li>
+</ul>
+<pre><code class="language-bash">python scripts/trace_view.py show runs/claude-sonnet-5/dev_nav PMC2603168
+python scripts/trace_view.py seen runs/claude-sonnet-5/dev_nav PMC2603168 &quot;要找的原文片段&quot;
+</code></pre>
+<p>这是 dev 的例子；正式表把 <code>dev_nav</code> 换成 <code>sample_nav</code>（FT 是 <code>sample_ft</code>），论文编号换成那一行的 PMCID。<code>show</code> 按顺序列出每一次工具调用，<code>seen</code> 告诉你那段原文在哪一节、agent 有没有打开过。</p>
+<div class="pain"><p><b class="lb">容易卡住的地方：</b>卡点：agent 自己写的推理（"我用了 Table 2"）不算证据，它说用了不代表真用了。以出处和日志为准。</p></div>
+<h2>第五步判 gold 能不能核实，这一列决定能不能排除条目</h2>
+<p>gold_verifiable 只问一件事：数据库的值，能不能在正文、表格、补充材料里找到，或者用论文的数算出来。</p>
+<ul>
+<li>找到或算出来了（允许四舍五入）→ <strong>能</strong>。Allantoin、Tanespimycin 都是"能"。</li>
+<li>认真找过、找不到也算不出 → <strong>不能</strong>。Chicoric acid 是"不能"。</li>
+<li>可能在图上、文件打不开、只找到接近的数 → <strong>不确定</strong>。</li>
+</ul>
+<p>报告里要单独算一个"排除核实不了的条目后"的准确率。<strong>只有两个人都选了"不能"的条目才会被排除</strong>，所以别为了省事选"不能"。</p>
+<h2>在标注台上，五步对应五排按钮</h2>
+<p>标注台一次只给你看一行，从上往下就是上面的顺序：agent 答案和出处 → evidence → gold 和机器判定 → 类别 → 错在谁 → 阶段 → gold 能否核实 → 备注。每点一下就自动保存在你自己名下，对方看不到。</p>
+<p>几个省时间的地方：</p>
+<ul>
+<li>左边按 DrugAge 条目分组，圆点是进度：空心没标，半满标了一部分，实心标完，红色是选项互相矛盾。</li>
+<li>键盘 ← → 换行，N 跳到下一个没标完的。</li>
+<li>同一条目在一个条件下好几行都是"没找到"时，通常是同一个原因（对齐失败，物种、剂量、性别、品系一起变成没找到）。标完一行，点"套用到没标的几行"。</li>
+</ul>
+<p>纪律只有五条，正式标注时一定要守：</p>
+<ol>
+<li>标完之前不讨论，不看对方的。</li>
+<li>按顺序标，不跳着挑容易的。</li>
+<li>每行都填满，判断不了选"说不清"或"不确定"。</li>
+<li>备注要具体："查了 Table 2 和补充表 S1，没找到 −0.85"，而不是"找不到"。</li>
+<li>遇到指南没覆盖的情况，按你的判断填，备注写"指南未覆盖"。</li>
+</ol>
+<h2>练习就是为了把口径对齐</h2>
+<p>练习表有 15 行，FT0、FT、NAV 各 5 行，其中 9 行要填 evidence。安排是这样：</p>
+<ol>
+<li>两人<strong>各自</strong>在标注台上把 15 行标完，不商量。</li>
+<li>告诉 Claude 标完了。它用你的所有者权限读出两份结果，算每一列的 κ，列出分歧清单。κ ≥ 0.6 算可以，≥ 0.8 算很好。</li>
+<li>两人一起过分歧清单，每一条定一个答案。定下来的新规则（比如 Nectarine 那种区间怎么判 evidence）补进标注指南。</li>
+<li>口径统一了，再开始正式表。</li>
+</ol>
+<div class="pain"><p><b class="lb">容易卡住的地方：</b>一行一般 2 到 5 分钟，要翻原文算百分比的可能要 10 分钟。练习时慢一点正常，正式标注时快起来靠的是口径统一，不是靠跳步骤。</p></div>
+<h2>学完这一篇，你至少应该能</h2>
+<ul class="can">
+<li>说出一行标注的五个问题和它们的顺序，并解释为什么 evidence 要在看 gold 之前填</li>
+<li>对 Theobromine 这样的行，判出"evidence 支持，但 gold 不一致"，并知道去原文找什么来决定是类别 1 还是 2</li>
+<li>区分"真的错了"和"机器没认出来"（类别 0、11）</li>
+<li>只在错在 agent 时选阶段，并用"定位 → 读取 → 计算 → 报告"的顺序判出 Nectarine 的阶段</li>
+<li>在 FT、NAV 的行上用 <code>trace_view.py</code> 查 agent 看了哪里</li>
+</ul>
+<h2>自测</h2>
+<details class="q"><summary>agent 填 mean 18.3，出处指向 Table 2 雌性那一行，那一行确实是 18.3；gold 写 15.0。evidence 选什么？</summary><div class="a"><p>选"原文支持"。evidence 只看 agent 的数有没有原文出处，和 gold 一不一致无关。gold 的问题留到第三步再判。</p></div></details>
+<!-- -->
+
+<details class="q"><summary>gold 23.52，agent 23，两个数都能在论文里找到出处，差 0.52。category 和 fault 怎么选？</summary><div class="a"><p>11 评分规则误判，fault 选"评分规则"，stage 选"不适用"。两边说的是同一件事，只是机器的容差没放过。</p></div></details>
+<!-- -->
+
+<details class="q"><summary>你在原文里没找到 gold 的数，但也说不准是不是在图上。fault 和 gold_verifiable 怎么选？</summary><div class="a"><p>fault 按"默认 gold 是对的"来，没有具体证据就不判 gold 错，可以选"说不清"；gold_verifiable 选"不确定"；备注写清查过哪些地方。</p></div></details>
+<!-- -->
+
+<details class="q"><summary>fault 选了 gold，stage 能不能选"读取"？</summary><div class="a"><p>不能。stage 只描述 agent 的错，fault 不是 agent 时一律"不适用"。标注台会把这种组合标红。</p></div></details>
+<h2>最后一句话</h2>
+<div class="last"><p>机器只会说"对不上"；你要回答的是对不上的原因，所以先看出处、再看 gold，默认相信数据库，拿到原文证据才翻案。</p></div></div>
+</div>
+</main>
+</div>
+<a class="top" href="#">↑ 顶部</a>
+<script>
+(() => {
+  const main = document.querySelector('.content'), box = document.getElementById('page-toc');
+  const sel = main && main.dataset.toc;
+  if (sel && box) {
+    const hs = [...main.querySelectorAll(sel)].filter(h => h.textContent.trim() && h.offsetParent !== null);
+    const top = hs.filter(h => h.tagName === 'H2').length >= 3 ? 'H2' : null;
+    hs.forEach((h, i) => {
+      if (!h.id) h.id = 's' + i;
+      if (top && h.tagName !== top && hs.length > 40) return;
+      const a = document.createElement('a'); a.href = '#' + h.id; a.textContent = h.textContent.trim().replace(/\s+/g, ' ');
+      if (top && h.tagName !== top) a.className = 'sub';
+      box.appendChild(a);
+    });
+    if (box.children.length) {
+      document.getElementById('toc-h').hidden = false;
+      const links = [...box.children];
+      const spy = () => {
+        let cur = null;
+        for (const a of links) { const t = document.getElementById(a.hash.slice(1)); if (t && t.getBoundingClientRect().top < 120) cur = a; }
+        links.forEach(a => a.classList.toggle('on', a === cur));
+      };
+      addEventListener('scroll', spy, {passive: true}); spy();
+    }
+  }
+  const btn = document.querySelector('.menu');
+  if (btn) btn.onclick = () => document.body.classList.toggle('nav-open');
+  document.addEventListener('click', e => {
+    if (document.body.classList.contains('nav-open') && !e.target.closest('.side, .menu')) document.body.classList.remove('nav-open');
+    if (e.target.closest('#page-toc a')) document.body.classList.remove('nav-open');
+  });
+  
+})();
+</script>

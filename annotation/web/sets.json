@@ -1,0 +1,191 @@
+{
+ "options": {
+  "category": [
+   {
+    "value": "0 无错误（自动判对是对的） | 0 No error",
+    "zh": "0 无错误（自动判对是对的）",
+    "en": "0 No error"
+   },
+   {
+    "value": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+    "zh": "1 gold 与论文不一致 / gold 核实不了",
+    "en": "1 Gold disagrees with paper / unverifiable"
+   },
+   {
+    "value": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+    "zh": "2 gold 的实验条件没记录在数据库里",
+    "en": "2 Gold condition not recorded"
+   },
+   {
+    "value": "3 mean 和 median 混用 | 3 Mean vs median mix-up",
+    "zh": "3 mean 和 median 混用",
+    "en": "3 Mean vs median mix-up"
+   },
+   {
+    "value": "4 答案只在图上 | 4 Answer only in a figure",
+    "zh": "4 答案只在图上",
+    "en": "4 Answer only in a figure"
+   },
+   {
+    "value": "5 漏了实验行 | 5 Missed experiment row",
+    "zh": "5 漏了实验行",
+    "en": "5 Missed experiment row"
+   },
+   {
+    "value": "6 读表错误（行/列/单位/性别分组） | 6 Table misread (row/column/unit/sex)",
+    "zh": "6 读表错误（行/列/单位/性别分组）",
+    "en": "6 Table misread (row/column/unit/sex)"
+   },
+   {
+    "value": "7 论文自身前后不一致 | 7 Paper inconsistent with itself",
+    "zh": "7 论文自身前后不一致",
+    "en": "7 Paper inconsistent with itself"
+   },
+   {
+    "value": "8 大规模筛选，化合物没找到 | 8 Large screen, compound not found",
+    "zh": "8 大规模筛选，化合物没找到",
+    "en": "8 Large screen, compound not found"
+   },
+   {
+    "value": "9 agent 报了区间而不是一个数 | 9 Agent gave a range",
+    "zh": "9 agent 报了区间而不是一个数",
+    "en": "9 Agent gave a range"
+   },
+   {
+    "value": "10 gold 格式问题（无单位比例/拼写/四舍五入） | 10 Gold formatting issue",
+    "zh": "10 gold 格式问题（无单位比例/拼写/四舍五入）",
+    "en": "10 Gold formatting issue"
+   },
+   {
+    "value": "11 评分规则误判 | 11 Scoring-rule error",
+    "zh": "11 评分规则误判",
+    "en": "11 Scoring-rule error"
+   },
+   {
+    "value": "12 其他（写在备注里） | 12 Other (see note)",
+    "zh": "12 其他（写在备注里）",
+    "en": "12 Other (see note)"
+   },
+   {
+    "value": "13 论文没说是哪种统计量（mean/median/max） | 13 Paper does not say which statistic",
+    "zh": "13 论文没说是哪种统计量（mean/median/max）",
+    "en": "13 Paper does not say which statistic"
+   }
+  ],
+  "fault": [
+   {
+    "value": "无（没有错误） | None",
+    "zh": "无（没有错误）",
+    "en": "None"
+   },
+   {
+    "value": "agent",
+    "zh": "agent",
+    "en": "agent"
+   },
+   {
+    "value": "gold",
+    "zh": "gold",
+    "en": "gold"
+   },
+   {
+    "value": "论文本身 | Paper",
+    "zh": "论文本身",
+    "en": "Paper"
+   },
+   {
+    "value": "评分规则 | Scoring rule",
+    "zh": "评分规则",
+    "en": "Scoring rule"
+   },
+   {
+    "value": "说不清 | Unclear",
+    "zh": "说不清",
+    "en": "Unclear"
+   }
+  ],
+  "stage": [
+   {
+    "value": "不适用（不是 agent 的错） | N/A (not an agent error)",
+    "zh": "不适用（不是 agent 的错）",
+    "en": "N/A (not an agent error)"
+   },
+   {
+    "value": "定位：没看有答案的地方 | Locate: did not look where the answer is",
+    "zh": "定位：没看有答案的地方",
+    "en": "Locate: did not look where the answer is"
+   },
+   {
+    "value": "读取：看对了地方，取错了数或条件 | Read: right place, wrong number or condition",
+    "zh": "读取：看对了地方，取错了数或条件",
+    "en": "Read: right place, wrong number or condition"
+   },
+   {
+    "value": "计算：取对了数，算错或没算 | Compute: right numbers, wrong or no calculation",
+    "zh": "计算：取对了数，算错或没算",
+    "en": "Compute: right numbers, wrong or no calculation"
+   },
+   {
+    "value": "报告：编了数、报了区间或没弃答 | Report: invented a value, gave a range, or did not abstain",
+    "zh": "报告：编了数、报了区间或没弃答",
+    "en": "Report: invented a value, gave a range, or did not abstain"
+   },
+   {
+    "value": "说不清 | Unclear",
+    "zh": "说不清",
+    "en": "Unclear"
+   }
+  ],
+  "gold_verifiable": [
+   {
+    "value": "能 | Yes",
+    "zh": "能",
+    "en": "Yes"
+   },
+   {
+    "value": "不能 | No",
+    "zh": "不能",
+    "en": "No"
+   },
+   {
+    "value": "不确定 | Unsure",
+    "zh": "不确定",
+    "en": "Unsure"
+   }
+  ],
+  "evidence": [
+   {
+    "value": "原文支持：数和条件、统计量都对得上 | Supported",
+    "zh": "原文支持：数和条件、统计量都对得上",
+    "en": "Supported"
+   },
+   {
+    "value": "原文不支持 | Contradicted",
+    "zh": "原文不支持",
+    "en": "Contradicted"
+   },
+   {
+    "value": "判断不了：材料不够或含义不清 | Insufficient",
+    "zh": "判断不了：材料不够或含义不清",
+    "en": "Insufficient"
+   },
+   {
+    "value": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+    "zh": "不适用（不是 avg/max 行，或 agent 没给数）",
+    "en": "N/A"
+   }
+  ]
+ },
+ "sets": [
+  {
+   "id": "dev_practice2",
+   "file": "dev_practice2.json",
+   "rows": 15,
+   "conditions": [
+    "dev_ft",
+    "dev_nav",
+    "dev_v3_clean"
+   ]
+  }
+ ]
+}

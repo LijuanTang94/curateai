@@ -511,6 +511,8 @@ gold 区分不开的 25 条按上限算；只看区分得开的条目：avg FT0 
 - 练习表重新生成会是 47 行，而已提交的是 55 行：不是这次改的，是 11-26 冻结的 A、B 两条规则让 8 行从判错变成判对。已提交的练习表不动
 - 标注指南加了 7b 节（evidence 怎么选）和正式表的用法
 - 11-28 加 `make ... --rows N`：按条件平均抽 N 行，每个条件约一半要填 evidence（种子 7380），用于练习。生成了新练习表 `annotation/dev_practice2_{lijuan,yuemeng}.xlsx`：dev 三个条件各 5 行，共 15 行（7 行填 evidence，含 2 行判对抽查、not_found、wrong、missed、check、ambiguous；Chicoric acid 在 FT、NAV 都 not_found，可练按条目成批判）。旧的 `dev_practice_*.xlsx`（9 月、单条件、没有 evidence 列）不动
+- 11-28 加网页标注台（`annotation/web/`，私有 artifact）：`annotate.py web <dirs> <gold> <name> [--rows N]` 把表导出成 `annotation/web/<name>.json` 并登记到 `sets.json`。页面一次显示一行，需要填 evidence 的行先藏起 gold；自动保存到 `labels/<标注者 id>/<表名>/<行 id>`。访问规则：每人只读写自己的，只有所有者（Lijuan）能读别人的，用来导出算 κ；所以独立性靠页面不显示对方的答案。发布后用探测记录验证过：Contributor 级别读不到别人的，所有者能读到。先上了 15 行练习表
+- 11-28 发现第一版练习表有 4 个条目（Allantoin、Nectarine、Tanespimycin、Chicoric acid）就是标注指南第 8 节的例子，等于练习前先看了答案。`practice_sample` 改成排除指南的 6 个例子，重新生成 `dev_practice2`（xlsx 和网页两份，9 行要填 evidence），网页已换。写了标注教程 `annotation/tutorial/标注教程.md`（讲课式，只用指南第 8 节的例子），发布为私有网页
 
 ## 9zc. Yuemeng 对 agent 代码的 32 点核对（2026-11-28 晚，test 打分之后）
 读 `run_tool_agent.py`、`papers_server.py`、`run_agent.py` 列了 32 个设计细节；能用数据查的都在 test 全部运行记录（FT0、FT、NAV 各 97 篇）上查了。**不改冻结的实验、不重跑**，只影响统计口径和报告写法。两人 11-28 确认。

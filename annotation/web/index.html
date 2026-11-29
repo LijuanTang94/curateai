@@ -1,0 +1,444 @@
+<title>CurateAI 标注台</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+/* Layout: annotation bench. Sticky top bar (set, progress, filters); left rail = rows grouped by DrugAge entry; right = one row at a time, agent evidence above, gold below a gate. */
+:root {
+  --bg: #f3f5f4;
+  --panel: #ffffff;
+  --ink: #1b2422;
+  --muted: #5f6d69;
+  --line: #d6dedb;
+  --accent: #2d5f8b;
+  --accent-soft: #e2ecf5;
+  --sup: #2f7a4e; --sup-soft: #e0f1e6;
+  --con: #a8382c; --con-soft: #f8e2df;
+  --ins: #946200; --ins-soft: #f8edd3;
+  --done: #2f7a4e;
+  --f-ui: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  --f-zh: "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121817; --panel: #1a2220; --ink: #e2e9e7; --muted: #9aa9a5; --line: #2d3936;
+    --accent: #7fb0dc; --accent-soft: #1f3243;
+    --sup: #7dcf9c; --sup-soft: #1d3527; --con: #f0978b; --con-soft: #3f2420; --ins: #e7bb5e; --ins-soft: #3a2f17;
+    --done: #7dcf9c; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121817; --panel: #1a2220; --ink: #e2e9e7; --muted: #9aa9a5; --line: #2d3936;
+  --accent: #7fb0dc; --accent-soft: #1f3243;
+  --sup: #7dcf9c; --sup-soft: #1d3527; --con: #f0978b; --con-soft: #3f2420; --ins: #e7bb5e; --ins-soft: #3a2f17;
+  --done: #7dcf9c; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--f-ui); font-size: 15px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 48px;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+button, select, textarea { font: inherit; color: inherit; }
+button:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+a { color: var(--accent); }
+.mono { font-family: var(--f-mono); font-size: .88em; }
+.muted { color: var(--muted); }
+
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 14px 10px; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
+.top-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.brand { font-weight: 600; font-size: 17px; letter-spacing: .01em; margin: 0; }
+.brand small { font-weight: 400; color: var(--muted); margin-left: 6px; font-size: 13px; }
+.progress { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 200px; }
+.bar { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--done); width: 0; transition: width .2s; }
+@media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+.count { font-variant-numeric: tabular-nums; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.status { font-size: 13px; color: var(--muted); }
+.status.warn { color: var(--con); }
+select { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; font-size: 13.5px; }
+.chk { font-size: 13.5px; display: inline-flex; gap: 6px; align-items: center; color: var(--muted); }
+
+.layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 20px; margin-top: 16px; align-items: start; }
+.rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 118px); max-height: calc(100vh - 140px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.grp { border-bottom: 1px solid var(--line); }
+.grp:last-child { border-bottom: 0; }
+.grp-h { padding: 8px 12px 4px; font-size: 13px; font-weight: 600; display: flex; justify-content: space-between; gap: 8px; }
+.grp-h span { color: var(--muted); font-weight: 400; font-family: var(--f-mono); font-size: 12px; }
+.item { display: grid; grid-template-columns: 10px 4.2em 3.6em minmax(0, 1fr); gap: 8px; align-items: center; width: 100%; text-align: left; background: none; border: 0; padding: 5px 12px; cursor: pointer; font-size: 13px; }
+.item:hover { background: var(--accent-soft); }
+.item.cur { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+.dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--muted); }
+.dot.done { background: var(--done); border-color: var(--done); }
+.dot.part { background: linear-gradient(90deg, var(--done) 50%, transparent 50%); border-color: var(--done); }
+.dot.bad { background: var(--con); border-color: var(--con); }
+.cond { font-family: var(--f-mono); font-size: 11.5px; padding: 0 5px; border-radius: 4px; background: var(--bg); border: 1px solid var(--line); text-align: center; }
+.item .st { color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: baseline; }
+.head h2 { margin: 0; font-size: 20px; font-weight: 600; font-family: var(--f-zh); text-wrap: balance; }
+.head h2 .fld { font-family: var(--f-mono); font-size: 14px; color: var(--accent); margin-left: 8px; font-weight: 500; }
+.meta { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.nav { display: flex; gap: 6px; flex-wrap: wrap; }
+.btn { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 4px 12px; cursor: pointer; font-size: 13.5px; }
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+.btn:disabled { opacity: .45; cursor: default; }
+
+.sec { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.sec-t { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.kv { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 6px 14px; font-size: 14px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.big { font-family: var(--f-mono); font-size: 14.5px; }
+details.more summary { cursor: pointer; color: var(--accent); font-size: 13.5px; }
+details.more pre { white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--f-mono); font-size: 12.5px; margin: 6px 0 0; background: var(--bg); padding: 10px; border-radius: 6px; max-height: 18em; overflow: auto; }
+
+.gate { border: 1px dashed var(--line); border-radius: 8px; padding: 14px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; font-size: 14px; color: var(--muted); }
+.gold { background: var(--bg); border-radius: 8px; padding: 12px 14px; }
+
+.q { display: flex; flex-direction: column; gap: 6px; }
+.q-t { font-size: 14px; font-weight: 600; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.q-t small { font-weight: 400; color: var(--muted); font-size: 12.5px; }
+.opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.opt { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; cursor: pointer; font-size: 13.5px; text-align: left; font-family: var(--f-zh); }
+.opt:hover:not(:disabled) { border-color: var(--accent); }
+.opt[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+.opt:disabled { opacity: .4; cursor: default; }
+.opt.ev-s[aria-pressed="true"] { background: var(--sup); border-color: var(--sup); }
+.opt.ev-c[aria-pressed="true"] { background: var(--con); border-color: var(--con); }
+.opt.ev-i[aria-pressed="true"] { background: var(--ins); border-color: var(--ins); }
+.opts.cat { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+textarea { width: 100%; min-height: 4.5em; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 14px; font-family: var(--f-zh); resize: vertical; }
+.warnbox { background: var(--con-soft); color: var(--con); border-radius: 6px; padding: 8px 12px; font-size: 13.5px; }
+.infobox { background: var(--accent-soft); border-radius: 6px; padding: 10px 12px; font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; }
+.empty { padding: 40px 20px; text-align: center; color: var(--muted); }
+.saved { font-size: 12.5px; color: var(--muted); }
+.saved.err { color: var(--con); }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .rail { position: static; max-height: 40vh; }
+  .kv { grid-template-columns: minmax(0, 1fr); gap: 0 0; }
+  .kv dt { margin-top: 6px; }
+}
+</style>
+
+<header class="top">
+  <div class="top-row">
+    <p class="brand">CurateAI 标注台<small id="who"></small></p>
+    <label class="chk" for="setSel">表 <select id="setSel"></select></label>
+    <div class="progress"><div class="bar"><i id="barFill"></i></div><span class="count" id="count">—</span></div>
+  </div>
+  <div class="top-row">
+    <label class="chk" for="condSel">条件 <select id="condSel"><option value="all">全部</option></select></label>
+    <label class="chk" for="fieldSel">字段 <select id="fieldSel"><option value="all">全部</option></select></label>
+    <label class="chk" for="todoOnly"><input type="checkbox" id="todoOnly"> 只看没标完的</label>
+    <span class="status" id="status">正在连接存储…</span>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="rail" id="rail" aria-label="标注行"></nav>
+  <main class="card" id="card"><div class="empty">正在加载表格…</div></main>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const el = (tag, attrs, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === "class") n.className = v; else if (k === "text") n.textContent = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const c of kids.flat()) if (c != null) n.append(c.nodeType ? c : document.createTextNode(String(c)));
+    return n;
+  };
+  const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+
+  const COND_NAME = { v3_clean: "FT0", ft: "FT", nav: "NAV" };
+  const condShort = c => COND_NAME[c.replace(/^(dev|sample)_/, "")] || c;
+  const FIELD_NAME = { compound: "化合物", species: "物种", dosage: "剂量", sex: "性别", strain: "品系", avg: "平均寿命", max: "最大寿命" };
+  const LABEL_COLS = ["evidence", "category", "fault", "stage", "gold_verifiable"];
+
+  const S = { opts: null, sets: [], setId: null, rows: [], byId: {}, labels: {}, cur: null, revealed: {},
+              db: null, uid: null, owner: false, canWrite: false, coll: null, unsub: null, queues: {}, noteTimers: {} };
+
+  const NA = { evidence: () => S.opts.evidence[3].value, stage: () => S.opts.stage[0].value };
+  const AGENT = () => S.opts.fault[1].value;
+
+  function entryKey(r) { const m = r.id.match(/-(\d+)-(\d+)-[a-z]+$/); return m ? m[1] + "-" + m[2] : r.pmid; }
+  function needsEvidence(r) { return r.evidence === ""; }
+  function lab(r) {
+    const l = Object.assign({}, S.labels[r.id] || {});
+    if (!needsEvidence(r) && !l.evidence) l.evidence = r.evidence;
+    return l;
+  }
+  function problems(r, l) {
+    const p = [];
+    if (l.fault && l.stage) {
+      if (l.fault === AGENT() && l.stage === NA.stage()) p.push("错在 agent，但阶段选了“不适用”：请选具体是哪一步");
+      if (l.fault !== AGENT() && l.stage !== NA.stage()) p.push("错的不是 agent，阶段应该是“不适用”");
+    }
+    if (needsEvidence(r) && l.evidence === NA.evidence()) p.push("这一行 agent 给了数，evidence 不该选“不适用”");
+    return p;
+  }
+  function state(r) {
+    const l = lab(r);
+    const filled = LABEL_COLS.filter(c => l[c]).length;
+    if (filled === 0) return "todo";
+    if (problems(r, l).length) return "bad";
+    return filled === LABEL_COLS.length ? "done" : "part";
+  }
+
+  function visibleRows() {
+    const c = $("condSel").value, f = $("fieldSel").value, todo = $("todoOnly").checked;
+    return S.rows.filter(r => (c === "all" || r.condition === c) && (f === "all" || r.field === f)
+      && (!todo || state(r) !== "done"));
+  }
+
+  function renderProgress() {
+    const done = S.rows.filter(r => state(r) === "done").length;
+    $("count").textContent = done + " / " + S.rows.length + " 行标完";
+    $("barFill").style.width = (S.rows.length ? 100 * done / S.rows.length : 0) + "%";
+  }
+
+  function renderRail() {
+    const rail = $("rail"); rail.replaceChildren();
+    const rows = visibleRows();
+    if (!rows.length) { rail.append(el("div", { class: "empty", text: "没有符合筛选的行" })); return; }
+    let grp = null, key = null;
+    for (const r of rows) {
+      const k = entryKey(r);
+      if (k !== key) {
+        key = k;
+        grp = el("div", { class: "grp" }, el("div", { class: "grp-h" }, el("b", { text: r.compound }), el("span", { text: "PMID " + r.pmid })));
+        rail.append(grp);
+      }
+      const st = state(r);
+      grp.append(el("button", { class: "item" + (r.id === S.cur ? " cur" : ""), type: "button", "aria-current": r.id === S.cur ? "true" : null,
+        onclick: () => go(r.id) },
+        el("i", { class: "dot " + st, "aria-label": { todo: "没标", part: "标了一部分", done: "标完", bad: "有冲突" }[st] }),
+        el("span", { class: "cond", text: condShort(r.condition) }),
+        el("span", { class: "mono", text: FIELD_NAME[r.field] || r.field }),
+        el("span", { class: "st", text: r.auto_status.replace(" (audit sample)", " · 抽查") })));
+    }
+    const cur = rail.querySelector(".item.cur");
+    if (cur) cur.scrollIntoView({ block: "nearest" });
+  }
+
+  function optGroup(col, r, l, extraClass) {
+    const wrap = el("div", { class: "opts" + (extraClass ? " " + extraClass : "") });
+    const evCls = ["ev-s", "ev-c", "ev-i", ""];
+    S.opts[col].forEach((o, i) => {
+      let disabled = !S.canWrite;
+      if (col === "stage" && l.fault && l.fault !== AGENT()) disabled = true;
+      if (col === "evidence" && !needsEvidence(r)) disabled = true;
+      if (col === "evidence" && needsEvidence(r) && i === 3) disabled = true;
+      wrap.append(el("button", { class: "opt " + (col === "evidence" ? evCls[i] : ""), type: "button",
+        "aria-pressed": l[col] === o.value ? "true" : "false", disabled, title: o.en,
+        onclick: () => choose(r, col, o.value) }, o.zh));
+    });
+    return wrap;
+  }
+
+  function q(title, hint, body) {
+    return el("div", { class: "q" }, el("div", { class: "q-t" }, title, hint ? el("small", { text: hint }) : null), body);
+  }
+
+  function renderCard() {
+    const card = $("card"); card.replaceChildren();
+    const r = S.byId[S.cur];
+    if (!r) { card.append(el("div", { class: "empty", text: "左边选一行开始标注" })); return; }
+    const l = lab(r);
+    const vis = visibleRows(); const idx = vis.findIndex(x => x.id === r.id);
+    const nextTodo = () => { const all = S.rows; const i = all.findIndex(x => x.id === r.id);
+      return all.slice(i + 1).concat(all.slice(0, i)).find(x => state(x) !== "done"); };
+
+    card.append(el("div", { class: "head" },
+      el("div", {}, el("h2", {}, r.compound, el("span", { class: "fld", text: (FIELD_NAME[r.field] || r.field) + " · " + r.field })),
+        el("div", { class: "meta" }, el("span", { class: "cond", text: condShort(r.condition) }),
+          el("span", { text: "PMID " + r.pmid }),
+          r.paper_link && r.paper_link.startsWith("https://") ? el("a", { href: r.paper_link, target: "_blank", rel: "noopener", text: "打开原文" }) : null,
+          el("span", { class: "mono", text: r.local_files }))),
+      el("div", { class: "nav" },
+        el("button", { class: "btn", type: "button", disabled: idx <= 0, onclick: () => go(vis[idx - 1].id), title: "←" }, "上一行"),
+        el("button", { class: "btn", type: "button", disabled: idx < 0 || idx >= vis.length - 1, onclick: () => go(vis[idx + 1].id), title: "→" }, "下一行"),
+        el("button", { class: "btn primary", type: "button", disabled: !nextTodo(), onclick: () => { const n = nextTodo(); if (n) go(n.id); }, title: "N" }, "下一个没标完的"))));
+
+    card.append(el("section", { class: "sec" }, el("h3", { class: "sec-t", text: "agent 的答案" }),
+      el("dl", { class: "kv" },
+        el("dt", { text: "主答案" }), el("dd", { class: "big", text: r.agent_primary || "（这一行不适用）" }),
+        el("dt", { text: "出处引用" }), el("dd", { text: r.agent_evidence || "—" }),
+        el("dt", { text: "原文里在哪" }), el("dd", { text: r.hint_agent_in_text || "—" })),
+      r.agent_other_rows ? el("details", { class: "more" }, el("summary", { text: "agent 列出的其他行" }), el("pre", { text: r.agent_other_rows })) : null));
+
+    const ev = needsEvidence(r);
+    if (ev) card.append(q("evidence：主答案的数有没有原文支持", "先只看上面的 agent 答案和原文，填完再看 gold", optGroup("evidence", r, l)));
+
+    const show = !ev || l.evidence || S.revealed[r.id];
+    if (show) {
+      card.append(el("section", { class: "sec gold" }, el("h3", { class: "sec-t", text: "gold 和机器判定" }),
+        el("dl", { class: "kv" },
+          el("dt", { text: "gold 值" }), el("dd", { class: "big", text: r.gold_value }),
+          el("dt", { text: "gold 记录" }), el("dd", { class: "mono", text: r.gold_key }),
+          el("dt", { text: "机器判定" }), el("dd", { class: "mono", text: r.auto_status }),
+          el("dt", { text: "gold 在原文" }), el("dd", { text: r.hint_gold_in_text || "—" }))));
+    } else {
+      card.append(el("div", { class: "gate" }, el("span", { text: "gold 先藏起来：填完 evidence 再看，免得被 gold 带偏。" }),
+        el("button", { class: "btn", type: "button", onclick: () => { S.revealed[r.id] = true; renderCard(); } }, "直接显示")));
+    }
+
+    card.append(q("错误类别", "13 类，见标注指南第 5 节", optGroup("category", r, l, "cat")));
+    card.append(q("错在哪一方", null, optGroup("fault", r, l)));
+    card.append(q("agent 在哪一步出错", "只有错在 agent 时才选；FT0 没有工具日志，只按原文和输出判断", optGroup("stage", r, l)));
+    card.append(q("gold 能不能在原文里核实", null, optGroup("gold_verifiable", r, l)));
+    const ta = el("textarea", { id: "note", placeholder: "查了哪里、为什么这么判（拿不准时一定写）", disabled: !S.canWrite });
+    ta.value = l.note || "";
+    ta.addEventListener("input", () => noteChanged(r, ta.value));
+    card.append(q("备注", null, ta));
+
+    const pr = problems(r, l);
+    if (pr.length) card.append(el("div", { class: "warnbox" }, pr.join("；")));
+
+    const sibs = S.rows.filter(x => x.id !== r.id && x.condition === r.condition && entryKey(x) === entryKey(r)
+      && x.auto_status.split(";")[0] === r.auto_status.split(";")[0]);
+    const todoSibs = sibs.filter(x => state(x) === "todo");
+    if (r.auto_status.startsWith("not_found") && sibs.length && ["category", "fault", "stage", "gold_verifiable"].every(c => l[c])) {
+      card.append(el("div", { class: "infobox" },
+        el("span", { text: "同一条目在这个条件下还有 " + sibs.length + " 行也是“没找到”（" + sibs.map(x => FIELD_NAME[x.field]).join("、") + "），其中 " + todoSibs.length + " 行还没标。" }),
+        el("button", { class: "btn", type: "button", disabled: !todoSibs.length || !S.canWrite, onclick: () => applyToSibs(r, todoSibs) }, "把这一行的标签套用到没标的几行")));
+    }
+    card.append(el("div", { class: "saved", id: "saved" }));
+  }
+
+  function render() { renderProgress(); renderRail(); renderCard(); }
+
+  function go(id) { S.cur = id; lsSet("ca-cur-" + S.setId, id); renderRail(); renderCard(); window.scrollTo({ top: 0 }); }
+
+  function setSaved(text, err) { const s = $("saved"); if (s) { s.textContent = text; s.className = "saved" + (err ? " err" : ""); } }
+
+  function write(id) {
+    if (!S.coll) return;
+    const body = Object.assign({}, S.labels[id] || {}, { t: Date.now() });
+    const prev = S.queues[id] || Promise.resolve();
+    const run = prev.then(() => S.coll.doc(id).set(body)).then(() => setSaved("已保存"), e => {
+      setSaved("没保存上：" + ((e && e.code) || "未知错误") + "。刷新后再试；一直不行请告诉 Lijuan", true);
+      if (e && e.code === "invalid_argument") { S.canWrite = false; $("status").textContent = "这个账号没有保存权限（需要 Contributor 以上）"; $("status").className = "status warn"; }
+    });
+    S.queues[id] = run.catch(() => {});
+  }
+
+  function choose(r, col, value) {
+    const l = Object.assign({}, S.labels[r.id] || {});
+    if (!needsEvidence(r) && !l.evidence) l.evidence = r.evidence;
+    l[col] = l[col] === value && col !== "evidence" ? "" : value;
+    if (col === "fault") {
+      if (l.fault && l.fault !== AGENT()) l.stage = NA.stage();
+      else if (l.fault === AGENT() && l.stage === NA.stage()) l.stage = "";
+    }
+    S.labels[r.id] = l;
+    write(r.id);
+    renderProgress(); renderRail(); renderCard();
+  }
+
+  function noteChanged(r, text) {
+    const l = Object.assign({}, S.labels[r.id] || {});
+    if (!needsEvidence(r) && !l.evidence) l.evidence = r.evidence;
+    l.note = text; S.labels[r.id] = l;
+    clearTimeout(S.noteTimers[r.id]);
+    setSaved("正在输入…");
+    S.noteTimers[r.id] = setTimeout(() => write(r.id), 700);
+  }
+
+  function applyToSibs(r, sibs) {
+    const src = lab(r);
+    for (const x of sibs) {
+      const l = Object.assign({}, S.labels[x.id] || {});
+      if (!needsEvidence(x) && !l.evidence) l.evidence = x.evidence;
+      for (const c of ["category", "fault", "stage", "gold_verifiable"]) l[c] = src[c];
+      l.note = src.note ? src.note + "（套用自 " + (FIELD_NAME[r.field] || r.field) + " 行）" : "套用自 " + (FIELD_NAME[r.field] || r.field) + " 行";
+      S.labels[x.id] = l; write(x.id);
+    }
+    render();
+  }
+
+  async function connect() {
+    if (S.unsub) { S.unsub(); S.unsub = null; }
+    S.labels = {}; S.coll = null;
+    if (!window.claude || !window.claude.use) { offline("这个页面要在 claude.ai 里打开才能保存"); return; }
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    if (!db || !user) { offline("没连上存储：请在 claude.ai 登录后打开这个页面"); return; }
+    const me = await user.me();
+    if (!me.id) { offline("拿不到你的账号 id：请登录后再打开"); return; }
+    S.db = db; S.uid = me.id; S.owner = me.isOwner;
+    $("who").textContent = (me.name || "你") + (S.owner ? " · 所有者" : "");
+    S.canWrite = true;
+    S.coll = db.collection("labels/" + S.uid + "/" + S.setId);
+    const markRef = db.doc("labels/" + S.uid);
+    markRef.get().then(s => { if (!s.exists || s.data().isOwner !== S.owner) return markRef.set({ isOwner: S.owner }); })
+      .catch(e => { if (e && e.code === "invalid_argument") { S.canWrite = false; offline("这个账号没有保存权限：请让 Lijuan 在分享里给你 Contributor 权限"); } });
+    $("status").textContent = "正在读取你的标注…"; $("status").className = "status";
+    const timer = setTimeout(() => { $("status").textContent = "存储暂时没有回应，标注可能还没读出来；保存会在连上后继续"; $("status").className = "status warn"; }, 10000);
+    S.unsub = S.coll.onSnapshot(snap => {
+      for (const d of snap.docs) {
+        const id = d.id;
+        if (S.noteTimers[id] && document.activeElement && document.activeElement.id === "note" && S.cur === id) continue;
+        S.labels[id] = Object.assign({}, d.data());
+      }
+      if (!snap.metadata.fromCache) { clearTimeout(timer); $("status").textContent = "自动保存 · 只保存在你名下，对方看不到你的标注"; $("status").className = "status"; }
+      renderProgress(); renderRail();
+      if (!(document.activeElement && document.activeElement.id === "note")) renderCard();
+    }, e => { clearTimeout(timer); $("status").textContent = "读取标注出错（" + e.code + "），刷新页面再试"; $("status").className = "status warn"; });
+  }
+
+  function offline(msg) { S.canWrite = false; $("status").textContent = msg + "（现在只能浏览）"; $("status").className = "status warn"; render(); }
+
+  async function loadSet(id) {
+    const meta = S.sets.find(s => s.id === id) || S.sets[0];
+    S.setId = meta.id; lsSet("ca-set", meta.id);
+    $("card").replaceChildren(el("div", { class: "empty", text: "正在加载表格…" }));
+    let rows;
+    try { rows = await (await fetch(meta.file)).json(); }
+    catch (e) { $("card").replaceChildren(el("div", { class: "empty", text: "表格文件读不出来，刷新页面再试" })); return; }
+    S.rows = rows; S.byId = Object.fromEntries(rows.map(r => [r.id, r])); S.revealed = {};
+    const cs = $("condSel"); cs.replaceChildren(el("option", { value: "all", text: "全部" }));
+    for (const c of meta.conditions) cs.append(el("option", { value: c, text: condShort(c) }));
+    const fs = $("fieldSel"); fs.replaceChildren(el("option", { value: "all", text: "全部" }));
+    for (const f of Object.keys(FIELD_NAME)) if (rows.some(r => r.field === f)) fs.append(el("option", { value: f, text: FIELD_NAME[f] }));
+    const saved = lsGet("ca-cur-" + S.setId);
+    S.cur = S.byId[saved] ? saved : rows[0] && rows[0].id;
+    render();
+    connect();
+  }
+
+  async function init() {
+    let sets;
+    try { sets = await (await fetch("sets.json")).json(); }
+    catch (e) { $("card").replaceChildren(el("div", { class: "empty", text: "表格清单读不出来，刷新页面再试" })); return; }
+    S.opts = sets.options; S.sets = sets.sets;
+    const sel = $("setSel");
+    for (const s of S.sets) sel.append(el("option", { value: s.id, text: s.id + "（" + s.rows + " 行）" }));
+    const want = lsGet("ca-set");
+    sel.value = S.sets.some(s => s.id === want) ? want : S.sets[S.sets.length - 1].id;
+    sel.addEventListener("change", () => loadSet(sel.value));
+    for (const id of ["condSel", "fieldSel", "todoOnly"]) $(id).addEventListener("change", () => { renderRail(); renderCard(); });
+    document.addEventListener("keydown", e => {
+      if (e.target.closest && e.target.closest("textarea, select, input")) return;
+      const vis = visibleRows(); const i = vis.findIndex(x => x.id === S.cur);
+      if (e.key === "ArrowRight" && i < vis.length - 1) go(vis[i + 1].id);
+      else if (e.key === "ArrowLeft" && i > 0) go(vis[i - 1].id);
+      else if (e.key === "n" || e.key === "N") { const n = S.rows.slice(S.rows.findIndex(x => x.id === S.cur) + 1).concat(S.rows).find(x => state(x) !== "done"); if (n) go(n.id); }
+    });
+    loadSet(sel.value);
+  }
+  init();
+})();
+</script>

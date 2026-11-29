@@ -327,9 +327,32 @@ def build_formal_rows(run_dirs, gold):
     return rows
 
 
+def write_web(rows, name):
+    """annotation/web/<name>.json for the web annotation page, and register it in annotation/web/sets.json."""
+    d = os.path.join(ROOT, "annotation", "web")
+    os.makedirs(d, exist_ok=True)
+    keep = PREFILLED + ["evidence", "local_files"]
+    with open(os.path.join(d, name + ".json"), "w") as f:
+        json.dump([{k: r.get(k, "") for k in keep} for r in rows], f, ensure_ascii=False, separators=(",", ":"))
+    path = os.path.join(d, "sets.json")
+    sets = json.load(open(path)) if os.path.exists(path) else {"options": {}, "sets": []}
+    sets["options"] = {col: [{"value": both, "zh": zh, "en": en} for (zh, en), both in zip(OPTS[col], LABELS[col])]
+                       for col in LABELS}
+    sets["sets"] = [s for s in sets["sets"] if s["id"] != name] + [
+        {"id": name, "file": name + ".json", "rows": len(rows),
+         "conditions": sorted({r["condition"] for r in rows})}]
+    json.dump(sets, open(path, "w"), ensure_ascii=False, indent=1)
+    print("web rows:", len(rows), "-> annotation/web/%s.json" % name)
+
+
+GUIDE_EXAMPLES = {"Quercetin", "Allantoin", "Nectarine extract", "Tanespimycin", "Chicoric acid", "Theobromine"}
+
+
 def practice_sample(rows, n):
-    """n rows spread evenly over conditions; in each, about half need `evidence` (seed 7380). Keeps sheet order."""
+    """n rows spread evenly over conditions; in each, about half need `evidence` (seed 7380). Keeps sheet order.
+    Entries worked through in ANNOTATION_GUIDE section 8 are left out, so practice is not done with the answers."""
     rng = random.Random(SEED)
+    rows = [r for r in rows if r["compound"] not in GUIDE_EXAMPLES]
     conds = sorted({r["condition"] for r in rows})
     keep = set()
     for k, c in enumerate(conds):
@@ -534,6 +557,14 @@ if __name__ == "__main__":
             write_sheet(rows, os.path.join(ROOT, "annotation", "%s_%s.xlsx" % (name, a)), a)
         c = __import__("collections").Counter(r["field"] for r in rows)
         print("rows:", len(rows), dict(c), "-> annotation/%s_{%s}.xlsx" % (name, ",".join(ANNOTATORS)))
+    elif cmd == "web":
+        run_dirs, gold_path, name = sys.argv[2:5]
+        run_dirs = run_dirs.split(",")
+        gold = E.load_gold(gold_path)
+        rows = build_rows(run_dirs[0], gold) if len(run_dirs) == 1 else build_formal_rows(run_dirs, gold)
+        if "--rows" in sys.argv:
+            rows = practice_sample(rows, int(sys.argv[sys.argv.index("--rows") + 1]))
+        write_web(rows, name)
     elif cmd == "kappa":
         kappa(sys.argv[2], sys.argv[3])
     elif cmd == "summary":

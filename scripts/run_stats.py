@@ -4,6 +4,10 @@ For each paper run of FT0 (<split>_v3_clean), FT (<split>_ft) and NAV (<split>_n
   9.4  evidence check: was the first submission sent back, how many rows, how many still failing after the fix,
        and which runs timed out while fixing a rejected submission
   9.5  completion, wall time (median and IQR only, see 9.5), tokens, cost at API list price, tool calls
+  9.4, exploratory (added after test scoring, PROJECT_LOG 9zc): what changed in each row the check sent back,
+       comparing it with the same row in the fixed submission: a value changed (a lifespan number or the dose;
+       also counted when it became "not reported"), only the evidence quote changed, or nothing; and whether the
+       row passed the check after that
 
 The unit is one paper run. Nothing here looks at whether a value is right, so it can run before the scoring
 rules are frozen.
@@ -17,8 +21,12 @@ Usage: python scripts/run_stats.py <split: dev | sample> [--export-first]
 import csv
 import json
 import os
+import collections
 import statistics
 import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+import run_agent as R  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 RUNS = os.path.join(ROOT, "runs", "claude-sonnet-5")
@@ -31,6 +39,29 @@ COLUMNS = ["condition", "pmcid", "chars", "status", "seconds", "prompt_tokens", 
            "n_tool_calls", "n_open", "n_search", "n_python", "python_used", "hit_step_limit", "submit_attempts",
            "format_rejections", "first_check_rejected", "rows_first_submitted", "rows_rejected_first",
            "rows_final", "rows_still_failing"]
+VALUE_FIELDS = ["mean_lifespan_change_percent", "median_lifespan_change_percent", "maximum_lifespan_change_percent",
+                "dosage"]
+EVIDENCE_FIELDS = ["average_lifespan_evidence", "maximum_lifespan_evidence"]
+FIX_KEYS = ["fix_quote_pass", "fix_quote_fail", "fix_value_pass", "fix_value_fail", "fix_none_pass", "fix_none_fail",
+            "fix_to_not_reported", "fix_unaligned"]
+COLUMNS += FIX_KEYS
+
+
+def classify_fixes(pairs):
+    """pairs: (row as first sent, same row after the fix, still failing?) for every row the check sent back."""
+    c = collections.Counter({k: 0 for k in FIX_KEYS})
+    for before, after, failing in pairs:
+        changed = [f for f in VALUE_FIELDS if str(before.get(f, "")) != str(after.get(f, ""))]
+        if changed:
+            kind = "value"
+            if any(R._is_number(str(before.get(f, ""))) and not R._is_number(str(after.get(f, ""))) for f in changed):
+                c["fix_to_not_reported"] += 1
+        elif any(str(before.get(f, "")) != str(after.get(f, "")) for f in EVIDENCE_FIELDS):
+            kind = "quote"
+        else:
+            kind = "none"
+        c["fix_%s_%s" % (kind, "fail" if failing else "pass")] += 1
+    return dict(c)
 
 
 def paper_ids(run_dir):
@@ -69,7 +100,14 @@ def ft0_row(d):
     cost = d.get("cost_usd")
     if cost is not None and v.get("retry_cost_usd") is not None:  # the retry call is a second, separately billed call
         cost += v["retry_cost_usd"]
-    return {"status": "timeout_before_submit" if timed_out else "completed",
+    fixes = {}
+    if v.get("rows_failed"):  # retried rows replace the originals in place (verify_and_retry); originals are in `raw`
+        original = R.parse(d.get("raw") or "")[0]
+        final = d.get("experiments") or []
+        fixes = classify_fixes([(original[i], e, bool(e.get("_failed_check")))
+                                for i, e in enumerate(final) if e.get("_retried") and i < len(original)])
+        fixes["fix_unaligned"] = v["rows_failed"] - sum(1 for e in final if e.get("_retried"))
+    return dict(fixes, **{"status": "timeout_before_submit" if timed_out else "completed",
             "seconds": d.get("seconds"), "prompt_tokens": d.get("prompt_tokens"),
             "output_tokens": d.get("output_tokens"), "cost_usd": cost,
             "n_tool_calls": 0, "n_open": 0, "n_search": 0, "n_python": 0, "python_used": False,
@@ -78,7 +116,7 @@ def ft0_row(d):
             "rows_first_submitted": None if timed_out else v.get("rows_checked"),
             "rows_rejected_first": None if timed_out else v.get("rows_failed"),
             "rows_final": len(d.get("experiments") or []),
-            "rows_still_failing": None if timed_out else v.get("rows_still_failing", 0)}
+            "rows_still_failing": None if timed_out else v.get("rows_still_failing", 0)})
 
 
 def agent_row(d, stream_path):
@@ -97,7 +135,16 @@ def agent_row(d, stream_path):
         status = "no_submit"
     tc = a.get("tool_calls") or {}
     v = d.get("verification") or {}
-    return {"status": status, "seconds": d.get("seconds"),
+    fixes = {}
+    if rejected and len(checked) >= 2:  # compare each sent-back row with the same row of the fixed submission
+        bad = [int(l.split()[1]) for l in str(first_reply).splitlines() if l.startswith("row ")]
+        second = checked[1][0] or []
+        final = d.get("experiments") or []
+        if len(second) == len(first_rows) and len(final) == len(second):
+            fixes = classify_fixes([(first_rows[i], second[i], bool(final[i].get("_failed_check"))) for i in bad])
+        else:  # rows were added or dropped, so positions no longer line up
+            fixes = dict(classify_fixes([]), fix_unaligned=len(bad))
+    return dict(fixes, **{"status": status, "seconds": d.get("seconds"),
             # cumulative over turns, cache reads included: not comparable with FT0's single-call prompt_tokens
             "prompt_tokens": d.get("prompt_tokens") or None, "output_tokens": d.get("output_tokens"),
             "cost_usd": d.get("cost_usd"), "n_tool_calls": a.get("n_tool_calls", 0),
@@ -109,7 +156,7 @@ def agent_row(d, stream_path):
             "rows_first_submitted": len(first_rows) if isinstance(first_rows, list) else None,
             "rows_rejected_first": sum(1 for l in str(first_reply).splitlines() if l.startswith("row ")) if checked else None,
             "rows_final": len(d.get("experiments") or []),
-            "rows_still_failing": v.get("rows_still_failing") if d.get("submitted") else None}
+            "rows_still_failing": v.get("rows_still_failing") if d.get("submitted") else None})
 
 
 def collect(split):
@@ -205,6 +252,23 @@ def summary(rows, split):
         ("format rejections (not counted as the fix)", lambda rs: str(sum(r["format_rejections"] for r in rs))),
     ], "FT0 is checked after its single call and gets one retry call for the failing rows only; it cannot time out "
        "while fixing. FT and NAV must resubmit the whole list inside the same 600 s.")
+
+    fix = lambda key: (lambda rs: str(sum(int(r.get(key) or 0) for r in rs)))
+    table("What changed in the rows sent back (9.4, exploratory, PROJECT_LOG 9zc)", [
+        ("rows sent back and then fixed", lambda rs: str(sum(int(r.get(k) or 0) for r in rs for k in FIX_KEYS
+                                                              if k not in ("fix_to_not_reported", "fix_unaligned")))),
+        ("only the evidence quote changed, then passed", fix("fix_quote_pass")),
+        ("only the evidence quote changed, still failing", fix("fix_quote_fail")),
+        ("a value changed, then passed", fix("fix_value_pass")),
+        ("a value changed, still failing", fix("fix_value_fail")),
+        ("nothing changed (passed / still failing)", lambda rs: "%s / %s" % (fix("fix_none_pass")(rs),
+                                                                            fix("fix_none_fail")(rs))),
+        ("of the changed values: a number became \"not reported\"", fix("fix_to_not_reported")),
+        ("rows not compared (row list changed length)", fix("fix_unaligned")),
+    ], "Each sent-back row is compared with the same position in the fixed submission (FT, NAV) or with its "
+       "retried replacement (FT0). A value is a lifespan number or the dose. Rows of runs that timed out while "
+       "fixing have no fixed version and are not counted. Passing the check means the quote now contains the "
+       "number or the numbers to compute it; it does not mean the number is right (that needs 9.1).")
     return "\n".join(out)
 
 

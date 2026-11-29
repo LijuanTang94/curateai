@@ -472,10 +472,12 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 2. **agent 照抄正文里的区间**（如"14–22%"）：evidence 选"支持"还是"不支持"？
 3. ~~同一剂量做了几次实验，DrugAge 只记一次、没写是哪次~~：已定，见 9b 第 2 条（agent 列出了那一次 → 0；没列出 → 2、fault gold）
 4. ~~数在 agent 拿不到的材料里~~：已定，见 9b 第 9 条（类别 12、fault 说不清、备注以"【缺附件】"开头）
-5. **作者自己给了百分比时，DrugAge 照抄作者的数，不按"有中位数就填中位数"的规则**：例如作者表里写"平均寿命延长 19%"，同表也有中位寿命，DrugAge 填的是 19。这是观察，不是文档写的规则。判 gold 时怎么对待：先找作者自己写的百分比，再按中位数规则算？补充（11-29）：另见 9b 第 8 条。还观察到 DrugAge 会把两次实验作者给的百分比取平均后记一条；作者同时给了中位寿命的变化时，DrugAge 用的仍是平均寿命。中位数规则怎么用，讨论时一起定
+5. **作者自己给了百分比时，DrugAge 照抄作者的数，不按"有中位数就填中位数"的规则**：例如作者表里写"平均寿命延长 19%"，同表也有中位寿命，DrugAge 填的是 19。这是观察，不是文档写的规则。判 gold 时怎么对待：先找作者自己写的百分比，再按中位数规则算？补充（11-29）：另见 9b 第 8 条。还观察到 DrugAge 会把两次实验作者给的百分比取平均后记一条；作者同时给了中位寿命的变化时，DrugAge 用的仍是平均寿命。Yuemeng 练习时又看到两例：Rapamycin（表里中位 24→28 天 +16.7%，DrugAge 用均值 19%）、EGCG（这篇 6 条全用均值，且去尾不四舍五入）。中位数规则怎么用，讨论时一起定
 6. **gold 很可能是从图上估的数**（正文和表里都没有）：gold_verifiable 选"能"还是"不确定"？
 7. **数据库的品系和论文只差一位**（如 BY4741 vs 论文的 BY4742）：类别选 1 还是 10？
-8. **论文没报这个指标，DrugAge 从论文给的原始数据（如存活表）自己算了一个，agent 写"没报告"**：类别 12、gold_verifiable 能，两人一致；fault 有分歧。Lijuan 选 agent ／ stage「计算」：表在 agent 的输入里，提示词允许它自己算（要求引用所用的处理组和对照组数字），"not reported"只用于论文没给数的情况。Yuemeng 提议选「说不清」：作者没报，数据库的算法因论文而异
+8. **论文没报这个指标，DrugAge 从论文给的原始数据（如存活表）自己算了一个，agent 写"没报告"**：类别 12、gold_verifiable 能，两人一致；fault 有分歧。Lijuan 选 agent ／ stage「计算」：表在 agent 的输入里，提示词允许它自己算（要求引用所用的处理组和对照组数字），"not reported"只用于论文没给数的情况。Yuemeng 提议选「说不清」：作者没报，数据库的算法因论文而异。练习最后两人都选了 agent ／「计算」（Yuemeng 是看过 Lijuan 的标签后选的）。提示词原文："Use only what the paper states. If a value is not given in the text or tables, write "not reported". Do not estimate values from figures. You may compute a percent change if the paper gives both the treated and the control value"。待定：输入里的表（含补充表）给了处理组和对照组的数、只需减法和除法就能算出时，agent 不算是否一律判 agent ／「计算」
+9. **gold 空着，agent 按论文里的数算出了 DrugAge 没记的指标**（练习第 11 行，两人唯一分歧）：Lijuan 选 12 ／说不清（作者没把它当结果报告，DrugAge 空着是它的惯例，见 9b 第 8 条）；Yuemeng 选 1 ／ gold（按第 9 节速查表"gold 为空，原文有这个数 → 10 或 1 ／ gold"）。要统一，并让速查表和 9b 第 8 条说法一致
+10. **DrugAge 的数和论文对不上，像是用错了对照**：Caffeine 表 1 的 5 条要按对照 25 天才算得出，论文写的是 15 天（Yuemeng 发现，已核对）。正式行里遇到这种情况：类别 1 ／ gold ／ 不能，备注写清楚按哪个对照能复现？
 
 ## 9c. DrugAge 自己的整理规则（2026-11-29 查的官方文档）
 

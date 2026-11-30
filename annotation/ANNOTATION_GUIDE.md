@@ -519,6 +519,7 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 格式：行号 ／ 谁遇到的 ／ 情况 ／ 先按哪条标的。全部标完后两人一起看，决定报告里怎么说明。
 
 1. **第 1 行**（17‐α‐estradiol · max，NAV）／ Lijuan ／ **agent 算了但有意不报**：日志第 26 步 Python 算出 EST male pooled max = 4.94（和 gold 5 一致），提交时写 not reported；同一篇只在作者正文写了百分比时才填 max（ACA 填了，EST 全写 not reported）。第 14 条默认 agent"没算"，stage 写的是「计算」；这里按 6b 的顺序问，定位、读取、计算都对，错在最后一步 → 先按第 14 条标类别 12 ／ agent ／ 能，**stage 选「报告」**。查日志用 `python3 scripts/trace_row.py 行号`
+   - **第 32 行同**（17‐α‐estradiol 雌性 · max，同一次 NAV 运行）／ Lijuan：Table 1 雌性合并 90% 死亡年龄 1072 → 1068，Python 第 26 步算出 −0.37（取整 = gold 0，也可能是 DrugAge 按不显著记 0），提交时写 not reported；报了就在 0.5 容差内判对 → 12 ／ agent ／ 报告 ／ 能
 
 ## 9c. DrugAge 自己的整理规则（2026-11-29 查的官方文档）
 

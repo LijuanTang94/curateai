@@ -626,7 +626,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 **评分程序（evaluate.py）**
 1. 化合物名比对太宽：丢掉数字前缀，hydroxyflavone / dihydroxyflavone、methyl- / dimethyl- / trimethylxanthine 被拼写容错当成同一个词（第 9–11、21–26 行；agent 都有一行等于 gold）。黄酮那篇输入的补充表只写 "Dihydroxyflavone"，没有 7,8- / 6,7- 前缀，是 agent 自己判断哪块是哪个化合物，和 PDF 原件一致
 2. 化合物名比对太严：属名缩写「C. borivilianum」对不上「Chlorophytum borivilianum」（第 46 行）
-3. 剂量单位：dose() 不认 ng/mL、pg/mL，gold 剂量当作不可用，所有浓度都被对齐，主答案取第一行（第 45–47 行）。gold 剂量写法有误时也一样：test_audit20 第 15 行（檀香油 max，FT0），DrugAge 剂量写成「24 µ/mL」（漏了 g），dose() 返回 None，agent 7 行都进了候选，标注台显示的主答案是 3 µg/mL 的 4.35。这一格仍判对，因为两条 24 µ/mL 记录（L4 开始 34.78、胚胎期开始 30.43）在 INDISTINCT_KEY 上相同，按 upper 计分，agent「24 µg/mL、L4 开始」一行正是 34.78；剂量解析正常时结果相同。两人对这一行分别标了 0 和 11（见 `annotation/test_audit20_agreement.md`）
+3. 剂量单位：dose() 不认 ng/mL、pg/mL，gold 剂量当作不可用，所有浓度都被对齐，主答案取第一行（第 45–47 行）。gold 剂量写法有误时也一样：test_audit20 第 15 行（檀香油 max，FT0），DrugAge 剂量写成「24 µ/mL」（漏了 g），dose() 返回 None，agent 7 行都进了候选，标注台显示的主答案是 3 µg/mL 的 4.35。这一格仍判对，因为两条 24 µ/mL 记录（L4 开始 34.78、胚胎期开始 30.43）在 INDISTINCT_KEY 上相同，按 upper 计分，agent「24 µg/mL、L4 开始」一行正是 34.78；剂量解析正常时结果相同。两人对这一行先分别标了 0 和 11，后按约定统一为 11 ／ 评分规则（见 `annotation/test_audit20_agreement.md`）
 4. 按 gold 的品系、性别、剂量筛行，gold 标签错时 agent 的正确行被筛掉：氯化锂 Dahomey／Unknown vs 原文 w1118 雄性、wDah 雌性（第 80–83、93–96 行）；长春西汀 agent 的 15 剂量写「最佳浓度」，按 33 µM 被筛掉（第 44 行）
 5. 主答案挑法：优先条件以 "standard" 开头的行，否则取第一行，不一定是主实验（第 7、39–40、48–50、60–61 行）
 6. 0.5 容差边界：gold 是作者取整或去尾的数，agent 报表里的精确数（第 12–14 行 23 vs 23.873，第 54–56 行 18 vs 18.51）

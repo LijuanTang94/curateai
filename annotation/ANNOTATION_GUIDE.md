@@ -521,6 +521,7 @@ The κ for `stage` is computed only on rows where both annotators chose fault = 
 1. **第 1 行**（17‐α‐estradiol · max，NAV）／ Lijuan ／ **agent 算了但有意不报**：日志第 26 步 Python 算出 EST male pooled max = 4.94（和 gold 5 一致），提交时写 not reported；同一篇只在作者正文写了百分比时才填 max（ACA 填了，EST 全写 not reported）。第 14 条默认 agent"没算"，stage 写的是「计算」；这里按 6b 的顺序问，定位、读取、计算都对，错在最后一步 → 先按第 14 条标类别 12 ／ agent ／ 能，**stage 选「报告」**。查日志用 `python3 scripts/trace_row.py 行号`
    - **第 32 行同**（17‐α‐estradiol 雌性 · max，同一次 NAV 运行）／ Lijuan：Table 1 雌性合并 90% 死亡年龄 1072 → 1068，Python 第 26 步算出 −0.37（取整 = gold 0，也可能是 DrugAge 按不显著记 0），提交时写 not reported；报了就在 0.5 容差内判对 → 12 ／ agent ／ 报告 ／ 能
 2. **第 48–51 行**（贝特类药物，PMC3651519）／ Lijuan ／ **DrugAge 在单次实验和三次重复之间取增幅更大的那行**（观察，不是规则）：Table 1 的 10 µM 都有 n=1 和 n=3 两行，对照 21.6 天。clofibrate 25.1（+16%）对 23.0（+6.5%），DrugAge 记 16；bezafibrate 22.9（+6.0%）对 24.4（+13%），记 13；fenofibrate 25.6（+18.5%）对 23.7（+9.7%），记 19。三条都取了较大的那个，不固定取单次或平均。第 48–50 行按「取第一行」的评分问题标了 11 ／ 评分规则 ／ 能（agent 两行都报了）
+3. **第 67 行**（Minocycline 100 µM · avg，FT）／ Lijuan ／ **agent 自己把重复实验合并成平均值**：Figure 1 原始数据（fig1-data1）中第 1 天开始给药做了五次（36、33、51、30、48%），正文报 48%；DrugAge 一次一条记了五条，任一都算对。agent 报了五次的平均 39.6（论文里没有这个数），日志写明是有意合并。和 GYY4137（第 27–29 行，DrugAge 取平均 → 判 gold）方向相反，按「谁造了论文里没有的合并值就算谁」→ 先标 12 ／ agent ／ 报告 ／ 能
 
 ## 9c. DrugAge 自己的整理规则（2026-11-29 查的官方文档）
 

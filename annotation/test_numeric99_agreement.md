@@ -2,16 +2,17 @@
 
 由 `annotation/labels/test_numeric99_{lijuan,yuemeng}.json`（2026-11-30 从标注台导出）算出；κ 用 `annotate.cohen_kappa`，取选项的中文部分。
 
-| 字段 | 一致 | κ |
-|---|---|---|
-| category | 70/99 | 0.64 |
-| fault | 67/99 | 0.56 |
-| stage（只算两人都选 fault = agent 的行） | 3/3 | 1.00 |
-| evidence（只算 agent 给了数的行） | 66/67 | 0.00 |
-| gold_verifiable | 83/99 | 0.70 |
-| 【缺附件】标记 | 99/99 | 两人各 11、11 行 |
+| 字段 | 一致 | κ | AC1 |
+|---|---|---|---|
+| category | 70/99 | 0.64 | 0.67 |
+| fault | 67/99 | 0.56 | 0.62 |
+| stage（只算两人都选 fault = agent 的行） | 3/3 | 1.00 | 1.00 |
+| evidence（只算 agent 给了数的行） | 66/67 | 0.00 | 0.98 |
+| gold_verifiable | 83/99 | 0.70 | 0.78 |
+| 【缺附件】标记 | 99/99 | 两人各 11、11 行 | |
 
 stage 和 evidence 按指南的算法（`annotate.kappa` 同此）：stage 只在两人都判 agent 的行上算，evidence 去掉预填「不适用」的行。evidence 的 κ 为 0 是因为两人几乎全选「原文支持」，唯一分歧（第 9 行）就让 κ 掉到 0，报告用一致率 66/67。（11-30 改正：之前在全部 99 行上算成 96/99、98/99。）
+AC1 是 Gwet's AC1（`scripts/annotation_stats.py`），按两人合并的类别比例估计偶然一致，某一类占绝大多数时仍稳定；五个字段都报。evidence 的 κ 为 0、AC1 为 0.98，报告引用 AC1 时要写明指标名，并说明 κ 在这种分布下没有意义。
 
 ## 逐行分歧（Lijuan ↔ Yuemeng）
 

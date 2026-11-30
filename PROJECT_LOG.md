@@ -624,7 +624,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 报告的准确率解读和局限性要用到。行号指 test_numeric99。
 
 **评分程序（evaluate.py）**
-1. 化合物名比对太宽：丢掉数字前缀，hydroxyflavone / dihydroxyflavone、methyl- / dimethyl- / trimethylxanthine 被拼写容错当成同一个词（第 9–11、21–26 行；agent 都有一行等于 gold）
+1. 化合物名比对太宽：丢掉数字前缀，hydroxyflavone / dihydroxyflavone、methyl- / dimethyl- / trimethylxanthine 被拼写容错当成同一个词（第 9–11、21–26 行；agent 都有一行等于 gold）。黄酮那篇输入的补充表只写 "Dihydroxyflavone"，没有 7,8- / 6,7- 前缀，是 agent 自己判断哪块是哪个化合物，和 PDF 原件一致
 2. 化合物名比对太严：属名缩写「C. borivilianum」对不上「Chlorophytum borivilianum」（第 46 行）
 3. 剂量单位：dose() 不认 ng/mL、pg/mL，gold 剂量当作不可用，所有浓度都被对齐，主答案取第一行（第 45–47 行）
 4. 按 gold 的品系、性别、剂量筛行，gold 标签错时 agent 的正确行被筛掉：氯化锂 Dahomey／Unknown vs 原文 w1118 雄性、wDah 雌性（第 80–83、93–96 行）；长春西汀 agent 的 15 剂量写「最佳浓度」，按 33 µM 被筛掉（第 44 行）
@@ -633,12 +633,12 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 
 **输入材料**
 1. 缺附件：Colanic acid 表 S7（第 33–35、68–70 行）、NaCl 表 S1（第 65–66 行）、利福平表 S3（第 97–99 行；PMC 上是 zip，`fetch_data.py` 的 SUPP_EXT 不含 zip，已复核）
-2. 附件被截断：长春西汀 PMC3955372 补充 PDF 超过 `preprocess.py` 的单文件上限，在输入第 2178 行截断，表 S2 不在输入里（已复核）
-3. PDF 转文字表格错位：ThT PMC6925072 Online Resource 13，MY16 标签落到 JU775 行（第 71 行；Yuemeng 从 NAV stream 日志确认 agent 看到的是错位版本）
+2. 附件被截断：长春西汀 PMC3955372 补充 PDF 超过 `preprocess.py` 的单文件上限，在输入第 2178 行截断，表 S2 不在输入里（已复核；Yuemeng 用原始输入再确认）
+3. PDF 转文字表格错位：ThT PMC6925072 Online Resource 13，MY16 标签落到 JU775 行（第 71 行；Yuemeng 从 NAV stream 日志和原始输入都确认 agent 看到的是错位版本）
 4. 数只在图片里（输入只有图注）：丁酸钠 Figure 2（第 5–7 行）、锁阳 Figure 1 内嵌数字表（第 74–76、84–86 行）、HuminFeed Figure 4A 柱状图（第 36–38 行）
-5. Yuemeng 本地重建的输入有 10 篇和 `data/inputs_sha256.txt` 不符（附件 OCR 不同）；已把跑实验用的 inputs 打包给她逐篇核对
+5. Yuemeng 本地重建的输入有 10 篇和 `data/inputs_sha256.txt` 不符；11-30 她拿到跑实验用的 97 篇 inputs，哈希全部对上，那 10 篇的差别都是 OCR 杂音（空格、引号、图里散落的符号、表注位置），标注用到的表格内容不变，标签不受影响
 
-**gold 这边核实到的事实**（报告可作例子）：槲皮素剂量整体错一档（第 2–4 行）；acivicin 正负号相反（第 18–20 行，Yuemeng 称同篇 Diamide、NAS 也是，未复核）；NAC 第 2 次实验 1、2 mM 对调（第 77–79 行）；丁酸钠两条记录平均和最大配反，正文与图不一致（第 5–8 行）；氯化锂 25 mM 中位 18% 原文没有（第 93–96 行）；贝特类每次取增幅较大的那行（第 48–53 行）。
+**gold 这边核实到的事实**（报告可作例子）：槲皮素剂量整体错一档（第 2–4 行）；acivicin 正负号相反（第 18–20 行）；同篇 Diamide 2.5 mM、N-acetyl serine 5 mM 也反了（不在 99 行里），补充文件 MOESM1 Supplementary Table 2「Mean increase/decrease」列为 −1.46 ±5.40、−1.74 ±16.73、+1.34 ±11.12，DrugAge 记 +1.46、+1.74、−1.34；同表 Diamide 5 mM −24.88 两边一致（已复核）；NAC 第 2 次实验 1、2 mM 对调（第 77–79 行）；丁酸钠两条记录平均和最大配反，正文与图不一致（第 5–8 行）；氯化锂 25 mM 中位 18% 原文没有（第 93–96 行）；贝特类每次取增幅较大的那行（第 48–53 行）。
 
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |

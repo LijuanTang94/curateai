@@ -1,0 +1,992 @@
+[
+ {
+  "row": 1,
+  "id": "sample_nav-24245565-07-max",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "agent",
+  "stage": "报告：编了数、报了区间或没弃答 | Report: invented a value, gave a range, or did not abstain",
+  "gold_verifiable": "能 | Yes",
+  "note": "【表内两组数】Table 1「EST: Males / Pooled」90% 死亡年龄 1094 → 1148 天，+4.94%，gold 5 一致。论文把最大寿命定义为 90th percentile（ACA 段落）。作者对 EST 雄性只写最大寿命无显著变化（Wang-Allison P = 0.13），没给百分比。日志：第 26 步 Python 算出 EST male pooled max 4.94，提交时写 not reported；同篇只在作者正文写了百分比时才填 max，所以环节选报告，不选计算（第 14 条没覆盖「算了不报」）。"
+ },
+ {
+  "row": 2,
+  "id": "sample_v3_clean-34188892-16-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "Table 1：Quercetin 测的是 100/200/400 ppm（方法部分也这么写），没有 50 ppm。DrugAge 的三条（50→19.01、100→20.88、200→20.53）和论文 100/200/400 ppm 的平均寿命变化（对 Control-DMSO 54.64 天：19.02、20.88、20.53）一一对应，剂量整体错了一档。gold 20.88 实为 200 ppm（66.05 天）的结果。agent 报 100 ppm 平均 +19.02%（65.03 天），与论文一致。"
+ },
+ {
+  "row": 3,
+  "id": "sample_ft-34188892-16-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "DrugAge 把 Quercetin 的剂量整体错了一档（论文是 100/200/400 ppm，没有 50 ppm），gold 20.88 实为 200 ppm 的结果。agent 报 100 ppm 平均 +19.02%，与 Table 1 一致。日志：Python 把三个剂量都算了，200 ppm 平均 = 20.88，提交的是 100 ppm 这组，没有读错行。"
+ },
+ {
+  "row": 4,
+  "id": "sample_nav-34188892-16-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "DrugAge 把 Quercetin 的剂量整体错了一档（论文是 100/200/400 ppm，没有 50 ppm），gold 20.88 实为 200 ppm 的结果。agent 报 100 ppm 平均 +19.02%（65.03 对 Control-DMSO 54.64 天），与 Table 1 一致。日志：打开了 Table 1 和补充表 S2，取的行和对照都对。提示列里的「可算出」来自补充表 S4 的基因表达数据，是巧合。"
+ },
+ {
+  "row": 5,
+  "id": "sample_v3_clean-26136617-25-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "本文没有表；数据来自 McDonald et al. 2013（Exp Gerontol 48:240，PMC3899347），已查原文。2013 年那篇 Fig. 3A 图例里 Ra 低剂量各组的中位寿命：对照 48、健康期 45、过渡期 54（+12.5%）、衰老期 52（+8.3%）。LT10：对照约 55、衰老期约 60、过渡期约 61.6。DrugAge 给本文记的两条组别配错了：8.3/max 12 是衰老期的中位数配上过渡期的最大寿命；14.6/max 9.1 的 14.6 在两篇里都找不到也算不出（max 9.1 是衰老期的）。agent 报过渡期中位 +12.5%，和两篇一致；DrugAge 给 2013 年那篇也记了 12.5。"
+ },
+ {
+  "row": 6,
+  "id": "sample_ft-26136617-25-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "14.6 在本文和原始论文 McDonald et al. 2013（PMC3899347）里都找不到也算不出；DrugAge 给本文的两条组别配错了（8.3 是衰老期中位、max 12 是过渡期）。agent 报过渡期中位 +12.5%，与两篇一致；日志里 Python 反推对照中位 48.0 天，与 2013 年那篇 Fig. 3A 图例的对照 48 天一致。衰老期那一行写了 not reported。"
+ },
+ {
+  "row": 7,
+  "id": "sample_nav-26136617-25-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "14.6 在本文和原始论文 McDonald et al. 2013（PMC3899347）里都找不到也算不出；DrugAge 给本文的两条组别配错了。agent 主答案是健康期组 not reported（论文写 data not shown，没有数）；其他行里过渡期组 median 12.5，与两篇一致；衰老期组 not reported。日志：NaBu 各节和 Figure 2 图注都打开过，也搜过「mean」。"
+ },
+ {
+  "row": 8,
+  "id": "sample_nav-26136617-25-max",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "agent",
+  "stage": "计算：取对了数，算错或没算 | Compute: right numbers, wrong or no calculation",
+  "gold_verifiable": "能 | Yes",
+  "note": "【表内两组数】两组数在正文里，不在表里：NaBu 分时段喂药那段给了 LT10，对照约 55、衰老期低剂量约 60、过渡期低剂量约 61.6 天，(60−55)/55 = 9.09% ≈ gold 9.1（衰老期组）。作者没写最大寿命百分比。agent 第 14 步打开了这一节（s16），但 Python 只算了 Curcumin，没有算 NaBu 的最大寿命，三个时段都写 not reported。主答案是健康期组（data not shown）。附注：同一条记录的平均 14.6 查不到（见第 5 行）；原始论文 McDonald 2013 正文写衰老期低剂量最大寿命 +2.6%，和 LT10 算出的 9.1% 不一致，本文没有引用 2.6%。"
+ },
+ {
+  "row": 9,
+  "id": "sample_v3_clean-33809299-27-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "agent 把三个化合物分开报了：6,7-Dihydroxyflavone 50 µM = −1.29（= gold，补充表 1：14.52 对 14.71 天）、7,8-Dihydroxyflavone 50 µM = −2.16、6-Hydroxyflavone 50 µM = 3.22，都和表一致。评分程序比对化合物名时丢掉了「6,7-」「7,8-」「6-」这类位置编号（单字符词被当成前缀去掉），dihydroxyflavone 和 hydroxyflavone 又被拼写容错当成同一个词，于是把 7,8- 的 −2.16 当成了主答案。"
+ },
+ {
+  "row": 10,
+  "id": "sample_ft-33809299-27-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "agent 把 6,7-、7,8-Dihydroxyflavone 和 6-Hydroxyflavone 分开报了，6,7-Dihydroxyflavone 50 µM = −1.29（= gold，补充表 S1：14.52 对 14.71 天，p=0.8729）。评分程序比对化合物名时丢了位置编号，把 7,8- 的 −2.16 当成了主答案。"
+ },
+ {
+  "row": 11,
+  "id": "sample_nav-33809299-27-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "agent 把 6,7-、7,8-Dihydroxyflavone 和 6-Hydroxyflavone 分开报了，6,7-Dihydroxyflavone 50 µM = −1.29（= gold，补充表 S1：14.52 对 14.71 天，p=0.8729）。评分程序比对化合物\n"
+ },
+ {
+  "row": 12,
+  "id": "sample_v3_clean-32832002-32-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "正文 3.1：50 μM 平均寿命「up to 23%」（20°C，p < 0.001）。补充表 S1 的 EXP.1（Fig 1B）：对照 19.072 → 23.625 天，表中变化 23.873%，就是正文说的那次。DrugAge 照抄正文的 23（作者截断，四舍五入应为 24）。agent 报 23.873，引了表 S1，并注明和正文的 23% 一致。同一实验，只差截断；差 0.873 超过 0.5 的容差，所以被判错。"
+ },
+ {
+  "row": 13,
+  "id": "sample_ft-32832002-32-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "正文写 50 μM 平均寿命「up to 23%」；补充表 S1 的 EXP.1（Fig 1B）里，对照 19.072 → 23.625 天，变化 23.873%。DrugAge 照抄了正文的 23，是作者截断的数。agent 报 23.873，引的是表 S1。两个数来自同一次实验，只差截断；相差 0.873，超出 0.5 的容差。"
+ },
+ {
+  "row": 14,
+  "id": "sample_nav-32832002-32-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "正文写 50 μM 的平均寿命「up to 23%」。补充表 S1 的 EXP.1（Fig 1B）是对照 19.072 → 23.625 天，变化 23.873%。DrugAge 照抄了正文的 23，这是作者截断的数。agent 报 23.873，引的是表 S1，读正文 3.1 节和完整打开表 S1 后才给的答案。两个数是同一次实验，只差截断，但相差 0.873 超过了 0.5 的容差。"
+ },
+ {
+  "row": 15,
+  "id": "sample_v3_clean-24096697-33-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "Table 1：PDTC（125 μM）雄性，M（中位寿命）↑(+10%)*，90%（90% 死亡年龄）↓(−3.1%)*，n=322。表注定义 90% 为 90% 死亡年龄，用 Wang-Allison 检验；方法部分也写了计算中位寿命和 90% 死亡年龄。DrugAge 记了同一行的中位数 10 当平均寿命，最大寿命空着，漏记了作者在表里报告的 −3.1%。agent 报 −3.1，引对了行和列。（9b 第 15 条：作者报告了，数据库漏记。）"
+ },
+ {
+  "row": 16,
+  "id": "sample_ft-24096697-33-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "Table 1 PDTC（125 μM）雄性，M ↑(+10%)*，90% 死亡年龄 ↓(−3.1%)*，n=322。DrugAge 记了中位数 10 当平均寿命，最大寿命空着，漏记了作者在表里报告的 −3.1%。agent 报 −3.1，引对行和列，并自己注明把 90% 死亡年龄当作最大寿命。（9b 第 15 条：作者报告了，数据库漏记。）"
+ },
+ {
+  "row": 17,
+  "id": "sample_nav-24096697-33-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "Table 1 PDTC（125 μM）雄性，M ↑(+10%)*，90% 死亡年龄 ↓(−3.1%)*，n=322。DrugAge 记了中位数 10 当平均寿命，最大寿命空着，漏记了作者在表里报告的 −3.1%。agent 报 −3.1，引对行和列；日志显示它打开了 Table 1，并搜过「90% mortality」确认指标。（9b 第 15 条：作者报告了，数据库漏记。"
+ },
+ {
+  "row": 18,
+  "id": "sample_v3_clean-34267196-34-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "补充表 2：75 µM Acivicin、N2，活菌饲料从 L4 起 +18.27%（p=0.005），从卵起 +31.7%，死菌饲料（Km+Cb）从 L4 起 −1.46% ±5.40（p=0.66），死菌 + GSH −1.62%。DrugAge 只有一条：75 μM、+1.46、NS，对应死菌那组（p 和 NS 一致），但丢了负号，也没记饲料条件。agent 主答案是活菌 L4 组 mean 18.30（(18.36−15.52)/15.52），算得对；其他行里列了死菌组 median −1.46（表中是平均变化列，agent 填进了 median），符号正确。"
+ },
+ {
+  "row": 19,
+  "id": "sample_ft-34267196-34-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "补充表 2 死菌饲料（Km+Cb）75 µM 从 L4 起是 −1.46% ±5.40（p=0.66）。DrugAge 只有一条：75 μM、+1.46、NS，丢了负号，也没记饲料条件。agent 主答案是活菌 L4 组 mean 18.27（表中平均变化列，正文写约 18%）；其他行列了死菌组 mean −1.46，符号正确，和表一致。"
+ },
+ {
+  "row": 20,
+  "id": "sample_nav-34267196-34-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "补充表 2 中，死菌饲料（Km+Cb）、75 µM、从 L4 起给药，结果是 −1.46% ±5.40（p=0.66）。DrugAge 只有一条：75 μM、+1.46、NS，丢了负号，也没记饲料条件。agent 主答案是活菌 L4 组 mean 18.27（处理 18.36 对对照 15.52 天）；其他行列了死菌组 mean −1.46，符号正确。日志显示它完整读了补充表 2。"
+ },
+ {
+  "row": 21,
+  "id": "sample_v3_clean-30061824-42-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "agent 的 3-methylxanthine 50 µg/mL 是 0.93，等于 gold（Table 3 和补充表 S2：18.53 对 18.36 天，P = 0.22）。评分程序比对化合物名时丢了位置编号，dimethyl-、trimethyl- 又被拼写容错当成同一个词，于是咖啡因（1,3,7-trimethylxanthine）、1-、7-methylxanthine、茶碱、副黄嘌呤、可可碱都被认成了 3-methylxanthine，挑了咖啡因的 15.39 当主答案。同第 9 行的问题。"
+ },
+ {
+  "row": 22,
+  "id": "sample_ft-30061824-42-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 21 行：agent 的 3-methylxanthine 50 µg/mL 是 0.93，等于 gold（Table 3：18.53 对 18.36 天，P = 0.22），日志里 Python 把 Xanthine（0.82）和 3-methylxanthine（0.93）分开列了。评分程序比对化合物名时丢了位置编号，把咖啡因等其他甲基黄嘌呤都认成了 3-methylxanthine，挑了咖啡因的 15.39 当主答案。"
+ },
+ {
+  "row": 23,
+  "id": "sample_nav-30061824-42-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 21 行：agent 的 3-methylxanthine 50 µg/mL 是 0.93，等于 gold（Table 3：18.53 对 18.36 天，P = 0.22）。评分程序比对化合物名时丢了位置编号，把其他甲基黄嘌呤都认成了 3-methylxanthine，这次挑了茶碱（1,3-dimethylxanthine）的 5.54 当主答案。日志：它根据 Figure 5 图注区分了 DMSO 溶解的化合物和各自的对照。"
+ },
+ {
+  "row": 24,
+  "id": "sample_v3_clean-33809299-45-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 9 行（同一篇论文）：agent 的 6-Hydroxyflavone 25 µM 是 0.57，等于 gold（补充表 S1：14.04 对 13.96 天，p = 0.52）。评分程序比对化合物名时丢了位置编号，把 7,8-Dihydroxyflavone（−1.30）和 6,7-Dihydroxyflavone（−2.86）也认成了 6-Hydroxyflavone，挑了 −1.30 当主答案。"
+ },
+ {
+  "row": 25,
+  "id": "sample_ft-33809299-45-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 24 行：agent 的 6-Hydroxyflavone 25 µM 是 0.57，等于 gold（补充表 S1：14.04 对 13.96 天，p = 0.52）。评分程序比对化合物名时丢了位置编号，把 7,8-Dihydroxyflavone（−1.30）和 6,7-Dihydroxyflavone（−2.86）也认成了 6-Hydroxyflavone，挑了 −1.30 当主答案。"
+ },
+ {
+  "row": 26,
+  "id": "sample_nav-33809299-45-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 24 行：agent 的 6-Hydroxyflavone 25 µM 是 0.57，等于 gold（补充表 S1：14.04 对 13.96 天，p = 0.52），日志显示它读完了补充材料并用 Python 核对过。评分程序比对化合物名时丢了位置编号，把 7,8-Dihydroxyflavone 的 −1.30 当成了主答案。"
+ },
+ {
+  "row": 27,
+  "id": "sample_v3_clean-24260346-47-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1 正常条件 N2 100 µM 四次实验的平均寿命：13.5→15.7（+16.3%）、13.1→16.8（+28.2%）、11.6→14.6（+25.9%）、12.1→13.7（+13.2%）。四次变化取平均是 20.91%，四次天数先平均再算是 20.87%，都和 gold 20.9 一致。论文没写合并后的百分比，DrugAge 只记了一条，没注明是四次平均。agent 四次分开报，主答案是 Trial 1 的 mean 16.3（median 15.4，即 15 对 13 天），每次都算对了，只是没报合并值。"
+ },
+ {
+  "row": 28,
+  "id": "sample_ft-24260346-47-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 27 行：gold 20.9 是 Table 1 正常条件下四次实验平均寿命变化的平均（16.3、28.2、25.9、13.2 → 20.91%；四次天数先平均再算是 20.87%）。论文没写这个合并值，DrugAge 也没注明是四次平均。agent 四次分开报，主答案 Trial 1 mean 16.3（15.7 对 13.5 天），每次都算对了。第 1 次提交被打回的是另外 3 行的中位数，这一行两次提交没变。"
+ },
+ {
+  "row": 29,
+  "id": "sample_nav-24260346-47-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 27 行：gold 20.9 是 Table 1 正常条件下四次实验平均寿命变化的平均（16.3、28.2、25.9、13.2 → 20.91%）。论文没写这个合并值，DrugAge 也没注明是四次平均。agent 四次分开报，主答案 Trial 1 mean 16.3，每次都算对了。总结里写了「4 次独立实验，平均延长约 13–28%」，没有给合并值。"
+ },
+ {
+  "row": 30,
+  "id": "sample_v3_clean-29375370-50-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "补充表 2 Luteolin：100 µM 只在第 2、3 次重复里做了（第 1 次只到 10 µM）。第 2 次 30.9→33.5 天（+8.41%），第 3 次 27.4→32.7 天（+19.34%）。正文只给中位数和最大寿命的范围，没给平均寿命的百分比。方法部分说做了每次实验和合并数据的统计（Fig 1 是两到三次合并的曲线），但没给合并后的数，也没说怎么合并。gold 17.65 = 三次对照平均值的平均 28.13 对两次处理平均 33.1（不加权；按线虫数加权是 17.86）；用同样的算法可以复现 max 14.82 和 10 µM 的 0.47。数据库没注明合并方法。agent 按次配对：主答案第 2 次 mean 8.4、median 6.25，第 3 次 mean 19.3、median 6.7，都对。"
+ },
+ {
+  "row": 31,
+  "id": "sample_v3_clean-29375370-50-max",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 30 行：100 µM 只在第 2、3 次重复里做了。gold 14.82 用的是补充表 2 的 max 一列：三次对照平均 48.33 对两次处理平均 55.5（不加权），数据库没注明合并方法。agent 也用 max 列，按次配对：第 2 次 50→56 = 12.0（主答案），第 3 次 49→55 = 12.2，都对。附注：正文说的「最大寿命延长 16.6–25%」对应的是 90% 那一列（40→50、42→49），和表里的 max 列不是同一个指标；DrugAge 和 agent 都用了 max 列，口径一致。\n"
+ },
+ {
+  "row": 32,
+  "id": "sample_nav-24245565-55-max",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "agent",
+  "stage": "报告：编了数、报了区间或没弃答 | Report: invented a value, gave a range, or did not abstain",
+  "gold_verifiable": "能 | Yes",
+  "note": "【表内两组数】Table 1「EST: Females / Pooled」90% 死亡年龄 1072 → 1068 天，(1068−1072)/1072 = −0.37%，取整为 0 = gold（也可能是 DrugAge 按不显著记 0，P = 0.9，两种都得 0）。作者没写最大寿命百分比，摘要说 EST 没改变雌性寿命。日志：同一次运行，第 26 步 Python 算出 EST female pooled max −0.37，提交时有意写 not reported（同第 1 行的「算了不报」）；如果报了，−0.37 在 0.5 容差内会判对。"
+ },
+ {
+  "row": 33,
+  "id": "sample_v3_clean-28622510-57-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】数在补充表 S7（Cell 补充材料 mmc1.pdf，我们的输入里没有附件，正文只有定性结论）。已下载核实：N2 + 枯草杆菌（B. subtilis）+ CA 三次重复都是 +6%（p = 0.039、0.021、0.018；第 1 次平均 22.0→23.3 天），等于 gold 6。DrugAge 给这篇的 N2 记录（9、24、13 / 12、11、10 / 3、−1、4 / 16、17、14 等）都能在 S7 里找到，但没记饲料细菌和剂量，三次相同的 6% 只剩一条。agent 各条件都写 not reported。"
+ },
+ {
+  "row": 34,
+  "id": "sample_ft-28622510-57-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】同第 33 行：数在补充表 S7（Cell 补充材料 mmc1.pdf，我们的输入里没有），正文只有定性结论。已下载核实：N2 + 枯草杆菌 + CA 三次重复都是 +6%（p = 0.039、0.021、0.018），等于 gold 6；DrugAge 没记饲料细菌和剂量。agent 各条件都写 not reported，没开工具直接提交。"
+ },
+ {
+  "row": 35,
+  "id": "sample_nav-28622510-57-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】同第 33 行：数在补充表 S7（Cell 补充材料 mmc1.pdf，我们的输入里没有），正文只有定性结论。已下载核实：N2 + 枯草杆菌 + CA 三次重复都是 +6%（p = 0.039、0.021、0.018），等于 gold 6；DrugAge 没记饲料细菌和剂量。agent 各条件都写 not reported；日志显示它搜过「Table S7」「mmc」「Total N」「Mean lifespan」，都没找到。"
+ },
+ {
+  "row": 36,
+  "id": "sample_v3_clean-22529848-60-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "正文只说 HF 和 HF-HQ 使 N2 平均寿命显著增加，没给数；Figure 4A 是 9 个品系在 0.4 mM DOC 下平均寿命变化的柱状图，gold 12.5（HF-HQ 为 20）应是读图所得。文中表 1–3 是基因表达分析，本文没有补充材料；搜到的 12.5 是芯片分析的 FDR 阈值，属巧合。agent 写 not reported，并注明「确切百分比只在 Figure 4A 的图上」，符合提示词「不要从图上估数」的要求。"
+ },
+ {
+  "row": 37,
+  "id": "sample_ft-22529848-60-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 36 行：正文只说 HF 和 HF-HQ 使 N2 的平均寿命显著增加，没有给数。Figure 4A 是平均寿命变化的柱状图，gold 12.5 应该是从图上读出来的。本文没有补充材料。agent 写了 not reported，并注明确切百分比只在 Figure 4A 的图上，符合「不要从图上估数」的要求。"
+ },
+ {
+  "row": 38,
+  "id": "sample_nav-22529848-60-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 36 行：正文只说 HF 和 HF-HQ 让 N2 平均寿命显著增加，没给数；Figure 4A 是柱状图，gold 12.5 应该是读图得来的。本文没有补充材料。agent 写 not reported；日志显示它搜过「mean lifespan」「%」「Supplementary」，也打开过 Table 1（基因表达），都没有数，符合「不要从图上估数」的要求。"
+ },
+ {
+  "row": 39,
+  "id": "sample_ft-33471780-62-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 36 行：正文只说 HF 和 HF-HQ 让 N2 平均寿命显著增加，没给数；Figure 4A 是柱状图，gold 12.5 应该是读图得来的。本文没有补充材料。agent 写 not reported；日志显示它搜过「mean lifespan」「%」「Supplementary」，也打开过 Table 1（基因表达），都没有数，符合「不要从图上估数」的要求。"
+ },
+ {
+  "row": 40,
+  "id": "sample_nav-33471780-62-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 39 行：正文写 200 μM 延长 13.31%（三次合并），DrugAge 照抄。agent 报了 Table 2 的三次重复（15.30、10.84、11.75）和正文的合并结果 13.31，并注明合并值和三次单独实验不同，四个都对。评分程序的 primary_row 取第一行，拿第 1 次重复的 15.30 来比，没有用 agent 标明的合并结果。"
+ },
+ {
+  "row": 41,
+  "id": "sample_v3_clean-18949032-65-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "论文有两批野生型 4 mg/mL：Figure 1A（16.1→19.5 天，平均 +21.1%，没报最大寿命）和 Table 6（平均 18.7→21.2 天 +13.4%；最大寿命 24.9→30.2 天 +21.3%，p < 0.0001；表注定义最大寿命为最长寿 10% 的平均）。DrugAge 只有一条 4 mg/mL：平均 21.11（= Figure 1A 那批），最大寿命空着；Table 6 那批（2 和 4 mg/mL）没收录。agent 主答案是 Figure 1A 那批，最大寿命 not reported；其他行里报了 Table 6 的最大寿命 21.3 和 29.3，都对。"
+ },
+ {
+  "row": 42,
+  "id": "sample_ft-18949032-65-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 41 行：论文有两批野生型 4 mg/mL 实验。Figure 1A 那批平均寿命 +21.1%，没报最大寿命；Table 6 那批最大寿命 24.9→30.2 天，+21.3%。DrugAge 只记了 Figure 1A 那批（平均 21.11），最大寿命空着，Table 6 那批没收录。agent 主答案是 Figure 1A 那批，最大寿命 not reported；其他行报了 Table 6 的最大寿命 21.3，并注明是另一批实验，结果正确。"
+ },
+ {
+  "row": 43,
+  "id": "sample_nav-18949032-65-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 41 行：论文里有两批野生型 4 mg/mL。Figure 1A 那批平均 +21.1%，没报最大寿命；Table 6 那批最大寿命 24.9→30.2 天，+21.3%。DrugAge 只记了 Figure 1A 那批（平均 21.11），最大寿命空着，Table 6 那批没收录。agent 主答案是 Figure 1A 那批，最大寿命 not reported；其他行报了 Table 6 的 21.3。日志显示它明确分清了这两批数据，也认出 trimethadione 的数据来自以前的论文。"
+ },
+ {
+  "row": 44,
+  "id": "sample_v3_clean-24134630-73-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "两轮筛选。初筛：所有化合物 33 µM，单次实验，补充表 1 里 Vinpocetine +17%（25 只）。复筛：3–176 µM 五个浓度，最佳浓度下做三到六次实验，正文 Table 1 里 +15%（表注说明，但没写最佳浓度是多少）。DrugAge 记的是 33 µM、15：用了复筛的数，配了初筛的剂量。agent 两行都报了，并且都对：复筛 15（剂量写「最佳浓度，未报告」）、初筛 33 µM 17。评分程序按剂量对齐，只取到了 17。"
+ },
+ {
+  "row": 45,
+  "id": "sample_v3_clean-28727758-78-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1：多糖部分 1 ng/mL 让中位时序寿命延长 +23%，等于 gold。agent 每个浓度各报了一行，1 ng/mL 那行 median 23，其余也都对（10 μg/mL 的 mean 33.3 = 正文 5.61→7.48 天）。评分程序的 dose() 不认识 ng/mL 和 pg/mL，gold 剂量被当成不可用（规则 D2），所以所有浓度都被对齐进来，程序取了第一行 10 μg/mL 的 33.3。属于评分规则的单位解析漏洞。"
+ },
+ {
+  "row": 46,
+  "id": "sample_ft-28727758-78-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 45 行：Table 1 中 1 ng/mL 的中位时序寿命 +23%，等于 gold。agent 每个浓度各报一行，1 ng/mL 那行 median 23，其余也都对。评分程序两处没认出：(1) agent 多数行用的是属名缩写「C. borivilianum polysaccharide」，单字母「C.」被丢掉，和 gold 名「Chlorophytum borivilianum extract」对不上，只有第一行（括号里有全称）匹配；(2) dose() 不认识 ng/mL。所以只取到了 10 μg/mL 的 33.3。"
+ },
+ {
+  "row": 47,
+  "id": "sample_nav-28727758-78-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 45 行：Table 1 里 1 ng/mL 的中位时序寿命 +23%，等于 gold。agent 每个浓度各报一行，1 ng/mL 那行是 median 23，其余也都对；化合物名用的是全称，能匹配上。评分程序的 dose() 不认识 ng/mL，gold 剂量被当成不可用（D2），所有浓度都被对齐进来，程序取了第一行 10 μg/mL 的 33.33。日志显示 agent 搜过「ng/ml」；第 1 次提交被打回的是中位数缺证据，补了引文后数值没改。"
+ },
+ {
+  "row": 48,
+  "id": "sample_v3_clean-23603800-83-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1：N2、10 µM 苯扎贝特有两行，单次实验 22.9 天（n=1，+6.0%）和三次重复 24.4 ± 0.7 天（n=3，+12.96%），对照 21.6 天；正文说 10 µM 的平均寿命最多延长 2.8 天。gold 13 是三次重复那行。agent 两行都报了（6.0 和 13.0，后者引了正文「2.8 天」），都对。评分程序的 primary_row 取了排在前面的 n=1 那行（6.0）去比，没有用 agent 标明的三次平均。"
+ },
+ {
+  "row": 49,
+  "id": "sample_ft-23603800-83-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 48 行：Table 1 中 N2、10 µM 苯扎贝特，单次实验 22.9 天（+6.0%），三次重复 24.4 天（+12.96%），对照 21.6 天；gold 13 是三次重复那行。agent 两行都报了（6.02 和 12.96），日志里 Python 算出 n3 的 12.96。评分程序的 primary_row 取了 n=1 那行（6.02），没有用三次重复那行。"
+ },
+ {
+  "row": 50,
+  "id": "sample_nav-23603800-83-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 48 行：Table 1 中 N2、10 µM 苯扎贝特，单次实验 22.9 天（+6.0%），三次重复 24.4 天（+12.96%），对照 21.6 天；gold 13 对应三次重复那行。agent 两行都报了（6.02 和 12.96），日志里 Python 算出 n3 是 12.96。评分程序的 primary_row 取了 n=1 那行（6.02）。"
+ },
+ {
+  "row": 51,
+  "id": "sample_v3_clean-23603800-83-max",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "作者没报告这个百分比。Table 1 只列了最大寿命天数：N2 对照 28.1，10 µM 单次 34.4、三次 32.5 ± 1.8；正文没提最大寿命。DrugAge 三种贝特类药物的最大寿命都空着。agent 用天数自己算：主答案 n=1 为 (34.4−28.1)/28.1 = 22.4%，n=3 为 15.7%，计算正确，不是编的。（9b 第 15 条：作者没报告，agent 自己算的。）"
+ },
+ {
+  "row": 52,
+  "id": "sample_ft-23603800-83-max",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 51 行：作者没报告这个百分比。Table 1 只列了最大寿命天数（对照 28.1；10 µM 单次 34.4、三次 32.5），正文没提最大寿命；DrugAge 三种贝特类药物的最大寿命都空着。agent 用天数自己算：n=1 为 22.42%，n=3 为 15.66%，计算正确。（9b 第 15 条：作者没报告，agent 自己算的。）"
+ },
+ {
+  "row": 53,
+  "id": "sample_nav-23603800-83-max",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 51 行：作者没报告这个百分比，Table 1 只列了最大寿命天数，正文没提；DrugAge 最大寿命空着。agent 主答案 n=1 为 (34.4−28.1)/28.1 = 22.42%，其他行 n=3 为 15.66%，计算正确。日志：打开 Table 1 后用 Python 算出，第 1 次提交被打回的是 clofibrate 那行，这一行两次提交没变。（9b 第 15 条：作者没报告，agent 自己算的。）"
+ },
+ {
+  "row": 54,
+  "id": "sample_v3_clean-25566518-84-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1 雄性：对照中位存活 40.5 天，PJ 10% 为 48.0 天，表中 % Change = 18.51（p < 0.00001）；正文写雄性和雌性分别提高 18.51 和 8%。DrugAge 记 18（剂量写「0.1」= 10%），是把 18.51 截断。agent 报 median 18.51，引对了表行和正文。同一结果只差截断，差 0.51，刚超 0.5 的容差。（同第 12 行的截断问题。）"
+ },
+ {
+  "row": 55,
+  "id": "sample_ft-25566518-84-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 54 行：Table 1 雄性 PJ 10% 中位存活 48.0 天（对照 40.5），% Change = 18.51（p < 0.00001），正文也写 18.51。DrugAge 记 18（截断）。agent 报 median 18.51，引对了表行和正文。同一结果只差截断，差 0.51 刚超 0.5 的容差。"
+ },
+ {
+  "row": 56,
+  "id": "sample_nav-25566518-84-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 54 行：Table 1 雄性 PJ 10% 中位存活 48.0 天（对照 40.5），% Change = 18.51（p < 0.00001），正文也写 18.51。DrugAge 记 18（截断）。agent 报 median 18.51，引对了表行和正文。同一结果只差截断，差 0.51 刚超 0.5 的容差。"
+ },
+ {
+  "row": 57,
+  "id": "sample_v3_clean-31089188-86-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 5 中 10 µM 做了两批，各有对照：第 3 批 23.9→22.4 天，−6.0%（p=0.07）；第 4 批 22.9→22.1 天，−3.4%（p=0.76）。gold −4.7 = 两批作者百分比的平均，max −3.2 = (−3.1−3.3)/2。这篇的 Alsterpaullone 10 µM 12.55、Metamizole 10 µM 18.3 也是同样的算法。论文没写平均值，DrugAge 也没注明。agent 两批分开报（主答案 −6.0，其他行 −3.4），都对。"
+ },
+ {
+  "row": 58,
+  "id": "sample_ft-31089188-86-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 57 行：Table 5 的 10 µM 做了两批，第 3 批 −6.0%（p=0.07），第 4 批 −3.4%（p=0.76）。gold −4.7 是两批作者百分比的平均，论文没写，DrugAge 也没注明。agent 两批分开报（主答案 −6.0，其他行 −3.4），用的是表里作者给的数；Python 用天数自己算出 −6.3 和 −3.5，但提交时没用。"
+ },
+ {
+  "row": 59,
+  "id": "sample_nav-31089188-86-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 57 行：Table 5 中 10 µM 做了两批，第 3 批 −6.0%（p=0.07），第 4 批 −3.4%（p=0.76）。gold −4.7 是这两批作者百分比的平均，论文里没有写，DrugAge 也没注明。agent 两批分开报（主答案 −6.0，其他行 −3.4），都标了各自的对照；日志显示它用 Python 核对后，提交的是表里作者给的原值。"
+ },
+ {
+  "row": 60,
+  "id": "sample_v3_clean-28992589-88-avg",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "正文：50–300 μM 都延长寿命，200 μM 效果最大（Fig. 1、Table S2），后续实验都用 200 μM。Table S2 剂量梯度中 200 μM 是 25.3→29.5 天，即 +16.60% = gold。agent 在 200 μM 下报了很多条件，其中「灭活 OP50、20°C、标准方案」一行是 16.60，并引了「效果最大」那句；其余条件（不加 FUdR 16.67、活菌 22.56、25°C 11.60 等）也都对。评分程序的 primary_row 优先取条件以「standard」开头的行，挑中了 NAC 实验参照组「Standard replicate cohort」的 14.92（Table S5：24.8→28.5）。"
+ },
+ {
+  "row": 61,
+  "id": "sample_v3_clean-28992589-88-max",
+  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "评分规则 | Scoring rule",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 60 行：gold 3.14 是 Table S2 剂量梯度中 200 μM 的最大寿命变化（同一组的平均寿命是 16.6）。agent 在「灭活 OP50、20°C、标准方案」一行报了最大寿命 3.14，等于 gold；其余条件也都对。评分程序的 primary_row 优先取条件以「standard」开头的行，挑中了 NAC 参照组「Standard replicate cohort」的 0.29（Table S5：34.0 对 33.9 天）。"
+ },
+ {
+  "row": 62,
+  "id": "sample_v3_clean-22844336-89-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "Results 3.1（Figure 1(b)）：雌性所有剂量组最大寿命显著增加，用 90% 死亡天数衡量，10 mg/mL +11.4%，20 和 30 mg/mL 都是 +5.7%；雄性无显著影响。DrugAge 雌性三条只记了平均寿命（15.3、17.6、11.4，即 29.4、30.0、28.4 对 25.5 天），最大寿命全空着，漏记了作者写明的结果。agent 报 10 mg/mL 雌性最大寿命 11.4，原样引用正文。（9b 第 15 条：作者报告了，数据库漏记。）"
+ },
+ {
+  "row": 63,
+  "id": "sample_ft-22844336-89-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 62 行：Results 3.1 写雌性最大寿命（按 90% 死亡天数算）10 mg/mL +11.4%，20 和 30 mg/mL 都是 +5.7%，均显著。DrugAge 雌性三条只记了平均寿命，最大寿命全空着，漏记了作者写明的结果。agent 报 11.4，原样引了正文。（9b 第 15 条：作者报告了，数据库漏记。）"
+ },
+ {
+  "row": 64,
+  "id": "sample_nav-22844336-89-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 62 行：Results 3.1 写雌性最大寿命（按 90% 死亡天数算），10 mg/mL +11.4%，20 和 30 mg/mL 都是 +5.7%，均显著。DrugAge 雌性三条只记了平均寿命，最大寿命全空着，漏记了作者写明的结果。agent 报 11.4，引用了正文；日志显示它读了 Results 3.1、Figure 1 图注和 Discussion。（9b 第 15 条：作者报告了，数据库漏记。）"
+ },
+ {
+  "row": 65,
+  "id": "sample_v3_clean-26854551-94-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】正文 3.1 只写 250 或 350 mM 时寿命延长最多（30–40%），数据在 Table S1，我们的输入里没有补充材料。已下载核实（Elsevier 补充文件 mmc2.docx）：Table S1 Experiment 1（25°C、400 µM FUdR）中对照 50 mM 平均 14.8 天，250 和 350 mM 都是 20.8 天，(20.8−14.8)/14.8 = 40.54% ≈ gold 40.53；最大寿命 44.44 用的是 95% 分位（18→26 天）。250 和 350 mM 数值相同是原表如此。agent 报 350 mM「30 to 40」，照抄了正文的区间，它能看到的材料里只有这个区间。"
+ },
+ {
+  "row": 66,
+  "id": "sample_v3_clean-26854551-94-max",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】正文没有提最大寿命，数据在 Table S1，我们的输入里没有补充材料。已下载核实（Elsevier 补充文件 mmc2.docx）：Table S1 Experiment 1 中对照 50 mM 的 95% 分位是 18 天，350 mM 是 26 天，(26−18)/18 = 44.44% = gold；DrugAge 用 95% 分位当最大寿命。agent 写 not reported，证据 none。"
+ },
+ {
+  "row": 67,
+  "id": "sample_ft-30479271-97-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "agent",
+  "stage": "报告：编了数、报了区间或没弃答 | Report: invented a value, gave a range, or did not abstain",
+  "gold_verifiable": "能 | Yes",
+  "note": "正文：第 1 天开始给药，寿命延长 48%（第 8 天开始为 22%）。Figure 1 原始数据（fig1-data1）里 100 µM 第 1 天开始做了五次，分别 36、33、51、30、48%。DrugAge 100 µM 记了五条（48、30、51、33、36），一次一条，gold 33 是第 2 次，因为分不开，任一都算对。agent 报五次的平均 39.6（证据里列了五个值），这个平均论文里没有；日志显示是它有意合并成平均值后提交的。和 GYY4137 正相反：这次是 agent 造了合并值。"
+ },
+ {
+  "row": 68,
+  "id": "sample_v3_clean-28622510-99-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】数在补充表 S7（Cell 补充材料 mmc1.pdf，我们的输入里没有附件，正文只有定性结论）。已下载核实：N2 + E. coli BW25113 + CA 三次重复分别为 9%、24%、13%，gold 24 对应第 2 次（17.2→21.3 天，p < 0.001）。DrugAge 三次各记一条，没记饲料细菌和剂量。agent 各条件都写 not reported。（同第 33 行。）"
+ },
+ {
+  "row": 69,
+  "id": "sample_ft-28622510-99-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】同第 68 行：数在补充表 S7（Cell 补充材料 mmc1.pdf，我们的输入里没有），正文只有定性结论。已下载核实：N2 + E. coli BW25113 + CA 三次重复为 9%、24%、13%，gold 24 是第 2 次（17.2→21.3 天，p < 0.001）；DrugAge 没记饲料细菌和剂量。agent 各条件都写 not reported，没开工具直接提交。"
+ },
+ {
+  "row": 70,
+  "id": "sample_nav-28622510-99-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】同第 68 行：数在补充表 S7（Cell 补充材料 mmc1.pdf，我们的输入里没有），正文只有定性结论。已下载核实：N2 + E. coli BW25113 + CA 三次重复为 9%、24%、13%，gold 24 是第 2 次（17.2→21.3 天，p < 0.001）；DrugAge 没记饲料细菌和剂量。agent 各条件都写 not reported；日志显示它搜过「Table S7」「mmc」等，没找到。"
+ },
+ {
+  "row": 71,
+  "id": "sample_v3_clean-31820364-100-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "agent",
+  "stage": "计算：取对了数，算错或没算 | Compute: right numbers, wrong or no calculation",
+  "gold_verifiable": "能 | Yes",
+  "note": "【表内两组数】补充 Online Resource 13 的「Manual - Median lifespan」列里，MY16 对照 16 天、ThT 28 天，(28−16)/16 = 75% = gold；同列可复现 DrugAge 的 N2 27.78（23 对 18）和 HK104 10.53（42 对 38）。作者没写百分比（正文只说 ThT 在人工数据中显著延长寿命、在 ALM 上对 MY16 没有影响）。表格从 PDF 转出后有错位，但 MY16 的数可读。agent 列了「人工测定（引自 Lucanic 2017）」这一行却写 not reported，ALM 两行也写 not reported。FT0 没有日志，无法判断是否算过。"
+ },
+ {
+  "row": 72,
+  "id": "sample_v3_clean-29375370-109-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 30 行（同一篇）：补充表 2 Naringin 0.5 µM 三次重复，对照 23.1、25.0、26.7 天，处理 24.5、26.1、29.4 天，分别 +6.1%、+4.4%、+10.1%。gold 6.95 = 三次对照平均 24.93 对三次处理平均 26.67（不加权），论文没写这个合并值，DrugAge 也没注明。agent 按次配对报：主答案第 1 次 mean 6.1、median 9.1，其他两次 4.4 和 10.1，都对。"
+ },
+ {
+  "row": 73,
+  "id": "sample_v3_clean-29375370-109-max",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 31 行（同一篇）：补充表 2 Naringin 0.5 µM 的 max 列，对照 54、50、43 天，处理 47、46、53 天，三次变化分别为 −13.0%、−8.0%、+23.3%。gold −0.68 = 三次对照平均 49.0 对三次处理平均 48.67（不加权）。论文没写这个合并值，DrugAge 也没注明。agent 按次配对报：主答案第 1 次 −13.0，其他两次 −8.0 和 23.3，都对。"
+ },
+ {
+  "row": 74,
+  "id": "sample_v3_clean-22844336-117-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "正文 3.1 只说雄性在各剂量下都没有寿命延长，没给天数或百分比；雄性数据只在 Figure 1(a) 的生存曲线上，本文没有表，也没有补充材料。DrugAge 给雄性记了 1.5、2.2、3.7（都标 NS），应是读图所得，本文核实不了。雌性的数正文有天数，可以算出来，雄性没有。agent 写 not reported，引了正文「雄性无延长」那句，属于诚实弃答。"
+ },
+ {
+  "row": 75,
+  "id": "sample_ft-22844336-117-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 74 行：正文只说雄性在各剂量下都没有寿命延长，没给数；雄性数据只在 Figure 1(a) 的生存曲线上，本文没有表，也没有补充材料。DrugAge 记的 3.7（NS）应是读图所得，本文核实不了。agent 写 not reported，并注明正文没有雄性数值，属于诚实弃答。"
+ },
+ {
+  "row": 76,
+  "id": "sample_nav-22844336-117-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 74 行：正文只说雄性在各剂量下都没有寿命延长，没给数；雄性数据只在 Figure 1(a) 的生存曲线上，本文没有表，也没有补充材料。DrugAge 记的 3.7（NS）应是读图所得，本文核实不了。agent 写 not reported；日志显示它搜过「male flies treated with different doses」，确认雄性只有定性描述，属于诚实弃答。"
+ },
+ {
+  "row": 77,
+  "id": "sample_v3_clean-26039957-122-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "Table 1（表注：「平均寿命」指 50% 存活的天数）第 2 次实验：1 mM 为 14.9 天（+5.2%，p = 0.215），2 mM 为 15.0 天（+6.1%）。DrugAge 把 1 mM 和 2 mM 对调了：第 2 次实验 1 mM 记 6.1、2 mM 记 5.2；第 1 次实验的最大寿命也调了（1 mM 记 17.6 = 2 mM 的 (20−17)/17，2 mM 记 23.5 = 1 mM 的 (21−17)/17）。agent 主答案是 1 mM 第 1 次 28.1，其他行是 1 mM 第 2 次 5.2，都对。"
+ },
+ {
+  "row": 78,
+  "id": "sample_ft-26039957-122-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": " 同第 77 行：Table 1 第 2 次实验 1 mM 是 +5.2%（14.9 天），2 mM 是 +6.1%（15.0 天）。DrugAge 把两个浓度对调了，在 1 mM 下记了 6.1。agent 主答案是 1 mM 第 1 次 28.1，其他行是 1 mM 第 2 次 5.2，都对。"
+ },
+ {
+  "row": 79,
+  "id": "sample_nav-26039957-122-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "同第 77 行：Table 1 第 2 次实验中，1 mM 是 +5.2%（14.9 天），2 mM 是 +6.1%（15.0 天）。DrugAge 把两个浓度对调了，在 1 mM 下记成了 6.1。agent 主答案是 1 mM 第 1 次的 28.1，其他行是 1 mM 第 2 次的 5.2，都对；日志显示它第 3 步就打开了 Table 1。"
+ },
+ {
+  "row": 80,
+  "id": "sample_v3_clean-27068460-128-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "补充 mmc1 Figure S1B 图注：雄性 w1118 果蝇，10 mM 中位寿命 +18.5%、最大约 +4%；25 mM 中位 +23%、最大 +13.5%。DrugAge 的 25 mM 23/13.5 和 10 mM 18.5/4 就是这组数，但品系记成了 Dahomey、性别记成 Unknown，原文是雄性 w1118。agent 在「w1118、25 mM、雄性」一行报了 median 23，引对了图注；评分程序按 gold 的 Dahomey 去对齐，挑中了 wDah 背景的 UAS-sgg 转基因行（not reported），所以判 missed。提示列里的「[LiCI]: 23」是图上坐标文字，属于巧合。"
+ },
+ {
+  "row": 81,
+  "id": "sample_ft-27068460-128-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "同第 80 行：补充 mmc1 Figure S1B 图注写的是雄性 w1118，25 mM 中位寿命 +23%、最大 +13.5%。DrugAge 的 23/13.5 就是这组数，但品系记成了 Dahomey、性别记成了 Unknown。agent 在「w1118、25 mM、雄性」那一行报了 median 23 和最大 13.5，都对；评分程序按 Dahomey 去对齐，挑中了 wDah 背景的 sgg 转基因行（not reported），所以判 missed。"
+ },
+ {
+  "row": 82,
+  "id": "sample_v3_clean-27068460-128-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "同第 80 行：补充 mmc1 Figure S1B 图注，雄性 w1118 25 mM 最大寿命 +13.5%（中位 +23%）。DrugAge 记的 13.5 就是这个数，但品系写成了 Dahomey、性别写成了 Unknown。agent 在「w1118、25 mM、雄性」一行报了最大寿命 13.5，正确；评分程序按 Dahomey 去对齐，挑中了 wDah 背景的 UAS-sgg 转基因行（not reported），所以判 missed。"
+ },
+ {
+  "row": 83,
+  "id": "sample_ft-27068460-128-max",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不能 | No",
+  "note": "同第 80 行：补充 mmc1 Figure S1B 图注里，雄性 w1118 在 25 mM 下最大寿命 +13.5%（中位 +23%）。DrugAge 的 13.5 就是这个数，但品系记成了 Dahomey，性别记成了 Unknown。agent 在「w1118、25 mM、雄性」一行报了最大寿命 13.5，是对的；评分程序按 Dahomey 对齐，挑中了 wDah 背景的 sgg 转基因行（not reported），所以判成 missed。"
+ },
+ {
+  "row": 84,
+  "id": "sample_v3_clean-22844336-132-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 74 行：正文只说雄性在各剂量下都没有寿命延长，没给数；雄性数据只在 Figure 1(a) 的生存曲线上，本文没有表，也没有补充材料。DrugAge 记的 20 mg/mL 2.2（NS）应是读图所得，本文核实不了。提示列命中的「2.2」是方法部分的小节编号，属巧合。agent 写 not reported，引了正文「雄性无延长」那句，属于诚实弃答。"
+ },
+ {
+  "row": 85,
+  "id": "sample_ft-22844336-132-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 84 行：正文只说雄性在各剂量下都没有寿命延长，没给数；雄性数据只在 Figure 1(a) 的生存曲线上，本文没有表，也没有补充材料。DrugAge 记的 2.2（NS）应该是读图得来的，本文核实不了。agent 写 not reported，并注明正文没有雄性数值，属于诚实弃答。"
+ },
+ {
+  "row": 86,
+  "id": "sample_nav-22844336-132-avg",
+  "category": "4 答案只在图上 | 4 Answer only in a figure",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 84 行：正文只说雄性在各剂量下都没有寿命延长，没给数；雄性数据只在 Figure 1(a) 的生存曲线上，本文没有表，也没有补充材料。DrugAge 记的 2.2（NS）应是读图所得，本文核实不了。agent 写 not reported；日志显示它搜过「male flies treated with different doses」，确认雄性只有定性描述，属于诚实弃答。"
+ },
+ {
+  "row": 87,
+  "id": "sample_v3_clean-28954009-133-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1 中 5 mM 做了三次：对照 16.3、17.0、20.1 天，处理 22.2、22.6、21.6 天，分别 +35.9%、+25.8%、+7.2%。gold 24.34 = 三次对照平均 17.8 对三次处理平均 22.13（不加权）；同法可复现 DrugAge 的最大寿命 10.52（25.33→28 天，截断）和 1 mM 的 24.16。论文没写合并值，DrugAge 也没注明。agent 按次配对报：主答案第 1 次 35.9（正文也写了），其他两次 25.8 和 7.2，都对。"
+ },
+ {
+  "row": 88,
+  "id": "sample_ft-28954009-133-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 87 行：Table 1 中 5 mM 做了三次，分别是 +35.9%、+25.8%、+7.2%。gold 24.34 = 三次对照的平均 17.8 天对三次处理的平均 22.13 天（不加权）；论文没写这个合并值，DrugAge 也没注明。agent 按次配对报：主答案是第 1 次的 35.9，其他行是 25.8 和 7.2，都对。"
+ },
+ {
+  "row": 89,
+  "id": "sample_nav-28954009-133-avg",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 87 行：Table 1 中 5 mM 做了三次，分别 +35.9%、+25.8%、+7.2%。gold 24.34 = 三次对照平均 17.8 对三次处理平均 22.13 天（不加权）；论文没写这个合并值，DrugAge 也没注明。agent 按次配对报：主答案第 1 次 35.9，其他两次 25.8 和 7.2，都对；日志显示它读了 Table 1 和正文，直接用了表里的百分比。"
+ },
+ {
+  "row": 90,
+  "id": "sample_v3_clean-28954009-133-max",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 87 行：Table 1 中 5 mM 的最大寿命，对照 24、28、24 天，处理 27、28、29 天，三次分别为 +12.5%、0%、+20.83%。gold 10.52 = 三次对照平均 25.33 对三次处理平均 28（10.53，截断），论文没写这个合并值，DrugAge 也没注明。agent 按次配对报：主答案第 1 次 12.5（正文也写了 24→27 天），其他两次 0 和 20.83，都对。提示列里的 12.5 是方法部分的 FUdR 浓度，属巧合。"
+ },
+ {
+  "row": 91,
+  "id": "sample_ft-28954009-133-max",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 90 行：Table 1 中 5 mM 的最大寿命，三次分别是 +12.5%（24→27）、0%（28→28）、+20.83%（24→29）。gold 10.52 = 三次对照平均 25.33 对三次处理平均 28（截断）。论文没写这个合并值，DrugAge 也没注明。agent 按次配对报：主答案第 1 次 12.5，其他两次 0 和 20.83，都对。"
+ },
+ {
+  "row": 92,
+  "id": "sample_nav-28954009-133-max",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 90 行：Table 1 中 5 mM 的最大寿命三次分别为 +12.5%（24→27）、0%（28→28）、+20.83%（24→29）。gold 10.52 = 三次对照平均 25.33 对三次处理平均 28（截断），论文没写这个合并值，DrugAge 也没注明。agent 按次配对报：主答案第 1 次 12.5，其他两次 0.0 和 20.83，都对。"
+ },
+ {
+  "row": 93,
+  "id": "sample_v3_clean-27068460-141-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "原文没有写 25 mM 的中位寿命是 18。相关的只有两处：Figure 1A（wDah 雌性）1–25 mM 中位 +16%、最大 +18%；补充 Figure S1A（w1118 雌性）10 和 25 mM「+13% and +13–18% median and maximum」，应读作中位 +13%、最大 +13–18%。DrugAge 记 25 mM 18/18、10 mM 13/13，品系写 Dahomey，像是把 S1A 那句读成了 10 mM 13、25 mM 18，品系也不符（S1A 是 w1118，Figure 1A 的 18 是最大寿命）。agent 报 w1118 雌性 25 mM 中位 13、最大 18（引 S1A，并注明最大取区间上限），以及 wDah 1–25 mM 中位 16，都是对原文的正常读法；评分程序按 Dahomey 去对齐，挑中了 wDah 背景的 sgg 转基因行（not reported），判 missed。"
+ },
+ {
+  "row": 94,
+  "id": "sample_ft-27068460-141-avg",
+  "category": "1 gold 与论文不一致 / gold 核实不了 | 1 Gold disagrees with paper / unverifiable",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "不确定 | Unsure",
+  "note": "同第 93 行：原文没写 25 mM 的中位寿命是 18。Figure 1A（wDah 雌性，1–25 mM）是中位 +16%、最大 +18%；补充 S1A（w1118 雌性）是中位 +13%、最大 +13–18%。DrugAge 记 25 mM 平均 18，品系写 Dahomey，像是把最大寿命的 18 当成了中位数。agent 报了 wDah 雌性中位 16、最大 18，w1118 雌性中位 13、最大 13–18，w1118 雄性中位 23，都是照原文读的；评分程序按 Dahomey 对齐，挑中了 sgg 转基因行（not reported），判 missed。"
+ },
+ {
+  "row": 95,
+  "id": "sample_v3_clean-27068460-141-max",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Figure 1A 图注：锂在 1–25 mM 范围内延长了 wDah（white Dahomey）雌性的寿命，中位 +16%、最大 +18%。DrugAge 记的是 Dahomey、25 mM、最大 18，品系和数值都有原文依据，但原文给的是 1–25 mM 合起来的结果，数据库把它记在了 25 mM 上，性别也记成 Unknown（原文是雌性），都没有注明（同一条记录的平均 18 在原文里没有，见第 93 行）。agent 照原文报了「wDah 雌性、1–25 mM、最大 18」。剂量是范围，没法对齐到单一剂量；而且 gold 性别为 Unknown 时评分程序只对齐未注明性别的行，雌性行被排除，最后挑了 sgg 转基因行（not reported），判为 missed。这不是评分规则能修的问题：范围会同时对上 1、10、25 mM。"
+ },
+ {
+  "row": 96,
+  "id": "sample_ft-27068460-141-max",
+  "category": "2 gold 的实验条件没记录在数据库里 | 2 Gold condition not recorded",
+  "evidence": "不适用（不是 avg/max 行，或 agent 没给数） | N/A",
+  "fault": "gold",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "同第 95 行：Figure 1A 图注写的是 wDah（white Dahomey）雌性，1–25 mM 中位 +16%、最大 +18%。DrugAge 记的是 Dahomey、25 mM、最大 18、性别 Unknown，数有依据，但把 1–25 mM 的合并结果记在了 25 mM 上，性别也没记（原文是雌性）。agent 报了「wDah 雌性、25 mM」最大 18。评分程序要求 gold 性别为 Unknown 时只能对齐未注明性别的行，雌性行被排除，只对上了 sgg 转基因行（not reported），所以判 missed。"
+ },
+ {
+  "row": 97,
+  "id": "sample_v3_clean-25720500-146-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】数据在补充 Table S3，我们的输入里没有这篇的补充材料。已下载核实（Europe PMC 补充包）：Table S3 中野生型 50 µM、成虫第 9 天开始给药一组，对照 28.62 → 39.46 天，+37.88% = gold 37.9；第 5 天开始那组 +45.43%，对应 DrugAge 的 45.4。DrugAge 没记给药起始时间，所以 50 µM 的几条分不开。agent 把第 5、9 天开始的两组列成了单独的行，写 not reported（正文没给这两组的数）；主答案是正文第 1 天开始的主实验，24.89 → 39.57 天，+58.98%，正确。"
+ },
+ {
+  "row": 98,
+  "id": "sample_ft-25720500-146-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】同第 97 行：数在补充 Table S3，我们的输入里没有这篇的补充材料。已下载核实：野生型 50 µM、成虫第 9 天开始给药，28.62 → 39.46 天，+37.88% = gold 37.9；DrugAge 没记给药起始时间。agent 把第 5、9 天开始的两组单独列出，写 not reported（正文没给数）；主答案是正文第 1 天开始的主实验，+58.98%，正确。"
+ },
+ {
+  "row": 99,
+  "id": "sample_nav-25720500-146-avg",
+  "category": "12 其他（写在备注里） | 12 Other (see note)",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "说不清 | Unclear",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "【缺附件】同第 97 行：数在补充 Table S3，我们的输入里没有这篇的补充材料。已下载核实：野生型 50 µM、成虫第 9 天开始给药，28.62 → 39.46 天，+37.88% = gold 37.9；DrugAge 没记给药起始时间。agent 把第 5、9 天开始的两组单独列出，写 not reported；日志显示它打开过 Supporting Information 一节（只有一句指向附件的话），也搜过「day 9 of adulthood」，都没有数。主答案是正文第 1 天开始的主实验，+58.98%，正确。"
+ }
+]

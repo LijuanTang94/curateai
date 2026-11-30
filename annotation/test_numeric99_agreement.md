@@ -6,10 +6,12 @@
 |---|---|---|
 | category | 70/99 | 0.64 |
 | fault | 67/99 | 0.56 |
-| stage | 96/99 | 0.66 |
-| evidence | 98/99 | 0.98 |
+| stage（只算两人都选 fault = agent 的行） | 3/3 | 1.00 |
+| evidence（只算 agent 给了数的行） | 66/67 | 0.00 |
 | gold_verifiable | 83/99 | 0.70 |
 | 【缺附件】标记 | 99/99 | 两人各 11、11 行 |
+
+stage 和 evidence 按指南的算法（`annotate.kappa` 同此）：stage 只在两人都判 agent 的行上算，evidence 去掉预填「不适用」的行。evidence 的 κ 为 0 是因为两人几乎全选「原文支持」，唯一分歧（第 9 行）就让 κ 掉到 0，报告用一致率 66/67。（11-30 改正：之前在全部 99 行上算成 96/99、98/99。）
 
 ## 逐行分歧（Lijuan ↔ Yuemeng）
 

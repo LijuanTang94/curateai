@@ -604,10 +604,12 @@ Yuemeng 练习中的新发现（已核对的标了）：
 |---|---|---|
 | category | 70/99 | 0.64 |
 | fault | 67/99 | 0.56 |
-| stage | 96/99 | 0.66 |
-| evidence | 98/99 | 0.98 |
+| stage（只算两人都选 fault = agent 的行） | 3/3 | 1.00 |
+| evidence（只算 agent 给了数的行） | 66/67 | 0.00 |
 | gold_verifiable | 83/99 | 0.70 |
 | 【缺附件】标记 | 99/99 | 各 11 行 |
+
+stage 和 evidence 按指南的算法（`annotate.kappa` 同此）：stage 只在两人都判 agent 的行上算，evidence 去掉预填「不适用」的行。evidence 的 κ 为 0 是因为两人几乎全选「原文支持」，唯一分歧（第 9 行）就让 κ 掉到 0，报告用一致率 66/67。（11-30 改正：之前在全部 99 行上算成 96/99、98/99。）
 
 43 行至少一个字段不同，集中在几类判法上（讨论后定统一口径，再得最终标签）：
 1. DrugAge 把几次实验合并成一个数（GYY4137 27–29、茴香霉素 57–59、Naringin 72–73、硒代半胱氨酸 87–92）：Lijuan 2／gold，Yuemeng 12／说不清；Luteolin 30–31（对照未配对）Lijuan 2／能，Yuemeng 1／不能

@@ -1,0 +1,202 @@
+[
+ {
+  "row": 1,
+  "id": "sample_ft-33145977-04-max",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 2 合并三个站点：MitoQ 雄性 90th %ile 1066 天，作者写 Percent change in 90th %ile = 2（WA p = 0.86），gold 2 照抄作者；论文用 90th percentile 当最大寿命。agent 主答案是合并结果 2，引了 Table 2；另外按站点报了 TJL 5、UM −1、UT 4，都和补充表 S2 一致。机器判 ambiguous 是因为有分站点的行，主答案对。"
+ },
+ {
+  "row": 2,
+  "id": "sample_ft-27732590-13-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1 平均存活天数（雄性）：对照 15.17、Genistein 100 µM 24.50，(24.50−15.17)/15.17 = 61.50% = gold；作者没写 Genistein 的百分比（正文只给了 Rv），DrugAge 和 agent 都是用表里的天数自己算的。提示列「没找到」是因为对照和处理在表里分两行。"
+ },
+ {
+  "row": 3,
+  "id": "sample_ft-24964141-18-max",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "正文 Results：CAPE 100 µM 使中位、最大寿命分别延长 9% 和 17%；讨论给出最大寿命 42→49 天（16.67%）。gold 17 照抄作者的百分比。agent 主答案 17，引了这两句。DrugAge 这条没记品系和剂量，性别为 Unknown，原文是 N2、100 µM（按 9b 第 6 条只记下，不改类别）。"
+ },
+ {
+  "row": 4,
+  "id": "sample_nav-26579191-51-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "补充表 S1：2.5% Sorbitol 平均寿命 36.3 天，对照 27.4 天，作者「% Extension**」一列写 32.7 = gold（DrugAge 照抄作者的平均寿命百分比，同篇 1%、12.5% 也是；表里另有中位数 28→35，按 9b 第 11 条不算 gold 错）。agent 用表里取整后的天数自己算出 mean 32.5、median 25.0，没有用作者现成的 32.7，和 gold 差 0.2，在容差内，属于取整差别。"
+ },
+ {
+  "row": 5,
+  "id": "sample_v3_clean-26764305-58-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "补充表 1：N2 全程给药（FL）0% 平均寿命 17 天、2% 16 天（p = 0.0448），(16−17)/17 = −5.88% = gold；同组最大寿命 24→27 = 12.5%，也和 DrugAge 一致。DrugAge 在 2% 下记了 4 条（−23.75、31.25、−5.88、0），区别在给药时段和 RNAi 背景，数据库没记这些信息，所以 gold 区分不开。agent 主答案就是全程给药组，其他行（幼虫期 31.25、空载体 RNAi 0）对应 DrugAge 的另外几条。"
+ },
+ {
+  "row": 6,
+  "id": "sample_nav-18949032-65-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Figure 1A 图注：WT 16.1 天、WT+ETH 4 mg/mL 19.5 天，(19.5−16.1)/16.1 = 21.118%，gold 21.11 是去尾。agent 主答案 21.12 就是这批，另一行报了 Table 6 的 +13.4（作者自己写的，三次合并），也对。DrugAge 只记了 Figure 1A 这一条，没记 Table 6 里作者报告的 2 mg/mL +16、4 mg/mL +13.4 和最大寿命 +29.3、+21.3。"
+ },
+ {
+  "row": 7,
+  "id": "sample_v3_clean-38041783-70-max",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1 雌性合并：2018 批（从 16 个月开始喂）SG1002 90th %ile 1122 天，对照 Cont_18 1081 天，作者写 +4（p = 0.50）= gold。DrugAge 雌性还记了 2019 批（5–9 个月）的 −2。agent 主答案是 2018 批合并 4，另报了 2019 批 −2 和各站点的值，都对；它还注明图注写 16 个月、方法正文写 18 个月。"
+ },
+ {
+  "row": 8,
+  "id": "sample_v3_clean-22809229-72-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "正文和 Figure 5 图注：雌性喂 0.3、1、3 mM PA（3,4-二羟基苯甲醛），平均寿命分别延长 13%、23%、13%（p < 0.001）。gold 23 照抄作者的数，agent 主答案 23 引的就是这句，品系 yw (y1w67c23)、雌性都对。"
+ },
+ {
+  "row": 9,
+  "id": "sample_nav-28992589-88-max",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "补充表 S2 剂量梯度（灭活 OP50、20°C）：200 µM 最大寿命 36.1 天，对照 35.0 天（n.s.），(36.1−35.0)/35.0 = 3.14% = gold；同行平均寿命 25.3→29.5 = 16.6%，也和 DrugAge 一致。作者没写百分比，DrugAge 用天数算。agent 主答案就是这行，另列了活菌、25°C、不加 FUdR／氨苄、不同给药时段等十几行 200 µM 实验，都是别的条件。同篇 FT0 的第 60–61 行（test_numeric99）主答案被挑成了 Table S5 那行，这次没有。"
+ },
+ {
+  "row": 10,
+  "id": "sample_v3_clean-31998863-90-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Figure 1 图注：β-GPA 从成虫第 1 天开始给药，只有 C. briggsae AF16 300 mM 和对照有显著差异，平均寿命 26.2 天对 31.5 天（p = 0.0123），(26.2−31.5)/31.5 = −16.825%，gold −16.82 是去尾。作者没写百分比，DrugAge 和 agent 都是用图注里的两个天数算的。agent 主答案 −16.83，品系、剂量、统计量（平均值）都对。"
+ },
+ {
+  "row": 11,
+  "id": "sample_nav-29152127-92-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "正文 Results：w1118 雌性对照中位寿命 37.87 天，低剂量（0.05 mM）46.53 天 +22.9%，高剂量（0.36 mM）43.79 天 +15.6% = gold，DrugAge 照抄作者的中位数百分比。agent 主答案 15.6 引的就是这句；另一行是无菌 w1118 雌性高剂量 +4.2%（39.05→40.71 天），也和原文一致，DrugAge 没记这组。"
+ },
+ {
+  "row": 12,
+  "id": "sample_ft-30916479-93-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "补充表 S4（三个站点合并）：雌性对照中位寿命 897 天，菊粉 600 ppm 910 天，作者写 Change in Median = 1（log-rank p = 0.4，不显著）= gold，DrugAge 照抄合并值，没用「Site Average」那列的 2。agent 主答案 median 1 引的就是这行。"
+ },
+ {
+  "row": 13,
+  "id": "sample_v3_clean-26239097-95-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table I（终生给药、正常条件）：0.20 mg/mL 平均寿命 46.6 天，对照 35.3 天，作者「Change from control」写 32（按平均寿命算）= gold，正文也写了 25、31、32%。DrugAge 照抄作者的平均寿命百分比，表里另有中位数 38→49（+28.95%），按 9b 第 11 条不算 gold 错；max 15.4 = (66.7−57.8)/57.8，用的是最长寿 10% 的平均寿命。agent 主答案 mean 32、median 28.95 都对；另外三行是 D-半乳糖、H₂O₂、百草枯实验，DrugAge 没记。"
+ },
+ {
+  "row": 14,
+  "id": "sample_v3_clean-30243020-98-max",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "补充表 S2（D. virilis）：雄性对照 Max 105 天，100 µM 113 天，作者写 dMax = 7.6（Wang–Allison p < 0.0001）= gold；论文把 Max 定义为 90% 死亡天数。agent 主答案 7.6 引的就是这两行，品系 #15010-1051.87 也对。DrugAge 这条没记品系（按 9b 第 6 条只记下）。"
+ },
+ {
+  "row": 15,
+  "id": "sample_v3_clean-30319772-104-max",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "ESI Table 5（L4 晚期开始）：对照最大寿命 23 天，EISO 24 µg/mL 31 天，(31−23)/23 = 34.78% = gold；作者只写了平均寿命的 % 变化，最大寿命百分比是算的。agent 报了全部剂量，24 µg/mL 是 34.78（另有胚胎期开始的 30.43，对应 DrugAge 另一条），都对。DrugAge 剂量写成「24 µ/mL」（漏了 g），dose() 解析不了，gold 剂量当空，agent 7 行都进了候选，标注台显示的主答案是第一行 3 µg/mL 的 4.35。机器仍判对，因为两条 24 µ/mL 记录（L4 34.78、胚胎期 30.43）在 DrugAge 里分不开，按 upper 计分，agent「24 µg/mL、L4 开始」一行正是 34.78。剂量解析正常时结果相同，所以选 0。"
+ },
+ {
+  "row": 16,
+  "id": "sample_ft-38041783-112-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1（2019 批，三个站点合并）：雌性 Cont_19 中位寿命 893 天，Mec 800 ppm 917 天，作者写 +3（log-rank p = 0.40）= gold。agent 主答案 median 3 引的就是这两行，另报了 JAX 0、UM 1、UT 5 三个站点的值。DrugAge 把这条的显著性标成 S，原文 p = 0.40，正文也说对雌性没有显著影响，数对、标记错，不影响本行。"
+ },
+ {
+  "row": 17,
+  "id": "sample_ft-32901024-120-max",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "补充表 3（IP6 剂量梯度，N2、灭活菌、100 µM FUdR，对应补充 Fig. 4p）：对照 Max 24 ± 1 天，IP6 10 mM Max 27 ± 1 天，作者写 Max RC = 12 = gold（按天数算是 12.5），DrugAge 照抄作者，同行 Mean RC 10 也一致。agent 主答案 12 引的就是这两行，对照配对正确。表格转文字后部分行粘连（1/3 mM 同行、30 mM 缺数），但 10 mM 这行完整。"
+ },
+ {
+  "row": 18,
+  "id": "sample_nav-26535084-125-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1：对照平均寿命 13.5 天，50 µM 14.6 天，作者写 Change in mean lifespan = 8.0（p < 0.05）= gold，DrugAge 照抄；max 5.3 是 DrugAge 用最大寿命 19→20 天算的。agent 主答案 mean 8.0 引的就是这两行。另两行是 Table 2 的热应激（+17.4）和胡桃醌应激（+20.5）存活时间，不是寿命实验，被 agent 列成了实验行，不影响本行。"
+ },
+ {
+  "row": 19,
+  "id": "sample_ft-30243020-140-avg",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "补充表 S1（D. melanogaster Canton-S）：雄性对照中位寿命 54 天，10 nM 57 天，作者写 dM = 5.6（log-rank p < 0.05）= gold，DrugAge 照抄，同行 dMax 4.7 也一致。agent 主答案 median 5.6 引的就是这两行。DrugAge 这篇 Canton-S 只记了雄性延长寿命的五个剂量，雌性和雄性 10 µM、10 mM、100 mM 都没记；雄性 100 µM 那条性别记成 Unknown（表里是 ♂）。不影响本行。"
+ },
+ {
+  "row": 20,
+  "id": "sample_nav-30688027-145-max",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
+  "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
+  "fault": "无（没有错误） | None",
+  "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
+  "gold_verifiable": "能 | Yes",
+  "note": "Table 1（2013 批，三个站点合并）：雄性 ACA 400 ppm 90th percentile 1,211 天，作者写变化 11%（Wang–Allison p = 0.0004）= gold，DrugAge 照抄；同行中位寿命 +11% 也一致。agent 主答案 max 11 引的就是这行，用 90th percentile 当最大寿命。三个站点各一行写 not reported 也对，Table 2 只给了分站点的中位寿命。"
+ }
+]

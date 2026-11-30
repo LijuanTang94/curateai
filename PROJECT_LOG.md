@@ -626,19 +626,20 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 **评分程序（evaluate.py）**
 1. 化合物名比对太宽：丢掉数字前缀，hydroxyflavone / dihydroxyflavone、methyl- / dimethyl- / trimethylxanthine 被拼写容错当成同一个词（第 9–11、21–26 行；agent 都有一行等于 gold）。黄酮那篇输入的补充表只写 "Dihydroxyflavone"，没有 7,8- / 6,7- 前缀，是 agent 自己判断哪块是哪个化合物，和 PDF 原件一致
 2. 化合物名比对太严：属名缩写「C. borivilianum」对不上「Chlorophytum borivilianum」（第 46 行）
-3. 剂量单位：dose() 不认 ng/mL、pg/mL，gold 剂量当作不可用，所有浓度都被对齐，主答案取第一行（第 45–47 行）。反方向也会发生：test_audit20 第 15 行（檀香油 max，FT0），DrugAge 剂量写成「24 µ/mL」（漏了 g），dose() 返回 None，主答案取了第一行 3 µg/mL 的 4.35，碰上同篇 3、48 µ/mL 两条记的 4.34，判对是巧合；agent 在 24 µg/mL 报的 34.78 才是 gold，剂量解析正常时同样判对，结论不变
+3. 剂量单位：dose() 不认 ng/mL、pg/mL，gold 剂量当作不可用，所有浓度都被对齐，主答案取第一行（第 45–47 行）。gold 剂量写法有误时也一样：test_audit20 第 15 行（檀香油 max，FT0），DrugAge 剂量写成「24 µ/mL」（漏了 g），dose() 返回 None，agent 7 行都进了候选，标注台显示的主答案是 3 µg/mL 的 4.35。这一格仍判对，因为两条 24 µ/mL 记录（L4 开始 34.78、胚胎期开始 30.43）在 INDISTINCT_KEY 上相同，按 upper 计分，agent「24 µg/mL、L4 开始」一行正是 34.78；剂量解析正常时结果相同。两人对这一行分别标了 0 和 11（见 `annotation/test_audit20_agreement.md`）
 4. 按 gold 的品系、性别、剂量筛行，gold 标签错时 agent 的正确行被筛掉：氯化锂 Dahomey／Unknown vs 原文 w1118 雄性、wDah 雌性（第 80–83、93–96 行）；长春西汀 agent 的 15 剂量写「最佳浓度」，按 33 µM 被筛掉（第 44 行）
 5. 主答案挑法：优先条件以 "standard" 开头的行，否则取第一行，不一定是主实验（第 7、39–40、48–50、60–61 行）
 6. 0.5 容差边界：gold 是作者取整或去尾的数，agent 报表里的精确数（第 12–14 行 23 vs 23.873，第 54–56 行 18 vs 18.51）
+7. 不区分寿命实验和应激存活实验：agent 把热应激（36°C）、胡桃醌应激的存活时间（单位是小时）也列成实验行，评分程序按剂量对齐时都算候选，判 ambiguous（test_audit20 第 18 行牡荆素；主答案按 "standard" 挑中寿命那行，结果对；Yuemeng 发现）
 
 **输入材料**
 1. 缺附件：Colanic acid 表 S7（第 33–35、68–70 行）、NaCl 表 S1（第 65–66 行）、利福平表 S3（第 97–99 行；PMC 上是 zip，`fetch_data.py` 的 SUPP_EXT 不含 zip，已复核）
 2. 附件被截断：长春西汀 PMC3955372 补充 PDF 超过 `preprocess.py` 的单文件上限，在输入第 2178 行截断，表 S2 不在输入里（已复核；Yuemeng 用原始输入再确认）
-3. PDF 转文字表格错位：ThT PMC6925072 Online Resource 13，MY16 标签落到 JU775 行（第 71 行；Yuemeng 从 NAV stream 日志和原始输入都确认 agent 看到的是错位版本）
+3. PDF 转文字表格错位：ThT PMC6925072 Online Resource 13，MY16 标签落到 JU775 行（第 71 行；Yuemeng 从 NAV stream 日志和原始输入都确认 agent 看到的是错位版本）；IP6 PMC7479145 补充表 3 也有行粘连（1、3 mM 同行，30 mM 缺数），但 10 mM 那行完整，test_audit20 第 17 行判对不受影响（两人都对照了 PDF 原件）
 4. 数只在图片里（输入只有图注）：丁酸钠 Figure 2（第 5–7 行）、锁阳 Figure 1 内嵌数字表（第 74–76、84–86 行）、HuminFeed Figure 4A 柱状图（第 36–38 行）
 5. Yuemeng 本地重建的输入有 10 篇和 `data/inputs_sha256.txt` 不符；11-30 她拿到跑实验用的 97 篇 inputs，哈希全部对上，那 10 篇的差别都是 OCR 杂音（空格、引号、图里散落的符号、表注位置），标注用到的表格内容不变，标签不受影响
 
-**gold 这边核实到的事实**（报告可作例子）：槲皮素剂量整体错一档（第 2–4 行）；acivicin 正负号相反（第 18–20 行）；同篇 Diamide 2.5 mM、N-acetyl serine 5 mM 也反了（不在 99 行里），补充文件 MOESM1 Supplementary Table 2「Mean increase/decrease」列为 −1.46 ±5.40、−1.74 ±16.73、+1.34 ±11.12，DrugAge 记 +1.46、+1.74、−1.34；同表 Diamide 5 mM −24.88 两边一致（已复核）；NAC 第 2 次实验 1、2 mM 对调（第 77–79 行）；丁酸钠两条记录平均和最大配反，正文与图不一致（第 5–8 行）；氯化锂 25 mM 中位 18% 原文没有（第 93–96 行）；贝特类每次取增幅较大的那行（第 48–53 行）。
+**gold 这边核实到的事实**（报告可作例子）：槲皮素剂量整体错一档（第 2–4 行）；acivicin 正负号相反（第 18–20 行）；同篇 Diamide 2.5 mM、N-acetyl serine 5 mM 也反了（不在 99 行里），补充文件 MOESM1 Supplementary Table 2「Mean increase/decrease」列为 −1.46 ±5.40、−1.74 ±16.73、+1.34 ±11.12，DrugAge 记 +1.46、+1.74、−1.34；同表 Diamide 5 mM −24.88 两边一致（已复核）；NAC 第 2 次实验 1、2 mM 对调（第 77–79 行）；丁酸钠两条记录平均和最大配反，正文与图不一致（第 5–8 行）；氯化锂 25 mM 中位 18% 原文没有（第 93–96 行）；贝特类每次取增幅较大的那行（第 48–53 行）。test_audit20 里数字都对，条件字段有错漏：美克洛嗪雌性 p = 0.40 却标 S（第 16 行）；NAC（PMC6188487）D. melanogaster 雄性 100 µM 性别记成 Unknown，两种果蝇都只记了延长寿命的剂量，雌性和缩短寿命的剂量没记（第 14、19 行）；CAPE 没记品系和剂量（第 3 行）；乙琥胺漏了作者在 Table 6 报的结果（第 6 行）。
 
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |

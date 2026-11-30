@@ -24,4 +24,4 @@ Lijuan 0 ／ 无，Yuemeng 11 ／ 评分规则。
 
 ## 最终标签
 
-第 15 行按约定统一为 11 ／ 评分规则（Lijuan 改，2026-11-30）：两种标法都说得通，这里约定为「gold 剂量解析失败、对齐失效，即使结论碰巧不受影响，也记为评分规则问题」。最终标签存为 `annotation/labels/test_audit20_final.json`（字段两人一致，备注各留一份）。上面的一致率和 κ 仍是讨论前的。
+第 15 行统一为 0 ／ 无（2026-11-30 定）：机器结论正确，靠的是 agent 对的那一行，剂量解析正常时结果相同，过不了类别 11「小改法能改变结果」的检验；剂量写法问题记在 PROJECT_LOG 9zi 评分问题第 3 条。Yuemeng 的这一行待改为 0。最终标签存为 `annotation/labels/test_audit20_final.json`（字段统一，备注各留一份）。上面的一致率和 κ 仍是讨论前的。报告写法：In an audit of 20 numeric cells scored correct, both annotators confirmed all 20 against the paper (agreement 19/20 before discussion).

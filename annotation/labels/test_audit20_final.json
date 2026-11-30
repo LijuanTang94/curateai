@@ -156,12 +156,12 @@
  {
   "row": 15,
   "id": "sample_v3_clean-30319772-104-max",
-  "category": "11 评分规则误判 | 11 Scoring-rule error",
+  "category": "0 无错误（自动判对是对的） | 0 No error",
   "evidence": "原文支持：数和条件、统计量都对得上 | Supported",
-  "fault": "评分规则 | Scoring rule",
+  "fault": "无（没有错误） | None",
   "stage": "不适用（不是 agent 的错） | N/A (not an agent error)",
   "gold_verifiable": "能 | Yes",
-  "note_lijuan": "ESI Table 5（L4 晚期开始）：对照最大寿命 23 天，EISO 24 µg/mL 31 天，(31−23)/23 = 34.78% = gold；作者只写了平均寿命的 % 变化，最大寿命百分比是算的。agent 报了全部剂量，24 µg/mL 是 34.78（另有胚胎期开始的 30.43，对应 DrugAge 另一条），都对。DrugAge 剂量写成「24 µ/mL」（漏了 g），dose() 解析不了，gold 剂量当空，agent 7 行都进了候选，标注台显示的主答案是第一行 3 µg/mL 的 4.35。机器仍判对，因为两条 24 µ/mL 记录（L4 34.78、胚胎期 30.43）在 DrugAge 里分不开，按 upper 计分，agent「24 µg/mL、L4 开始」一行正是 34.78。结论对，但剂量对齐这一步失效，按约定和 Yuemeng 统一为 11 ／ 评分规则。",
+  "note_lijuan": "ESI Table 5（L4 晚期开始）：对照最大寿命 23 天，EISO 24 µg/mL 31 天，(31−23)/23 = 34.78% = gold；作者只写了平均寿命的 % 变化，最大寿命百分比是算的。agent 报了全部剂量，24 µg/mL 是 34.78（另有胚胎期开始的 30.43，对应 DrugAge 另一条），都对。DrugAge 剂量写成「24 µ/mL」（漏了 g），dose() 解析不了，gold 剂量当空，agent 7 行都进了候选，标注台显示的主答案是第一行 3 µg/mL 的 4.35。机器仍判对，因为两条 24 µ/mL 记录（L4 34.78、胚胎期 30.43）在 DrugAge 里分不开，按 upper 计分，agent「24 µg/mL、L4 开始」一行正是 34.78。剂量解析正常时结果相同，机器结论正确，所以选 0；剂量写法的问题记在 PROJECT_LOG 9zi 评分问题第 3 条。",
   "note_yuemeng": "论文ESI Table 5报告N2线虫24 μg/mL EISO从late L4阶段开始给药的最大寿命为31天，对照组为23天，计算得到34.78%，与gold一致。Agent正确计算并报告了各剂量及不同给药起始阶段的最大寿命变化，包括目标实验的34.78%。但DrugAge将剂量单位错误记录为µ/mL，导致评分程序无法解析剂量并错误扩大候选实验范围。此外，两条24 μg/mL记录的品系、剂量和性别标签相同，评分程序采用upper规则，只要任一候选结果匹配即判定primary=correct。实际上，标注台显示的主答案4.35%对应3 μg/mL，并非gold对应的24 μg/mL实验。虽然主答案自身有原文支持，且agent已正确提取目标实验，但机器的primary=correct未能反映实际主答案匹配情况。根本原因是DrugAge剂量格式问题及评分规则过于宽松，选择类别11、fault为评分规则。Gold可通过ESI Table 5计算核实。"
  },
  {

@@ -1,50 +1,36 @@
 # Speaker script
 
-For the deck https://claude.ai/artifact/N62JshgpGGJ4MK7A1KfV64. About 9.5 minutes at about 130 words a minute: Lijuan about 4.5 minutes (slides 1–6, 12), Yuemeng about 5 minutes (slides 7–11, 13), which leaves half a minute of slack. Every number below is in the report or in `analysis/`; say it as written. Bold words are the ones to stress. If time is short, cut the lines marked *(optional)*.
+For the deck https://claude.ai/artifact/XaSv17XN8RT7oDhjDYEgXu (CurateAI talk v2, 12 slides). Slide targets add up to 8 minutes 10 seconds, about 9 minutes with hand-overs: Lijuan about 4.5 minutes (slides 1–6, 11), Yuemeng about 3.5 minutes (slides 7–10, 12). Every number below is in the report or in `analysis/`; say it as written. Bold words are the ones to stress. If time is short, cut the lines marked *(optional)*.
+
+The thread through the whole talk is the instructor’s hypothesis: **the model reads names better than numbers.** Blue on the slides is always a name (qualitative), orange is always a number (quantitative).
 
 ---
 
 ## Lijuan
 
-### Slide 1 · Title (15 s)
+### Slide 1 · Title (20 s)
 
-Hi everyone. I’m Lijuan, and this is Yuemeng. Our project asks a simple question: **can an AI agent do the job of a human database curator?** We tested it on a real scientific database, field by field.
+Hi everyone. I’m Lijuan, and this is Yuemeng. Our instructor’s hypothesis was that a language model reads **qualitative information, like names, better than quantitative information, like numbers.** We tested that on DrugAge, a hand-curated database of lifespan-extending compounds. Every record mixes both kinds of field, like this one.
 
-### Slide 2 · The problem (45 s)
+### Slide 2 · The hypothesis (40 s)
 
-DrugAge is a hand-curated database of compounds that extend lifespan. For every experiment in a paper, experts record the compound, species, strain, dose and sex, and the **percent change in average and maximum lifespan**, like this lithium record. Keep it in mind; we come back to it.
+The hypothesis splits each record in two. **Qualitative fields**, compound and species, where the answer is a name the paper states. **Quantitative fields**, average and maximum lifespan change, where the answer is a number, usually in a table or computed from one. The prediction: high agreement on the left, low on the right. We tested it on **150 random entries** from 97 open-access papers, under three ways of reading the paper, and froze every scoring rule before we looked at the test set.
 
-People have proposed automating this with language models. That rests on an assumption nobody had tested: that an agent that finds the right passage will **report the right value**. The trouble is that a model’s wrong numbers look exactly as precise as its right ones. Nothing in the output tells you which is which.
+### Slide 3 · Numbers trail names (45 s)
 
-Our instructor predicted an asymmetry: the names will be nearly right, but the **numbers**, the ones that decide whether a compound works, will be unreliable.
+Here is the main result. In every condition, the quantitative fields, in orange, sit well below the qualitative fields, in blue. The gap is **24.9 points** when the model reads the full text in one call, and **21.9 points** in both tool-using conditions. **None of the three intervals comes anywhere near zero.** The hypothesis holds.
 
-### Slide 3 · Research question (40 s)
+### Slide 4 · Field by field (40 s)
 
-So this is our question. On 150 randomly sampled DrugAge entries, **how much lower is the agreement on numeric fields than on categorical fields**? And does an agent that navigates the paper itself narrow or widen that gap?
+Broken down by field, the pattern is the same everywhere. In each of the three conditions, **both name fields score above both lifespan fields.** Dose, which is a number but usually written as a label, sits in between. A simple regex baseline gets at most 2 percent on the lifespan fields, so the model is doing real work, but numbers are where it falls short.
 
-We compare three conditions that differ only in how the model reads the paper. **FT0** gets the full text in one call. **FT** gets the full text plus a Python tool. **NAV** gets only the paper ID, and has to list, open and search the sections itself.
+### Slide 5 · Without timeouts (40 s)
 
-### Slide 4 · Method (40 s)
+One worry is that the tool agents lost points simply by timing out. So we looked only at the **84 papers all three conditions finished.** There the conditions are close to each other, but the gap between names and numbers is still **23 to 26 points.** It also holds when we drop the cells whose database value we could not verify.
 
-We drew 150 test entries from 97 open-access papers at random, with a fixed seed, at most three per paper, and kept 30 separate entries for tuning.
+### Slide 6 · Why numbers are harder (45 s)
 
-Everything else is held constant: the same model, Claude Sonnet 5, the same prompt, and the same evidence check. The agent sees only the paper and its supplements. Every number it reports must **quote the paper**, and a check sends back numbers it cannot match to the quote.
-
-### Slide 5 · Scoring (40 s)
-
-Scoring is field by field. Each field is matched on the entry’s other fields, so a wrong dose counts against the dose only. Numbers get a tolerance of half a point.
-
-One honest complication: **25 entries**, 17 percent, are indistinguishable from another entry of the same paper in DrugAge, so for those any matching value counts.
-
-Most important: we **froze all the rules before we looked at the test set**, and scored it exactly once. When we later found problems in the rules, we did not change them; we report them as limitations.
-
-### Slide 6 · Result 1 (50 s)
-
-Here is the main result. **The asymmetry holds.** In every condition, the numeric fields, in orange, sit well below the categorical fields, in blue: **22 to 25 points**. In FT0 the gap is **24.9 points**, with a 95% confidence interval from minus 33.0 to minus 17.4.
-
-For comparison, a non-LLM regex baseline gets at most 2 percent on numeric fields, so the model is doing real work. But the numbers that matter most are the weak part.
-
-You can also see that the two tool-using conditions are lower than FT0. Yuemeng will explain why.
+Why are numbers harder? Look at where the answer sits. When the number is **written in the main text**, the model gets **92 percent.** But only 13 of the 214 numbers are like that. When the number is **only in a table or supplement**, agreement drops to **50 percent**, and when it is not written anywhere and has to be worked out, it is 57 percent. *(optional) The groups are small and the intervals wide, so treat this as an explanation, not a separate result.*
 
 > **Hand-over:** “Yuemeng, over to you.”
 
@@ -52,51 +38,31 @@ You can also see that the two tool-using conditions are lower than FT0. Yuemeng 
 
 ## Yuemeng
 
-### Slide 7 · Result 2 (50 s)
+### Slide 7 · Wrong but close (40 s)
 
-Thanks. First, **navigating did not help.** NAV and FT differ by 3.3 points on numeric fields, and the confidence interval runs from minus 11.8 to plus 4.5, so **we found no difference**.
-
-FT scored 10.7 points below FT0. But look at why: FT and NAV **timed out** on 10 and 11 papers, and every entry in a timed-out paper counts as not found. On the **84 papers that all three conditions finished**, numeric agreement was 62, 60 and 57 percent, much closer.
-
-FT0 had no comparable time limit, so this is a comparison of whole pipelines, not of the Python tool alone. *(optional)* If we replace each timeout with the agent’s first submission, the gap between FT and FT0 shrinks to about 4 points.
+Thanks. When the agent gets a number wrong, the error is small: a **median of 2.8 points** in FT0. Half or more of the wrong numbers carry **no stated uncertainty.** And our evidence check, which sends back numbers it cannot match to their quote, was mostly satisfied by **changing the quote, not the number.** Errors like these would pass into a database unnoticed.
 
 ### Slide 8 · Controls (40 s)
 
-Next, the controls, each of which should fail if our setup were broken.
+Before trusting the gap, we checked that it measures reading. Given the **wrong paper**, agreement is **zero** on every field. With **every number masked**, only 1 of 4,390 rows produced a lifespan number. And when we **edited the gold number inside the paper**, the agent followed the edit in 15 of 16 completed runs, and the original database value never came back. The agent reads the paper; **it does not recall DrugAge.**
 
-Given the **wrong paper**, agreement is **zero** on every field, so nothing leaks from the database. With **every number masked**, only 1 of 4,390 rows produced a lifespan number. And when we **edited the gold number inside the paper**, the original value never came back, 0 of 9, while the edited value appeared in 15 of 16 completed runs. The agent reads the paper, **not its memory of DrugAge.**
+### Slide 9 · Tools did not help (45 s)
 
-### Slide 9 · Result 3 (40 s)
+Did tools help with numbers? Navigating the paper made **no measurable difference** compared with full text plus Python: minus 3.3 points, with an interval that crosses zero. FT scored below FT0, but most of that is the time limit: when each timeout is replaced by its first submission, the difference shrinks to 4.2 points and its interval crosses zero. Either way, **the gap between names and numbers stayed at about 22 points.**
 
-Now the evidence check. About **one in three** first submissions were sent back. But most of the fixed rows passed by **changing the quote, not the number**: 83 of 121 in FT, 120 of 157 in NAV.
+### Slide 10 · The database’s share (50 s)
 
-And the wrong numbers were **close**, a median error of 2 to 3 points, and half or more stated no uncertainty. These are exactly the errors that would slip into a database unnoticed. So **passing the check is not the same as being right.**
+We then read every disagreement against the paper. Of the **99 quantitative cells** where the agent gave a number that DrugAge disagreed with, **42 trace to how DrugAge recorded the experiment**: replicates averaged without saying so, a sign reversed, a strain mislabelled. 25 trace to our own frozen scoring rules. **Only 4 were the agent’s error.** So the gap is real, but part of it is the database’s, and the model’s real difficulty is finding and computing numbers in tables, as Lijuan showed.
 
-### Slide 10 · Error analysis (60 s)
-
-Finally, why do the numbers disagree? We both independently labelled all **99 numeric cells** where the agent gave a number that disagreed with DrugAge. Before discussion we agreed on 70 of 99 categories, kappa 0.64, and 67 of 99 fault assignments, kappa 0.56. Then we settled the rest together.
-
-The result surprised us. Only **4 of the 99 were the agent’s error**. **42** came from DrugAge’s own record; for example, 14 are averages over several replicates that the database records as a single experiment without saying so. **25** came from our own frozen scoring rules, like rounding and how the main answer is picked. 25 we could not assign, 12 of them because a supplement was missing from our input. And in an audit of 20 cells scored correct, we confirmed **all 20**.
-
-### Slide 11 · Four cases (45 s)
-
-Here is what those labels look like, read against the papers. In **14 cells**, the paper reports each replicate separately and DrugAge records **one unlabelled average**; the agent reported each replicate correctly. In one paper DrugAge **reversed the sign**: diamide at 2.5 millimolar is minus 1.46 percent in the supplement and plus 1.46 in the database. The **lithium record from slide 2** comes from supplementary figure S1B, which is w1118 males, but DrugAge records Dahomey and unknown sex, so our scorer drops the agent’s correct row. And the agent’s own errors look like this: it **averaged five minocycline replicates into 39.6 percent**, a value the paper never states.
-
-> **Hand-over:** “Lijuan will sum up what this means.”
+> **Hand-over:** “Lijuan will sum up.”
 
 ---
 
 ## Lijuan
 
-### Slide 12 · Significance (40 s)
+### Slide 11 · Conclusion (45 s)
 
-So, three takeaways.
-
-First, **the field that matters most is the weakest one**, and its errors are small and unflagged.
-
-Second, **tools and navigation did not fix that.** The real constraints were time, and an evidence check the agent can satisfy by changing the quote.
-
-Third, **the gold standard has errors too.** Where the agent disagreed with DrugAge, the database’s own record explained 42 of 99 cells, and the agent only 4. Anyone using DrugAge as ground truth should know that.
+So **the instructor’s hypothesis holds.** Numbers trail names by 22 to 25 points in every condition, every name field beats every lifespan field, and the gap survives every check we ran. Tools did not close it. The refinement is about why: the model struggles to **find and compute numbers that sit in tables and supplements**, its wrong numbers are close and unflagged, and **part of the raw gap is the database’s own recording.** Anyone automating curation should check numbers against the paper, and check the database too.
 
 > **Hand-over:** “Yuemeng will close with our limitations.”
 
@@ -104,19 +70,16 @@ Third, **the gold standard has errors too.** Where the agent disagreed with Drug
 
 ## Yuemeng
 
-### Slide 13 · Limitations and next steps (40 s)
+### Slide 12 · Limitations and next steps (40 s)
 
-We want to be clear about what we can claim. We measure **agreement with DrugAge, not correctness**. Some numbers were never in the agent’s input. Our evidence check is a heuristic: it ignores sign and cannot catch omissions. The Python tool was not isolated; we checked all 527 of its calls and none touched the repository, the gold data or the network, so we say **no access was observed**, not that it was impossible. And each condition ran once, with one model.
-
-Next, we would sandbox the tool, check each row against its experiment, give the agent the survival-curve figures, repeat runs, and go beyond the open-access subset.
-
-Everything, every run, rule and label, is in our repository. **Thank you, and we’re happy to take questions.**
+We want to be clear about what we can claim. We measure **agreement with DrugAge, not correctness**, and part of that gap is the database. Some numbers were never in the agent’s input. Each condition ran once, with one model, on open-access papers, which skew towards worms. And the Python tool was not isolated; we checked all 527 of its calls and saw no access to the gold data, so we say **no access was observed**, not that it was impossible. Each limit points to a next step. **Thank you, and we’re happy to take questions.**
 
 ---
 
 ## Delivery notes
 
 - Say numbers exactly as on the slide; do not round “24.9” to “25” or “no difference found” to “the same”.
-- Two phrases to keep, because they match the evidence: “we found no difference” (not “they are equal”), and “no access was observed” (not “impossible”).
-- Point at the chart on slides 6 and 10 while speaking; the colors are blue for categorical, orange for numeric and for the agent.
+- Keep two phrases, because they match the evidence: “we found no difference” (not “they are equal”), and “no access was observed” (not “impossible”).
+- The colors carry the argument: point at blue for names and orange for numbers on slides 3 to 6.
+- If asked whether the gap is “real”: yes, it holds in every condition and every check; the refinement on slide 10 is about how much of it is the model and how much the database.
 - If asked about something your partner built, answer briefly, then hand over: “Yuemeng ran that analysis; Yuemeng, do you want to add?”

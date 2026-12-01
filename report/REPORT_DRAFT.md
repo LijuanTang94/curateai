@@ -60,6 +60,10 @@ DrugAge is a hand-curated database of lifespan-extending compounds: experts read
 
 *Figure 1. Agreement with DrugAge by field and condition on 150 test entries (primary scoring; bars are 95% CIs by paper bootstrap). Dashed lines: regex baseline (0% on strain and maximum lifespan; not shown for compound, which the baseline is given).*
 
+<!-- 局限：来源 PROJECT_LOG 9y、9zc、9zi；[TBD] 等最终标签（annotation_stats.py 的 fault 计数） -->
+
+**Limitations.** We measure agreement with DrugAge, not correctness. The database itself contains errors: a sign reversed, a dose one step off, several experiments pooled into one number [TBD: n of 99 cells blamed on the database]. Our scoring code errs in both directions [TBD: n cells]. It matches compound names too loosely (hydroxyflavone vs dihydroxyflavone) and too strictly (abbreviated genus names). It cannot parse some dose units, so all of the agent's rows become candidates. It drops the agent's correct row when DrugAge's strain or sex is wrong. It picks the main experiment by a heuristic, and it does not separate lifespan from stress-survival assays. Some numbers were not in the input at all: supplements missing from the open-access package or truncated, tables misaligned in PDF-to-text conversion, values shown only in figures. The evidence check is heuristic. It ignores sign, reads only the first dose number, and cannot detect omissions. NAV's search is literal (at most 20 hits, 8,000-character pages), so the result covers only this lightweight form of navigation. The Python tool had no file or network isolation. None of its 527 calls touched the repository, the gold data or the network, so we can say no access was observed, not that it was impossible. Each condition ran once with one model.
+
 ## Significance
 
 [TBD: 定稿时根据标注结果改写，下面是起点]

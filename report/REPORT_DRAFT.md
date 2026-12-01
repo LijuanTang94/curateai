@@ -24,7 +24,7 @@ Both authors used Claude Code as a working assistant; details are in the README.
 
 ## Problem
 
-DrugAge is a hand-curated database of lifespan-extending compounds: experts read each paper and record the compound, species, strain, dose, sex and percent change in average and maximum lifespan. Automating such curation assumes that an agent that finds the right passage reports the right value, yet a language model's wrong numbers look as precise as its right ones. The instructor predicted an asymmetry: names nearly right, the numbers that decide whether an intervention works unreliable. We ask:
+DrugAge is a hand-curated database of lifespan-extending compounds: experts read each paper and record the compound, species, strain, dose, sex and percent change in average and maximum lifespan. Automating such curation assumes that an agent that finds the right passage reports the right value, yet a language model's wrong numbers look as precise as its right ones. We ask:
 
 > On 150 randomly sampled DrugAge entries with open-access source papers, how much lower is an LLM's agreement with the curated database on quantitative lifespan fields than on categorical fields, and does a tool-using agent that navigates the paper itself narrow or widen that gap compared with reading the full text at once?
 
@@ -52,28 +52,26 @@ DrugAge is a hand-curated database of lifespan-extending compounds: experts read
 
 **Controls behave as they should.** Given the wrong paper, agreement was 0% on every field. With every number masked, 1 of 4,390 rows gave a lifespan number. When the gold number was edited in the paper, the original value never reappeared (0/9), and the edited value appeared in 8 of 8 completed FT and 7 of 8 NAV runs.
 
-**Passing the evidence check is not the same as being right.** About a third of first submissions were sent back, and most fixed rows passed by changing the quote, not the number (FT 83 of 121, NAV 120 of 157). Wrong numbers were close (median error 2–3 points) and half or more stated no uncertainty. The agents almost always ran code when a value had to be computed (FT 38 of 39, NAV 36 of 39), and moving each check threshold one step changed at most 14 returned rows per condition.
+**Passing the evidence check is not the same as being right.** About a third of first submissions were sent back, and most fixed rows passed by changing the quote, not the number (FT 83 of 121, NAV 120 of 157). Wrong numbers were close (median error 2–3 points), and half or more stated no uncertainty.
 
-**Why the numbers disagree.** Two annotators independently labelled the 99 cells where the agent's number disagreed with DrugAge (44 distinct cells): error category, whose error it is, the first failing step, and whether the paper supports the agent's number. They agreed on 70 of 99 categories (κ 0.64) and 67 of 99 fault assignments (κ 0.56), then settled the rest by discussion. Only 4 were the agent's error (FT0 0, FT 1, NAV 3; three at reporting, such as averaging five replicates into a value the paper never states). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25 (name matching, rounding, unparsed dose units, the main-answer rule); the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated in our input. The paper supported 66 of the 67 agent numbers. Excluding the 8 cells whose DrugAge value neither annotator could find raises numeric agreement by about 2 points. In an audit of 20 cells scored correct, both annotators confirmed all 20 (19/20 before discussion).
+**Why the numbers disagree.** Two annotators independently labelled the 99 cells where the agent's number disagreed with DrugAge (44 distinct cells), agreeing on 70 categories (κ 0.64) and 67 fault assignments (κ 0.56) before discussion. Only 4 were the agent's error (FT0 0, FT 1, NAV 3; three at reporting, such as averaging five replicates into a value the paper never states). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25 (name matching, rounding, unparsed dose units, the main-answer rule); the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated in our input. The paper supported 66 of the 67 agent numbers. Excluding the 8 cells whose DrugAge value neither annotator could find raises numeric agreement by about 2 points. In an audit of 20 cells scored correct, both annotators confirmed all 20 (19/20 before discussion).
 
 <!-- 报告不放图（新评分表不要求图，两页含图表）；field_accuracy_sample.png（scripts/plot_fields.py）和 accuracy_cost_sample.png 用在 slides 里 -->
 
 <!-- 局限：来源 PROJECT_LOG 9y、9zc、9zi；标注数字来自 annotation/annotation_stats.md -->
 
-**Limitations.** We measure agreement with DrugAge, not correctness, and the counts above show how much of the gap comes from the database and our scoring rules. Some numbers were never in the input: missing or truncated supplements, tables garbled in PDF conversion, values only in figures. The evidence check ignores sign, reads only the first dose number and cannot detect omissions. NAV's search is literal, so the result covers only this lightweight navigation. The Python tool was not isolated; none of its 527 calls touched the repository, the gold data or the network, so no access was observed, though it was possible. Each condition ran once with one model.
+**Limitations.** We measure agreement with DrugAge, not correctness. Some numbers were never in the input (missing or truncated supplements, tables garbled in PDF conversion, values only in figures). The evidence check ignores sign and cannot detect omissions. The Python tool was not isolated, though none of its 527 calls touched the repository, the gold data or the network. Each condition ran once with one model.
 
 ## Significance
 
 <!-- [TBD: 定稿时根据标注结果改写] -->
 
-For automated curation, the field that matters most is the one an agent gets wrong most often, and its errors are small and rarely flagged, so they would pass unnoticed into a database. Tools and navigation did not change that; the binding constraints were time and an evidence check that can be satisfied by changing the quote. Yet where the agent disagreed with DrugAge, the database's own recording explained 42 of 99 cells and the agent 4, which matters for anyone using DrugAge as ground truth. Every run, rule and label is in the repository, and the frozen rules can be checked against the commit history.
+For automated curation, the field that matters most is the one an agent gets wrong most often, with small, unflagged errors that would pass into a database unnoticed. Tools and navigation did not change that; the binding constraints were time and an evidence check that changing the quote can satisfy. Yet where the agent disagreed with DrugAge, the database's own recording explained 42 of 99 cells and the agent 4, which matters for anyone using DrugAge as ground truth.
 
 ## Next steps
 
 <!-- Yuemeng 起草；来源 PROJECT_LOG 9zc、局限 -->
 
-- Run Python in a real sandbox and let the agent resubmit only the rows that failed.
-- Give the agent the survival-curve figures, where many numbers exist only.
-- Repeat runs to measure run-to-run variation.
-- Go beyond the open-access subset, which is newer and more nematode-heavy than DrugAge (median year 2016 vs 2013; *C. elegans* 58% vs 46%) and lacks supplements cited by about 15 of 97 papers: fetch publisher supplements and test other curated databases.
-- Replace the heuristic check with one that matches each row to its experiment and checks sign and full dose.
+- Sandbox the Python tool, and replace the heuristic check with one that matches each row to its experiment and checks sign and full dose.
+- Give the agent the survival-curve figures and a search richer than literal matching, and repeat runs to measure run-to-run variation.
+- Go beyond the open-access subset, which is newer and more nematode-heavy than DrugAge (*C. elegans* 58% vs 46%) and lacks supplements for about 15 of 97 papers.

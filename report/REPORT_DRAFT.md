@@ -19,7 +19,7 @@ Lijuan Tang, Yuemeng Zheng
 
 **Lijuan Tang**: research question and design; data pipeline; the single-call pipeline and the tool-using agent; all dev and test runs; scoring rules, baselines, controls and probes; the annotation guide and web bench; annotation; report and slides.
 
-**Yuemeng Zheng**: review of the design and the agent code (32-point check; found the dev truncation, the asymmetric time budgets and the unsandboxed Python tool); clean-checkout reproduction fixes; run behaviour and cost analysis, first-submission sensitivity analysis, checker-threshold sensitivity and the accuracy–cost figure; [TBD: annotation, report sections, slides].
+**Yuemeng Zheng**: design and code review (found the dev truncation, the asymmetric time budgets and the unsandboxed Python tool); clean-checkout reproduction fixes; run-behaviour, cost and sensitivity analyses and the accuracy–cost figure; annotation, including the rules adopted as guide 9b.10–16 and the scorer and DrugAge issues found while labeling; report and slides.
 
 Both authors used Claude Code as a working assistant; details are in the README.
 

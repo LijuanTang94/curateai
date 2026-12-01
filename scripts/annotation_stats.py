@@ -53,21 +53,16 @@ def table(title, counter, col, total=None, out=None):
         out.append("| %s | %d | %.0f%% |" % (zh_en(col, k), v, 100 * v / total))
 
 
-def gwet_ac1(a, b):
-    """Gwet's AC1: chance agreement from the pooled category shares, stable when one category dominates."""
-    n, cats = len(a), sorted(set(a) | set(b))
-    if n == 0 or len(cats) < 2:
-        return 1.0 if n else None
-    po = sum(x == y for x, y in zip(a, b)) / n
-    pi = [(a.count(c) + b.count(c)) / (2 * n) for c in cats]
-    pe = sum(p * (1 - p) for p in pi) / (len(cats) - 1)
-    return (po - pe) / (1 - pe)
+def dominated(a, b, share=0.9):
+    """True when one category holds >= share of both annotators' ratings and they disagree somewhere: kappa is then uninformative."""
+    pooled = a + b
+    return bool(pooled) and a != b and max(pooled.count(c) for c in set(pooled)) / len(pooled) >= share
 
 
 def agreement(a, b, out):
     ids = [i for i in a if i in b]
-    out.append("\n## Agreement (before discussion, n = %d)\n\n| field | n | agree | kappa | AC1 |\n|---|---|---|---|---|"
-               % len(ids))
+    out.append("\n## Agreement (before discussion, n = %d)\n\n| field | n | agree | kappa |\n|---|---|---|---|" % len(ids))
+    note = False
     for c in COLS:
         use = ids
         if c == "stage":
@@ -75,12 +70,17 @@ def agreement(a, b, out):
         elif c == "evidence":
             use = [i for i in ids if A.EVIDENCE_NA not in (a[i][c], b[i][c])]
         x, y = [a[i][c] for i in use], [b[i][c] for i in use]
-        k, g = A.cohen_kappa(x, y), gwet_ac1(x, y)
-        out.append("| %s%s | %d | %d | %s | %s |" % (c, " (both fault = agent)" if c == "stage" else
-                                                   " (rows with an agent number)" if c == "evidence" else "",
-                                                   len(use), sum(p == q for p, q in zip(x, y)),
-                                                   "%.2f" % k if k is not None else "-",
-                                                   "%.2f" % g if g is not None else "-"))
+        k = A.cohen_kappa(x, y)
+        if dominated(x, y):
+            ks, note = "-¹", True
+        else:
+            ks = "%.2f" % k if k is not None else "-"
+        out.append("| %s%s | %d | %d | %s |" % (c, " (both fault = agent)" if c == "stage" else
+                                               " (rows with an agent number)" if c == "evidence" else "",
+                                               len(use), sum(p == q for p, q in zip(x, y)), ks))
+    if note:
+        out.append("\n¹ One category holds at least 90% of the ratings, so kappa is uninformative; "
+                   "only percent agreement is reported.")
 
 
 def numeric99(L, M, out):

@@ -600,17 +600,18 @@ Yuemeng 练习中的新发现（已核对的标了）：
 
 两人在标注台上各自标完 99 行，导出在 `annotation/labels/test_numeric99_{lijuan,yuemeng}.json`，逐行分歧表在 `annotation/test_numeric99_agreement.md`。讨论之前的独立标注一致性：
 
-| 字段 | 一致 | κ | AC1 |
-|---|---|---|---|
-| category | 70/99 | 0.64 | 0.67 |
-| fault | 67/99 | 0.56 | 0.62 |
-| stage（只算两人都选 fault = agent 的行） | 3/3 | 1.00 | 1.00 |
-| evidence（只算 agent 给了数的行） | 66/67 | 0.00 | 0.98 |
-| gold_verifiable | 83/99 | 0.70 | 0.78 |
-| 【缺附件】标记 | 99/99 | 各 11 行 | |
+| 字段 | 一致 | κ |
+|---|---|---|
+| category | 70/99 | 0.64 |
+| fault | 67/99 | 0.56 |
+| stage（只算两人都选 fault = agent 的行） | 3/3 | 1.00 |
+| evidence（只算 agent 给了数的行） | 66/67 | —¹ |
+| gold_verifiable | 83/99 | 0.70 |
+| 【缺附件】标记 | 99/99 | 各 11 行 |
 
-stage 和 evidence 按指南的算法（`annotate.kappa` 同此）：stage 只在两人都判 agent 的行上算，evidence 去掉预填「不适用」的行。evidence 的 κ 为 0 是因为两人几乎全选「原文支持」，唯一分歧（第 9 行）就让 κ 掉到 0，报告用一致率 66/67。（11-30 改正：之前在全部 99 行上算成 96/99、98/99。）
-AC1 是 Gwet's AC1（`scripts/annotation_stats.py`），按两人合并的类别比例估计偶然一致，某一类占绝大多数时仍稳定；五个字段都报。evidence 的 κ 为 0、AC1 为 0.98，报告引用 AC1 时要写明指标名，并说明 κ 在这种分布下没有意义。
+stage 和 evidence 按指南的算法（`annotate.kappa` 同此）：stage 只在两人都判 agent 的行上算，evidence 去掉预填「不适用」的行。（11-30 改正：之前在全部 99 行上算成 96/99、98/99。）
+
+¹ 67 行里两人有 66 行都选「原文支持」，几乎全落在同一类，κ 在这种分布下没有意义，只报一致率。脚本 `scripts/annotation_stats.py` 的规则：某一类占两人全部选择的 90% 以上、且有分歧时，κ 写「—」。
 
 43 行至少一个字段不同，集中在几类判法上（讨论后定统一口径，再得最终标签）：
 1. DrugAge 把几次实验合并成一个数（GYY4137 27–29、茴香霉素 57–59、Naringin 72–73、硒代半胱氨酸 87–92）：Lijuan 2／gold，Yuemeng 12／说不清；Luteolin 30–31（对照未配对）Lijuan 2／能，Yuemeng 1／不能

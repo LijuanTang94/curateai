@@ -56,9 +56,7 @@ DrugAge is a hand-curated database of lifespan-extending compounds: experts read
 
 **Why the numbers disagree.** Two annotators independently labelled the 99 numeric cells where the agent answered but disagreed with DrugAge (44 distinct cells across conditions): error category, whose error it is (agent, database, paper, scoring rule), the first step that failed (locating the passage, reading the value and its condition, computing, or reporting), and whether the paper supports the agent's number. Agreement: κ = [TBD]. <!-- 标注完后在这里报：99 行里有几行备注是【缺附件】（数在开放获取包里没有的补充材料中），单独列出，不算 agent 的错 --> [TBD: main categories with counts; share blamed on the agent vs the database; failing step for agent errors; share of agent numbers the paper supports; result of the 20-cell audit of numbers scored correct; accuracy on entries both annotators could verify in the paper.]
 
-<!-- 图 1：analysis/figures/field_accuracy_sample.png（scripts/plot_fields.py），和表 1 是同一组数，篇幅不够时用图代替表 1。另一个候选是 accuracy_cost_sample.png -->
-
-*Figure 1. Agreement with DrugAge by field and condition on 150 test entries (primary scoring; bars are 95% CIs by paper bootstrap). Dashed lines: regex baseline (0% on strain and maximum lifespan; not shown for compound, which the baseline is given).*
+<!-- 报告不放图（新评分表不要求图，两页含图表）；field_accuracy_sample.png（scripts/plot_fields.py）和 accuracy_cost_sample.png 用在 slides 里 -->
 
 <!-- 局限：来源 PROJECT_LOG 9y、9zc、9zi；[TBD] 等最终标签（annotation_stats.py 的 fault 计数） -->
 

@@ -16,7 +16,7 @@ Lijuan Tang, Yuemeng Zheng
 
 <!-- 和 README 的分工表一致，交之前把"进行中"改掉 -->
 
-**Lijuan Tang**: research question and design (three conditions, controls, analysis plan); data pipeline (sampling, download, preprocessing, reproducible splits); the single-call pipeline and the tool-using agent (MCP paper server, run scripts); all dev and test runs; scoring rules and code, baselines, controls and probes; test scoring and condition comparisons; annotation tool, guide, web annotation bench and tutorial; [TBD: annotation, report sections, slides].
+**Lijuan Tang**: research question and design; data pipeline; the single-call pipeline and the tool-using agent; all dev and test runs; scoring rules, baselines, controls and probes; the annotation guide and web bench; annotation; report and slides.
 
 **Yuemeng Zheng**: review of the design and the agent code (32-point check; found the dev truncation, the asymmetric time budgets and the unsandboxed Python tool); clean-checkout reproduction fixes; run behaviour and cost analysis, first-submission sensitivity analysis, checker-threshold sensitivity and the accuracy–cost figure; [TBD: annotation, report sections, slides].
 

@@ -56,7 +56,9 @@ DrugAge is a hand-curated database of lifespan-extending compounds: experts read
 
 **Passing the evidence check is not the same as being right.** About a third of first submissions were sent back, and most fixed rows passed by changing the quote, not the number (FT 83 of 121, NAV 120 of 157). Wrong numbers were close (median error 2–3 points), and half or more stated no uncertainty.
 
-**Why the numbers disagree.** Two annotators independently labelled the 99 cells where the agent's number disagreed with DrugAge (44 distinct cells), agreeing on 70 categories (κ 0.64) and 67 fault assignments (κ 0.56) before discussion. Only 4 were the agent's error (FT0 0, FT 1, NAV 3; three at reporting, such as averaging five replicates into a value the paper never states). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25 (name matching, rounding, unparsed dose units, the main-answer rule); the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated in our input. The paper supported 66 of the 67 agent numbers. In an audit of 20 cells scored correct, both annotators confirmed all 20 (19/20 before discussion).
+**Why the numbers disagree.** Two annotators independently labelled the 99 cells where the agent's number disagreed with DrugAge, agreeing on 70 categories (κ 0.64) and 67 fault assignments (κ 0.56) before discussion. Only 4 were the agent's error (three at reporting, one at computing). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25; the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated in our input.  In an audit of 20 cells scored correct, both annotators confirmed all 20 (19/20 before discussion).
+
+**Exploratory checks after the frozen scoring shrink the gap but do not remove it.** Loosening the numeric tolerance to 10 points narrows the FT0 gap to −16.9 points (−23.6 to −10.7). Counting as correct the numeric cells the annotators traced to DrugAge or to our scorer narrows it to −15.5 (−22.4 to −9.2); categorical disagreements were not annotated, so this correction is one-sided. About 16 of the 25 points are numbers given wrong or not at all, and about 8 are entries whose experiment the agent did not match.
 
 <!-- 报告不放图（新评分表不要求图，两页含图表）；field_accuracy_sample.png（scripts/plot_fields.py）和 accuracy_cost_sample.png 用在 slides 里 -->
 
@@ -68,12 +70,11 @@ DrugAge is a hand-curated database of lifespan-extending compounds: experts read
 
 <!-- [TBD: 定稿时根据标注结果改写] -->
 
-For automated curation, the field that matters most is the one an agent gets wrong most often, with small, unflagged errors that would pass into a database unnoticed. Tools and navigation did not change that; the binding constraints were time and an evidence check that changing the quote can satisfy. Yet where the agent disagreed with DrugAge, the database's own recording explained 42 of 99 cells and the agent 4, which matters for anyone using DrugAge as ground truth.
+For automated curation, the field that matters most is the one an agent gets wrong most often, with small, unflagged errors that would pass into a database unnoticed. Tools and navigation did not change that; the binding constraints were time and an evidence check that changing the quote can satisfy. Yet where the agent disagreed with DrugAge, the database's own recording explained 42 of 99 cells and the agent 4; correcting for that still leaves numbers about 15 points behind names, which matters for anyone using DrugAge as ground truth.
 
 ## Next steps
 
 <!-- Yuemeng 起草；来源 PROJECT_LOG 9zc、局限 -->
 
 - Sandbox the Python tool, and replace the heuristic check with one that matches each row to its experiment and checks sign and full dose.
-- Give the agent the survival-curve figures and a search richer than literal matching, and repeat runs to measure run-to-run variation.
-- Go beyond the open-access subset, which is newer and more nematode-heavy than DrugAge (*C. elegans* 58% vs 46%) and lacks supplements for about 15 of 97 papers.
+- Give the agent the survival-curve figures and a richer search, repeat runs, and go beyond the open-access subset (more *C. elegans* than DrugAge, 58% vs 46%).

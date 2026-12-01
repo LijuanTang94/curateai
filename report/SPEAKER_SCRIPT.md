@@ -1,6 +1,6 @@
 # Speaker script
 
-For the deck https://claude.ai/artifact/XaSv17XN8RT7oDhjDYEgXu (CurateAI talk v2, 14 slides). Slide targets add up to 9 minutes 45 seconds, about 10 minutes with the hand-over: Lijuan about 5.5 minutes (slides 1–8), Yuemeng about 4.5 minutes (slides 9–14), with one hand-over after slide 8. Every number below is in the report or in `analysis/`; say it as written. Bold words are the ones to stress. If time is short, cut the lines marked *(optional)*.
+For the deck https://claude.ai/artifact/XaSv17XN8RT7oDhjDYEgXu (CurateAI talk v2, 15 slides). Slide targets add up to 10 minutes 35 seconds, about 11 minutes with the hand-over: Lijuan about 5.5 minutes (slides 1–8), Yuemeng about 5 minutes (slides 9–15), with one hand-over after slide 8. Every number below is in the report or in `analysis/`; say it as written. Bold words are the ones to stress. If time is short, cut the lines marked *(optional)*, then slide 7.
 
 The thread through the whole talk is the instructor’s hypothesis: **the model reads names better than numbers.** Blue on the slides is always a name (qualitative), orange is always a number (quantitative).
 
@@ -62,11 +62,15 @@ Did tools help with numbers? Navigating the paper made **no measurable differenc
 
 We then read every disagreement against the paper. Of the **99 quantitative cells** where the agent gave a number that DrugAge disagreed with, **42 trace to how DrugAge recorded the experiment**: replicates averaged without saying so, a sign reversed, a strain mislabelled. 25 trace to our own frozen scoring rules. **Only 4 were the agent’s error.** So the gap is real, but part of it is the database’s, and the model’s real difficulty is finding and computing numbers in tables, as Lijuan showed.
 
-### Slide 13 · Conclusion (45 s)
+### Slide 13 · Every correction shrinks the gap (50 s)
 
-So **the instructor’s hypothesis holds.** Numbers trail names by 22 to 25 points in every condition, every name field beats every lifespan field, and the gap survives every check we ran. Tools did not close it. The refinement is about why: the model struggles to **find and compute numbers that sit in tables and supplements**, its wrong numbers are close and unflagged, and **part of the raw gap is the database’s own recording.** Anyone automating curation should check numbers against the paper, and check the database too.
+After the frozen scoring we ran three exploratory checks, to see how much of the gap is real. Counting **any number within 10 points** as correct shrinks the FT0 gap from 24.9 to **16.9 points**. **Scoring against the papers** instead of DrugAge, where both of us traced a cell to the database or our scorer, shrinks it to **15.5.** Neither removes it, and **no interval comes near zero.** Breaking the gap down, about 16 of the 25 points are numbers the agent got wrong or did not give, and about 8 are entries where it did not match the experiment. *(optional) One caveat: the second correction only touches numeric cells, because we did not annotate categorical disagreements.*
 
-### Slide 14 · Limitations and next steps (40 s)
+### Slide 14 · Conclusion (45 s)
+
+So **the instructor’s hypothesis holds.** Numbers trail names by 22 to 25 points in every condition, every name field beats every lifespan field, and **about 15 points survive every check we ran.** Tools did not close it. The refinement is about why: the model struggles to **find and compute numbers that sit in tables and supplements**, its wrong numbers are close and unflagged, and **part of the raw gap is the database’s own recording.** Anyone automating curation should check numbers against the paper, and check the database too.
+
+### Slide 15 · Limitations and next steps (40 s)
 
 We want to be clear about what we can claim. We measure **agreement with DrugAge, not correctness**, and part of that gap is the database. Some numbers were never in the agent’s input. Each condition ran once, with one model, on open-access papers, which skew towards worms. And the Python tool was not isolated; we checked all 527 of its calls and saw no access to the gold data, so we say **no access was observed**, not that it was impossible. Each limit points to a next step. **Thank you, and we’re happy to take questions.**
 

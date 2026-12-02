@@ -26,7 +26,7 @@ DrugAge is a hand-curated database of lifespan-extending compounds: experts read
 
 ## Accomplishments
 
-**The asymmetry holds; navigating did not help** (Table 1). In every condition, numeric fields (average and maximum lifespan, n = 214) were 22–25 points below categorical fields (compound and species, n = 300): FT0 60% vs 85%, difference −24.9 points (95% paired bootstrap CI −33.0 to −17.4). NAV and FT did not differ (numeric −3.3 points, −11.8 to +4.5).
+**The asymmetry holds; navigating did not help** (Table 1). In every condition, numeric fields (average and maximum lifespan, n = 214) were 22–25 points below categorical fields (compound and species, n = 300): FT0 60% vs 85%, difference −24.9 points (95% paired bootstrap CI −33.0 to −17.4). NAV and FT did not differ (numeric −3.3, −11.8 to +4.5).
 
 **The tool-using agents lost mainly to the time limit, not to reading.** FT0 scored higher than FT (numeric −10.7, −18.8 to −3.8), but FT and NAV timed out on 10 and 11 papers, whose 25 and 28 entries count as not found. On the 84 papers all three finished, numeric agreement was 62%, 60% and 57%. FT0 had no comparable time limit, so this compares whole pipelines, not the Python tool alone.
 
@@ -40,13 +40,13 @@ DrugAge is a hand-curated database of lifespan-extending compounds: experts read
 
 : Agreement with DrugAge on 150 test entries (primary scoring; 95% CI by paper bootstrap).
 
-**Controls behave as they should.** Given the wrong paper, agreement was 0% on every field. With every number masked, 1 of 4,390 rows gave a lifespan number. With the gold number edited in the paper, the original never reappeared (0/9) and the edit did in 15 of 16 completed runs.
+**Controls behave as they should.** Given the wrong paper, agreement was 0% on every field. With every number masked, 1 of 4,390 rows gave a lifespan number. With the paper's gold number edited, the original never reappeared (0/9) and the edit did in 15/16 completed runs.
 
 **Passing the evidence check is not the same as being right.** About a third of first submissions were sent back, and most fixed rows passed by changing the quote, not the number (FT 83 of 121, NAV 120 of 157). Wrong numbers were close (median error 2–3 points), and half or more stated no uncertainty.
 
 **Why the numbers disagree.** Two annotators independently labelled the 99 cells where the agent's number disagreed with DrugAge, agreeing on 70 categories (κ 0.64) and 67 fault assignments (κ 0.56) before discussion. Only 4 were the agent's error (three at reporting, one at computing). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25; the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated in our input. In an audit of 20 cells scored correct, both annotators confirmed all 20 (19/20 before discussion).
 
-**Exploratory checks after the frozen scoring shrink the gap but do not remove it.** For FT0, a 10-point tolerance gives −16.9 (−23.6 to −10.7); counting the numeric cells traced to DrugAge's recording or our scorer, −19.2 (−27.0 to −12.1; −15.5 if any replicate counts, both one-sided); scoring both sides as leniently as the categorical rule, −16.7 (−24.3 to −10.0). The categorical score largely measures finding the experiment (a found entry's species is right by construction); on found entries, numbers were right about 80% of the time.
+**Exploratory checks after the frozen scoring shrink the gap but do not remove it.** For FT0, a 10-point tolerance gives −16.9 (−23.6 to −10.7); counting the numeric cells traced to DrugAge's recording or our scorer, −19.2 (−27.0 to −12.1; −15.5 if any replicate counts, both one-sided); scoring both sides as leniently as the categorical rule, −16.7 (−24.3 to −10.0). The categorical score largely measures finding the experiment (a found entry's species is right by construction); on found entries, numbers were about 80% right. All 33 FT0 misses with output had the experiment listed; 28 failed only matching and 5 lacked input (AI-assisted labels).
 
 **Limitations.** We measure agreement with DrugAge, not correctness. Some numbers were never in the input (missing or truncated supplements, tables garbled in PDF conversion, values only in figures). The evidence check ignores sign and cannot detect omissions. The Python tool was not isolated, though none of its 527 calls touched the repository, the gold data or the network. Each condition ran once with one model.
 

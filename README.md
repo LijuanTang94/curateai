@@ -137,7 +137,7 @@ The tool calls are the record; the agent's own notes are only a hint, and its re
 | Scoring and controls | scoring rules and code (`EVAL_RULES.md`, `evaluate.py`, `metrics.py`), baselines, wrong-paper and masked controls, probes; test scoring and condition comparisons | confirmed the scoring changes D1–D4 (PROJECT_LOG 9x) |
 | Run behaviour and cost (ANALYSIS_PLAN 9.4, 9.5) | reruns to check | completion, timeouts, cost, sent-back rows (`run_stats.py`); first-submission sensitivity; accuracy–cost figure (`plot_tradeoff.py`); evidence-check thresholds (`checker_sensitivity.py`); found the FT0 cost that left out retries |
 | Annotation (ANALYSIS_PLAN 9.1–9.3, 9.7) | annotation tool, guide, web bench and tutorial; independent labelling of all 99 + 20 cells and the discussion | independent labelling of all 99 + 20 cells and the discussion; the rules adopted as guide 9b.10–16; the scorer and DrugAge issues found while labelling (PROJECT_LOG 9zi) |
-| Report, slides, presentation | report; slides 1–6 and 11 | Next steps; slides 7–10 and 12; the README reproduction steps |
+| Report, slides, presentation | report; slides; presents slides 1–8 | Next steps; slides; presents slides 9–15; the README reproduction steps |
 
 ## Use of AI tools
 

@@ -189,6 +189,23 @@ def _clip(s, n):
     return s if len(s) <= n else s[:n] + "…"
 
 
+def ft0_reference():
+    """FT0's paper-side answer per sample_row, from both annotators' exports, which must agree."""
+    import json
+    by = {}
+    for w in ANNOTATORS:
+        path = os.path.join(ANN, "labels", "entry_ft0_%s.json" % w)
+        by[w] = {d["id"].split("-", 1)[1]: d.get("data", d) for d in json.load(open(path, encoding="utf-8"))}
+    a, b = (by[w] for w in ANNOTATORS)
+    keys = ["paper_has", "cause", "sub"]
+    diff = [k for k in a if [a[k].get(x) for x in keys] != [b.get(k, {}).get(x) for x in keys]
+            or (a[k].get("a") or {}).get("q2") != (b.get(k, {}).get("a") or {}).get("q2")]
+    if diff:
+        sys.exit("FT0 labels differ between annotators on %s; settle them before building FT/NAV" % diff)
+    return {k: {"paper_has": v["paper_has"], "cause": v["cause"], "sub": v["sub"], "note": v.get("note", ""),
+                "q2": (v.get("a") or {}).get("q2", ""), "q6": (v.get("a") or {}).get("q6", "")} for k, v in a.items()}
+
+
 def write_web(cond):
     """annotation/web/entry_<cond>.json for the guided page (annotation/web/entry.html)."""
     import json
@@ -199,6 +216,7 @@ def write_web(cond):
     web = os.path.join(ANN, "web")
     num = json.load(open(os.path.join(web, "test_numeric99.json"), encoding="utf-8"))
     final = {r["id"]: r for r in json.load(open(os.path.join(ANN, "labels", "test_numeric99_final.json"), encoding="utf-8"))}
+    ft0 = ft0_reference() if cond != "FT0" else {}
     out = []
     for r in rows_to_label(cond):
         i = int(r["sample_row"])
@@ -227,7 +245,8 @@ def write_web(cond):
         out.append({k: r[k] for k in ["id", "sample_row", "pmid", "pmcid", "paper_link", "local_files", "agent_output",
                                       "compound", "species", "strain", "dosage", "sex", "compound_rows",
                                       "species_ok", "dosage_ok", "sex_ok", "failed_on"]}
-                   | {"agent": agent, "siblings": sibs, "numeric99": refs})
+                   | {"agent": agent, "siblings": sibs, "numeric99": refs}
+                   | ({"ft0": ft0.get(r["sample_row"], {"found": True})} if cond != "FT0" else {}))
     order = {"dosage": 0, "sex": 1, "compound": 2}
     out.sort(key=lambda x: (order.get(x["failed_on"], 3), int(x["sample_row"])))
     path = os.path.join(web, "entry_%s.json" % cond.lower())

@@ -106,7 +106,7 @@ textarea { width: 100%; min-height: 80px; border: 1px solid var(--line); border-
 </head>
 <body>
 <header class="top">
-  <p class="brand">CurateAI 条目标注<small id="who"></small></p>
+  <p class="brand">CurateAI 条目标注 <span id="cond"></span><small id="who"></small></p>
   <div class="progress"><div class="bar"><i id="barFill"></i></div><span class="count" id="count">—</span></div>
   <span class="status" id="status">正在连接存储…</span>
   <a href="index.html" style="font-size:13px">回数值标注台</a>
@@ -133,7 +133,9 @@ textarea { width: 100%; min-height: 80px; border: 1px solid var(--line); border-
   const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 
-  const SET = "entry_ft0";
+  const COND = (() => { try { const c = (new URLSearchParams(location.search).get("cond") || "").toUpperCase(); return ["FT", "NAV"].includes(c) ? c : "FT0"; } catch (e) { return "FT0"; } })();
+  const SET = "entry_" + COND.toLowerCase();
+  const CUR_KEY = "ca-entry-cur" + (COND === "FT0" ? "" : "-" + COND);
   const S = { data: null, rows: [], byId: {}, labels: {}, cur: null, coll: null, canWrite: false, noteTimer: null };
 
   const Q2 = [
@@ -319,7 +321,7 @@ textarea { width: 100%; min-height: 80px; border: 1px solid var(--line); border-
     const box = el("section", { class: "box" }, el("h2", { text: "同一篇论文的已知信息" }));
     if (r.siblings.length) {
       box.append(el("h3", { text: "同一篇在 DrugAge 里的其他条目" }));
-      const t = el("table", { class: "tbl" }, el("tr", {}, ["行", "化合物", "剂量", "性别", "品系", "FT0 找到了吗"].map(h => el("th", { text: h }))));
+      const t = el("table", { class: "tbl" }, el("tr", {}, ["行", "化合物", "剂量", "性别", "品系", COND + " 找到了吗"].map(h => el("th", { text: h }))));
       for (const s of r.siblings) t.append(el("tr", {}, [s.row, s.compound, s.dosage, s.sex, s.strain || "—", s.found ? "找到了" : "没找到"].map(v => el("td", { text: String(v) }))));
       box.append(el("div", { class: "scroll" }, t));
     }
@@ -334,6 +336,27 @@ textarea { width: 100%; min-height: 80px; border: 1px solid var(--line); border-
     return box;
   }
 
+  function ft0Box(r) {
+    const f = r.ft0;
+    const box = el("section", { class: "box" }, el("h2", { text: "FT0 的结论（原文和数据库一侧，两人一致）" }));
+    if (f.found) {
+      box.append(el("p", { style: "margin:0", text: "FT0 找到了这个条目，所以原文里有这个实验。第 1 问按数据库条件和原文是否一致选 A 或 B，再看 " + COND + " 的 agent 列没列。" }));
+      return box;
+    }
+    box.append(el("div", {}, "paper_has：", el("b", { text: f.paper_has }), "　cause：", el("b", { text: f.cause }), "　sub：", el("b", { text: f.sub || "—" })));
+    box.append(el("p", { class: "muted", style: "margin:6px 0;font-size:13px", text: "FT0 备注：" + (f.note || "（空）") }));
+    box.append(el("p", { class: "muted", style: "margin:0 0 6px;font-size:13px", text: "原文和数据库一侧和 FT0 相同，第 1 问可以直接照 FT0 填，然后只判断 " + COND + " 的 agent。备注写“原文一侧同 FT0-" + r.sample_row + "”，再写这个条件下 agent 的情况。" }));
+    const l = lab(r.id), a = l.a || {};
+    const same = a.q2 === f.q2 && (f.q2 !== "C" || a.q6 === f.q6);
+    box.append(el("button", { type: "button", class: "btn", disabled: same ? true : null, onclick: () => {
+      const cur = Object.assign({ a: {} }, S.labels[r.id]);
+      cur.a = Object.assign({}, cur.a, { q2: f.q2 });
+      if (f.q2 === "C") cur.a.q6 = f.q6; else delete cur.a.q6;
+      S.labels[r.id] = cur; save(r.id); render();
+    } }, same ? "第 1 问已照 FT0 填好" : "第 1 问照 FT0 填"));
+    return box;
+  }
+
   function agentBox(r) {
     const head = ["化合物", "物种", "品系", "剂量", "性别", "条件", "平均寿命", "最大寿命", "证据（节选）"];
     const mk = rows => {
@@ -343,7 +366,7 @@ textarea { width: 100%; min-height: 80px; border: 1px solid var(--line); border-
       return el("div", { class: "scroll" }, t);
     };
     const hit = r.agent.filter(a => a.match), rest = r.agent.filter(a => !a.match);
-    const box = el("section", { class: "box" }, el("h2", { text: "agent 在 FT0 交的行（共 " + r.agent.length + " 行）" }));
+    const box = el("section", { class: "box" }, el("h2", { text: "agent 在 " + COND + " 交的行（共 " + r.agent.length + " 行）" }));
     if (hit.length) { box.append(el("p", { class: "muted", style: "margin:0 0 6px;font-size:13px", text: "高亮的 " + hit.length + " 行化合物名和数据库对上了。" })); box.append(mk(hit)); }
     else box.append(el("p", { class: "muted", style: "margin:0 0 6px;font-size:13px", text: "没有一行化合物名对上，下面是全部输出。" }));
     if (rest.length) {
@@ -456,13 +479,14 @@ textarea { width: 100%; min-height: 80px; border: 1px solid var(--line); border-
           el("li", { text: "按顺序回答问题，每答一题才出下一题。cause、sub 和备注开头的标记会按 ENTRY_GUIDE 自动填好。" }),
           el("li", { text: "答案不合适时，在“手动改结果”里直接选。" }),
           el("li", { text: "每次点选都自动保存，只存在你名下，对方看不到。标完之前不要和对方讨论。" }),
+          COND !== "FT0" ? el("li", { text: "这是 " + COND + "：原文和数据库一侧沿用 FT0 两人一致的结论（每行的“FT0 的结论”框），点“第 1 问照 FT0 填”，再只判断这个条件下 agent 列没列、写得对不对。" }) : null,
           el("li", { text: "建议顺序：先标卡在剂量、性别的行（看高亮行就能判断），最后标化合物名没对上的行。" }))));
     }
-    card.append(entryBox(r), agentBox(r), contextBox(r), wizardBox(r), resultBox(r), navBox(r));
+    card.append(entryBox(r), r.ft0 ? ft0Box(r) : null, agentBox(r), contextBox(r), wizardBox(r), resultBox(r), navBox(r));
   }
 
   function render() { renderProgress(); renderRail(); renderCard(); }
-  function go(id) { S.cur = id; lsSet("ca-entry-cur", id); render(); window.scrollTo({ top: 0 }); }
+  function go(id) { S.cur = id; lsSet(CUR_KEY, id); render(); window.scrollTo({ top: 0 }); }
 
   async function connect() {
     if (!window.claude || !window.claude.use) { setStatus("这个页面要在 claude.ai 里打开才能保存（现在只能浏览）", true); return; }
@@ -492,8 +516,10 @@ textarea { width: 100%; min-height: 80px; border: 1px solid var(--line); border-
   async function init() {
     try { S.data = await (await fetch(SET + ".json")).json(); }
     catch (e) { $("card").replaceChildren(el("div", { class: "empty", text: "表格文件读不出来，刷新页面再试" })); return; }
+    $("cond").textContent = "· " + COND;
+    document.title = "CurateAI 条目标注 · " + COND;
     S.rows = S.data.rows; S.byId = Object.fromEntries(S.rows.map(r => [r.id, r]));
-    const saved = lsGet("ca-entry-cur");
+    const saved = lsGet(CUR_KEY);
     S.cur = S.byId[saved] ? saved : S.rows[0].id;
     render();
     connect();

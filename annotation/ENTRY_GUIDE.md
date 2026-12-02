@@ -23,7 +23,13 @@
 | `failed_on` | 程序按 物种 → 剂量 → 性别 的顺序对齐，在哪一步一行都不剩；`compound` = 化合物名就没对上；`no output` = 没交 |
 | `agent_rows` | 对上化合物的那些行的 剂量 \| 性别 \| 品系，先看这一列 |
 
-- `failed_on` 只是线索，不是答案。按 2026-12-01 的运行结果，**没有条目卡在物种上**；三个条件都卡在化合物名、剂量或性别。只有一个条目剂量和性别同时对不上（Procyanidin C1），见第 3 节的优先级。
+- `failed_on` 只是线索，不是答案。按 2026-12-01 的运行结果，**没有条目卡在物种上**；三个条件都卡在化合物名、剂量或性别。
+- **`failed_on` 只显示第一处对不上的地方**：程序先比化合物名，名字对不上就停了，后面的物种、剂量、性别都不比。所以 `failed_on` = `compound` 的行，后面可能还有别的字段对不上，要自己逐项看。FT0 里两项同时对不上的有 3 个条目：
+  - Procyanidin C1（FT0-124）：剂量和性别
+  - Torin 1（FT0-126）：名称（"Torin 1" 对 "Torin1"）和性别（Unknown 对 Female）
+  - L2-Cmu（FT0-138）：名称（括号里的说明不同）和剂量（"20 ppm/weekly i.p. injection" 对 "20 mg/kg"）
+
+  两项原因不同时，按第 3 节的优先级取一个。
 - **先标 FT0**：FT0 没找到的 36 个条目，FT 和 NAV 也都没找到。所以先标 FT0 的 33 行（另 3 行是超时），原文和数据库那一侧就基本做完了。
 - **再标 FT 和 NAV**：同一条目在三个条件里的原文事实、数据库事实是一样的，备注里引用 FT0 那一行就行，只判断 agent 那一侧。FT 和 NAV 另外多出 30 个 FT0 找到了的条目，原文一侧也已经由 FT0 的找到确认，同样只补 agent 一侧。
 - 两人**各自独立**标 FT0 的 33 行，先算一致性，再标 FT 和 NAV。
@@ -74,7 +80,7 @@
 
 **3 agent 写错了条件**：列了这个实验，但剂量、性别、品系写得和原文不一样，或者原文写了剂量、它写 not reported。
 - `sub`：剂量 ／ 性别 ／ 品系 ／ 写了 not reported
-- 例（待核）：Potassium chloride 250 mM（PMC4789167），FT0 剂量写成"osmotic equivalent to …"，没写具体浓度
+- FT0 的 33 行里两人都没有标第 3 类，还没有例子。（草稿里原来拿氯化钾当例子，核对后挪到了第 6 类"缺附件"：原文正文没写 KCl 浓度，agent 写"未给出具体浓度"是对的。）
 
 **4 数据库条件问题**：数据库记的剂量、性别、品系和原文不一致，agent 是按原文写的；或者原文里根本没有数据库记的这个实验。
 - `sub`：剂量 ／ 性别 ／ 品系 ／ 原文找不到
@@ -82,15 +88,22 @@
 
 **5 对齐规则问题**：两边都对，只是写法不同，程序没认出来。
 - `sub`：
-  - **名称**：Torin 1 对 "Torin1"；INT-767d 对 "INT-767 (I767d …)"；N-acetyl-L-cysteine 对 "N-acetylcysteine (NAC)"（待核）
-  - **剂量写法 ／ 单位换算**：DrugAge 把 g/kg 饲料记成 ppm，mg/kg 体重记成 "ppm bodyweight"。例：100000 ppm 对 "100,000 ppm"（千分位逗号），20000 ppm 对 "2% (w/w)"，10000 ppm 对 "10 g kg−1 in diet"，40 ppm bodyweight 对 "40 mg kg−1"。agent 写成"目标 4000 ppm（实测 46%）"这种带说明的格式，数字和单位都对的话也算这一类
+  - **名称**：Torin 1 对 "Torin1"；INT-767d 对 "INT-767 (I767d …)"；N-acetyl-L-cysteine 对 "N-acetylcysteine (NAC)"；Phosphatidylinositol ether lipid analogue 6 对 "PIA6 (phosphatidylinositol analog 6)"
+  - **剂量写法**：数字和单位都一样，只差格式。例：100000 ppm food 对 "100,000 ppm"（千分位逗号，丁二醇 FT0-134）；agent 写成"目标 4000 ppm（实测 46%）"这种带说明的格式
+  - **单位换算**：单位不同，要换算才相等。DrugAge 把 g/kg 饲料或饲料百分比记成 ppm，把 mg/kg 体重记成 "ppm bodyweight"。例：10000 ppm 对 "10 g kg−1 in diet"（D-氨基葡萄糖 FT0-85）；20000 ppm food 对 "2% (w/w)"（α-酮戊二酸 FT0-110）；3500 ppm food 对 "3.5g NDGA/kg diet"（FT0-147）；1000 ppm/day bodyweight 对 "1000 mg/kg BW/day"（牛磺酸 FT0-44）；40 ppm bodyweight 对 "40 mg kg−1"（X203 FT0-139）
+  - 一行里两种都有（比如既要换算单位，又多写了给药方式），选**单位换算**
   - **性别**：数据库写 Unknown，agent 按原文写了 Female 或 Male，包括物种只有雌性的情况（轮虫 *Brachionus*，PMC5065615；水蚤 *Daphnia*，PMC4103430）。数据库 Pooled 对 agent Mixed 也算这一类
 - 检验：用一个通用的改法（同义名表、单位换算、Unknown 不限制性别）就能对上，才选 5。要改的是"怎么理解实验"，就不选 5
 
 **6 输入问题**：答案在附件里，但附件没下载到、被截断或者表格错位，agent 看不到；或者只在图片里（图例、坐标轴），图注文字里没有。
 - `sub`：缺附件 ／ 截断 ／ 错位 ／ 只在图里
-- "只在图里"对应数值标注的"4 答案只在图上"。例：Colanic acid 果蝇（PMC5635830），35 µg/mL 只在图 5I 的图例里，图注只写 "at different concentrations"，Table S7 也没标浓度
-- 例（待核）：大规模筛选那篇（PMC3955372）的 4-phenyl-3-furoxancarbonitrile 88 µM、Chlorprothixene 13 µM，agent 写"optimal concentration, not reported"，具体浓度可能只在被截断的补充表 S2 里（同数值标注第 44 行长春西汀）
+- **缺附件**有两种来源，备注里写清是哪一种（写局限时分开报）：
+  - PMC 开放获取库里本来就没有附件。例：氯化钾（PMC4789167，FT0-81）。这篇是作者手稿版，PMC 网页上有 5 个附件，但开放获取库里只有正文。正文只说 KCl 和 NaCl"渗透压相当"，图 1B 写的是"+500 mOsm"，250 mM 写在 Supplemental Table 1 里（Experiment 2 和 13，Lijuan 12-02 核对）
+  - 库里有附件，但 `fetch_data.py` 只下 pdf/xlsx/xls/docx/doc/csv，zip 包被跳过了。例：利福平那篇（PMC4406675）的附件 `acel0014-0463-sd1.zip`
+- **截断**：例：大规模筛选那篇（PMC3955372）的 4-phenyl-3-furoxancarbonitrile 88 µM（FT0-20）、Chlorprothixene 13 µM（FT0-28）。agent 写"optimal concentration, not reported"，具体浓度在补充表 S2（PDF 第 43、38 页），而输入在补充表 S1 之后就被截断了（同数值标注第 44 行长春西汀）
+- **只在图里**：对应数值标注的"4 答案只在图上"。例：
+  - Colanic acid 果蝇（PMC5635830，FT0-69）：35 µg/mL 只在图 5I 的图例里，图注只写 "at different concentrations"，Table S7 也没标浓度
+  - 利福平 1 µM（PMC4406675，FT0-80）：只在图 2A 的横轴上。附件 zip 里 6 个文件都查过，没有 1 µM
 
 **7 说不清**：备注写清楚卡在哪。
 
@@ -116,3 +129,6 @@
 5. 原文根本没有这个实验、agent 也没列 → **4**，`sub` 填"原文找不到"
 6. 几项原因不同时按 **3 > 4 > 5** 取一个，其余写备注
 7. 条件只在图片里（图例、坐标轴），正文、图注文字和附件都没有 → **6**，`sub` 填"只在图里"，对应数值标注的"4 答案只在图上"（12-01 标 Colanic acid 果蝇条目时定）
+8. 氯化钾（FT0-81）：图上写的是 500 mOsm，250 mM 在不在开放获取库里的附件里 → **6**，`sub` 填"缺附件"（12-02 FT0 一致性讨论时定）
+9. `failed_on` 只显示第一处对不上的字段；化合物名对不上时程序就停了，后面的字段要自己逐项看（12-02 定，见第 1 节）
+10. "剂量写法"和"单位换算"分开：只差格式（逗号、多写说明）算**剂量写法**；单位不同、要换算才相等（mg/kg 对 ppm、% 对 ppm）算**单位换算**；两种都有时选单位换算。按这条，牛磺酸 FT0-44、NDGA FT0-147 是单位换算，丁二醇 FT0-134 是剂量写法（12-02 FT0 一致性讨论时定，见第 4 节第 5 类）

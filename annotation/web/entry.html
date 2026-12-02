@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CurateAI 条目标注</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+/* Guided entry labeling: rail of rows on the left, one row at a time on the right, questions in ENTRY_GUIDE section 3 order. */
+:root {
+  --bg: #f3f5f4; --panel: #ffffff; --ink: #1b2422; --muted: #5f6d69; --line: #d6dedb;
+  --accent: #2d5f8b; --accent-soft: #e2ecf5;
+  --ok: #2f7a4e; --ok-soft: #e0f1e6; --bad: #a8382c; --bad-soft: #f8e2df; --warn: #946200; --warn-soft: #f8edd3;
+  --f-ui: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121817; --panel: #1a2220; --ink: #e2e9e7; --muted: #9aa9a5; --line: #2d3936;
+    --accent: #7fb0dc; --accent-soft: #1f3243;
+    --ok: #7dcf9c; --ok-soft: #1d3527; --bad: #f0978b; --bad-soft: #3f2420; --warn: #e7bb5e; --warn-soft: #3a2f17;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121817; --panel: #1a2220; --ink: #e2e9e7; --muted: #9aa9a5; --line: #2d3936;
+  --accent: #7fb0dc; --accent-soft: #1f3243;
+  --ok: #7dcf9c; --ok-soft: #1d3527; --bad: #f0978b; --bad-soft: #3f2420; --warn: #e7bb5e; --warn-soft: #3a2f17;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-ui); font-size: 15px; line-height: 1.6;
+  padding: 0 max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)); }
+button, select, textarea { font: inherit; color: inherit; }
+button:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+a { color: var(--accent); }
+.mono { font-family: var(--f-mono); font-size: .88em; overflow-wrap: anywhere; }
+.muted { color: var(--muted); }
+.top { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 14px 0 10px; border-bottom: 1px solid var(--line);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.brand { font-weight: 600; font-size: 17px; margin: 0; }
+.brand small { font-weight: 400; color: var(--muted); margin-left: 6px; font-size: 13px; }
+.progress { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 180px; }
+.bar { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--ok); width: 0; }
+.count, .status { font-size: 13px; color: var(--muted); }
+.status.warn { color: var(--warn); }
+.layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 18px; margin-top: 16px; align-items: start; }
+@media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); } .rail { max-height: 220px; } }
+.rail { position: sticky; top: 70px; max-height: calc(100vh - 90px); overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
+.grp-h { font-size: 12px; color: var(--muted); padding: 8px 6px 4px; font-weight: 600; }
+.item { display: flex; gap: 8px; align-items: center; width: 100%; text-align: left; background: none; border: 0; border-radius: 6px; padding: 5px 6px; cursor: pointer; font-size: 13.5px; }
+.item:hover { background: var(--accent-soft); }
+.item.cur { background: var(--accent-soft); font-weight: 600; }
+.item span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: none; border: 1.5px solid var(--muted); }
+.dot.part { background: var(--warn); border-color: var(--warn); }
+.dot.done { background: var(--ok); border-color: var(--ok); }
+.card { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.box { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; min-width: 0; }
+.box h2 { font-size: 15px; margin: 0 0 8px; }
+.box h3 { font-size: 14px; margin: 12px 0 6px; }
+.kv { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 2px 14px; font-size: 14px; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; overflow-wrap: anywhere; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.chip { font-size: 12.5px; padding: 1px 8px; border-radius: 10px; border: 1px solid var(--line); }
+.chip.yes { background: var(--ok-soft); border-color: transparent; } .chip.no { background: var(--bad-soft); border-color: transparent; }
+.clue { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; font-size: 14px; margin-top: 10px; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
+.tbl th, .tbl td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+.tbl th { color: var(--muted); font-weight: 500; }
+.tbl.wide { min-width: 1000px; }
+.tbl.wide td:nth-child(6), .tbl.wide td:nth-child(9) { min-width: 200px; }
+.tbl tr.hit td { background: var(--accent-soft); }
+.scroll { overflow-x: auto; }
+details summary { cursor: pointer; color: var(--accent); font-size: 14px; }
+.q { border-left: 3px solid var(--line); padding: 4px 0 6px 12px; margin: 10px 0; }
+.q.on { border-left-color: var(--accent); }
+.q .t { font-weight: 600; }
+.q .help { font-size: 13px; color: var(--muted); margin: 2px 0 6px; }
+.opts { display: flex; flex-direction: column; gap: 6px; }
+.opt { text-align: left; border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 6px 10px; cursor: pointer; font-size: 14px; }
+.opt:hover { border-color: var(--accent); }
+.opt.sel { border-color: var(--accent); background: var(--accent-soft); font-weight: 500; }
+.opt small { display: block; color: var(--muted); font-weight: 400; font-size: 12.5px; }
+.fields { display: grid; gap: 10px; }
+.field-h { font-size: 13.5px; font-weight: 600; }
+.result { background: var(--ok-soft); border-radius: 8px; padding: 10px 12px; }
+.result.part { background: var(--warn-soft); }
+.result b { font-weight: 600; }
+.warnline { color: var(--warn); font-size: 13.5px; margin-top: 6px; }
+textarea { width: 100%; min-height: 80px; border: 1px solid var(--line); border-radius: 8px; padding: 8px; background: var(--panel); }
+.row-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 14px; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+.manual { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 10px; align-items: center; margin-top: 8px; font-size: 14px; }
+.manual select { max-width: 100%; border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; background: var(--panel); }
+.intro { font-size: 14px; }
+.intro ol { margin: 6px 0 0; padding-left: 20px; }
+.empty { color: var(--muted); padding: 20px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <p class="brand">CurateAI 条目标注<small id="who"></small></p>
+  <div class="progress"><div class="bar"><i id="barFill"></i></div><span class="count" id="count">—</span></div>
+  <span class="status" id="status">正在连接存储…</span>
+  <a href="index.html" style="font-size:13px">回数值标注台</a>
+</header>
+
+<div class="layout">
+  <nav class="rail" id="rail" aria-label="要标的行"></nav>
+  <main class="card" id="card"><div class="empty">正在加载…</div></main>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const el = (tag, attrs, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === "class") n.className = v; else if (k === "text") n.textContent = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const c of kids.flat()) if (c != null) n.append(c.nodeType ? c : document.createTextNode(String(c)));
+    return n;
+  };
+  const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+
+  const SET = "entry_ft0";
+  const S = { data: null, rows: [], byId: {}, labels: {}, cur: null, coll: null, canWrite: false, noteTimer: null };
+
+  const Q2 = [
+    { v: "A", t: "找得到，数据库记的条件和原文一致" },
+    { v: "B", t: "找得到对应的实验，但数据库记的剂量、性别或品系和原文不一致", s: "先记下，接着往下问" },
+    { v: "C", t: "只在附件里，而 agent 看不到这个附件", s: "附件没下载到、被截断，或者表格错位" },
+    { v: "D", t: "正文、图注、表格、所有附件都查过，原文里没有这个实验" },
+  ];
+  const Q3 = [
+    { v: "有", t: "有：agent 列了这个实验", s: "按原文认这个实验，不管写法和数据库对不对得上" },
+    { v: "没有", t: "没有：agent 的输出里没有这个实验" },
+  ];
+  const Q6 = [{ v: "缺附件", t: "缺附件：附件没下载到" }, { v: "截断", t: "截断：附件或表格被截断" }, { v: "错位", t: "错位：表格转换后错位" }];
+  // each option: [value, label, cause, sub]; cause 0 = no problem with this field
+  const FIELDS = [
+    { k: "fd", name: "剂量", opts: [
+      ["ok", "三者一致（或这一项不影响）", 0],
+      ["fmt", "两边都对，只是写法不同，程序没认出", 5, "剂量写法", "例：100000 ppm 对 \"100,000 ppm\"；\"目标 4000 ppm（实测…）\""],
+      ["unit", "两边都对，只是单位换算不同", 5, "单位换算", "例：10000 ppm 对 \"10 g kg−1 in diet\"；40 ppm bodyweight 对 \"40 mg kg−1\""],
+      ["db", "数据库和原文不一致，agent 和原文一致", 4, "剂量"],
+      ["ag", "agent 和原文不一致", 3, "剂量"],
+      ["nr", "原文写了剂量，agent 写 not reported", 3, "写了 not reported"],
+    ]},
+    { k: "fs", name: "性别", opts: [
+      ["ok", "三者一致（或这一项不影响）", 0],
+      ["unk", "数据库写 Unknown（或 Pooled），agent 按原文写了具体性别（或 Mixed）", 5, "性别", "包括物种只有雌性的情况"],
+      ["db", "数据库和原文不一致，agent 和原文一致", 4, "性别"],
+      ["ag", "agent 和原文不一致", 3, "性别"],
+    ]},
+    { k: "fst", name: "品系", opts: [
+      ["ok", "三者一致（或这一项不影响）", 0],
+      ["db", "数据库和原文不一致，agent 和原文一致", 4, "品系"],
+      ["ag", "agent 和原文不一致", 3, "品系"],
+    ]},
+    { k: "fc", name: "化合物名", opts: [
+      ["ok", "三者一致", 0],
+      ["name", "是同一个化合物，只是名字写法不同，程序没认出", 5, "名称", "例：Torin 1 对 \"Torin1\"；N-acetyl-L-cysteine 对 \"N-acetylcysteine (NAC)\""],
+      ["other", "别的问题（写进备注）", 7],
+    ]},
+  ];
+  const CAUSE = { 2: "2 agent 漏了", 3: "3 agent 写错了条件", 4: "4 数据库条件问题", 5: "5 对齐规则问题", 6: "6 输入问题", 7: "7 说不清" };
+  const MARK = { 名称: "【名称】", 剂量写法: "【剂量写法】", 单位换算: "【单位换算】", 性别: "【性别 Unknown】" };
+  const marker = (cause, sub) => cause.startsWith("5") ? (MARK[sub] || "") : cause.startsWith("4") ? (sub === "原文找不到" ? "【原文找不到】" : "【数据库条件】")
+    : cause.startsWith("6") ? "【" + sub + "】" : "";
+
+  function derive(a) {
+    const r = { paper_has: "", agent_has: "", cause: "", sub: "", extra: [], warn: [], next: "q2" };
+    if (!a.q2) return r;
+    r.paper_has = { A: "有", B: "有", C: "只在 agent 看不到的地方", D: "没有" }[a.q2];
+    r.next = "q3";
+    if (!a.q3) return r;
+    r.agent_has = a.q3;
+    if (a.q2 === "C") {
+      r.next = "q6";
+      if (!a.q6) return r;
+      r.cause = CAUSE[6]; r.sub = a.q6; r.next = ""; return r;
+    }
+    if (a.q2 === "D") {
+      r.next = "";
+      if (a.q3 === "没有") { r.cause = CAUSE[4]; r.sub = "原文找不到"; }
+      else { r.cause = CAUSE[7]; r.warn.push("原文里找不到这个实验，agent 却列了：在备注里写清楚 agent 列的是哪一行、它从哪里来"); }
+      return r;
+    }
+    if (a.q3 === "没有") { r.cause = CAUSE[2]; r.next = ""; return r; }
+    r.next = "q4";
+    const issues = [];
+    for (const f of FIELDS) {
+      if (!a[f.k]) return r;
+      const o = f.opts.find(x => x[0] === a[f.k]);
+      if (o && o[2]) issues.push({ cause: o[2], sub: o[3] || "", field: f.name, label: o[1] });
+    }
+    r.next = "";
+    if (!issues.length) {
+      r.cause = CAUSE[7];
+      r.warn.push("四项都选了一致，但程序没对上：在备注里写卡在哪");
+    } else {
+      const rank = { 3: 0, 4: 1, 5: 2, 7: 3 };
+      issues.sort((x, y) => rank[x.cause] - rank[y.cause]);
+      const top = issues[0];
+      r.cause = CAUSE[top.cause]; r.sub = top.cause === 7 ? "" : top.sub;
+      r.extra = issues.slice(1).map(x => "另：" + x.field + "，" + x.label + "（" + x.cause + "）");
+    }
+    if (a.q2 === "B" && !issues.some(x => x.cause === 4)) r.warn.push("第 1 问说数据库条件和原文不一致，但逐项比较里没有一项选“数据库和原文不一致”：回头核对一下");
+    if (a.q2 === "A" && issues.some(x => x.cause === 4)) r.warn.push("第 1 问说数据库条件和原文一致，但逐项比较里有一项选了“数据库和原文不一致”：回头核对一下");
+    return r;
+  }
+
+  function lab(id) { return S.labels[id] || { a: {} }; }
+  function result(id) {
+    const l = lab(id);
+    if (l.manual) return { paper_has: l.paper_has || "", agent_has: l.agent_has || "", cause: l.cause || "", sub: l.sub || "", extra: [], warn: [], next: "" };
+    return derive(l.a || {});
+  }
+  function state(id) {
+    const l = S.labels[id];
+    if (!l || (!l.manual && !Object.keys(l.a || {}).length)) return "todo";
+    const r = result(id);
+    return r.cause && r.paper_has && r.agent_has ? "done" : "part";
+  }
+
+  function composeNote(r, text) {
+    const m = r.cause ? marker(r.cause, r.sub) : "";
+    const body = (text || "").trim();
+    const head = m && !body.startsWith(m) ? m : "";
+    return [head + body, ...r.extra].filter(Boolean).join(" ");
+  }
+
+  function save(id) {
+    const l = Object.assign({ a: {} }, S.labels[id]);
+    const r = result(id);
+    const doc = { a: l.a || {}, manual: !!l.manual, text: l.text || "",
+                  paper_has: r.paper_has, agent_has: r.agent_has, cause: r.cause, sub: r.sub, note: composeNote(r, l.text) };
+    S.labels[id] = doc;
+    if (!S.canWrite || !S.coll) { setStatus("没连上存储，这一行没有保存", true); return; }
+    setStatus("正在保存…");
+    S.coll.doc(id).set(doc).then(() => setStatus("已保存 · 只保存在你名下，对方看不到"))
+      .catch(e => setStatus("保存失败（" + (e && e.code) + "），刷新页面再试", true));
+  }
+  function setStatus(t, warn) { $("status").textContent = t; $("status").className = "status" + (warn ? " warn" : ""); }
+
+  function answer(id, key, v) {
+    const l = Object.assign({ a: {} }, S.labels[id]);
+    l.a = Object.assign({}, l.a, { [key]: l.a[key] === v ? "" : v });
+    if (key === "q2") { delete l.a.q6; }
+    S.labels[id] = l;
+    save(id); render();
+  }
+
+  function renderProgress() {
+    const done = S.rows.filter(r => state(r.id) === "done").length;
+    $("count").textContent = done + " / " + S.rows.length + " 行标完";
+    $("barFill").style.width = (S.rows.length ? 100 * done / S.rows.length : 0) + "%";
+  }
+
+  const GROUP = { dosage: "卡在剂量", sex: "卡在性别", compound: "化合物名没对上" };
+  function renderRail() {
+    const rail = $("rail"); rail.replaceChildren();
+    let g = null;
+    for (const r of S.rows) {
+      if (r.failed_on !== g) {
+        g = r.failed_on;
+        const n = S.rows.filter(x => x.failed_on === g).length;
+        rail.append(el("div", { class: "grp-h", text: (GROUP[g] || g) + "（" + n + "）" }));
+      }
+      const st = state(r.id);
+      rail.append(el("button", { class: "item" + (r.id === S.cur ? " cur" : ""), type: "button", "aria-current": r.id === S.cur ? "true" : null, onclick: () => go(r.id) },
+        el("i", { class: "dot " + st, "aria-label": { todo: "没标", part: "标了一部分", done: "标完" }[st] }),
+        el("span", { text: r.compound })));
+    }
+    const cur = rail.querySelector(".item.cur");
+    if (cur) cur.scrollIntoView({ block: "nearest" });
+  }
+
+  function clueText(r) {
+    if (r.failed_on === "dosage") return "程序的线索：agent 有 " + r.compound_rows + " 行化合物名对上了，但没有一行的剂量和数据库对得上。先看下面高亮行的剂量写法，再去原文找数据库记的这个剂量。";
+    if (r.failed_on === "sex") return "程序的线索：化合物、物种、剂量都有行对上了，卡在性别。先看高亮行写的性别，再看原文和数据库各写的是什么。";
+    if (r.failed_on === "compound") return "程序的线索：agent 没有一行的化合物名和数据库对上。先在下面 agent 的全部输出里按原文找这个实验，名字可能写法不同，也可能真的没列。";
+    return "程序的线索：" + r.failed_on;
+  }
+
+  function entryBox(r) {
+    const chips = el("div", { class: "chips" });
+    for (const [k, n] of [["species_ok", "物种"], ["dosage_ok", "剂量"], ["sex_ok", "性别"]]) {
+      if (!r[k]) continue;
+      chips.append(el("span", { class: "chip " + r[k], text: n + (r[k] === "yes" ? "：有行单看这一项对得上" : "：没有一行单看这一项对得上") }));
+    }
+    return el("section", { class: "box" },
+      el("h2", { text: "DrugAge 记的条目（第 " + r.sample_row + " 行）" }),
+      el("dl", { class: "kv" },
+        el("dt", { text: "化合物" }), el("dd", { text: r.compound }),
+        el("dt", { text: "物种" }), el("dd", { text: r.species }),
+        el("dt", { text: "品系" }), el("dd", { text: r.strain || "（没记）" }),
+        el("dt", { text: "剂量" }), el("dd", { text: r.dosage }),
+        el("dt", { text: "性别" }), el("dd", { text: r.sex }),
+        el("dt", { text: "原文" }), el("dd", {}, el("a", { href: r.paper_link, target: "_blank", rel: "noopener", text: "PMC 页面 " + r.pmcid }), "　本地：", el("span", { class: "mono", text: r.local_files })),
+        el("dt", { text: "agent 输出" }), el("dd", { class: "mono", text: r.agent_output })),
+      chips,
+      el("div", { class: "clue", text: clueText(r) }));
+  }
+
+  function contextBox(r) {
+    const box = el("section", { class: "box" }, el("h2", { text: "同一篇论文的已知信息" }));
+    if (r.siblings.length) {
+      box.append(el("h3", { text: "同一篇在 DrugAge 里的其他条目" }));
+      const t = el("table", { class: "tbl" }, el("tr", {}, ["行", "化合物", "剂量", "性别", "品系", "FT0 找到了吗"].map(h => el("th", { text: h }))));
+      for (const s of r.siblings) t.append(el("tr", {}, [s.row, s.compound, s.dosage, s.sex, s.strain || "—", s.found ? "找到了" : "没找到"].map(v => el("td", { text: String(v) }))));
+      box.append(el("div", { class: "scroll" }, t));
+    }
+    if (r.numeric99.length) {
+      box.append(el("h3", { text: "数值标注里同一篇的行（两人讨论后的结论）" }));
+      box.append(el("p", { class: "muted", style: "margin:0 0 6px;font-size:13px", text: "缺附件、数据库记错这类事实已经查过的，备注里写“见 numeric99 第 N 行”，不用重查。" }));
+      const t = el("table", { class: "tbl" }, el("tr", {}, ["第 N 行", "化合物", "字段", "条件", "原因", "谁的错"].map(h => el("th", { text: h }))));
+      for (const x of r.numeric99) t.append(el("tr", {}, [x.n, x.compound, x.field, x.condition, x.category, (x.fault || "").split(" | ")[0]].map(v => el("td", { text: String(v) }))));
+      box.append(el("div", { class: "scroll" }, t));
+    }
+    if (!r.siblings.length && !r.numeric99.length) box.append(el("p", { class: "muted", style: "margin:0", text: "这篇论文只有这一个条目，数值标注里也没有它的行。" }));
+    return box;
+  }
+
+  function agentBox(r) {
+    const head = ["化合物", "物种", "品系", "剂量", "性别", "条件", "平均寿命", "最大寿命", "证据（节选）"];
+    const mk = rows => {
+      const t = el("table", { class: "tbl wide" }, el("tr", {}, head.map(h => el("th", { text: h }))));
+      for (const a of rows) t.append(el("tr", { class: a.match ? "hit" : null },
+        [a.compound, a.species, a.strain, a.dosage, a.sex, a.condition, a.avg, a.max, a.evidence].map(v => el("td", { text: v || "" }))));
+      return el("div", { class: "scroll" }, t);
+    };
+    const hit = r.agent.filter(a => a.match), rest = r.agent.filter(a => !a.match);
+    const box = el("section", { class: "box" }, el("h2", { text: "agent 在 FT0 交的行（共 " + r.agent.length + " 行）" }));
+    if (hit.length) { box.append(el("p", { class: "muted", style: "margin:0 0 6px;font-size:13px", text: "高亮的 " + hit.length + " 行化合物名和数据库对上了。" })); box.append(mk(hit)); }
+    else box.append(el("p", { class: "muted", style: "margin:0 0 6px;font-size:13px", text: "没有一行化合物名对上，下面是全部输出。" }));
+    if (rest.length) {
+      const d = el("details", { open: hit.length ? null : true }, el("summary", { text: (hit.length ? "其余 " : "全部 ") + rest.length + " 行" }), mk(rest));
+      box.append(d);
+    }
+    return box;
+  }
+
+  function optList(id, key, opts, cur) {
+    return el("div", { class: "opts" }, opts.map(o => el("button", { type: "button", class: "opt" + (cur === o.v ? " sel" : ""), "aria-pressed": cur === o.v ? "true" : "false",
+      onclick: () => answer(id, key, o.v) }, o.t, o.s ? el("small", { text: o.s }) : null)));
+  }
+
+  function wizardBox(r) {
+    const l = lab(r.id), a = l.a || {}, res = derive(a);
+    const box = el("section", { class: "box" }, el("h2", { text: "按顺序回答（ENTRY_GUIDE 第 3 节）" }));
+    if (l.manual) box.append(el("p", { class: "warnline", text: "这一行是手动填的，下面的回答不再决定结果。点结果框里的“按回答重新算”可以换回来。" }));
+    box.append(el("div", { class: "q" + (res.next === "q2" ? " on" : "") },
+      el("div", { class: "t", text: "1. 按数据库记的化合物和剂量，原文里找得到这个实验吗？" }),
+      el("div", { class: "help", text: "正文、图注、表格、附件都要看。判“没有”之前全部查过。" }),
+      optList(r.id, "q2", Q2, a.q2)));
+    if (!a.q2) return box;
+    box.append(el("div", { class: "q" + (res.next === "q3" ? " on" : "") },
+      el("div", { class: "t", text: "2. agent 的输出里有没有这个实验的行？" }),
+      el("div", { class: "help", text: "按原文认这个实验，看上面 agent 交的行。名字、剂量写法不同也算“有”。" }),
+      optList(r.id, "q3", Q3, a.q3)));
+    if (!a.q3) return box;
+    if (a.q2 === "C") {
+      box.append(el("div", { class: "q" + (res.next === "q6" ? " on" : "") },
+        el("div", { class: "t", text: "3. agent 为什么看不到？" }),
+        el("div", { class: "help", text: "数值标注里同一篇如果已经定过【缺附件】，这里先考虑同一个原因。" }),
+        optList(r.id, "q6", Q6, a.q6)));
+      return box;
+    }
+    if (a.q2 === "D" || a.q3 === "没有") return box;
+    const q4 = el("div", { class: "q" + (res.next === "q4" ? " on" : "") },
+      el("div", { class: "t", text: "3. 逐项比较：数据库、agent、原文三者" }),
+      el("div", { class: "help", text: "每一项单独判断。几项原因不同时，程序按 3 > 4 > 5 取一个填进 cause，其余自动写进备注。" }));
+    const grid = el("div", { class: "fields" });
+    for (const f of FIELDS) {
+      grid.append(el("div", {}, el("div", { class: "field-h", text: f.name }),
+        optList(r.id, f.k, f.opts.map(o => ({ v: o[0], t: o[1] + (o[2] ? "　→ " + o[2] : ""), s: o[4] })), a[f.k])));
+    }
+    q4.append(grid);
+    box.append(q4);
+    return box;
+  }
+
+  function resultBox(r) {
+    const l = lab(r.id), res = result(r.id);
+    const done = res.cause && res.paper_has && res.agent_has;
+    const rb = el("div", { class: "result" + (done ? "" : " part") });
+    if (!done) rb.append(el("div", { text: "还没答完：结果会随着回答自动填好。" }));
+    rb.append(el("div", {}, "paper_has：", el("b", { text: res.paper_has || "—" }), "　agent_has：", el("b", { text: res.agent_has || "—" })));
+    rb.append(el("div", {}, "cause：", el("b", { text: res.cause || "—" }), "　sub：", el("b", { text: res.sub || "—" })));
+    for (const w of res.warn) rb.append(el("div", { class: "warnline", text: "⚠ " + w }));
+    const m = res.cause ? marker(res.cause, res.sub) : "";
+    const box = el("section", { class: "box" }, el("h2", { text: "结果和备注" }), rb);
+    box.append(el("h3", { text: "备注" }));
+    box.append(el("p", { class: "muted", style: "margin:0 0 6px;font-size:13px",
+      text: "写原文出处（哪张表、哪一段）、数据库记的、agent 写的。" + (m ? "开头会自动加上标记 " + m + "。" : "") + (res.extra.length ? "其余原因会自动接在后面。" : "") }));
+    const ta = el("textarea", { id: "note", "aria-label": "备注" });
+    ta.value = l.text || "";
+    ta.addEventListener("input", () => {
+      const cur = Object.assign({ a: {} }, S.labels[r.id]); cur.text = ta.value; S.labels[r.id] = cur;
+      clearTimeout(S.noteTimer); setStatus("正在输入…");
+      S.noteTimer = setTimeout(() => { save(r.id); $("preview").textContent = "保存的备注：" + (S.labels[r.id].note || "（空）"); }, 700);
+    });
+    box.append(ta, el("div", { id: "preview", class: "muted", style: "font-size:13px;margin-top:4px", text: "保存的备注：" + (composeNote(res, l.text) || "（空）") }));
+    const man = el("details", { open: l.manual ? true : null }, el("summary", { text: "手动改结果（回答覆盖不到的情况）" }));
+    const grid = el("div", { class: "manual" });
+    const opts = S.data.options;
+    const subOpts = [...new Set(Object.values(opts.sub).flat())];
+    for (const [k, list] of [["paper_has", opts.paper_has], ["agent_has", opts.agent_has], ["cause", opts.cause], ["sub", subOpts]]) {
+      const sel = el("select", { "aria-label": k }, el("option", { value: "", text: "—" }), list.map(o => el("option", { value: o, text: o })));
+      sel.value = res[k] || "";
+      sel.addEventListener("change", () => {
+        const cur = Object.assign({ a: {} }, S.labels[r.id]);
+        const base = result(r.id);
+        Object.assign(cur, { manual: true, paper_has: base.paper_has, agent_has: base.agent_has, cause: base.cause, sub: base.sub }, { [k]: sel.value });
+        S.labels[r.id] = cur; save(r.id); render();
+      });
+      grid.append(el("label", { text: k }), sel);
+    }
+    man.append(grid);
+    if (l.manual) man.append(el("button", { type: "button", class: "btn", style: "margin-top:8px", onclick: () => {
+      const cur = Object.assign({ a: {} }, S.labels[r.id]); cur.manual = false; S.labels[r.id] = cur; save(r.id); render(); } }, "按回答重新算"));
+    box.append(man);
+    return box;
+  }
+
+  function navBox(r) {
+    const i = S.rows.findIndex(x => x.id === r.id);
+    return el("div", { class: "row-btns" },
+      el("button", { type: "button", class: "btn", disabled: i === 0 ? true : null, onclick: () => go(S.rows[i - 1].id) }, "← 上一行"),
+      el("button", { type: "button", class: "btn primary", onclick: () => {
+        const n = S.rows.slice(i + 1).concat(S.rows).find(x => state(x.id) !== "done");
+        if (n) go(n.id); } }, "下一个没标完的 →"));
+  }
+
+  function renderCard() {
+    const r = S.byId[S.cur];
+    const card = $("card"); card.replaceChildren();
+    if (!r) { card.append(el("div", { class: "empty", text: "没有要标的行" })); return; }
+    if (S.rows[0].id === r.id && state(r.id) === "todo") {
+      card.append(el("section", { class: "box intro" }, el("h2", { text: "怎么用" }),
+        el("ol", {},
+          el("li", { text: "看 DrugAge 记的条目和程序的线索，再打开原文（PMC 页面或本地文件）。" }),
+          el("li", { text: "按顺序回答问题，每答一题才出下一题。cause、sub 和备注开头的标记会按 ENTRY_GUIDE 自动填好。" }),
+          el("li", { text: "答案不合适时，在“手动改结果”里直接选。" }),
+          el("li", { text: "每次点选都自动保存，只存在你名下，对方看不到。标完之前不要和对方讨论。" }),
+          el("li", { text: "建议顺序：先标卡在剂量、性别的行（看高亮行就能判断），最后标化合物名没对上的行。" }))));
+    }
+    card.append(entryBox(r), agentBox(r), contextBox(r), wizardBox(r), resultBox(r), navBox(r));
+  }
+
+  function render() { renderProgress(); renderRail(); renderCard(); }
+  function go(id) { S.cur = id; lsSet("ca-entry-cur", id); render(); window.scrollTo({ top: 0 }); }
+
+  async function connect() {
+    if (!window.claude || !window.claude.use) { setStatus("这个页面要在 claude.ai 里打开才能保存（现在只能浏览）", true); return; }
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    if (!db || !user) { setStatus("没连上存储：请在 claude.ai 登录后打开（现在只能浏览）", true); return; }
+    const me = await user.me();
+    if (!me.id) { setStatus("拿不到你的账号 id：请登录后再打开", true); return; }
+    $("who").textContent = me.name || "你";
+    S.canWrite = true;
+    S.coll = db.collection("labels/" + me.id + "/" + SET);
+    const markRef = db.doc("labels/" + me.id);  // lets the owner find each annotator's labels for export
+    markRef.get().then(s => { if (!s.exists || s.data().isOwner !== me.isOwner) return markRef.set({ isOwner: me.isOwner }); })
+      .catch(e => { if (e && e.code === "invalid_argument") { S.canWrite = false; setStatus("这个账号没有保存权限：请让 Lijuan 在分享里给你 Contributor 权限", true); } });
+    const timer = setTimeout(() => setStatus("存储暂时没有回应，标注可能还没读出来", true), 10000);
+    S.coll.onSnapshot(snap => {
+      clearTimeout(timer);
+      for (const d of snap.docs) {
+        if (d.id === S.cur && document.activeElement && document.activeElement.id === "note") continue;
+        S.labels[d.id] = Object.assign({ a: {} }, d.data());
+      }
+      if (!snap.metadata || !snap.metadata.fromCache) setStatus("自动保存 · 只保存在你名下，对方看不到");
+      renderProgress(); renderRail();
+      if (!(document.activeElement && document.activeElement.id === "note")) renderCard();
+    }, e => { clearTimeout(timer); setStatus("读取标注出错（" + (e && e.code) + "），刷新页面再试", true); });
+  }
+
+  async function init() {
+    try { S.data = await (await fetch(SET + ".json")).json(); }
+    catch (e) { $("card").replaceChildren(el("div", { class: "empty", text: "表格文件读不出来，刷新页面再试" })); return; }
+    S.rows = S.data.rows; S.byId = Object.fromEntries(S.rows.map(r => [r.id, r]));
+    const saved = lsGet("ca-entry-cur");
+    S.cur = S.byId[saved] ? saved : S.rows[0].id;
+    render();
+    connect();
+  }
+  init();
+})();
+</script>
+</body>
+</html>

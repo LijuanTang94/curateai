@@ -48,7 +48,7 @@ Categorical fields count as correct when the gold value is among the agent rows 
 
 ## 5. Rescored against a corrected gold
 
-The 8 DrugAge cells listed as recording errors in `annotation/corrected_gold.csv` (7 entries) get the value, or for 3 of them the strain and sex, both annotators checked in the paper, and every condition is rescored on those cells. Cells DrugAge left empty become scored cells. Cells where DrugAge averaged replicate experiments are not changed: DrugAge recorded no wrong number there. Experiments DrugAge left out (1 listed as `missing_entry`) are outside the sample and not scored.
+The 8 DrugAge cells listed as recording errors in `annotation/corrected_gold.csv` (7 entries) get the value, or for 4 of them the dose, strain or sex, both annotators checked in the paper, and every condition is rescored on those cells. Cells DrugAge left empty become scored cells. Cells where DrugAge averaged replicate experiments are not changed: DrugAge recorded no wrong number there. Experiments DrugAge left out (1 listed as `missing_entry`) are outside the sample and not scored.
 
 | condition | cells rescored | of which newly scored | wrong -> correct | correct -> wrong | gap |
 |---|---|---|---|---|---|

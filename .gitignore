@@ -24,3 +24,8 @@ __pycache__/
 
 # 9.4 sensitivity runs: rebuilt by `run_stats.py sample --export-first` (analysis/test_scores/sensitivity_firstsub.md)
 runs/*/*_firstsub/
+
+# 展示准备材料（讲稿、大纲、练习页）只留本地，不进仓库
+report/SPEAKER_SCRIPT.md
+report/SLIDES_OUTLINE.md
+report/speaker_script.html

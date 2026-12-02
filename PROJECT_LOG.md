@@ -645,7 +645,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 
 **gold 这边核实到的事实**（报告可作例子）：槲皮素剂量整体错一档（第 2–4 行）；acivicin 正负号相反（第 18–20 行）；同篇 Diamide 2.5 mM、N-acetyl serine 5 mM 也反了（不在 99 行里），补充文件 MOESM1 Supplementary Table 2「Mean increase/decrease」列为 −1.46 ±5.40、−1.74 ±16.73、+1.34 ±11.12，DrugAge 记 +1.46、+1.74、−1.34；同表 Diamide 5 mM −24.88 两边一致（已复核）；NAC 第 2 次实验 1、2 mM 对调（第 77–79 行）；丁酸钠两条记录平均和最大配反，正文与图不一致（第 5–8 行）；氯化锂 25 mM 中位 18% 原文没有（第 93–96 行）；贝特类每次取增幅较大的那行（第 48–53 行）。test_audit20 里数字都对，条件字段有错漏：美克洛嗪雌性 p = 0.40 却标 S（第 16 行）；NAC（PMC6188487）D. melanogaster 雄性 100 µM 性别记成 Unknown，两种果蝇都只记了延长寿命的剂量，雌性和缩短寿命的剂量没记（第 14、19 行）；CAPE 没记品系和剂量（第 3 行）；乙琥胺漏了作者在 Table 6 报的结果（第 6 行）。
 
-## 9zj. H1 的三项探索性补充分析（2026-12-02，test 冻结打分之后）
+## 9zj. H1 的三项探索性补充分析（2026-12-01，test 冻结打分之后）
 
 脚本 `scripts/exploratory_gap.py`，输出 `analysis/exploratory/gap_analyses.md`。不改冻结的主结果（438f4cb），报告和展示里标为探索性。先复现了冻结的 H1：FT0 −24.9（−33.0 到 −17.4）、FT −21.9、NAV −21.9，与 9z 一致。
 
@@ -671,7 +671,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 
 **合起来**：三项修正都让差距变小（约 25 → 15–17 点），但没有一项让它消失或让区间跨 0。H1 在这些检验下成立；"多少来自模型、多少来自数据库和评分口径"的定量边界就是这几个数。
 
-## 9zk. 为论文补的三项检查（2026-12-03，探索性，不改冻结结果）
+## 9zk. 为论文补的三项检查（2026-12-01，探索性，不改冻结结果）
 
 同一个脚本 `scripts/exploratory_gap.py` 加了第 4–6 节，输出仍是 `analysis/exploratory/gap_analyses.md`（第 0–3 节不变），另出 `analysis/exploratory/corrected_gold.csv`。
 

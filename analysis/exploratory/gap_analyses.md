@@ -30,11 +30,11 @@ Numeric fields rescored with an absolute tolerance of k points (never tighter th
 
 ## 3. Paper-verified rescoring (numeric side only)
 
-Numeric cells the two annotators traced to DrugAge's record or to our scoring rules, where the paper supports the agent's number, are counted correct. Categorical disagreements were not annotated.
+Numeric cells the two annotators traced to DrugAge's record or to our scoring rules, where the paper supports the agent's number, are counted correct. Where DrugAge averaged replicate experiments (`replicates_merged` in `annotation/corrected_gold.csv`), the agent's number is one replicate, so counting those cells means any replicate counts; they are shown separately. Categorical disagreements were not annotated.
 
-- FT0: 22 cells flipped. Frozen: numeric 60%, categorical 85%, gap -24.9 (-33.0 to -17.4). Verified: numeric 69%, categorical 85%, gap -15.5 (-22.4 to -9.2)
-- FT: 17 cells flipped. Frozen: numeric 49%, categorical 71%, gap -21.9 (-29.8 to -14.5). Verified: numeric 56%, categorical 71%, gap -14.9 (-21.7 to -8.5)
-- NAV: 17 cells flipped. Frozen: numeric 46%, categorical 68%, gap -21.9 (-29.3 to -14.9). Verified: numeric 53%, categorical 68%, gap -14.9 (-21.1 to -8.9)
+- FT0: frozen numeric 60%, categorical 85%, gap -24.9 (-33.0 to -17.4). Verified, replicate averages left as scored (14 cells flipped): numeric 65%, categorical 85%, gap -19.2 (-27.0 to -12.1). Also any replicate counts (22 cells flipped): numeric 69%, categorical 85%, gap -15.5 (-22.4 to -9.2)
+- FT: frozen numeric 49%, categorical 71%, gap -21.9 (-29.8 to -14.5). Verified, replicate averages left as scored (13 cells flipped): numeric 54%, categorical 71%, gap -16.8 (-24.0 to -10.4). Also any replicate counts (17 cells flipped): numeric 56%, categorical 71%, gap -14.9 (-21.7 to -8.5)
+- NAV: frozen numeric 46%, categorical 68%, gap -21.9 (-29.3 to -14.9). Verified, replicate averages left as scored (13 cells flipped): numeric 51%, categorical 68%, gap -16.7 (-23.4 to -10.6). Also any replicate counts (17 cells flipped): numeric 53%, categorical 68%, gap -14.9 (-21.1 to -8.9)
 
 ## 4. Scoring symmetry
 
@@ -48,13 +48,13 @@ Categorical fields count as correct when the gold value is among the agent rows 
 
 ## 5. Rescored against a corrected gold
 
-13 DrugAge cells (10 entries) were labelled fault = gold with the paper supporting the agent's number. Their gold value is replaced by the paper values (the agent's main-row numbers in every condition where the cell was annotated, each checked against the paper), and every condition is rescored on those cells. Cells DrugAge left empty become scored cells. Gold cells found wrong without a supported value are left as they are. Written to `corrected_gold.csv`.
+The 5 DrugAge cells listed as recording errors in `annotation/corrected_gold.csv` (5 entries) get the paper value both annotators checked, and every condition is rescored on those cells. Cells DrugAge left empty become scored cells. Cells where DrugAge averaged replicate experiments are not changed: DrugAge recorded no wrong number there.
 
 | condition | cells rescored | of which newly scored | wrong -> correct | correct -> wrong | gap |
 |---|---|---|---|---|---|
-| FT0 | 13 | 2 | 11 | 0 | numeric 65%, categorical 85%, gap -19.4 (-26.6 to -12.5) |
-| FT | 13 | 2 | 7 | 0 | numeric 53%, categorical 71%, gap -18.2 (-25.5 to -11.1) |
-| NAV | 13 | 2 | 7 | 0 | numeric 50%, categorical 68%, gap -18.1 (-24.9 to -11.6) |
+| FT0 | 5 | 2 | 2 | 0 | numeric 61%, categorical 85%, gap -23.6 (-31.6 to -16.1) |
+| FT | 5 | 2 | 2 | 0 | numeric 50%, categorical 71%, gap -20.5 (-28.1 to -13.4) |
+| NAV | 5 | 2 | 2 | 0 | numeric 47%, categorical 68%, gap -20.4 (-27.6 to -13.7) |
 
 ## 6. Entry found or not
 

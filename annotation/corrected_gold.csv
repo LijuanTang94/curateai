@@ -1,0 +1,14 @@
+sample_row,pmid,pmcid,compound_name,field,kind,drugage_value,paper_value,note
+16,34188892,PMC8216986,Quercetin,avg,recording_error,20.88,19.02,"DrugAge's three entries for this paper match the paper's mean changes but each sits one dose level off (its 100 ppm 20.88 is the paper's 200 ppm result); fixed here as the paper's 100 ppm mean. Fixing the dose instead is still open."
+33,24096697,PMC3824538,Pyrrolidine dithiocarbamate,max,recording_error,,-3.1,DrugAge left maximum lifespan empty; the paper reports it.
+34,34267196,PMC8282788,Acivicin,avg,recording_error,1.46,-1.46,"Sign dropped. The entry is the killed-bacteria group (NS, p = 0.66), as DrugAge's NS flag says; 18.3 is the live-bacteria group (p = 0.005)."
+89,22844336,PMC3403692,Cynomorium songaricum extract,max,recording_error,,11.4,"DrugAge left maximum lifespan empty. The paper's 20 and 30 mg/mL female results (+5.7%) are also missing from DrugAge; they are outside the sample and not scored."
+122,26039957,PMC4449467,N-acetyl-L-cysteine,avg,recording_error,6.1,5.2,"Second experiment, with 1 mM and 2 mM swapped; the paper's 1 mM result is +5.2% (NS), matching DrugAge's NS flag. The first experiment's 28.1 is a separate DrugAge entry and is correct."
+47,24260346,PMC3832670,GYY4137,avg,replicates_merged,20.9,,DrugAge records an average over replicate experiments; the agent reported one replicate.
+50,29375370,PMC5770640,Luteolin,avg,replicates_merged,17.65,,DrugAge records an average over replicate experiments; the agent reported one replicate. The final labels give category 1; to confirm.
+50,29375370,PMC5770640,Luteolin,max,replicates_merged,14.82,,DrugAge records an average over replicate experiments; the agent reported one replicate. The final labels give category 1; to confirm.
+86,31089188,PMC6517414,Anisomycin,avg,replicates_merged,-4.7,,DrugAge records an average over replicate experiments; the agent reported one replicate.
+109,29375370,PMC5770640,Naringin,avg,replicates_merged,6.95,,DrugAge records an average over replicate experiments; the agent reported one replicate.
+109,29375370,PMC5770640,Naringin,max,replicates_merged,-0.68,,DrugAge records an average over replicate experiments; the agent reported one replicate.
+133,28954009,PMC5579318,Selenocysteine,avg,replicates_merged,24.34,,DrugAge records an average over replicate experiments; the agent reported one replicate.
+133,28954009,PMC5579318,Selenocysteine,max,replicates_merged,10.52,,DrugAge records an average over replicate experiments; the agent reported one replicate.

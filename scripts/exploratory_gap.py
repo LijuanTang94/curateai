@@ -4,12 +4,13 @@
 2. Outcome split: for each scored field, was it correct, a wrong number, no number given, or no entry found
    (and was the paper a timeout)?
 3. Paper-verified rescoring: numeric cells that both annotators traced to DrugAge or to our scoring rules, with the
-   paper supporting the agent's number, are counted correct. Categorical fields were not annotated, so this is
-   one-sided and bounds how far the gap could shrink from database errors on the numeric side.
+   paper supporting the agent's number, are counted correct. Reported with and without the cells where DrugAge
+   averaged replicate experiments (counting those means any replicate counts). Categorical fields were not
+   annotated, so this is one-sided.
 4. Scoring symmetry: categorical cells count as correct if the gold value is among the aligned rows, numeric
    cells are judged on one row. Rescore the numeric side as leniently as the categorical side.
-5. Corrected gold: DrugAge cells the annotators found wrong, with the paper supporting the agent's number, get
-   the paper value; every condition is rescored against it (correct -> wrong is possible too).
+5. Corrected gold: the recording errors in annotation/corrected_gold.csv get the paper value the annotators
+   checked, and every condition is rescored on those cells (correct -> wrong is possible too).
 6. Entry found: split the gap into "did not find the experiment" and "found it, number wrong".
 
 Usage: python scripts/exploratory_gap.py [--out analysis/exploratory/gap_analyses.md]
@@ -143,35 +144,16 @@ def symmetry(gold, scored):
     return out
 
 
-def ref_values(g, exps, fld):
-    """The numbers on the agent's main row for one gold cell (avg: mean and median both kept)."""
-    rows = E.picked(g, exps, E.ALIGN_ON[fld])
-    if g["strain"].strip():
-        rows = [e for e in rows if E.strain_match(g["strain"], e.get("strain"))] or rows
-    get = E.avg_values if fld == "avg" else (lambda e: E.nums(e.get("maximum_lifespan_change_percent"))[:1]
-                                              if E.is_num(e.get("maximum_lifespan_change_percent")) else [])
-    num_rows = [e for e in rows if get(e)]
-    return get(E.primary_row(g, num_rows)) if num_rows else []
-
-
 def load_exps(run_dir, pmcid):
     f = os.path.join(run_dir, pmcid + ".json")
     return (json.load(open(f)).get("experiments") or []) if os.path.exists(f) else []
 
 
-def corrected_gold(gold):
-    """(gold row index, field) -> (paper values, source cells), from cells labelled fault = gold with the paper
-    supporting the agent. Values from every annotated condition are pooled, since each was checked against the paper."""
-    labels = json.load(open(os.path.join(ROOT, "annotation", "labels", "test_numeric99_final.json")))
-    found = {}
-    for r in labels:
-        cond, _, idx, fld = r["id"].split("-")
-        if A.canon("fault", r["fault"]).split(" | ")[0] == "gold" and A.canon("evidence", r["evidence"]) == A.EVIDENCE[0]:
-            g = gold[int(idx)]
-            vals, srcs = found.setdefault((int(idx), fld), ([], []))
-            vals += [v for v in ref_values(g, load_exps(os.path.join(RUNS, cond), g["pmcid"]), fld) if v not in vals]
-            srcs.append(r["id"])
-    return found
+def corrections():
+    """annotation/corrected_gold.csv, checked against the papers by both annotators: (sample row, field) -> row."""
+    import csv
+    path = os.path.join(ROOT, "annotation", "corrected_gold.csv")
+    return {(int(r["sample_row"]), r["field"]): r for r in csv.DictReader(open(path))}
 
 
 def ok_against(g, exps, fld, refs, indistinct):
@@ -191,24 +173,17 @@ def ok_against(g, exps, fld, refs, indistinct):
 
 
 def corrected(gold, scored):
-    fixes = corrected_gold(gold)
+    fixes = {k: [float(r["paper_value"])] for k, r in corrections().items() if r["kind"] == "recording_error"}
     out = ["", "## 5. Rescored against a corrected gold", "",
-           "%d DrugAge cells (%d entries) were labelled fault = gold with the paper supporting the agent's number. "
-           "Their gold value is replaced by the paper values (the agent's main-row numbers in every condition where "
-           "the cell was annotated, each checked against the paper), and every condition is rescored on those cells. "
-           "Cells DrugAge left empty become scored cells. Gold cells found wrong without a supported value are left "
-           "as they are. Written to `corrected_gold.csv`." % (len(fixes), len({i for i, _ in fixes})), "",
+           "The %d DrugAge cells listed as recording errors in `annotation/corrected_gold.csv` (%d entries) get the "
+           "paper value both annotators checked, and every condition is rescored on those cells. Cells DrugAge left "
+           "empty become scored cells. Cells where DrugAge averaged replicate experiments are not changed: DrugAge "
+           "recorded no wrong number there." % (len(fixes), len({i for i, _ in fixes})), "",
            "| condition | cells rescored | of which newly scored | wrong -> correct | correct -> wrong | gap |",
            "|---|---|---|---|---|---|"]
-    rows_csv = [["pmid", "pmcid", "compound_name", "field", "drugage_value", "paper_value", "source_cells"]]
-    for (i, fld), (refs, srcs) in sorted(fixes.items()):
-        g = gold[i]
-        col = "avg_lifespan_change_percent" if fld == "avg" else "max_lifespan_change_percent"
-        rows_csv.append([g["pubmed_id"], g["pmcid"], g["compound_name"], fld, g[col],
-                         " / ".join("%g" % v for v in refs), " ".join(srcs)])
     for name, d in CONDS:
         rows, ov, extra, up, down = scored[name], {}, [], 0, 0
-        for (i, fld), (refs, _) in fixes.items():
+        for (i, fld), refs in fixes.items():
             new = ok_against(gold[i], load_exps(os.path.join(RUNS, d), gold[i]["pmcid"]), fld, refs, rows[i]["indistinct"])
             if rows[i][fld].get("scored"):
                 old = ok(rows[i][fld])
@@ -219,7 +194,7 @@ def corrected(gold, scored):
                 extra.append((rows[i]["pmcid"], new))
         t = gap_ci(cells(rows, NUM, ov) + extra, cells(rows, CAT))
         out.append("| %s | %d | %d | %d | %d | %s |" % (name, len(ov) + len(extra), len(extra), up, down, fmt_gap(t)))
-    return out, rows_csv
+    return out
 
 
 def entry_split(scored):
@@ -279,17 +254,23 @@ def main():
 
     out += ["", "## 3. Paper-verified rescoring (numeric side only)", "",
             "Numeric cells the two annotators traced to DrugAge's record or to our scoring rules, where the paper "
-            "supports the agent's number, are counted correct. Categorical disagreements were not annotated.", ""]
+            "supports the agent's number, are counted correct. Where DrugAge averaged replicate experiments "
+            "(`replicates_merged` in `annotation/corrected_gold.csv`), the agent's number is one replicate, so counting "
+            "those cells means any replicate counts; they are shown separately. Categorical disagreements were not "
+            "annotated.", ""]
     flips = verified_override(scored)
+    merged = {k for k, r in corrections().items() if r["kind"] == "replicates_merged"}
     for name, d in CONDS:
         ov = {(i, f): True for (c, i, f) in flips if c == d}
+        strict = {k: v for k, v in ov.items() if k not in merged}
         before = gap_ci(cells(scored[name], NUM), cells(scored[name], CAT))
-        after = gap_ci(cells(scored[name], NUM, ov), cells(scored[name], CAT))
-        out.append("- %s: %d cells flipped. Frozen: %s. Verified: %s" % (name, len(ov), fmt_gap(before), fmt_gap(after)))
+        out.append("- %s: frozen %s. Verified, replicate averages left as scored (%d cells flipped): %s. "
+                   "Also any replicate counts (%d cells flipped): %s" % (
+                       name, fmt_gap(before), len(strict), fmt_gap(gap_ci(cells(scored[name], NUM, strict), cells(scored[name], CAT))),
+                       len(ov), fmt_gap(gap_ci(cells(scored[name], NUM, ov), cells(scored[name], CAT)))))
 
     out += symmetry(gold, scored)
-    sec5, rows_csv = corrected(gold, scored)
-    out += sec5
+    out += corrected(gold, scored)
     out += entry_split(scored)
 
     text = "\n".join(out) + "\n"
@@ -298,9 +279,6 @@ def main():
         path = sys.argv[sys.argv.index("--out") + 1]
         os.makedirs(os.path.dirname(path), exist_ok=True)
         open(path, "w").write(text)
-        import csv
-        with open(os.path.join(os.path.dirname(path), "corrected_gold.csv"), "w", newline="") as fh:
-            csv.writer(fh).writerows(rows_csv)
 
 
 if __name__ == "__main__":

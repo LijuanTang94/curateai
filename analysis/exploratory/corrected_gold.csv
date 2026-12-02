@@ -1,0 +1,14 @@
+pmid,pmcid,compound_name,field,drugage_value,paper_value,source_cells
+34188892,PMC8216986,Quercetin,avg,20.88,19.02 / 24.14,sample_v3_clean-34188892-16-avg sample_ft-34188892-16-avg sample_nav-34188892-16-avg
+24096697,PMC3824538,Pyrrolidine dithiocarbamate,max,,-3.1,sample_v3_clean-24096697-33-max sample_ft-24096697-33-max sample_nav-24096697-33-max
+34267196,PMC8282788,Acivicin,avg,1.46,18.3 / 18.27,sample_v3_clean-34267196-34-avg sample_ft-34267196-34-avg sample_nav-34267196-34-avg
+24260346,PMC3832670,GYY4137,avg,20.9,16.3 / 15.4 / 15.38,sample_v3_clean-24260346-47-avg sample_ft-24260346-47-avg sample_nav-24260346-47-avg
+29375370,PMC5770640,Luteolin,avg,17.65,8.4 / 6.25,sample_v3_clean-29375370-50-avg
+29375370,PMC5770640,Luteolin,max,14.82,12,sample_v3_clean-29375370-50-max
+31089188,PMC6517414,Anisomycin,avg,-4.7,-6,sample_v3_clean-31089188-86-avg sample_ft-31089188-86-avg sample_nav-31089188-86-avg
+22844336,PMC3403692,Cynomorium songaricum extract,max,,11.4,sample_v3_clean-22844336-89-max sample_ft-22844336-89-max sample_nav-22844336-89-max
+29375370,PMC5770640,Naringin,avg,6.95,6.1 / 9.1,sample_v3_clean-29375370-109-avg
+29375370,PMC5770640,Naringin,max,-0.68,-13,sample_v3_clean-29375370-109-max
+26039957,PMC4449467,N-acetyl-L-cysteine,avg,6.1,28.1,sample_v3_clean-26039957-122-avg sample_ft-26039957-122-avg sample_nav-26039957-122-avg
+28954009,PMC5579318,Selenocysteine,avg,24.34,35.9,sample_v3_clean-28954009-133-avg sample_ft-28954009-133-avg sample_nav-28954009-133-avg
+28954009,PMC5579318,Selenocysteine,max,10.52,12.5,sample_v3_clean-28954009-133-max sample_ft-28954009-133-max sample_nav-28954009-133-max

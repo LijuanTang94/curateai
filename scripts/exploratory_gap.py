@@ -9,7 +9,7 @@
    annotated, so this is one-sided.
 4. Scoring symmetry: categorical cells count as correct if the gold value is among the aligned rows, numeric
    cells are judged on one row. Rescore the numeric side as leniently as the categorical side.
-5. Corrected gold: the recording errors in annotation/corrected_gold.csv get the paper value the annotators
+5. Corrected gold: the recording errors in annotation/corrected_gold.csv get the paper value (or strain and sex) the annotators
    checked, and every condition is rescored on those cells (correct -> wrong is possible too).
 6. Entry found: split the gap into "did not find the experiment" and "found it, number wrong".
 
@@ -173,18 +173,23 @@ def ok_against(g, exps, fld, refs, indistinct):
 
 
 def corrected(gold, scored):
-    fixes = {k: [float(r["paper_value"])] for k, r in corrections().items() if r["kind"] == "recording_error"}
+    fixes = {k: r for k, r in corrections().items() if r["kind"] == "recording_error"}
+    moved = sum(bool(r["strain"] or r["sex"]) for r in fixes.values())
+    missing = sum(r["kind"] == "missing_entry" for r in corrections().values())
     out = ["", "## 5. Rescored against a corrected gold", "",
            "The %d DrugAge cells listed as recording errors in `annotation/corrected_gold.csv` (%d entries) get the "
-           "paper value both annotators checked, and every condition is rescored on those cells. Cells DrugAge left "
-           "empty become scored cells. Cells where DrugAge averaged replicate experiments are not changed: DrugAge "
-           "recorded no wrong number there." % (len(fixes), len({i for i, _ in fixes})), "",
+           "value, or for %d of them the strain and sex, both annotators checked in the paper, and every condition "
+           "is rescored on those cells. Cells DrugAge left empty become scored cells. Cells where DrugAge averaged "
+           "replicate experiments are not changed: DrugAge recorded no wrong number there. Experiments DrugAge left "
+           "out (%d listed as `missing_entry`) are outside the sample and not scored."
+           % (len(fixes), len({i for i, _ in fixes}), moved, missing), "",
            "| condition | cells rescored | of which newly scored | wrong -> correct | correct -> wrong | gap |",
            "|---|---|---|---|---|---|"]
     for name, d in CONDS:
         rows, ov, extra, up, down = scored[name], {}, [], 0, 0
-        for (i, fld), refs in fixes.items():
-            new = ok_against(gold[i], load_exps(os.path.join(RUNS, d), gold[i]["pmcid"]), fld, refs, rows[i]["indistinct"])
+        for (i, fld), r in fixes.items():
+            g = dict(gold[i], strain=r["strain"] or gold[i]["strain"], gender=r["sex"] or gold[i]["gender"])
+            new = ok_against(g, load_exps(os.path.join(RUNS, d), g["pmcid"]), fld, [float(r["paper_value"])], rows[i]["indistinct"])
             if rows[i][fld].get("scored"):
                 old = ok(rows[i][fld])
                 ov[(i, fld)] = new

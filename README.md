@@ -86,7 +86,7 @@ Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. Scoring need
 | Evidence-check thresholds | `python scripts/checker_sensitivity.py sample` | `analysis/test_scores/checker_sensitivity_sample.md` |
 | Annotation: agreement, error categories, fault, failing step | `python scripts/annotation_stats.py` | `annotation/annotation_stats.md`, `annotation/test_*_agreement.md` |
 | Figures (used in the slides) | `python scripts/plot_fields.py sample`, `python scripts/plot_tradeoff.py sample` | `analysis/figures/` |
-| Exploratory follow-ups to the gap: tolerance curve, outcome split, paper-verified rescoring | `python scripts/exploratory_gap.py --out analysis/exploratory/gap_analyses.md` | `analysis/exploratory/gap_analyses.md` |
+| Exploratory follow-ups to the gap: tolerance curve, outcome split, paper-verified rescoring, scoring symmetry, corrected gold, entry found | `python scripts/exploratory_gap.py --out analysis/exploratory/gap_analyses.md` (reads `annotation/corrected_gold.csv`, the DrugAge cells both annotators checked against the papers) | `analysis/exploratory/gap_analyses.md` |
 | Open-access sample vs all of DrugAge | `python scripts/oa_bias.py` | `OA_BIAS.md` |
 
 ### Rerun the model (optional)

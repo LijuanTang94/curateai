@@ -1,0 +1,647 @@
+[
+ {
+  "id": "FT0-20",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "截断"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【截断】正文Table 1报告最佳浓度下寿命延长30%，但未注明具体剂量。补充表S2（PDF第43页）明确88 µM下4次实验合并结果为+30%，与数据库一致。Agent输入在S1结束后被截断，无法获取S2中的具体剂量，因此仅报告最佳浓度及+30%。与numeric99第44行长春西汀属于同一输入问题。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "截断",
+   "text": "【截断】正文Table 1报告最佳浓度下寿命延长30%，但未注明具体剂量。补充表S2（PDF第43页）明确88 µM下4次实验合并结果为+30%，与数据库一致。Agent输入在S1结束后被截断，无法获取S2中的具体剂量，因此仅报告最佳浓度及+30%。与numeric99第44行长春西汀属于同一输入问题。"
+  }
+ },
+ {
+  "id": "FT0-28",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "截断"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【截断】与第13行FT0-20为同一篇论文。正文Table 1报告最佳浓度下寿命延长33%，但未注明具体剂量。补充表S2（PDF第38页）明确13 µM下4次实验合并结果为+33%，与数据库一致。Agent输入在S1结束后被截断，无法获取S2中的具体剂量，因此仅报告最佳浓度及+33%。与numeric99第44行长春西汀属于同一输入问题。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "截断",
+   "text": "【截断】与第13行FT0-20为同一篇论文。正文Table 1报告最佳浓度下寿命延长33%，但未注明具体剂量。补充表S2（PDF第38页）明确13 µM下4次实验合并结果为+33%，与数据库一致。Agent输入在S1结束后被截断，无法获取S2中的具体剂量，因此仅报告最佳浓度及+33%。与numeric99第44行长春西汀属于同一输入问题。"
+  }
+ },
+ {
+  "id": "FT0-44",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文结果部分明确14月龄C57BL/6J小鼠每日接受1000 mg/kg BW牛磺酸灌胃直至生命结束。数据库剂量记为1000 ppm/day bodyweight gavage，agent写为1000 mg/kg BW/day (T1000)，两者实际剂量一致，但程序未识别单位等价关系。统一体重剂量单位即可对齐。Agent报告的10–12%为原文雌雄寿命延长的范围，不影响条目存在的判断。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【单位换算】原文结果部分明确14月龄C57BL/6J小鼠每日接受1000 mg/kg BW牛磺酸灌胃直至生命结束。数据库剂量记为1000 ppm/day bodyweight gavage，agent写为1000 mg/kg BW/day (T1000)，两者实际剂量一致，但程序未识别单位等价关系。统一体重剂量单位即可对齐。Agent报告的10–12%为原文雌雄寿命延长的范围，不影响条目存在的判断。"
+  }
+ },
+ {
+  "id": "FT0-69",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "只在图里"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【只在图里】原文Figure 5(I)图注报告不同浓度Colanic acid可延长雄性OreR果蝇寿命，但未注明具体剂量。数据库记为35 µg/ml，具体浓度位于图片图例中，agent的文字输入无法获取。Agent已列出对应的成虫期喂药实验，性别及品系一致，但剂量写为not reported。Table S7未包含在输入中，据丽娟核查，该附件也未报告具体浓度。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "只在图里",
+   "text": "【只在图里】原文Figure 5(I)图注报告不同浓度Colanic acid可延长雄性OreR果蝇寿命，但未注明具体剂量。数据库记为35 µg/ml，具体浓度位于图片图例中，agent的文字输入无法获取。Agent已列出对应的成虫期喂药实验，性别及品系一致，但剂量写为not reported。Table S7未包含在输入中，据丽娟核查，该附件也未报告具体浓度。"
+  }
+ },
+ {
+  "id": "FT0-80",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "只在图里"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【只在图里】原文Figure 2A为热灭活细菌条件下Rifampicin的剂量梯度寿命实验，1 µM仅出现在图片横轴中，对应平均寿命约38天，对照约28天，寿命延长约35%，与数据库34.8%基本一致。已核查全部6个附件，均未报告1 µM及34.8%。Agent已列出对应剂量梯度实验，但文字输入无法获取图片中的具体浓度，因此剂量写为not reported。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "只在图里",
+   "text": "【只在图里】原文Figure 2A为热灭活细菌条件下Rifampicin的剂量梯度寿命实验，1 µM仅出现在图片横轴中，对应平均寿命约38天，对照约28天，寿命延长约35%，与数据库34.8%基本一致。已核查全部6个附件，均未报告1 µM及34.8%。Agent已列出对应剂量梯度实验，但文字输入无法获取图片中的具体浓度，因此剂量写为not reported。"
+  }
+ },
+ {
+  "id": "FT0-81",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "缺附件"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【缺附件】原文正文仅描述KCl与NaCl渗透压相当，未注明具体浓度。Figure 1B原图标注+500 mOsm，没有写250 mM。250 mM写在Supplemental Table 1（Experiment 2和13，Lijuan 12-02核对）；该附件在PMC网页上有，但不在开放获取库里（作者手稿版），所以不在agent的输入中。Agent已列出对应实验，剂量写渗透压相当、具体浓度未给出，与正文一致。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "缺附件",
+   "text": "【缺附件】原文正文仅描述KCl与NaCl渗透压相当，未注明具体浓度。Figure 1B原图标注+500 mOsm，没有写250 mM。250 mM写在Supplemental Table 1（Experiment 2和13，Lijuan 12-02核对）；该附件在PMC网页上有，但不在开放获取库里（作者手稿版），所以不在agent的输入中。Agent已列出对应实验，剂量写渗透压相当、具体浓度未给出，与正文一致。"
+  }
+ },
+ {
+  "id": "FT0-85",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文方法部分明确小鼠从100周龄开始接受10 g/kg D-glucosamine饲料。数据库剂量记为10000 ppm，agent写为10 g kg−1 in diet，两者实际剂量一致，但程序未识别单位等价关系。Agent已列出对应的Male实验，性别、品系及给药起始时间一致。统一饲料浓度单位即可对齐。Agent未提取具体寿命数值，但不影响条目存在的判断。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【单位换算】原文方法部分明确小鼠从100周龄开始接受10 g/kg D-glucosamine饲料。数据库剂量记为10000 ppm，agent写为10 g kg−1 in diet，两者实际剂量一致，但程序未识别单位等价关系。Agent已列出对应的Male实验，性别、品系及给药起始时间一致。统一饲料浓度单位即可对齐。Agent未提取具体寿命数值，但不影响条目存在的判断。"
+  }
+ },
+ {
+  "id": "FT0-110",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文结果及方法部分明确小鼠从18月龄开始接受2% (w/w) CaAKG饲料。数据库剂量记为20000 ppm food，agent写为2% (w/w)，两者实际剂量一致，但程序未识别单位等价关系。Agent已列出雌性小鼠两批独立实验及合并结果，性别、品系及给药起始时间一致。统一饲料浓度单位即可对齐。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【单位换算】原文结果及方法部分明确小鼠从18月龄开始接受2% (w/w) CaAKG饲料。数据库剂量记为20000 ppm food，agent写为2% (w/w)，两者实际剂量一致，但程序未识别单位等价关系。Agent已列出雌性小鼠两批独立实验及合并结果，性别、品系及给药起始时间一致。统一饲料浓度单位即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-116",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】与第19行FT0-85 D-glucosamine为同一篇论文。原文方法部分明确小鼠从100周龄开始接受10 g/kg D-glucosamine饲料。数据库剂量记为10000 ppm，agent写为10 g kg−1 in diet，两者实际剂量一致。Agent已列出对应的Female实验，性别、品系及给药起始时间一致。统一饲料浓度单位即可对齐。数据库未记录平均及最大寿命数值，但不影响条目存在的判断。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【单位换算】与第19行FT0-85 D-glucosamine为同一篇论文。原文方法部分明确小鼠从100周龄开始接受10 g/kg D-glucosamine饲料。数据库剂量记为10000 ppm，agent写为10 g kg−1 in diet，两者实际剂量一致。Agent已列出对应的Female实验，性别、品系及给药起始时间一致。统一饲料浓度单位即可对齐。数据库未记录平均及最大寿命数值，但不影响条目存在的判断。"
+  }
+ },
+ {
+  "id": "FT0-124",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】【性别 Pooled/Mixed】原文方法及Figure 8明确24–27月龄C57BL/6J小鼠每两周连续3天接受20 mg/kg PCC1灌胃，雌雄合并分析。数据库剂量记为20 ppm bodyweight，agent写为20 mg/kg，两者实际剂量及给药频率一致。数据库性别记为Pooled，agent写为Mixed，两者含义一致。Agent已列出对应全寿命实验，中位寿命延长9.4%，与数据库9%基本一致。程序同时存在剂量单位换算和性别同义表达匹配问题，需修复两项规则才能对齐。 另：性别，数据库写 Unknown（或 Pooled），agent 按原文写了具体性别（或 Mixed）（5）",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【单位换算】【性别 Pooled/Mixed】原文方法及Figure 8明确24–27月龄C57BL/6J小鼠每两周连续3天接受20 mg/kg PCC1灌胃，雌雄合并分析。数据库剂量记为20 ppm bodyweight，agent写为20 mg/kg，两者实际剂量及给药频率一致。数据库性别记为Pooled，agent写为Mixed，两者含义一致。Agent已列出对应全寿命实验，中位寿命延长9.4%，与数据库9%基本一致。程序同时存在剂量单位换算和性别同义表达匹配问题，需修复两项规则才能对齐。"
+  }
+ },
+ {
+  "id": "FT0-134",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "fmt",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【剂量写法】原文方法部分明确小鼠从6月龄开始接受100,000 ppm丁二醇饲料。数据库剂量记为100000 ppm food，agent按原文写为100,000 ppm，两者实际剂量完全一致，仅存在千分位逗号差异。Agent已列出对应的雌性三站合并实验，中位寿命+1%、最大寿命+4%，与数据库数值一致。评分程序测试确认去除千分位逗号即可对齐。",
+   "paper_has": "有",
+   "sub": "剂量写法",
+   "text": "【剂量写法】原文方法部分明确小鼠从6月龄开始接受100,000 ppm丁二醇饲料。数据库剂量记为100000 ppm food，agent按原文写为100,000 ppm，两者实际剂量完全一致，仅存在千分位逗号差异。Agent已列出对应的雌性三站合并实验，中位寿命+1%、最大寿命+4%，与数据库数值一致。评分程序测试确认去除千分位逗号即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-135",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文方法及Figure 5图注明确18月龄C57BL/6J雄性小鼠每日口服50 mg/kg Berberine生理盐水溶液，连续4个月。数据库剂量记为50 ppm bodyweight orally in saline，agent写为50 mg/kg，两者实际剂量一致，但程序未识别单位等价关系。Agent已列出对应的全寿命实验，中位寿命延长16.49%，与数据库16%基本一致。统一体重剂量单位即可对齐。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【单位换算】原文方法及Figure 5图注明确18月龄C57BL/6J雄性小鼠每日口服50 mg/kg Berberine生理盐水溶液，连续4个月。数据库剂量记为50 ppm bodyweight orally in saline，agent写为50 mg/kg，两者实际剂量一致，但程序未识别单位等价关系。Agent已列出对应的全寿命实验，中位寿命延长16.49%，与数据库16%基本一致。统一体重剂量单位即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-139",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文方法部分明确75周龄C57BL/6J小鼠每月接受40 mg/kg X203腹腔注射直至死亡。数据库剂量记为40 ppm bodyweight monthly intraperitoneal injection，agent写为40 mg kg−1，两者实际剂量一致，但程序未识别单位等价关系。Agent已列出对应的雄性寿命实验，中位寿命延长22.5%，与原文一致，与数据库22%基本一致。统一体重剂量单位即可对齐。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【单位换算】原文方法部分明确75周龄C57BL/6J小鼠每月接受40 mg/kg X203腹腔注射直至死亡。数据库剂量记为40 ppm bodyweight monthly intraperitoneal injection，agent写为40 mg kg−1，两者实际剂量一致，但程序未识别单位等价关系。Agent已列出对应的雄性寿命实验，中位寿命延长22.5%，与原文一致，与数据库22%基本一致。统一体重剂量单位即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-147",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文饲料剂量为3.5 g/kg NDGA，数据库记为3500 ppm food，agent写为3.5g NDGA/kg diet，两者主剂量一致。括号内体重剂量3.71与373 mg/kg bw/day的差异源于论文本身前后不一致：数据库采用摘要及方法中的3.71，agent采用结果及讨论中的373。Agent已列出对应的雄性小鼠实验，中位寿命延长11.80%，与数据库12%基本一致。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【单位换算】原文饲料剂量为3.5 g/kg NDGA，数据库记为3500 ppm food，agent写为3.5g NDGA/kg diet，两者主剂量一致。括号内体重剂量3.71与373 mg/kg bw/day的差异源于论文本身前后不一致：数据库采用摘要及方法中的3.71，agent采用结果及讨论中的373。Agent已列出对应的雄性小鼠实验，中位寿命延长11.80%，与数据库12%基本一致。评分程序测试确认统一主剂量为3500 ppm即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-5",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文 Table S1（Paraquat, Figure S4I）中，Dahomey、1 mM 组中位寿命由58天降至34天（−41.4%）。原文方法明确所有实验均使用雌蝇。数据库记为 Unknown，agent 正确写为 Female。其余条件一致，Unknown 不限制性别即可对齐。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】原文 Table S1（Paraquat, Figure S4I）中，Dahomey、1 mM 组中位寿命由58天降至34天（−41.4%）。原文方法明确所有实验均使用雌蝇。数据库记为 Unknown，agent 正确写为 Female。其余条件一致，Unknown 不限制性别即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-10",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文 Figure 2 为1 µM Hydralazine持续处理的完整寿命实验，方法部分明确每组使用120只刚孵出的雌性轮虫。数据库性别记为 Unknown，agent 正确写为 Female，并列出了 Figure 2 对应的实验。Unknown 不限制性别即可对齐。Agent 未提取具体寿命数值，但不影响条目存在的判断。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】原文 Figure 2 为1 µM Hydralazine持续处理的完整寿命实验，方法部分明确每组使用120只刚孵出的雌性轮虫。数据库性别记为 Unknown，agent 正确写为 Female，并列出了 Figure 2 对应的实验。Unknown 不限制性别即可对齐。Agent 未提取具体寿命数值，但不影响条目存在的判断。"
+  }
+ },
+ {
+  "id": "FT0-12",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文 Table 2 中雌雄果蝇分别进行两次终生喂药实验。数据库 −12% 和 −13.84% 对应雄蝇两次重复的寿命天数平均后计算的变化率，但性别记为 Unknown。Agent 正确区分 Male 和 Female，并分别列出两次重复实验，未进行合并计算。Unknown 不限制性别即可实现条目层面对齐，但仍需区分雌雄及重复实验。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】原文 Table 2 中雌雄果蝇分别进行两次终生喂药实验。数据库 −12% 和 −13.84% 对应雄蝇两次重复的寿命天数平均后计算的变化率，但性别记为 Unknown。Agent 正确区分 Male 和 Female，并分别列出两次重复实验，未进行合并计算。Unknown 不限制性别即可实现条目层面对齐，但仍需区分雌雄及重复实验。"
+  }
+ },
+ {
+  "id": "FT0-23",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文方法及 Figure 1 图注明确寿命实验使用雄性 W1118 果蝇，10 mg/ml EGCG 使平均寿命增加3.3天。数据库性别记为 Unknown，品系未记录；agent 正确列出 Male、W1118 对应实验。Unknown 不限制性别即可对齐。原文正文未提供对照寿命天数，agent 未计算百分比，但不影响条目存在的判断。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】原文方法及 Figure 1 图注明确寿命实验使用雄性 W1118 果蝇，10 mg/ml EGCG 使平均寿命增加3.3天。数据库性别记为 Unknown，品系未记录；agent 正确列出 Male、W1118 对应实验。Unknown 不限制性别即可对齐。原文正文未提供对照寿命天数，agent 未计算百分比，但不影响条目存在的判断。"
+  }
+ },
+ {
+  "id": "FT0-52",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文结果及方法部分明确寿命实验仅使用雄蝇。Table 1 中300 µM SB203580使平均寿命延长30.3%，与数据库及agent一致。数据库性别记为Unknown，agent按原文正确写为Male。Unknown不限制性别即可对齐。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】原文结果及方法部分明确寿命实验仅使用雄蝇。Table 1 中300 µM SB203580使平均寿命延长30.3%，与数据库及agent一致。数据库性别记为Unknown，agent按原文正确写为Male。Unknown不限制性别即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-76",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文0.3 µM、12K食物水平实验中，中位寿命由31天降至29天（−6.45%），与数据库−6.5%一致。数据库性别记为Unknown，agent写为Female。原文未直接注明性别，但孤雌生殖及产仔记录支持雌性判断。Unknown不限制性别即可对齐。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】原文0.3 µM、12K食物水平实验中，中位寿命由31天降至29天（−6.45%），与数据库−6.5%一致。数据库性别记为Unknown，agent写为Female。原文未直接注明性别，但孤雌生殖及产仔记录支持雌性判断。Unknown不限制性别即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-82",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】与第5行FT0-52 SB203580为同一篇论文。原文结果及方法部分明确寿命实验仅使用雄蝇。Table 1中5 mM Erbstatin analog使寿命延长18%，与数据库及agent一致。数据库性别记为Unknown，agent按原文正确写为Male。Unknown不限制性别即可对齐。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】与第5行FT0-52 SB203580为同一篇论文。原文结果及方法部分明确寿命实验仅使用雄蝇。Table 1中5 mM Erbstatin analog使寿命延长18%，与数据库及agent一致。数据库性别记为Unknown，agent按原文正确写为Male。Unknown不限制性别即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-102",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】与第2行FT0-10 Hydralazine为同一篇论文。原文方法明确寿命实验使用雌性轮虫。Figure 2中1 µM Naproxen持续处理使平均寿命延长约14%，与数据库13.93%及agent提取的14%基本一致。数据库性别记为Unknown，agent按原文正确写为Female。Unknown不限制性别即可对齐。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】与第2行FT0-10 Hydralazine为同一篇论文。原文方法明确寿命实验使用雌性轮虫。Figure 2中1 µM Naproxen持续处理使平均寿命延长约14%，与数据库13.93%及agent提取的14%基本一致。数据库性别记为Unknown，agent按原文正确写为Female。Unknown不限制性别即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-105",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】与第5行FT0-52 SB203580、第7行FT0-82 Erbstatin analog为同一篇论文。原文结果及方法部分明确寿命实验仅使用雄蝇。Table 1中1 mM Quercetin dihydrate使寿命延长23%，与数据库及agent一致。数据库性别记为Unknown，agent按原文正确写为Male。Unknown不限制性别即可对齐。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】与第5行FT0-52 SB203580、第7行FT0-82 Erbstatin analog为同一篇论文。原文结果及方法部分明确寿命实验仅使用雄蝇。Table 1中1 mM Quercetin dihydrate使寿命延长23%，与数据库及agent一致。数据库性别记为Unknown，agent按原文正确写为Male。Unknown不限制性别即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-119",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文Figure 5为0.5 µM Pravastatin从第9天开始给药的寿命实验，明确使用雌性轮虫。数据库性别记为Unknown，agent按原文正确写为Female，并列出对应实验。Unknown不限制性别即可对齐。Agent报告的7–8.9%为四种药物的共同结果范围，并非Pravastatin单独的数值，但不影响条目存在的判断。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】原文Figure 5为0.5 µM Pravastatin从第9天开始给药的寿命实验，明确使用雌性轮虫。数据库性别记为Unknown，agent按原文正确写为Female，并列出对应实验。Unknown不限制性别即可对齐。Agent报告的7–8.9%为四种药物的共同结果范围，并非Pravastatin单独的数值，但不影响条目存在的判断。"
+  }
+ },
+ {
+  "id": "FT0-129",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】【性别 Pooled/Mixed】原文Figure 5A–B为85周龄f1 C57BL/6:FVB小鼠接受500 ppm Fisetin饲料的寿命实验，雌雄合并报告。数据库性别记为Pooled，agent写为Mixed，两者含义一致，但程序未识别为同义表达。将Pooled与Mixed视为等价即可对齐。Agent未提取具体寿命数值，但不影响条目存在的判断。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Pooled/Mixed】原文Figure 5A–B为85周龄f1 C57BL/6:FVB小鼠接受500 ppm Fisetin饲料的寿命实验，雌雄合并报告。数据库性别记为Pooled，agent写为Mixed，两者含义一致，但程序未识别为同义表达。将Pooled与Mixed视为等价即可对齐。Agent未提取具体寿命数值，但不影响条目存在的判断。"
+  }
+ },
+ {
+  "id": "FT0-144",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】与第3行FT0-12 Quercetin为同一篇论文。原文Table 2中雌雄果蝇分别进行两次终生喂药实验。数据库−3.78%和−4.48%对应雌蝇两次重复的寿命天数平均后计算的变化率，但性别记为Unknown。Agent正确区分Male和Female，并分别列出两次重复实验，未进行合并计算。Unknown不限制性别即可实现条目层面对齐，但仍需区分雌雄及重复实验。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【性别 Unknown】与第3行FT0-12 Quercetin为同一篇论文。原文Table 2中雌雄果蝇分别进行两次终生喂药实验。数据库−3.78%和−4.48%对应雌蝇两次重复的寿命天数平均后计算的变化率，但性别记为Unknown。Agent正确区分Male和Female，并分别列出两次重复实验，未进行合并计算。Unknown不限制性别即可实现条目层面对齐，但仍需区分雌雄及重复实验。"
+  }
+ },
+ {
+  "id": "FT0-35",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】原文使用N-acetylcysteine (NAC)，数据库记为N-acetyl-L-cysteine，agent按原文写为N-acetylcysteine (NAC)，两者指同一化合物，但程序未识别同义名称。Agent已列出6 mM、N2对应实验，平均寿命+12.5%、最大寿命+12%，与数据库12.53%及12%基本一致。评分程序测试确认统一化合物名称后即可对齐，其余条件均匹配。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "【名称】原文使用N-acetylcysteine (NAC)，数据库记为N-acetyl-L-cysteine，agent按原文写为N-acetylcysteine (NAC)，两者指同一化合物，但程序未识别同义名称。Agent已列出6 mM、N2对应实验，平均寿命+12.5%、最大寿命+12%，与数据库12.53%及12%基本一致。评分程序测试确认统一化合物名称后即可对齐，其余条件均匹配。"
+  }
+ },
+ {
+  "id": "FT0-37",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】原文使用PIA6，数据库记为Phosphatidylinositol ether lipid analogue 6，agent按原文写为PIA6 (phosphatidylinositol analog 6)，两者指同一化合物，但程序未识别简称与全称的对应关系。Agent已列出1 µM、N2DRM的Figure 5对应实验，平均寿命延长9.9%，与原文及数据库10%基本一致。评分程序测试确认统一化合物名称后即可对齐，其余匹配条件均通过。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "【名称】原文使用PIA6，数据库记为Phosphatidylinositol ether lipid analogue 6，agent按原文写为PIA6 (phosphatidylinositol analog 6)，两者指同一化合物，但程序未识别简称与全称的对应关系。Agent已列出1 µM、N2DRM的Figure 5对应实验，平均寿命延长9.9%，与原文及数据库10%基本一致。评分程序测试确认统一化合物名称后即可对齐，其余匹配条件均通过。"
+  }
+ },
+ {
+  "id": "FT0-49",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】原文使用INT-767、INT-767d及I767d指代同一化合物。数据库记为INT-767d (FXR/TGR5 agonist)，agent写为INT-767 (I767d; 化学全名)，两者含义一致，但程序未识别同义名称及附加说明。Agent已列出180 ppm、UM-HET3雄性小鼠三站合并实验，中位寿命−3%、90百分位寿命−4%，与原文Table 1及数据库一致。评分程序测试确认统一化合物名称后，其余匹配条件均通过。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "【名称】原文使用INT-767、INT-767d及I767d指代同一化合物。数据库记为INT-767d (FXR/TGR5 agonist)，agent写为INT-767 (I767d; 化学全名)，两者含义一致，但程序未识别同义名称及附加说明。Agent已列出180 ppm、UM-HET3雄性小鼠三站合并实验，中位寿命−3%、90百分位寿命−4%，与原文Table 1及数据库一致。评分程序测试确认统一化合物名称后，其余匹配条件均通过。"
+  }
+ },
+ {
+  "id": "FT0-115",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】与第27行FT0-35为同一篇论文。原文使用N-acetylcysteine (NAC)，数据库记为N-acetyl-L-cysteine，agent按原文写为N-acetylcysteine (NAC)，两者指同一化合物，但程序未识别同义名称。Agent已列出3 mM、N2、standard (with DMSO)对应实验，平均寿命+9.07%、最大寿命+20%，与数据库一致。评分程序测试确认统一化合物名称后即可对齐。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "【名称】与第27行FT0-35为同一篇论文。原文使用N-acetylcysteine (NAC)，数据库记为N-acetyl-L-cysteine，agent按原文写为N-acetylcysteine (NAC)，两者指同一化合物，但程序未识别同义名称。Agent已列出3 mM、N2、standard (with DMSO)对应实验，平均寿命+9.07%、最大寿命+20%，与数据库一致。评分程序测试确认统一化合物名称后即可对齐。"
+  }
+ },
+ {
+  "id": "FT0-126",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】【名称】【性别 Unknown】数据库化合物名记为Torin 1，agent按原文写为Torin1，两者仅存在空格差异。原文方法明确剂量梯度实验使用交配过一次的雌蝇，数据库性别记为Unknown，agent正确写为Female。Agent已列出10 µM、Dahomey对应实验，平均寿命延长59.1%，与数据库59.09%基本一致。评分程序测试确认仅统一化合物名称仍无法对齐，需同时修复名称匹配及Unknown性别限制。 另：化合物名，是同一个化合物，只是名字写法不同，程序没认出（5）",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "【名称】【性别 Unknown】数据库化合物名记为Torin 1，agent按原文写为Torin1，两者仅存在空格差异。原文方法明确剂量梯度实验使用交配过一次的雌蝇，数据库性别记为Unknown，agent正确写为Female。Agent已列出10 µM、Dahomey对应实验，平均寿命延长59.1%，与数据库59.09%基本一致。评分程序测试确认仅统一化合物名称仍无法对齐，需同时修复名称匹配及Unknown性别限制。"
+  }
+ },
+ {
+  "id": "FT0-137",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】与第28行FT0-37 PIA6为同一篇论文。原文使用PIA24，数据库记为Phosphatidylinositol ether lipid analogue 24，agent按原文写为PIA24 (phosphatidylinositol analog 24)，两者指同一化合物，但程序未识别同义名称。Agent已列出1 µM、N2DRM的Figure 5对应实验，平均寿命延长13.5%，符合原文nearly 14%的描述，与数据库14%基本一致。评分程序测试确认统一化合物名称后即可对齐，其余匹配条件均通过。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "【名称】与第28行FT0-37 PIA6为同一篇论文。原文使用PIA24，数据库记为Phosphatidylinositol ether lipid analogue 24，agent按原文写为PIA24 (phosphatidylinositol analog 24)，两者指同一化合物，但程序未识别同义名称。Agent已列出1 µM、N2DRM的Figure 5对应实验，平均寿命延长13.5%，符合原文nearly 14%的描述，与数据库14%基本一致。评分程序测试确认统一化合物名称后即可对齐，其余匹配条件均通过。"
+  }
+ },
+ {
+  "id": "FT0-138",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】【名称】【单位换算】原文使用L2-Cmu，数据库记为L2-Cmu (IGF-1R antagonist)，agent写为L2-Cmu并附加抗IGF-1R单克隆抗体的说明，两者指同一化合物，但程序未识别不同的括号说明。原文方法明确每周腹腔注射20 mg/kg，数据库记为20 ppm/weekly i.p. injection，agent写为20 mg/kg，两者实际剂量一致。Agent已列出18月龄开始给药的CB6F1雌性小鼠寿命实验，中位寿命延长9%，与原文及数据库一致。需同时修复名称匹配及剂量单位换算规则才能对齐。 另：化合物名，是同一个化合物，只是名字写法不同，程序没认出（5）",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "【名称】【单位换算】原文使用L2-Cmu，数据库记为L2-Cmu (IGF-1R antagonist)，agent写为L2-Cmu并附加抗IGF-1R单克隆抗体的说明，两者指同一化合物，但程序未识别不同的括号说明。原文方法明确每周腹腔注射20 mg/kg，数据库记为20 ppm/weekly i.p. injection，agent写为20 mg/kg，两者实际剂量一致。Agent已列出18月龄开始给药的CB6F1雌性小鼠寿命实验，中位寿命延长9%，与原文及数据库一致。需同时修复名称匹配及剂量单位换算规则才能对齐。"
+  }
+ }
+]

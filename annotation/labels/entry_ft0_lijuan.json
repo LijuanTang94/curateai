@@ -1,0 +1,647 @@
+[
+ {
+  "id": "FT0-10",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】轮虫只有雌性（方法部分 \"120 newly hatched female B. manjavacas\"），数据库 Unknown、agent 写 Female，按第 7 节第 1 条算 5；对应图 2 全队列生命表（不是 8 天筛选）。9.01% 只在图 2 图例里，agent 均值写 not reported 属于数值问题。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "轮虫只有雌性（方法部分 \"120 newly hatched female B. manjavacas\"），数据库 Unknown、agent 写 Female，按第 7 节第 1 条算 5；对应图 2 全队列生命表（不是 8 天筛选）。9.01% 只在图 2 图例里，agent 均值写 not reported 属于数值问题。"
+  }
+ },
+ {
+  "id": "FT0-102",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】轮虫只有雌性（方法部分 \"120 newly hatched female\"），数据库 Unknown、agent 写 Female，按第 7 节第 1 条算 5；对应摘要和 Results \"1 µM naproxen…extended…mean lifespan by 14 %\"（数据库 13.93%）。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "轮虫只有雌性（方法部分 \"120 newly hatched female\"），数据库 Unknown、agent 写 Female，按第 7 节第 1 条算 5；对应摘要和 Results \"1 µM naproxen…extended…mean lifespan by 14 %\"（数据库 13.93%）。"
+  }
+ },
+ {
+  "id": "FT0-105",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文 Table 1 有 Quercetin dihydrate 1 mM（23%），全篇只用雄蝇（第 17、143 行）。agent 写 Male，数据库写 Unknown，其余一致。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文 Table 1 有 Quercetin dihydrate 1 mM（23%），全篇只用雄蝇（第 17、143 行）。agent 写 Male，数据库写 Unknown，其余一致。"
+  }
+ },
+ {
+  "id": "FT0-110",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文 Results（PMC8508957.md 第 13 行）\"2% CaAKG (w/w)\"；数据库记 20000 ppm food，agent 写 \"2% (w/w)\"，2% = 20000 ppm，两边都对。性别 Female、品系 C57BL/6J（第 164 行）一致。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文 Results（PMC8508957.md 第 13 行）\"2% CaAKG (w/w)\"；数据库记 20000 ppm food，agent 写 \"2% (w/w)\"，2% = 20000 ppm，两边都对。性别 Female、品系 C57BL/6J（第 164 行）一致。"
+  }
+ },
+ {
+  "id": "FT0-115",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】同 FT0-35：agent 写 \"N-acetylcysteine (NAC)\" 3 mM，方法部分第 85 行和 Table S1 都有 3 mM。只差名称，其他字段都对。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "同 FT0-35：agent 写 \"N-acetylcysteine (NAC)\" 3 mM，方法部分第 85 行和 Table S1 都有 3 mM。只差名称，其他字段都对。"
+  }
+ },
+ {
+  "id": "FT0-116",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文方法部分（PMC3988823.md 第 101 行）\"10 g kg−1 in the diet\"，图 3d 图注（第 145 行）为雌性 C57BL/6NRj；数据库记 10000 ppm，agent 写 \"10 g kg−1 in diet\"，两边都对。同篇雄性条目 FT0-85 同理。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文方法部分（PMC3988823.md 第 101 行）\"10 g kg−1 in the diet\"，图 3d 图注（第 145 行）为雌性 C57BL/6NRj；数据库记 10000 ppm，agent 写 \"10 g kg−1 in diet\"，两边都对。同篇雄性条目 FT0-85 同理。"
+  }
+ },
+ {
+  "id": "FT0-119",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】数据库 0.5 μM、7.5% 对应图 5 中年（第 9 天）开始给药的实验：正文第 55 行写了这个实验和 0.5 μM pravastatin，图 5 图片里的小表给出 Pravastatin 7.5%（P = 0.038），同表 Capecitabine 7.0% 也和数据库一致。agent 第二条 pravastatin 行就是这个实验。轮虫只有雌性（孤雌生殖），agent 写 Female、数据库 Unknown，按第 7 节第 1 条算 5。agent 均值只写了四种药的范围 7–8.9%，属于数值问题。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "数据库 0.5 μM、7.5% 对应图 5 中年（第 9 天）开始给药的实验：正文第 55 行写了这个实验和 0.5 μM pravastatin，图 5 图片里的小表给出 Pravastatin 7.5%（P = 0.038），同表 Capecitabine 7.0% 也和数据库一致。agent 第二条 pravastatin 行就是这个实验。轮虫只有雌性（孤雌生殖），agent 写 Female、数据库 Unknown，按第 7 节第 1 条算 5。agent 均值只写了四种药的范围 7–8.9%，属于数值问题。"
+  }
+ },
+ {
+  "id": "FT0-12",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】数据库 Unknown，但 Table 2 雄性 0.5 μM 两次重复合并算出 −12.0%（90% 列 −13.85%），与数据库一致，说明这条是雄性；agent 按重复分两行写 Male，剂量 0.5 μM、品系 Canton-S 一致。数据库合并两次重复、agent 分开写，属于数值层面的差异。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "数据库 Unknown，但 Table 2 雄性 0.5 μM 两次重复合并算出 −12.0%（90% 列 −13.85%），与数据库一致，说明这条是雄性；agent 按重复分两行写 Male，剂量 0.5 μM、品系 Canton-S 一致。数据库合并两次重复、agent 分开写，属于数值层面的差异。"
+  }
+ },
+ {
+  "id": "FT0-124",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文方法部分（PMC8688144.md 第 161 行）\"both sexes…oral gavage (20 mg per kg) for three consecutive days\"，图 8 l、m 图注（第 109 行）48 雄 43 雌；数据库记 20 ppm bodyweight、Pooled，agent 写 20 mg/kg、Mixed。剂量和性别都是两边对、写法不同，同属 5。 另：性别，数据库写 Unknown（或 Pooled），agent 按原文写了具体性别（或 Mixed）（5）",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文方法部分（PMC8688144.md 第 161 行）\"both sexes…oral gavage (20 mg per kg) for three consecutive days\"，图 8 l、m 图注（第 109 行）48 雄 43 雌；数据库记 20 ppm bodyweight、Pooled，agent 写 20 mg/kg、Mixed。剂量和性别都是两边对、写法不同，同属 5。"
+  }
+ },
+ {
+  "id": "FT0-126",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】数据库 \"Torin 1\"，agent 写 \"Torin1\"。10 µM 只在第一个实验里用过（PMC5766080.md 第 25、39 行），那个实验只用 once-mated 雌蝇；agent 写 Female、数据库 Unknown，改名后性别还对不上，同样算 5。品系 Dahomey 一致。 另：化合物名，是同一个化合物，只是名字写法不同，程序没认出（5）",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "数据库 \"Torin 1\"，agent 写 \"Torin1\"。10 µM 只在第一个实验里用过（PMC5766080.md 第 25、39 行），那个实验只用 once-mated 雌蝇；agent 写 Female、数据库 Unknown，改名后性别还对不上，同样算 5。品系 Dahomey 一致。"
+  }
+ },
+ {
+  "id": "FT0-129",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文 Results 和图 5 图注写 85 周起喂 500 ppm fisetin，\"male and female mice\"、雌雄未分开报告。数据库 Pooled、agent Mixed，按规则算 5；剂量、品系一致。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文 Results 和图 5 图注写 85 周起喂 500 ppm fisetin，\"male and female mice\"、雌雄未分开报告。数据库 Pooled、agent Mixed，按规则算 5；剂量、品系一致。"
+  }
+ },
+ {
+  "id": "FT0-134",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "fmt",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【剂量写法】原文方法部分（PMC9741502.md 第 212 行）\"100,000 ppm (milligrams per kilogram of food)\"；数据库记 100000 ppm food，agent 写 \"100,000 ppm\"，只差千分位逗号。性别、品系一致。",
+   "paper_has": "有",
+   "sub": "剂量写法",
+   "text": "原文方法部分（PMC9741502.md 第 212 行）\"100,000 ppm (milligrams per kilogram of food)\"；数据库记 100000 ppm food，agent 写 \"100,000 ppm\"，只差千分位逗号。性别、品系一致。"
+  }
+ },
+ {
+  "id": "FT0-135",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文方法部分（PMC6974710.md 第 37 行）\"50 mg/kg of BBR in saline…orally\"，雄性 C57BL/6J；数据库记 50 ppm bodyweight，agent 写 \"50 mg/kg\"，两边都对。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文方法部分（PMC6974710.md 第 37 行）\"50 mg/kg of BBR in saline…orally\"，雄性 C57BL/6J；数据库记 50 ppm bodyweight，agent 写 \"50 mg/kg\"，两边都对。"
+  }
+ },
+ {
+  "id": "FT0-137",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】同 FT0-37：原文写 PIA24 / phosphatidylinositol analog，agent 写 \"PIA24 (phosphatidylinositol analog 24)\"。Table 2（第 56 行）有 1 µM 的 N2 实验，只差名称。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "同 FT0-37：原文写 PIA24 / phosphatidylinositol analog，agent 写 \"PIA24 (phosphatidylinositol analog 24)\"。Table 2（第 56 行）有 1 µM 的 N2 实验，只差名称。"
+  }
+ },
+ {
+  "id": "FT0-138",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】数据库 \"L2-Cmu (IGF-1R antagonist)\"，agent 写 \"L2-Cmu (murinized anti-IGF-1R monoclonal antibody)\"，同一抗体。剂量原文是 20 mg/kg 每周腹腔注射（PMC6008442.md 第 17、79 行），数据库记成 20 ppm，改名后还要做单位换算才能对上。雌性（存活实验只用雌性，第 79 行）、CB6F1 都对。 另：化合物名，是同一个化合物，只是名字写法不同，程序没认出（5）",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "数据库 \"L2-Cmu (IGF-1R antagonist)\"，agent 写 \"L2-Cmu (murinized anti-IGF-1R monoclonal antibody)\"，同一抗体。剂量原文是 20 mg/kg 每周腹腔注射（PMC6008442.md 第 17、79 行），数据库记成 20 ppm，改名后还要做单位换算才能对上。雌性（存活实验只用雌性，第 79 行）、CB6F1 都对。"
+  }
+ },
+ {
+  "id": "FT0-139",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文图 5 图注（PMC11291288.md 第 87 行）和方法部分（第 139 行）\"monthly…40 mg kg−1, intraperitoneal\"；数据库记 40 ppm bodyweight，agent 写 \"40 mg kg−1\"，两边都对。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文图 5 图注（PMC11291288.md 第 87 行）和方法部分（第 139 行）\"monthly…40 mg kg−1, intraperitoneal\"；数据库记 40 ppm bodyweight，agent 写 \"40 mg kg−1\"，两边都对。"
+  }
+ },
+ {
+  "id": "FT0-144",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】Table 2 雌性 1.0 μM 两次重复合并算出 −3.78%（90% 列 −4.48%），与数据库完全一致，说明这条是雌性长期处理；数据库 Unknown、agent 写 Female（分重复两行）。数据库合并两次重复属于数值层面的差异。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "Table 2 雌性 1.0 μM 两次重复合并算出 −3.78%（90% 列 −4.48%），与数据库完全一致，说明这条是雌性长期处理；数据库 Unknown、agent 写 Female（分重复两行）。数据库合并两次重复属于数值层面的差异。"
+  }
+ },
+ {
+  "id": "FT0-147",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】饲料浓度两边一致：原文（PMC4631105.md 第 13、37 行）3.5 g/kg diet = 数据库 3500 ppm food。括号里的体重剂量原文自相矛盾：摘要和方法部分（第 5、13 行）写 3.71 mg/kg/day，数据库照此记；Results（第 37 行）和 Discussion（第 150 行）写 373 mg/kg bw/d，agent 照此写；3.71 很可能是原文少写了两位（约 13.5 mg/只/天只和 373 对得上）。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "饲料浓度两边一致：原文（PMC4631105.md 第 13、37 行）3.5 g/kg diet = 数据库 3500 ppm food。括号里的体重剂量原文自相矛盾：摘要和方法部分（第 5、13 行）写 3.71 mg/kg/day，数据库照此记；Results（第 37 行）和 Discussion（第 150 行）写 373 mg/kg bw/d，agent 照此写；3.71 很可能是原文少写了两位（约 13.5 mg/只/天只和 373 对得上）。"
+  }
+ },
+ {
+  "id": "FT0-20",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "截断"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【截断】剂量只在附件 Supplementary Table 2（PDF 第 43 页）：88 µM，4 次实验汇总 +30%，与正文 Table 1 一致；agent 输入在 Supplementary Table 1 中途截断（PMC3955372.md 第 2178 行），没有 Table 2。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "截断",
+   "text": "剂量只在附件 Supplementary Table 2（PDF 第 43 页）：88 µM，4 次实验汇总 +30%，与正文 Table 1 一致；agent 输入在 Supplementary Table 1 中途截断（PMC3955372.md 第 2178 行），没有 Table 2。"
+  }
+ },
+ {
+  "id": "FT0-23",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】图 1 图注写 \"lifespan in male W1118\"，讨论部分说雌性寿命未延长（data not shown），所以这条是雄性实验；数据库 Unknown、agent 写 Male，剂量 10 mg/ml 一致。15.7% 只能从图 1a 算，agent 均值写 not reported 属于数值问题。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "图 1 图注写 \"lifespan in male W1118\"，讨论部分说雌性寿命未延长（data not shown），所以这条是雄性实验；数据库 Unknown、agent 写 Male，剂量 10 mg/ml 一致。15.7% 只能从图 1a 算，agent 均值写 not reported 属于数值问题。"
+  }
+ },
+ {
+  "id": "FT0-28",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "截断"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【截断】剂量只在附件 Supplementary Table 2（PDF 第 38 页）：13 µM，4 次实验汇总 +33%，与正文 Table 1 一致；agent 输入在 Supplementary Table 1 中途截断（PMC3955372.md 第 2178 行），没有 Table 2。agent 另列的 33 µM +50% 是初筛（Supplementary Table 1），不是这个实验。同第 1 行（FT0-20）。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "截断",
+   "text": "剂量只在附件 Supplementary Table 2（PDF 第 38 页）：13 µM，4 次实验汇总 +33%，与正文 Table 1 一致；agent 输入在 Supplementary Table 1 中途截断（PMC3955372.md 第 2178 行），没有 Table 2。agent 另列的 33 µM +50% 是初筛（Supplementary Table 1），不是这个实验。同第 1 行（FT0-20）。"
+  }
+ },
+ {
+  "id": "FT0-35",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】数据库 N-acetyl-L-cysteine，agent 写 \"N-acetylcysteine (NAC)\"，同一化合物。6 mM、N2 见方法部分（PMC5242296.md 第 85 行 \"3, 6, or 9 mm\"）和 Table S1（ACEL-16-104-s003.pdf，在 agent 输入里）；剂量、品系都对，agent 写的 Hermaphrodite 程序按 Unknown 算，改名后能对上。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "数据库 N-acetyl-L-cysteine，agent 写 \"N-acetylcysteine (NAC)\"，同一化合物。6 mM、N2 见方法部分（PMC5242296.md 第 85 行 \"3, 6, or 9 mm\"）和 Table S1（ACEL-16-104-s003.pdf，在 agent 输入里）；剂量、品系都对，agent 写的 Hermaphrodite 程序按 Unknown 算，改名后能对上。"
+  }
+ },
+ {
+  "id": "FT0-37",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】数据库 \"Phosphatidylinositol ether lipid analogue 6\"，原文只叫 \"phosphatidylinositol analogs (PIAs)\" / PIA6（全文没有 ether lipid），agent 写 \"PIA6 (phosphatidylinositol analog 6)\"。1 µM、N2 见 Table 2（PMC3610087.md 第 56 行）；剂量、品系、性别都对。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "数据库 \"Phosphatidylinositol ether lipid analogue 6\"，原文只叫 \"phosphatidylinositol analogs (PIAs)\" / PIA6（全文没有 ether lipid），agent 写 \"PIA6 (phosphatidylinositol analog 6)\"。1 µM、N2 见 Table 2（PMC3610087.md 第 56 行）；剂量、品系、性别都对。"
+  }
+ },
+ {
+  "id": "FT0-44",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文 1000 mg/kg BW/day，口服，每天一次，14 月龄起（Results 和图 1E 图注）；DrugAge 记作 1000 ppm/day bodyweight（DrugAge 把 mg/kg 体重记成 ppm bodyweight）；agent 写 1000 mg/kg BW/day，雄性，C57Bl/6J，与原文一致。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文 1000 mg/kg BW/day，口服，每天一次，14 月龄起（Results 和图 1E 图注）；DrugAge 记作 1000 ppm/day bodyweight（DrugAge 把 mg/kg 体重记成 ppm bodyweight）；agent 写 1000 mg/kg BW/day，雄性，C57Bl/6J，与原文一致。"
+  }
+ },
+ {
+  "id": "FT0-49",
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】数据库 \"INT-767d (FXR/TGR5 agonist)\"，原文写 \"I767d, INT‐767\"（PMC6413665.md 第 124 行，180 ppm），agent 写 \"INT-767 (I767d; …)\"。雄性见 Table 1 第 40 行（−3%），剂量、性别、品系 UM-HET3 都对。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "数据库 \"INT-767d (FXR/TGR5 agonist)\"，原文写 \"I767d, INT‐767\"（PMC6413665.md 第 124 行，180 ppm），agent 写 \"INT-767 (I767d; …)\"。雄性见 Table 1 第 40 行（−3%），剂量、性别、品系 UM-HET3 都对。"
+  }
+ },
+ {
+  "id": "FT0-5",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文方法部分 Fly Husbandry 写明 \"Female flies were used in all experiments\"，数据库 Unknown、agent 写 Female；剂量 1 mM、品系 Dahomey 一致，对应 Table S1（mmc2.xlsx，在 agent 输入里）Experiments 1+2 的 −41.4%（中位寿命）。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文方法部分 Fly Husbandry 写明 \"Female flies were used in all experiments\"，数据库 Unknown、agent 写 Female；剂量 1 mM、品系 Dahomey 一致，对应 Table S1（mmc2.xlsx，在 agent 输入里）Experiments 1+2 的 −41.4%（中位寿命）。"
+  }
+ },
+ {
+  "id": "FT0-52",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文正文 Table 1 有 SB203580 300 µM（30.3%），方法写明只用雄蝇（\"50 male flies per bottle\"，第 143 行；第 17 行说明用雄性的原因）。agent 写 Male，数据库写 Unknown，剂量和品系（Oregon-R-C）都对。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文正文 Table 1 有 SB203580 300 µM（30.3%），方法写明只用雄蝇（\"50 male flies per bottle\"，第 143 行；第 17 行说明用雄性的原因）。agent 写 Male，数据库写 Unknown，剂量和品系（Oregon-R-C）都对。"
+  }
+ },
+ {
+  "id": "FT0-69",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "只在图里"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【只在图里】剂量只在图 5I 图例（CA 35 µg/mL、350 µg/mL）；正文写 \"different concentrations\"，没给数；Table S7（mmc1.pdf 第 15 页）有两组果蝇 CA（+20%、+17%），没标浓度；附件不在 agent 输入里。agent 写 not reported，雄性，OreR。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "只在图里",
+   "text": "剂量只在图 5I 图例（CA 35 µg/mL、350 µg/mL）；正文写 \"different concentrations\"，没给数；Table S7（mmc1.pdf 第 15 页）有两组果蝇 CA（+20%、+17%），没标浓度；附件不在 agent 输入里。agent 写 not reported，雄性，OreR。"
+  }
+ },
+ {
+  "id": "FT0-76",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】水蚤孤雌生殖克隆（TCO，\"cyclic parthenogenesis\"），数据库 Unknown、agent 写 Female，按第 7 节第 1 条算 5；对应 Results 里 12K 组 0.3 μM 中位寿命 29 天对 31 天（−6.45%）。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "水蚤孤雌生殖克隆（TCO，\"cyclic parthenogenesis\"），数据库 Unknown、agent 写 Female，按第 7 节第 1 条算 5；对应 Results 里 12K 组 0.3 μM 中位寿命 29 天对 31 天（−6.45%）。"
+  }
+ },
+ {
+  "id": "FT0-80",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "只在图里"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【只在图里】1 µM 只在图 2A 横轴上（0–200 µM 浓度曲线，1 µM 约 38 天 vs 0 µM 约 28 天，读图估计）；图注只写 \"increasing concentrations\"；Table S3 只有 0、50、100、200 µM；附件不在 agent 输入里。agent 列了浓度梯度实验，剂量写 not reported。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "只在图里",
+   "text": "1 µM 只在图 2A 横轴上（0–200 µM 浓度曲线，1 µM 约 38 天 vs 0 µM 约 28 天，读图估计）；图注只写 \"increasing concentrations\"；Table S3 只有 0、50、100、200 µM；附件不在 agent 输入里。agent 列了浓度梯度实验，剂量写 not reported。"
+  }
+ },
+ {
+  "id": "FT0-81",
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "缺附件"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【缺附件】250 mM KCl 只在 Supplemental Table 1（mmc2.docx）：Experiment 2（图 1B，25°C，FUdR）19.1 vs 对照 15.5 天；Experiment 13（图 S2）。正文只写 \"osmotic equivalents\"。附件不在 agent 输入里，同数值标注第 65 行。agent 列了实验，剂量写 not specified。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "缺附件",
+   "text": "250 mM KCl 只在 Supplemental Table 1（mmc2.docx）：Experiment 2（图 1B，25°C，FUdR）19.1 vs 对照 15.5 天；Experiment 13（图 S2）。正文只写 \"osmotic equivalents\"。附件不在 agent 输入里，同数值标注第 65 行。agent 列了实验，剂量写 not specified。"
+  }
+ },
+ {
+  "id": "FT0-82",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文 Table 1 有 Erbstatin analog 5 mM（18%），正文第 19 行也写 5 mM；全篇只用雄蝇（第 17、143 行）。agent 写 Male，数据库写 Unknown，其余一致；agent 化合物名多了括注，程序已对上。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文 Table 1 有 Erbstatin analog 5 mM（18%），正文第 19 行也写 5 mM；全篇只用雄蝇（第 17、143 行）。agent 写 Male，数据库写 Unknown，其余一致；agent 化合物名多了括注，程序已对上。"
+  }
+ },
+ {
+  "id": "FT0-85",
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文方法部分：100 周龄起 GlcN 10 g kg−1 in the diet，C57BL/6NRj 雌雄都做；DrugAge 记 10000 ppm（= 10 g/kg 饲料）；agent 写 10 g kg−1 in diet，雄性，C57BL/6NRj，与原文一致。雄鼠组 log-rank P = 0.097（图 3e）。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文方法部分：100 周龄起 GlcN 10 g kg−1 in the diet，C57BL/6NRj 雌雄都做；DrugAge 记 10000 ppm（= 10 g/kg 饲料）；agent 写 10 g kg−1 in diet，雄性，C57BL/6NRj，与原文一致。雄鼠组 log-rank P = 0.097（图 3e）。"
+  }
+ }
+]

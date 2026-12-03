@@ -1,0 +1,663 @@
+[
+ {
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "截断"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【截断】原文一侧同 FT0-20。agent 列了 Table 1 那一行，剂量写 not reported；88 µM 只在被截断的 Supplementary Table 2 里。同 FT-20。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "截断",
+   "text": "原文一侧同 FT0-20。agent 列了 Table 1 那一行，剂量写 not reported；88 µM 只在被截断的 Supplementary Table 2 里。同 FT-20。"
+  },
+  "id": "NAV-20"
+ },
+ {
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "截断"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【截断】原文一侧同 FT0-28。agent 列了 Table 1 那一行（剂量 not reported），另列了 33 µM 的初筛行（Supplementary Table 1），和 FT0 一样；初筛不是这个实验，13 µM 只在被截断的 Supplementary Table 2 里。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "截断",
+   "text": "原文一侧同 FT0-28。agent 列了 Table 1 那一行（剂量 not reported），另列了 33 µM 的初筛行（Supplementary Table 1），和 FT0 一样；初筛不是这个实验，13 µM 只在被截断的 Supplementary Table 2 里。"
+  },
+  "id": "NAV-28"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-44。agent 写 1000 mg/kg BW/day (T1000)，雄性，C57Bl/6J，与原文一致；数据库记 1000 ppm/day bodyweight。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-44。agent 写 1000 mg/kg BW/day (T1000)，雄性，C57Bl/6J，与原文一致；数据库记 1000 ppm/day bodyweight。"
+  },
+  "id": "NAV-44"
+ },
+ {
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "只在图里"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【只在图里】原文一侧同 FT0-69。agent 列了果蝇实验：剂量 \"not reported (different concentrations tested)\"，雄性，OreR；35 µg/mL 只在图 5I 图例里。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "只在图里",
+   "text": "原文一侧同 FT0-69。agent 列了果蝇实验：剂量 \"not reported (different concentrations tested)\"，雄性，OreR；35 µg/mL 只在图 5I 图例里。"
+  },
+  "id": "NAV-69"
+ },
+ {
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "截断"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【截断】FT0 算作找到了，是因为 FT0 另列了初筛那一行（33 µM，单次实验，+17%，Supplementary Table 1）。数据库这条是复筛的 +15%（正文 Table 1），33 µM 写在被截断的 Supplementary Table 2 里（见 numeric99 第 44 行）。NAV 的 agent 只列了 Table 1 的 +15% 行，剂量写 not reported，没列初筛行。同 FT-73。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "截断",
+   "text": "FT0 算作找到了，是因为 FT0 另列了初筛那一行（33 µM，单次实验，+17%，Supplementary Table 1）。数据库这条是复筛的 +15%（正文 Table 1），33 µM 写在被截断的 Supplementary Table 2 里（见 numeric99 第 44 行）。NAV 的 agent 只列了 Table 1 的 +15% 行，剂量写 not reported，没列初筛行。同 FT-73。"
+  },
+  "id": "NAV-73"
+ },
+ {
+  "data": {
+   "a": {
+    "q2": "C",
+    "q3": "有",
+    "q6": "只在图里"
+   },
+   "agent_has": "有",
+   "cause": "6 输入问题",
+   "manual": false,
+   "note": "【只在图里】原文一侧同 FT0-80。agent 列了浓度梯度实验，剂量写 \"not reported (increasing concentrations)\"；1 µM 只在图 2A 横轴上。",
+   "paper_has": "只在 agent 看不到的地方",
+   "sub": "只在图里",
+   "text": "原文一侧同 FT0-80。agent 列了浓度梯度实验，剂量写 \"not reported (increasing concentrations)\"；1 µM 只在图 2A 横轴上。"
+  },
+  "id": "NAV-80"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-85。agent 写 10 g kg-1 in diet，雄性，C57BL/6NRj，与原文一致；数据库记 10000 ppm。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-85。agent 写 10 g kg-1 in diet，雄性，C57BL/6NRj，与原文一致；数据库记 10000 ppm。"
+  },
+  "id": "NAV-85"
+ },
+ {
+  "data": {
+   "a": {
+    "q2": "A",
+    "q3": "没有"
+   },
+   "agent_has": "没有",
+   "cause": "2 agent 漏了",
+   "manual": false,
+   "note": "FT0 找到了：数据库 25 mM、−23.16% 就是附件 Table S3 里 \"Wildtype 25 mM FAC combined [C]\" 那一行（PMC3449239.md 第 261 行起，−23.16 在第 340 行），附件在 agent 的输入里。NAV 的 agent 列了 Table S3 里 5、8、10、15 mM 和正文 9 mM 共 6 行，没有 25 mM；这一轮用满了 40 次工具调用（hit_step_limit）。",
+   "paper_has": "有",
+   "sub": "",
+   "text": "FT0 找到了：数据库 25 mM、−23.16% 就是附件 Table S3 里 \"Wildtype 25 mM FAC combined [C]\" 那一行（PMC3449239.md 第 261 行起，−23.16 在第 340 行），附件在 agent 的输入里。NAV 的 agent 列了 Table S3 里 5、8、10、15 mM 和正文 9 mM 共 6 行，没有 25 mM；这一轮用满了 40 次工具调用（hit_step_limit）。"
+  },
+  "id": "NAV-87"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-110。agent 写 \"2% w/w in diet\"，雌性，C57BL/6J；2% = 20000 ppm，两边都对。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-110。agent 写 \"2% w/w in diet\"，雌性，C57BL/6J；2% = 20000 ppm，两边都对。"
+  },
+  "id": "NAV-110"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-116。agent 写 10 g kg-1 in diet，雌性，C57BL/6NRj，与原文一致；数据库记 10000 ppm。同篇 NAV-85。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-116。agent 写 10 g kg-1 in diet，雌性，C57BL/6NRj，与原文一致；数据库记 10000 ppm。同篇 NAV-85。"
+  },
+  "id": "NAV-116"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-124。agent 写 \"20 mg per kg (oral gavage, once every 2 weeks (biweekly) for 3 consecutive days…)\"、Mixed、C57BL/6J，两行，与原文一致；数据库记 20 ppm bodyweight、Pooled。 另：性别，数据库写 Unknown（或 Pooled），agent 按原文写了具体性别（或 Mixed）（5）",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-124。agent 写 \"20 mg per kg (oral gavage, once every 2 weeks (biweekly) for 3 consecutive days…)\"、Mixed、C57BL/6J，两行，与原文一致；数据库记 20 ppm bodyweight、Pooled。"
+  },
+  "id": "NAV-124"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "fmt",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【剂量写法】原文一侧同 FT0-134。agent 写 \"100,000 ppm\"，雌性，UM-HET3；只差千分位逗号。",
+   "paper_has": "有",
+   "sub": "剂量写法",
+   "text": "原文一侧同 FT0-134。agent 写 \"100,000 ppm\"，雌性，UM-HET3；只差千分位逗号。"
+  },
+  "id": "NAV-134"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-135。agent 写 50 mg/kg，雄性，C57BL/6J；数据库记 50 ppm bodyweight。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-135。agent 写 50 mg/kg，雄性，C57BL/6J；数据库记 50 ppm bodyweight。"
+  },
+  "id": "NAV-135"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-139。agent 写 \"40 mg kg-1\"，雄性，C57BL/6J；数据库记 40 ppm bodyweight。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-139。agent 写 \"40 mg kg-1\"，雄性，C57BL/6J；数据库记 40 ppm bodyweight。"
+  },
+  "id": "NAV-139"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-147。agent 写 \"3.5 g NDGA/kg diet (3.71 mg/kg body weight/day)\"，雄性，B6C3F1。这次括号里照摘要写了 3.71，和数据库一样；只剩 g/kg 饲料对 ppm 的单位换算。",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-147。agent 写 \"3.5 g NDGA/kg diet (3.71 mg/kg body weight/day)\"，雄性，B6C3F1。这次括号里照摘要写了 3.71，和数据库一样；只剩 g/kg 饲料对 ppm 的单位换算。"
+  },
+  "id": "NAV-147"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-5。agent 写 1 mM、Female、Dahomey，与原文一致。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-5。agent 写 1 mM、Female、Dahomey，与原文一致。"
+  },
+  "id": "NAV-5"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-10。agent 写 1 µM、Female（轮虫只有雌性），按第 7 节第 1 条算 5。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-10。agent 写 1 µM、Female（轮虫只有雌性），按第 7 节第 1 条算 5。"
+  },
+  "id": "NAV-10"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-12。agent 写 0.5 μM、Male、Canton-S（分重复两行），与 FT0 一样。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-12。agent 写 0.5 μM、Male、Canton-S（分重复两行），与 FT0 一样。"
+  },
+  "id": "NAV-12"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-23。agent 写 10 mg/ml、Male、W1118，与原文一致。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-23。agent 写 10 mg/ml、Male、W1118，与原文一致。"
+  },
+  "id": "NAV-23"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-52。agent 写 300 µM、Male、Oregon-R-C，与原文一致。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-52。agent 写 300 µM、Male、Oregon-R-C，与原文一致。"
+  },
+  "id": "NAV-52"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-76。agent 写 0.3 μM、Female、TCO（孤雌生殖克隆），按第 7 节第 1 条算 5。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-76。agent 写 0.3 μM、Female、TCO（孤雌生殖克隆），按第 7 节第 1 条算 5。"
+  },
+  "id": "NAV-76"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-82。agent 写 5 mM、Male、Oregon-R-C，与原文一致。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-82。agent 写 5 mM、Male、Oregon-R-C，与原文一致。"
+  },
+  "id": "NAV-82"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-102。agent 写 1 µM、Female（轮虫只有雌性），按第 7 节第 1 条算 5。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-102。agent 写 1 µM、Female（轮虫只有雌性），按第 7 节第 1 条算 5。"
+  },
+  "id": "NAV-102"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-105。agent 写 1 mM、Male、Oregon-R-C，与原文一致。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-105。agent 写 1 mM、Male、Oregon-R-C，与原文一致。"
+  },
+  "id": "NAV-105"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-119。agent 写 0.5 μM、Female、Russian strain，两行，与 FT0 一样。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-119。agent 写 0.5 μM、Female、Russian strain，两行，与 FT0 一样。"
+  },
+  "id": "NAV-119"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-129。agent 写 \"500 ppm (500 mg/kg) in diet\"、Mixed、WT f1 C57BL/6:FVB。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-129。agent 写 \"500 ppm (500 mg/kg) in diet\"、Mixed、WT f1 C57BL/6:FVB。"
+  },
+  "id": "NAV-129"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "ok",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-144。agent 写 1.0 μM、Female、Canton-S，与 FT0 一样。",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-144。agent 写 1.0 μM、Female、Canton-S，与 FT0 一样。"
+  },
+  "id": "NAV-144"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】FT0 找到了：FT0 的 agent 写 \"Caffeic Acid Phenethylester (CAPE)\"，和数据库一样。NAV 的 agent 写 \"CAPE (caffeic acid phenethyl ester)\"，100 µM、N2，与原文一致；只差名称写法（phenethylester 对 phenethyl ester）。数据库这条没记剂量，不参与对齐。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "FT0 找到了：FT0 的 agent 写 \"Caffeic Acid Phenethylester (CAPE)\"，和数据库一样。NAV 的 agent 写 \"CAPE (caffeic acid phenethyl ester)\"，100 µM、N2，与原文一致；只差名称写法（phenethylester 对 phenethyl ester）。数据库这条没记剂量，不参与对齐。"
+  },
+  "id": "NAV-18"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】原文一侧同 FT0-37。agent 写 \"PIA6 (phosphatidylinositol analog 6)\"、1 μM、N2DRM (wild-type, N2)，与原文一致。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "原文一侧同 FT0-37。agent 写 \"PIA6 (phosphatidylinositol analog 6)\"、1 μM、N2DRM (wild-type, N2)，与原文一致。"
+  },
+  "id": "NAV-37"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】原文一侧同 FT0-49。agent 写 \"INT-767 (6α-ethyl-24-nor-5β-cholane-3α,7α,23-triol-23 sulfate sodium salt)\"、180 ppm、Male、UM-HET3；这次没写 I767d，但是同一个化合物。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "原文一侧同 FT0-49。agent 写 \"INT-767 (6α-ethyl-24-nor-5β-cholane-3α,7α,23-triol-23 sulfate sodium salt)\"、180 ppm、Male、UM-HET3；这次没写 I767d，但是同一个化合物。"
+  },
+  "id": "NAV-49"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】FT0 找到了：FT0 的 agent 写 \"PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)\"，名字里带着数据库的写法。NAV 的 agent 只写 \"PA (Protocatechuic aldehyde)\"，1 mM、Female、yw (y1w67c23)，与原文一致；protocatechuic aldehyde 就是 3,4-dihydroxybenzaldehyde，属于同义名。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "FT0 找到了：FT0 的 agent 写 \"PA (3,4-dihydroxybenzaldehyde; protocatechuic aldehyde)\"，名字里带着数据库的写法。NAV 的 agent 只写 \"PA (Protocatechuic aldehyde)\"，1 mM、Female、yw (y1w67c23)，与原文一致；protocatechuic aldehyde 就是 3,4-dihydroxybenzaldehyde，属于同义名。"
+  },
+  "id": "NAV-72"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "unk",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【性别 Unknown】原文一侧同 FT0-126。agent 写 \"Torin1\"、10 µM、Female、Dahomey。和 FT0 一样，按字段顺序取性别，名称写进\"另\"。 另：化合物名，是同一个化合物，只是名字写法不同，程序没认出（5）",
+   "paper_has": "有",
+   "sub": "性别",
+   "text": "原文一侧同 FT0-126。agent 写 \"Torin1\"、10 µM、Female、Dahomey。和 FT0 一样，按字段顺序取性别，名称写进\"另\"。"
+  },
+  "id": "NAV-126"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "ok",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【名称】原文一侧同 FT0-137。agent 写 \"PIA24 (phosphatidylinositol analog 24)\"、1 μM、N2DRM。同 NAV-37。",
+   "paper_has": "有",
+   "sub": "名称",
+   "text": "原文一侧同 FT0-137。agent 写 \"PIA24 (phosphatidylinositol analog 24)\"、1 μM、N2DRM。同 NAV-37。"
+  },
+  "id": "NAV-137"
+ },
+ {
+  "data": {
+   "a": {
+    "fc": "name",
+    "fd": "unit",
+    "fs": "ok",
+    "fst": "ok",
+    "q2": "A",
+    "q3": "有"
+   },
+   "agent_has": "有",
+   "cause": "5 对齐规则问题",
+   "manual": false,
+   "note": "【单位换算】原文一侧同 FT0-138。agent 写 \"L2-Cmu (anti-IGF-1 receptor monoclonal antibody)\"、20 mg/kg、Female、CB6F1。和 FT0 一样取单位换算，名称写进\"另\"。 另：化合物名，是同一个化合物，只是名字写法不同，程序没认出（5）",
+   "paper_has": "有",
+   "sub": "单位换算",
+   "text": "原文一侧同 FT0-138。agent 写 \"L2-Cmu (anti-IGF-1 receptor monoclonal antibody)\"、20 mg/kg、Female、CB6F1。和 FT0 一样取单位换算，名称写进\"另\"。"
+  },
+  "id": "NAV-138"
+ }
+]

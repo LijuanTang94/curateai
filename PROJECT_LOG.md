@@ -818,8 +818,8 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - [x] 朴素 baseline：prior + regex，dev 上已跑通（第 9b 节），test 上也跑了（9z）
 - [x] "遮掉数字"的记忆对照：dev 上通过（第 9d 节），test 上用冻结版本跑了（9z）
 - [x] 换成干净的系统提示：dev 结果不变，已设为默认
-- [ ] 可选扩展：每篇跑 3 次取多数（可复现性）；给 agent 看图，测"只在生存曲线上的数字"——没做，写进报告 Next steps
-- [ ] 把 Qwen3 8B 作为预先说明的对照维度，用在 test 上——没做，报告局限写了只用一个模型
+- [ ] 可选扩展：每篇跑 3 次取多数（可复现性）；给 agent 看图，测"只在生存曲线上的数字"——没做。报告 Limitations 写了 "Each condition ran once with one model"，Next steps 写了 "Give the agent the survival-curve figures … repeat runs"
+- [ ] 把 Qwen3 8B 作为预先说明的对照维度，用在 test 上——没做（Qwen 只在 pilot 试过，README 的 AI 声明里有说明）。报告 Limitations 写了 "Each condition ran once with one model"
 - [x] 锁定依赖（`requirements.txt`、`requirements-lock.txt`），写 README（目标、复现步骤、分工、AI 使用声明；9zm）
 - [x] 核对所有引用：报告加了 DrugAge 原始论文 [1]（作者、卷页、DOI 按 PubMed 核对过）。HAGR 2024 那篇也核对过，但两篇放不进 2 页，只留 [1]；为此 `pdf_header.tex` 段距 0.4em → 0.3em（12-05）
 - [x] FT0 条目标注：两人标完 33 行（9zl）

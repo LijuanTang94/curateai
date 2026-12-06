@@ -4,7 +4,7 @@
 
 ## Team members
 
-Lijuan Tang, Yuemeng Zheng
+Lijuan Tang, Yuemeng Zheng. Code and data: <https://github.com/LijuanTang94/curateai>
 
 ## Contributions
 

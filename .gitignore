@@ -36,3 +36,8 @@ report/talk/
 
 # personal labeling notes, keep annotators independent
 annotation/entry_suggestions_*.md
+
+# 课程要求总表和没交的 checkpoint 草稿只留在本地（仓库公开，PROJECT_LOG 9zo）
+REQUIREMENTS.md
+CHECKPOINT.md
+CHECKPOINT.pdf

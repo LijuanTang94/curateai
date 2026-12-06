@@ -135,7 +135,7 @@ The tool calls are the record; the agent's own notes are only a hint, and its re
 
 | | Lijuan Tang | Yuemeng Zheng |
 |---|---|---|
-| Question and design | research question, pilot, the three conditions and the controls (`REQUIREMENTS.md`, `ANALYSIS_PLAN.md`) | design review; raised that FT0 vs FT differs in more than the Python tool and that the time budgets are asymmetric (PROJECT_LOG 9za) |
+| Question and design | research question, pilot, the three conditions and the controls (`ANALYSIS_PLAN.md`) | design review; raised that FT0 vs FT differs in more than the Python tool and that the time budgets are asymmetric (PROJECT_LOG 9za) |
 | Data | sampling, download, preprocessing (`fetch_data.py`, `preprocess.py`), input hashes, split check from the 2026-09-23 snapshot | reproduction fixes (no redraw, download of all three splits, tests on dev papers), verified the README in a clean environment (PR #2) |
 | Model runs | FT0 pipeline (`run_agent.py`); tool agent and run scripts (`papers_server.py`, `run_tool_agent.py`, `run_test_batch.py`); all dev and test runs | 32-point review of the agent code; found the truncated dev FT runs and the unsandboxed Python tool (PROJECT_LOG 9y, 9zc) |
 | Scoring and controls | scoring rules and code (`EVAL_RULES.md`, `evaluate.py`, `metrics.py`), baselines, wrong-paper and masked controls, probes; test scoring and condition comparisons | confirmed the scoring changes D1–D4 (PROJECT_LOG 9x) |

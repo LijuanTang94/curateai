@@ -16,4 +16,4 @@ sample_row,pmid,pmcid,compound_name,field,kind,drugage_value,paper_value,dosage,
 133,28954009,PMC5579318,Selenocysteine,avg,replicates_merged,24.34,,,,,DrugAge records an average over replicate experiments; the agent reported one replicate.
 133,28954009,PMC5579318,Selenocysteine,max,replicates_merged,10.52,,,,,DrugAge records an average over replicate experiments; the agent reported one replicate.
 65,18949032,PMC2565500,Ethosuximide,max,missing_entry,,,,,,"Not an error in this entry: it is the Figure 1A cohort (average 16.1 to 19.5 days, +21.1%), which reports no maximum. DrugAge is missing the Table 6 cohort (4 mg/mL average +13.4%, maximum +21.3%; 2 mg/mL average +16%, maximum +29.3%). Not scored."
-83,23603800,PMC3651519,Bezafibrate,max,recording_error,,15.7,,,,DrugAge left maximum lifespan empty; the paper reports it.
+83,23603800,PMC3651519,Bezafibrate,max,recording_error,,15.7,,,,"DrugAge left maximum lifespan empty; the paper reports it. Table 1, 10 µM triplicate (n=3, the row DrugAge's +13% average comes from): 32.5 vs 28.1 days; Results: 80th percentile +4.4 days."

@@ -763,6 +763,12 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 仓库改为公开。课程要求总表 `REQUIREMENTS.md`（含老师邮件的整理和课程评分表原文）和没交的 checkpoint 草稿（`CHECKPOINT.md`、`.pdf`）不再放在仓库里，只留在本地（`.gitignore`）
 - 本日志、`AGENT_DESIGN.md`、`ANALYSIS_PLAN.md` 里提到老师私人邮件和本地路径的几处改写成一般说法，内容和结论不变
 
+## 9zp. 补做 dev 重复运行（2026-12-05 晚，开跑前记录）
+
+- Lijuan 决定补做 ANALYSIS_PLAN 第 7 节的重复运行。范围、对照方式和结果怎么报告都在开跑前写进了第 7 节：结果不论好坏都记在这里，进不进报告只看篇幅
+- 环境核对：命令行仍是 2.1.311（和 dev、test 运行时一样）；`run_tool_agent.py`、`papers_server.py` 11-26 后没改；本地 `data/inputs` 135 篇和 `inputs_sha256.txt` 全部一致
+- `run_test_batch.py` 加了 `rep_ft`、`rep_nav` 两条线，沿用它的额度等待和失败记录处理，并设 `CURATEAI_MODEL`（dev FT 第一次就是因为没设这个变量被截断）
+
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |
 |---|---|

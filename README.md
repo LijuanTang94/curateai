@@ -90,6 +90,7 @@ Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. `evaluate.py
 | Figures (used in the slides) | `python scripts/plot_fields.py sample`, `python scripts/plot_tradeoff.py sample` | `analysis/figures/`; the `.md` next to each figure lists the plotted numbers, and the image files can differ by a few pixels across matplotlib builds |
 | Exploratory follow-ups to the gap: tolerance curve, outcome split, paper-verified rescoring, scoring symmetry, corrected gold, entry found | `python scripts/exploratory_gap.py --out analysis/exploratory/gap_analyses.md` (reads `annotation/corrected_gold.csv`, the DrugAge cells both annotators checked against the papers) | `analysis/exploratory/gap_analyses.md` |
 | Entry-level labeling: why an entry was not found in a condition | `python scripts/entry_prefill.py --out annotation/entry_prefill.csv`, then `python scripts/entry_sheets.py make --cond FT0` for one blank sheet per annotator and `python scripts/entry_sheets.py agree --cond FT0` once both are filled; or label on the web bench's guided page (`entry_sheets.py web --cond FT0` writes `annotation/web/entry_ft0.json` for `annotation/web/entry.html`; its export goes to `annotation/labels/entry_ft0_{lijuan,yuemeng}.json`, which `agree` reads first; `web --cond FT` and `--cond NAV` add FT0's agreed paper-side answer to each row, and the page takes `?cond=FT` / `?cond=NAV`); rules in `annotation/ENTRY_GUIDE.md` | `annotation/entry_prefill.csv`, `annotation/entry_ft0_{lijuan,yuemeng}.xlsx`, `annotation/entry_{ft0,ft,nav}_agreement.md` |
+| Lenient vs strict compound match (exploratory, PROJECT_LOG 9zn) | `python scripts/compound_strict_check.py --out analysis/exploratory/compound_strict.md` | `analysis/exploratory/compound_strict.md` |
 | Open-access sample vs all of DrugAge | `python scripts/oa_bias.py` | `OA_BIAS.md` |
 
 ### Rerun the model (optional)
@@ -109,10 +110,10 @@ python scripts/run_tool_agent.py nav dev                           # NAV
 ## Tests
 
 ```bash
-python -m pytest        # 10 tests, no Claude calls, about 10 seconds
+python -m pytest        # 31 tests, no Claude calls, about 10 seconds
 ```
 
-The tests need two preprocessed dev papers: run the setup above, or at least `python scripts/preprocess.py PMC3090488 PMC5741975`.
+`tests/test_evaluate.py` (21 tests) pins the frozen scoring rules of `EVAL_RULES.md` on hand-made rows and needs no data. The other 10 test the paper tools and the trace viewer and need two preprocessed dev papers: run the setup above, or at least `python scripts/preprocess.py PMC3090488 PMC5741975`.
 
 ## Error annotation
 

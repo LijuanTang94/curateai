@@ -16,7 +16,7 @@ Both authors used Claude Code as a working assistant; details are in the README.
 
 ## Problem
 
-DrugAge is a hand-curated database of lifespan-extending compounds: experts read each paper and record the compound, species, strain, dose, sex and percent change in average and maximum lifespan. Automating such curation assumes that an agent that finds the right passage reports the right value, yet a language model's wrong numbers look as precise as its right ones. We ask:
+DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts read each paper and record the compound, species, strain, dose, sex and percent change in average and maximum lifespan. Automating such curation assumes that an agent that finds the right passage reports the right value, yet a language model's wrong numbers look as precise as its right ones. We ask:
 
 > On 150 randomly sampled DrugAge entries with open-access source papers, how much lower is an LLM's agreement with the curated database on quantitative lifespan fields than on categorical fields, and does a tool-using agent that navigates the paper itself narrow or widen that gap compared with reading the full text at once?
 
@@ -58,3 +58,9 @@ For automated curation, the field that matters most is the one an agent gets wro
 
 - Sandbox the Python tool, and replace the heuristic check with one that matches each row to its experiment and checks sign and full dose.
 - Give the agent the survival-curve figures and a richer search, repeat runs, and go beyond the open-access subset (more *C. elegans* than DrugAge, 58% vs 46%).
+
+```{=latex}
+\footnotesize
+```
+
+**Reference.** [1] Barardo D, et al. The DrugAge database of aging-related drugs. *Aging Cell* 2017;16:594–597.

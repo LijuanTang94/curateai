@@ -749,6 +749,16 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - **整理**：根目录的 `screen.py`、`screen2.py`（9 月 pilot 的一次性核查脚本）挪到 `scripts/pilot/`；README 里条目标注不再写"进行中"、输出补上 FT 和 NAV；`REQUIREMENTS.md` 第 7 节状态表按现状更新；第 12 节待办把做完的打勾
 - **还要两人确认**：README 分工表里的讲 slides 分工（还写着 1–8 / 9–15）、分工和 AI 声明两节的"Draft"注释
 
+## 9zn. 化合物匹配偏松的影响（2026-12-05，探索性，不改冻结结果）
+
+- 起因：对 12 节"所有化合物配对人工确认一遍"时，列出三个条件里被判为同一化合物、写法不同的名字，共 168 对。大多数正常（`Acarbose (ACA)`、希腊字母、括号里的全称），但冻结规则（EVAL_RULES 第 4 节）会去掉单字符的词（包括位置编号），6 个字母以上的词还允许拼写差异，所以 `3-methylxanthine` 配上了 `1,7-dimethylxanthine` 和咖啡因，`6,7-Dihydroxyflavone` 配上了 `7,8-Dihydroxyflavone`；单一药物也会配上 `药物 + 另一种药` 的组合用药行
+- 试算：`scripts/compound_strict_check.py` 用更严的匹配（保留位置编号、不容拼写差异、排除组合用药和"monomer of"）重算三个条件，输出 `analysis/exploratory/compound_strict.md`
+- 结果：平均寿命 FT0 57.7 → 59.7、FT 46.3 → 48.3、NAV 45.0 → 46.3，最大寿命和名称字段基本不变。变化来自三个条目（两种黄酮、3-甲基黄嘌呤）：配错的异构体行把别的数字带进来，主实验口径判成错，严格匹配后改判对。也就是说偏松的规则**压低**了 agent 的数字分数，没有抬高；数字和名称的差距缩小约 2 点，结论不变
+- 严格匹配自己也有漏：gold 拼错的 `Pomegrenate juice`、NAV 写成 EGCG 的那条会被判没找到；`L2-Cmu (IGF-1R antagonist)` 反过来是冻结规则漏配、严格匹配配上了。所以只看变化的格子，不拿严格版当新结果
+- 冻结规则不改。`tests/test_evaluate.py` 把这个已知问题写成了一个测试（`test_compound_numeric_locants_ignored_known_limitation`），同时用 21 个测试固定了 EVAL_RULES 第 2–4、8 节的其他规则
+- Bezafibrate max（12 节"gold 为空"的最后一格）：原文 Table 1 三次重复那一行最大寿命 32.5 天、对照 28.1 天，+15.7%，正文也写延长 4.4 天；DrugAge 记了同一行的平均 13，最大寿命空着。三个条件的 agent 都报 15.66。Lijuan 12-05 判为 DrugAge 漏记，不是编造；**等 Yuemeng 对原文核对后**加进 `corrected_gold.csv`（行：`83,23603800,PMC3651519,Bezafibrate,max,recording_error,,15.7,,,,DrugAge left maximum lifespan empty; the paper reports it.`），再重跑 `scripts/exploratory_gap.py`
+- 加进去的影响（临时副本里试算过）：只有 `gap_analyses.md` 第 5 节变，8 格 → 9 格，FT0 −22.2 → −22.5（−30.2 到 −15.5）、FT −19.6 → −19.8、NAV −20.4 → −20.7，数字准确率不变。报告和展示稿引用的 −19.2 来自第 3 节，不受影响；要跟着改的只有本日志 9zk 第 5 节那句和 `report/talk/source.md` 第 5 节。差距反而略大：agent 对 10 µM N2 报了两行（单次实验 max 22.4 在前，三次平均 15.66 在后），都没标 standard，主实验口径取第一行，所以这格判错；同一条目的平均寿命现在也是因为这个判错
+
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |
 |---|---|
@@ -782,8 +792,8 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - [x] **你和 Yuemeng 审阅 `EVAL_RULES.md`**，然后冻结 v3 和比对规则（2026-11-28，9x）
 - [x] 预处理 test 的 97 篇（9/25 已完成，9t 发现）
 - [x] 跑 test 的 150 条 + 换错文章对照（9v、9z）
-- [ ] 所有化合物配对人工确认一遍——只做了一部分：9zl 看了没找到的条目里名称写法不同的几条；判对的化合物配对没有逐条人工确认
-- [ ] gold 为空、agent 却给了数字的条目，人工判定是编造还是 gold 漏记——test 上是 4 格（三个条件相同）。3 格已在 9zk 判过，都不是编造：PDTC、锁阳的 max 是 DrugAge 漏记（`corrected_gold.csv`），乙琥胺 max 空着是对的，agent 报的是 DrugAge 漏收的另一批实验。**Bezafibrate max 还没判**。报告里没有报编造率（ANALYSIS_PLAN 第 4 节列过这个指标）
+- [x] 所有化合物配对人工确认一遍：168 对写法不同的配对列出来看过，偏松匹配的影响见 9zn（压低了数字分数，不改结论）
+- [ ] gold 为空、agent 却给了数字的条目，人工判定是编造还是 gold 漏记——test 上是 4 格（三个条件相同）。3 格已在 9zk 判过，都不是编造：PDTC、锁阳的 max 是 DrugAge 漏记（`corrected_gold.csv`），乙琥胺 max 空着是对的，agent 报的是 DrugAge 漏收的另一批实验。Bezafibrate max 也是 DrugAge 漏记（Lijuan 12-05 判，等 Yuemeng 核对后加进 `corrected_gold.csv`，见 9zn），所以 4 格里 0 格是编造。报告里没有报编造率（ANALYSIS_PLAN 第 4 节列过这个指标）
 - [x] 一起练习 15 行（9zg），判断标准写进标注指南 9b
 - [x] 两人分别独立标注 test 的 99 格，算 Cohen's κ（9zh，`annotation/annotation_stats.md`）
 - [x] 工具 agent 保存完整的工具调用日志，标注 `stage` 时要用（见 9k）
@@ -807,7 +817,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - [ ] 可选扩展：每篇跑 3 次取多数（可复现性）；给 agent 看图，测"只在生存曲线上的数字"——没做，写进报告 Next steps
 - [ ] 把 Qwen3 8B 作为预先说明的对照维度，用在 test 上——没做，报告局限写了只用一个模型
 - [x] 锁定依赖（`requirements.txt`、`requirements-lock.txt`），写 README（目标、复现步骤、分工、AI 使用声明；9zm）
-- [ ] 核对所有引用——报告目前没有参考文献，DrugAge 也没引原始文献
+- [x] 核对所有引用：报告加了 DrugAge 原始论文 [1]（作者、卷页、DOI 按 PubMed 核对过）。HAGR 2024 那篇也核对过，但两篇放不进 2 页，只留 [1]；为此 `pdf_header.tex` 段距 0.4em → 0.3em（12-05）
 - [x] FT0 条目标注：两人标完 33 行（9zl）
 - [x] FT 32 行、NAV 34 行条目标注，只补 agent 一侧（9zl）
 - [x] 报告局限写上：Python 工具没有文件隔离，但日志显示没有一次读仓库或 gold（9y）

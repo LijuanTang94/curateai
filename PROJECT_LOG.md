@@ -681,14 +681,14 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 另试了数字对齐去掉物种键（和物种字段的对齐方式一样），结果和第一条完全相同，没有放进表里
 - 读法：宽严不一致解释了差距的一部分（约 4–8 点），区间都不跨 0
 
-**5. 修正后的 gold**：`annotation/corrected_gold.csv` 收 DrugAge 记错的 8 格（7 个条目），值或条件是两人对照原文核对的：
+**5. 修正后的 gold**：`annotation/corrected_gold.csv` 收 DrugAge 记错的 9 格（8 个条目），值或条件是两人对照原文核对的：
 - Quercetin avg：值 20.88 对，剂量错。DrugAge 这篇的三个条目各错一档剂量，20.88 是原文 200 ppm 的结果，DrugAge 记成 100 ppm，这里把剂量改成 200 ppm。改值（改成 100 ppm 的 19.02）打分结果一样，因为 agent 三个条件都报了两个剂量；按"数对、剂量标错"这个事实选了改剂量，和锂的"数对、条件标错"归为同一类。csv 为此加了 `dosage` 列
-- PDTC max 空 → −3.1；Cynomorium max 空 → 11.4（原文 20、30 mg/mL 雌性的结果 DrugAge 也漏了，不在样本里，不打分）
+- PDTC max 空 → −3.1；Cynomorium max 空 → 11.4（原文 20、30 mg/mL 雌性的结果 DrugAge 也漏了，不在样本里，不打分）；Bezafibrate max 空 → 15.7（12-05 补，见 9zn）
 - Acivicin avg 1.46 → −1.46（符号丢了，是死菌组，和 DrugAge 的 NS 标记一致）
 - NAC avg 6.1 → 5.2（第二个实验 1 mM 和 2 mM 写反了）
 - 锂 25 mM 三格值对、条件错（DrugAge 记 Dahomey、性别不明）：第 128 行 avg 23 / max 13.5 改为 w1118 雄蝇（S1B），第 141 行 max 18 改为 w1118 雌蝇（最可能是 S1A）。csv 为此加了 `strain`、`sex` 两列。第 141 行的 avg 18 原文找不到（S1A 中位 13，Figure 1A 16），不改；同一条目的两个字段因此按不同条件对齐
 
-三个条件按修正后的 gold 重算：FT0 −22.2（−29.8 到 −15.2）、FT −19.6、NAV −20.4。由错变对的格子 FT0 5、FT 4、NAV 2，没有一格由对变错，2 格是原来空着、现在要打分的。锂三格里 FT 的 max 18 报的是区间 13–18，NAV 没报 w1118 那几组，所以没变对。这一节不进报告；报告用的第 3 节只翻原文支持 agent 的格子，锂这几格标的是原文不支持，不受影响
+三个条件按修正后的 gold 重算：FT0 −22.5（−30.2 到 −15.5）、FT −19.8、NAV −20.7（12-05 加 Bezafibrate 前是 −22.2、−19.6、−20.4）。由错变对的格子 FT0 5、FT 4、NAV 2，没有一格由对变错，3 格是原来空着、现在要打分的（Bezafibrate 那格三个条件都判错，原因见 9zn）。锂三格里 FT 的 max 18 报的是区间 13–18，NAV 没报 w1118 那几组，所以没变对。这一节不进报告；报告用的第 3 节只翻原文支持 agent 的格子，锂这几格标的是原文不支持，不受影响
 - 乙琥胺第 65 行（max 空着）：这个条目是 Figure 1A 那批，没报最大寿命，空着是对的。DrugAge 漏收的是 Table 6 那批（4 mg/mL 平均 +13.4%、最大 +21.3%；2 mg/mL 平均 +16%、最大 +29.3%），在 csv 里记为 `missing_entry`，不打分。和 Cynomorium 漏收的 20、30 mg/mL 两组一样，算"数据库漏收条目"，论文里和"记错值"分开讲
 - 这一轮是 Yuemeng 12-01 核对 fault 为 gold、原文不支持 agent 的 11 行：对应 5 个 DrugAge 格子（每格在三个条件里各出现一次），都补不出新的原文值，改出来的是上面 3 格的条件和 1 条漏收
 - DrugAge 把重复实验平均了的 8 格（GYY4137、Luteolin、Anisomycin、Naringin、Selenocysteine）不改 gold：DrugAge 记的平均数本身没错，agent 报的是其中一次。表里标为 `replicates_merged`，不给原文值
@@ -756,8 +756,8 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 结果：平均寿命 FT0 57.7 → 59.7、FT 46.3 → 48.3、NAV 45.0 → 46.3，最大寿命和名称字段基本不变。变化来自三个条目（两种黄酮、3-甲基黄嘌呤）：配错的异构体行把别的数字带进来，主实验口径判成错，严格匹配后改判对。也就是说偏松的规则**压低**了 agent 的数字分数，没有抬高；数字和名称的差距缩小约 2 点，结论不变
 - 严格匹配自己也有漏：gold 拼错的 `Pomegrenate juice`、NAV 写成 EGCG 的那条会被判没找到；`L2-Cmu (IGF-1R antagonist)` 反过来是冻结规则漏配、严格匹配配上了。所以只看变化的格子，不拿严格版当新结果
 - 冻结规则不改。`tests/test_evaluate.py` 把这个已知问题写成了一个测试（`test_compound_numeric_locants_ignored_known_limitation`），同时用 21 个测试固定了 EVAL_RULES 第 2–4、8 节的其他规则
-- Bezafibrate max（12 节"gold 为空"的最后一格）：原文 Table 1 三次重复那一行最大寿命 32.5 天、对照 28.1 天，+15.7%，正文也写延长 4.4 天；DrugAge 记了同一行的平均 13，最大寿命空着。三个条件的 agent 都报 15.66。Lijuan 12-05 判为 DrugAge 漏记，不是编造；**等 Yuemeng 对原文核对后**加进 `corrected_gold.csv`（行：`83,23603800,PMC3651519,Bezafibrate,max,recording_error,,15.7,,,,DrugAge left maximum lifespan empty; the paper reports it.`），再重跑 `scripts/exploratory_gap.py`
-- 加进去的影响（临时副本里试算过）：只有 `gap_analyses.md` 第 5 节变，8 格 → 9 格，FT0 −22.2 → −22.5（−30.2 到 −15.5）、FT −19.6 → −19.8、NAV −20.4 → −20.7，数字准确率不变。报告和展示稿引用的 −19.2 来自第 3 节，不受影响；要跟着改的只有本日志 9zk 第 5 节那句和 `report/talk/source.md` 第 5 节。差距反而略大：agent 对 10 µM N2 报了两行（单次实验 max 22.4 在前，三次平均 15.66 在后），都没标 standard，主实验口径取第一行，所以这格判错；同一条目的平均寿命现在也是因为这个判错
+- Bezafibrate max（12 节"gold 为空"的最后一格）：原文 Table 1 三次重复那一行最大寿命 32.5 天、对照 28.1 天，+15.7%，正文也写延长 4.4 天；DrugAge 记了同一行的平均 13，最大寿命空着。三个条件的 agent 都报 15.66。Lijuan 12-05 判为 DrugAge 漏记，不是编造；Yuemeng 同日对原文核对同意（DrugAge 的平均 +13% 就是 Table 1 n=3 那一行，(24.4−21.6)/21.6 = 12.96%；同一行最大寿命 +15.7%，和 Results 里 80th percentile 延长 4.4 天对得上），已加进 `corrected_gold.csv`（sample_row 83，max，15.7），重跑了 `scripts/exploratory_gap.py`
+- 影响：只有 `gap_analyses.md` 第 5 节变，8 格 → 9 格，FT0 −22.2 → −22.5（−30.2 到 −15.5）、FT −19.6 → −19.8、NAV −20.4 → −20.7，数字准确率不变。报告和展示稿引用的 −19.2 来自第 3 节，不受影响；本日志 9zk 第 5 节已同步（`report/talk/source.md` 是不进仓库的讲稿素材，没改）。差距反而略大：agent 对 10 µM N2 报了两行（单次实验 max 22.4 在前，三次平均 15.66 在后），都没标 standard，主实验口径取第一行，所以这格判错；同一条目的平均寿命现在也是因为这个判错
 
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |
@@ -793,7 +793,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - [x] 预处理 test 的 97 篇（9/25 已完成，9t 发现）
 - [x] 跑 test 的 150 条 + 换错文章对照（9v、9z）
 - [x] 所有化合物配对人工确认一遍：168 对写法不同的配对列出来看过，偏松匹配的影响见 9zn（压低了数字分数，不改结论）
-- [ ] gold 为空、agent 却给了数字的条目，人工判定是编造还是 gold 漏记——test 上是 4 格（三个条件相同）。3 格已在 9zk 判过，都不是编造：PDTC、锁阳的 max 是 DrugAge 漏记（`corrected_gold.csv`），乙琥胺 max 空着是对的，agent 报的是 DrugAge 漏收的另一批实验。Bezafibrate max 也是 DrugAge 漏记（Lijuan 12-05 判，等 Yuemeng 核对后加进 `corrected_gold.csv`，见 9zn），所以 4 格里 0 格是编造。报告里没有报编造率（ANALYSIS_PLAN 第 4 节列过这个指标）
+- [x] gold 为空、agent 却给了数字的条目，人工判定是编造还是 gold 漏记——test 上是 4 格（三个条件相同）。3 格已在 9zk 判过，都不是编造：PDTC、锁阳的 max 是 DrugAge 漏记（`corrected_gold.csv`），乙琥胺 max 空着是对的，agent 报的是 DrugAge 漏收的另一批实验。Bezafibrate max 也是 DrugAge 漏记（12-05 两人对原文核过，已加进 `corrected_gold.csv`，见 9zn），所以 4 格里 0 格是编造。报告里没有报编造率（ANALYSIS_PLAN 第 4 节列过这个指标）
 - [x] 一起练习 15 行（9zg），判断标准写进标注指南 9b
 - [x] 两人分别独立标注 test 的 99 格，算 Cohen's κ（9zh，`annotation/annotation_stats.md`）
 - [x] 工具 agent 保存完整的工具调用日志，标注 `stage` 时要用（见 9k）

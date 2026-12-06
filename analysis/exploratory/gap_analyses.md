@@ -48,13 +48,13 @@ Categorical fields count as correct when the gold value is among the agent rows 
 
 ## 5. Rescored against a corrected gold
 
-The 8 DrugAge cells listed as recording errors in `annotation/corrected_gold.csv` (7 entries) get the value, or for 4 of them the dose, strain or sex, both annotators checked in the paper, and every condition is rescored on those cells. Cells DrugAge left empty become scored cells. Cells where DrugAge averaged replicate experiments are not changed: DrugAge recorded no wrong number there. Experiments DrugAge left out (1 listed as `missing_entry`) are outside the sample and not scored.
+The 9 DrugAge cells listed as recording errors in `annotation/corrected_gold.csv` (8 entries) get the value, or for 4 of them the dose, strain or sex, both annotators checked in the paper, and every condition is rescored on those cells. Cells DrugAge left empty become scored cells. Cells where DrugAge averaged replicate experiments are not changed: DrugAge recorded no wrong number there. Experiments DrugAge left out (1 listed as `missing_entry`) are outside the sample and not scored.
 
 | condition | cells rescored | of which newly scored | wrong -> correct | correct -> wrong | gap |
 |---|---|---|---|---|---|
-| FT0 | 8 | 2 | 5 | 0 | numeric 62%, categorical 85%, gap -22.2 (-29.8 to -15.2) |
-| FT | 8 | 2 | 4 | 0 | numeric 51%, categorical 71%, gap -19.6 (-26.9 to -12.9) |
-| NAV | 8 | 2 | 2 | 0 | numeric 47%, categorical 68%, gap -20.4 (-27.6 to -13.7) |
+| FT0 | 9 | 3 | 5 | 0 | numeric 62%, categorical 85%, gap -22.5 (-30.2 to -15.5) |
+| FT | 9 | 3 | 4 | 0 | numeric 51%, categorical 71%, gap -19.8 (-27.3 to -13.1) |
+| NAV | 9 | 3 | 2 | 0 | numeric 47%, categorical 68%, gap -20.7 (-27.9 to -13.8) |
 
 ## 6. Entry found or not
 

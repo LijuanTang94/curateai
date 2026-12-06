@@ -744,7 +744,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
   - `metrics.py` 跑 FT、NAV 时要读 `data/inputs/` 判断数字是原文印的还是算的，README 原来写"打分只需要 drugage.csv 和 runs/"，改成分开说明
   - `oa_bias.py` 要读 `data/pub_years.json`，但它没进仓库，也没有脚本能生成，干净克隆跑不了。按 `idconv.json` 的做法把这份 2026-09-24 的快照提交进去
   - `entry_prefill.py` 写出的是 CRLF 换行，仓库里那份是 LF，重新生成后整份都显示不同。改成写 LF，重新生成后逐字节一致
-- **依赖**：项目自己的 `.venv` 混了 400 多个无关包，不能直接导出。按 `requirements.txt` 新建干净环境（Python 3.13，macOS arm64）后导出 122 个包，存成 `requirements-lock.txt`；用这个环境把上面的复跑又做了一遍，结果相同
+- **依赖**：项目自己的 `.venv` 混了 400 多个无关包，不能直接导出。按 `requirements.txt` 新建干净环境（Python 3.13，macOS arm64）后导出 122 个包，存成 `requirements-lock.txt`；用这个环境把上面的复跑又做了一遍，结果相同（预处理的版本问题后来在 9zq 改了锁文件）
 - **整理**：根目录的 `screen.py`、`screen2.py`（9 月 pilot 的一次性核查脚本）挪到 `scripts/pilot/`；README 里条目标注不再写"进行中"、输出补上 FT 和 NAV；`REQUIREMENTS.md` 第 7 节状态表按现状更新；第 12 节待办把做完的打勾
 - **还要两人确认**：README 分工表里的讲 slides 分工（还写着 1–8 / 9–15）、分工和 AI 声明两节的"Draft"注释
 
@@ -768,6 +768,13 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - Lijuan 决定补做 ANALYSIS_PLAN 第 7 节的重复运行。范围、对照方式和结果怎么报告都在开跑前写进了第 7 节：结果不论好坏都记在这里，进不进报告只看篇幅
 - 环境核对：命令行仍是 2.1.311（和 dev、test 运行时一样）；`run_tool_agent.py`、`papers_server.py` 11-26 后没改；本地 `data/inputs` 135 篇和 `inputs_sha256.txt` 全部一致
 - `run_test_batch.py` 加了 `rep_ft`、`rep_nav` 两条线，沿用它的额度等待和失败记录处理，并设 `CURATEAI_MODEL`（dev FT 第一次就是因为没设这个变量被截断）
+
+## 9zq. 预处理的版本锁定（2026-12-05）
+
+- 起因：从公开仓库干净克隆、按 9zm 的 `requirements-lock.txt` 装环境、重新下载并预处理，135 篇输入有 42 篇和 `inputs_sha256.txt` 不符。9zm 的锁文件是按 `requirements.txt` 新装出来的，PDF 相关的间接依赖（docling-core、docling-parse、torch 等）都比 9 月跑实验时新
+- 做法：取项目 `.venv` 里这 122 个包当时的版本另建环境，清掉 `data/supp_md/` 的 PDF 转换缓存，重新预处理那 42 篇（同一份新下载的原件）
+- 结果：135 篇里 130 篇逐字节一致。剩下 5 篇：3 篇只差空白字符（PMC3922918、PMC3082008、PMC7479145）；PMC1566629 是 PMC 上的原件 9 月后变了（换行连字符不同）；PMC5766080 原件没变，词完全相同、顺序和一条表格分隔线不同。另有 25 篇 PMC 原件也变过，但预处理结果没变
+- 改动：`requirements-lock.txt` 换成这套版本（124 个包，多出的 2 个是 pip 补装的依赖）；`requirements.txt` 的 matplotlib、pytest 改回当时的 3.10.1、9.0.2（用 3.10.1 重画，`field_accuracy_sample.png` 逐字节一致）；README 的安装说明改为用锁文件，并写明上面的核对结果
 
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |

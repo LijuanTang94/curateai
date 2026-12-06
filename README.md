@@ -48,14 +48,14 @@ Python 3.13 on macOS or Linux.
 
 ```bash
 python3.13 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt     # pinned; includes Docling, which pulls in torch
-                                    # or requirements-lock.txt: all 122 packages of that install, pinned
+pip install -r requirements-lock.txt   # all 124 packages at the versions that produced the inputs; includes Docling and torch
+                                       # requirements.txt pins only the 7 direct dependencies
 python scripts/fetch_data.py        # DrugAge and all pilot, dev and test papers into data/
 python scripts/preprocess.py        # article XML and supplements -> data/inputs/<PMCID>.md
 ```
 
 - `fetch_data.py` never redraws a split that is already in the repository. `python scripts/fetch_data.py --check-splits` redraws all three from the committed snapshots and compares them entry by entry, without writing anything.
-- Preprocessing PDF supplements depends on the local OCR and PDF stack, so another machine can produce slightly different text. To check your inputs against the ones the runs used: `cd data/inputs && shasum -a 256 -c ../inputs_sha256.txt`. Rescoring does not need the inputs.
+- Preprocessing PDF supplements depends on the PDF and OCR stack. With `requirements-lock.txt`, a clean clone on 2026-12-05 re-created 130 of the 135 inputs byte for byte; of the other 5, three differ only in whitespace, one because the file PMC serves has changed since September (PMC1566629), and one has the same words in a different order (PMC5766080). With `requirements.txt` alone, newer PDF libraries change 42 inputs. To check your inputs against the ones the runs used: `cd data/inputs && shasum -a 256 -c ../inputs_sha256.txt`. Rescoring does not need the inputs.
 - On a Mac, from a fresh clone: installing takes about 30 seconds with a warm pip cache, downloading about 1 minute, preprocessing the 135 papers about 12 minutes.
 
 ## Reproduce the results
@@ -87,7 +87,7 @@ Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. `evaluate.py
 | First-submission sensitivity | `python scripts/run_stats.py sample --export-first`, then `evaluate.py` and `metrics.py compare` on the `*_firstsub` runs | `analysis/test_scores/compare_firstsub.txt`, `sensitivity_firstsub.md` |
 | Evidence-check thresholds | `python scripts/checker_sensitivity.py sample` | `analysis/test_scores/checker_sensitivity_sample.md` |
 | Annotation: agreement, error categories, fault, failing step | `python scripts/annotation_stats.py` | `annotation/annotation_stats.md`, `annotation/test_*_agreement.md` |
-| Figures (used in the slides) | `python scripts/plot_fields.py sample`, `python scripts/plot_tradeoff.py sample` | `analysis/figures/`; the `.md` next to each figure lists the plotted numbers, and the image files can differ by a few pixels across matplotlib builds |
+| Figures (used in the slides) | `python scripts/plot_fields.py sample`, `python scripts/plot_tradeoff.py sample` | `analysis/figures/`; the `.md` next to each figure lists the plotted numbers, and the image files can differ by a few pixels with another matplotlib version |
 | Exploratory follow-ups to the gap: tolerance curve, outcome split, paper-verified rescoring, scoring symmetry, corrected gold, entry found | `python scripts/exploratory_gap.py --out analysis/exploratory/gap_analyses.md` (reads `annotation/corrected_gold.csv`, the DrugAge cells both annotators checked against the papers) | `analysis/exploratory/gap_analyses.md` |
 | Entry-level labeling: why an entry was not found in a condition | `python scripts/entry_prefill.py --out annotation/entry_prefill.csv`, then `python scripts/entry_sheets.py make --cond FT0` for one blank sheet per annotator and `python scripts/entry_sheets.py agree --cond FT0` once both are filled; or label on the web bench's guided page (`entry_sheets.py web --cond FT0` writes `annotation/web/entry_ft0.json` for `annotation/web/entry.html`; its export goes to `annotation/labels/entry_ft0_{lijuan,yuemeng}.json`, which `agree` reads first; `web --cond FT` and `--cond NAV` add FT0's agreed paper-side answer to each row, and the page takes `?cond=FT` / `?cond=NAV`); rules in `annotation/ENTRY_GUIDE.md` | `annotation/entry_prefill.csv`, `annotation/entry_ft0_{lijuan,yuemeng}.xlsx`, `annotation/entry_{ft0,ft,nav}_agreement.md` |
 | Lenient vs strict compound match (exploratory, PROJECT_LOG 9zn) | `python scripts/compound_strict_check.py --out analysis/exploratory/compound_strict.md` | `analysis/exploratory/compound_strict.md` |

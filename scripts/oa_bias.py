@@ -1,6 +1,6 @@
 """How different is the OA sampling frame from the whole DrugAge? (entry-level and paper-level shares)
 
-Usage: python scripts/oa_bias.py   (needs data/pub_years.json from NCBI esummary)
+Usage: python scripts/oa_bias.py   (reads data/pub_years.json, a committed NCBI esummary snapshot)
 """
 import collections
 import csv

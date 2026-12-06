@@ -92,7 +92,7 @@ def main():
     if "--out" in sys.argv:
         path = sys.argv[sys.argv.index("--out") + 1]
         with open(path, "w", newline="", encoding="utf-8") as fh:
-            w = csv.DictWriter(fh, fieldnames=list(out[0]))
+            w = csv.DictWriter(fh, fieldnames=list(out[0]), lineterminator="\n")
             w.writeheader()
             w.writerows(out)
         print("wrote %d rows to %s" % (len(out), path))

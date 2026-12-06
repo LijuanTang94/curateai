@@ -1,5 +1,6 @@
-import json,re,itertools
-exec(open('../screen.py').read().split('res=[]')[0])
+"""Pilot only: locate gold lifespan numbers in the pilot papers, allowing rounding. Run from data/."""
+import json,os,re,itertools
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'screen.py')).read().split('res=[]')[0])
 NUM=re.compile(r'(?<![\w.])-?\d+(?:\.\d+)?(?![\w.])')
 def locate(ps,gold,cmpd):
     g=float(gold);tol=0.06 if '.' in gold else 0.51

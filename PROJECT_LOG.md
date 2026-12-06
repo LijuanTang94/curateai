@@ -738,6 +738,17 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - **一致性**：两轮都是 paper_has、agent_has、cause 全部一致（FT 32/32，NAV 34/34）。第一次算 sub 时 FT 28/32、NAV 32/33，但分歧都来自录入：Yuemeng 的 FT 从 FT-144 起错位一行（FT-144 存的是 FT-129 的内容，FT-37、49、126、137、138 各存了上一行的，FT-138 本身没标），NAV-85 选了"写法不同"，备注写的却是单位换算。12-03 她自己改完，重新导出后 sub 也全部一致（FT 32/32，NAV 33/33，κ 1.00；NAV-87 是第 2 类，没有 sub）
 - 报告那一句改成三个条件合起来写（33、32、34 个有输出的没找到条目，除 5 个缺输入和 NAV 一次遗漏外都只卡在比对上）。为了保持 2 页，同段压了几个词（"by construction"→"by design"，"about 80%"→"~80%"），意思没变
 
+## 9zm. 交材料前的复现检查和仓库整理（2026-12-05）
+
+- **干净克隆复跑**：从仓库新克隆一份，只下载 DrugAge（和本地那份 sha256 一致），把 README 里所有不调模型的命令都跑了一遍。7 个 `eval_*`、3 个 `metrics_sample_*`、3 个 `compare_*`、`run_stats`、`checker_sensitivity`、`annotation_stats`、`gap_analyses`、三个条件的条目一致性、`OA_BIAS.md` 都和仓库里的逐字一致，10 个测试通过。两张图画的数字一致（图旁的 `.md` 相同），图片本身因 matplotlib 版本不同差几个像素
+- **查出并修好三处**：
+  - `metrics.py` 跑 FT、NAV 时要读 `data/inputs/` 判断数字是原文印的还是算的，README 原来写"打分只需要 drugage.csv 和 runs/"，改成分开说明
+  - `oa_bias.py` 要读 `data/pub_years.json`，但它没进仓库，也没有脚本能生成，干净克隆跑不了。按 `idconv.json` 的做法把这份 2026-09-24 的快照提交进去
+  - `entry_prefill.py` 写出的是 CRLF 换行，仓库里那份是 LF，重新生成后整份都显示不同。改成写 LF，重新生成后逐字节一致
+- **依赖**：项目自己的 `.venv` 混了 400 多个无关包，不能直接导出。按 `requirements.txt` 新建干净环境（Python 3.13，macOS arm64）后导出 122 个包，存成 `requirements-lock.txt`；用这个环境把上面的复跑又做了一遍，结果相同
+- **整理**：根目录的 `screen.py`、`screen2.py`（9 月 pilot 的一次性核查脚本）挪到 `scripts/pilot/`；README 里条目标注不再写"进行中"、输出补上 FT 和 NAV；`REQUIREMENTS.md` 第 7 节状态表按现状更新；第 12 节待办把做完的打勾
+- **还要两人确认**：README 分工表里的讲 slides 分工（还写着 1–8 / 9–15）、分工和 AI 声明两节的"Draft"注释
+
 ## 10. 费用（折合，走订阅额度）
 | 运行 | 折合费用 |
 |---|---|
@@ -764,18 +775,18 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 说过头的结论："换错文章"对照一度被我说成"证明了模型没背 DrugAge"，其实只能证明流程没漏答案；后来补做了遮数字对照（9d）才真正支持这个结论。
 
 ## 12. 还没做 / 下一步
-- [ ] **把单次调用流程升级成调用工具的 agent**（见第 0 节 2026-09-27 更新），先在 dev 的几篇论文上做原型
-- [ ] 向老师确认截止日期（12/11 交材料？12/14 展示？）、展示时长、checkpoint 日期（邮件草稿已写，待发）
-- [ ] 交 checkpoint（草稿 `CHECKPOINT.md`）
+- [x] **把单次调用流程升级成调用工具的 agent**（见第 0 节 2026-09-27 更新），先在 dev 的几篇论文上做原型（FT、NAV 两个条件）
+- [x] 截止日期已定：12/10 5PM PT 交全部材料，12/11–14 助教审代码，12/14 展示
+- [ ] 交 checkpoint（草稿 `CHECKPOINT.md`）——没交。11/21 的新评分表和 Canvas 都没有这一项，日期也从没公布（课程笔记 `期末项目要求汇总.md`）
 - [x] 研究问题定稿（2026-11-18，见 9l）
 - [x] **你和 Yuemeng 审阅 `EVAL_RULES.md`**，然后冻结 v3 和比对规则（2026-11-28，9x）
 - [x] 预处理 test 的 97 篇（9/25 已完成，9t 发现）
-- [ ] 跑 test 的 150 条 + 换错文章对照（可以分两天跑）
-- [ ] 所有化合物配对人工确认一遍
-- [ ] gold 为空、agent 却给了数字的条目，人工判定是编造还是 gold 漏记
-- [ ] 用 `annotation/dev_practice_*.xlsx` 一起练习 10–15 行，把判断标准补进 EVAL_RULES 第 6 节
-- [ ] 两人分别独立标注 test 的 failure taxonomy，算 Cohen's κ（工具已就绪，见 9e）
-- [ ] 工具 agent 保存完整的工具调用日志，标注 `stage` 时要用（见 9k）
+- [x] 跑 test 的 150 条 + 换错文章对照（9v、9z）
+- [ ] 所有化合物配对人工确认一遍——只做了一部分：9zl 看了没找到的条目里名称写法不同的几条；判对的化合物配对没有逐条人工确认
+- [ ] gold 为空、agent 却给了数字的条目，人工判定是编造还是 gold 漏记——test 上是 4 格（三个条件相同）。3 格已在 9zk 判过，都不是编造：PDTC、锁阳的 max 是 DrugAge 漏记（`corrected_gold.csv`），乙琥胺 max 空着是对的，agent 报的是 DrugAge 漏收的另一批实验。**Bezafibrate max 还没判**。报告里没有报编造率（ANALYSIS_PLAN 第 4 节列过这个指标）
+- [x] 一起练习 15 行（9zg），判断标准写进标注指南 9b
+- [x] 两人分别独立标注 test 的 99 格，算 Cohen's κ（9zh，`annotation/annotation_stats.md`）
+- [x] 工具 agent 保存完整的工具调用日志，标注 `stage` 时要用（见 9k）
 - [x] 读 DrugAge 数据库论文和 HAGR 整理说明（9m；2026-11-29 读完，规则写进标注指南 9c）
 - [x] 写分层脚本，生成 `data/sample150_strata.csv`（9n；待提交）
 - [x] 写 `scripts/make_probe.py`，生成探针论文（9n；待提交）
@@ -784,22 +795,22 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - [x] 收紧 `uncertainty` 的提示措辞，在 dev 上重看分布（9p：FT 略降，NAV 没变；不再改）
 - [x] 重跑 Arbutin 探针的 FT（9p：交上了，400 秒）
 - [x] dev 全部 30 条跑 FT、NAV（9p）
-- [ ] 把 dev 结果发给老师问修改意见，然后冻结
+- [ ] 把 dev 结果发给老师问修改意见，然后冻结——没发，也不再发（Lijuan 12-05 定）；规则已在 11-28 冻结，test 已打分。展示时长、2 页含不含参考文献和图都没问，按最严的来：报告连参考文献控制在 2 页，展示按 10 分钟左右准备
 - [x] dev 上三个条件都错的 16 个字段，人工逐条看是 gold 问题还是模型问题（9q，初判）
 - [x] 定下 9q 末尾四条评分规则的改法：2026-11-28 两人确认并冻结（9x）
 - [x] 给 test 打分（2026-11-28 晚，9z）
-- [ ] test 前冻结 `ANALYSIS_PLAN.md`
-- [ ] "可核实条目"的判定（两人独立判断，一致的才排除）
-- [x] 朴素 baseline：prior + regex，dev 上已跑通（第 9b 节）；test 上还要再跑一次
-- [x] "遮掉数字"的记忆对照：dev 上通过（第 9d 节）；test 上还要用冻结版本再跑一次
+- [ ] test 前冻结 `ANALYSIS_PLAN.md`——没有一次性冻结：test 跑的时候加了评分改法 A–D（9u），打分前加了第 9 节探索性分析（9w），打分后、标注前把标注范围缩到 99 格（9zd）。每次改动的时间和原因都记了；评分规则在打分前冻结（9x）
+- [x] "可核实条目"的判定：99 格两人都独立标了 `gold_verifiable`（κ 0.70，9zh），只算核实过格子的口径见 9zk 第 5 项
+- [x] 朴素 baseline：prior + regex，dev 上已跑通（第 9b 节），test 上也跑了（9z）
+- [x] "遮掉数字"的记忆对照：dev 上通过（第 9d 节），test 上用冻结版本跑了（9z）
 - [x] 换成干净的系统提示：dev 结果不变，已设为默认
-- [ ] 可选扩展：每篇跑 3 次取多数（可复现性）；给 agent 看图，测"只在生存曲线上的数字"
-- [ ] 把 Qwen3 8B 作为预先说明的对照维度，用在 test 上（要不要做，待定）
-- [ ] 锁定依赖（`requirements.txt`），写 README（目标、复现步骤、分工、AI 使用声明）
-- [ ] 核对所有引用
+- [ ] 可选扩展：每篇跑 3 次取多数（可复现性）；给 agent 看图，测"只在生存曲线上的数字"——没做，写进报告 Next steps
+- [ ] 把 Qwen3 8B 作为预先说明的对照维度，用在 test 上——没做，报告局限写了只用一个模型
+- [x] 锁定依赖（`requirements.txt`、`requirements-lock.txt`），写 README（目标、复现步骤、分工、AI 使用声明；9zm）
+- [ ] 核对所有引用——报告目前没有参考文献，DrugAge 也没引原始文献
 - [x] FT0 条目标注：两人标完 33 行（9zl）
 - [x] FT 32 行、NAV 34 行条目标注，只补 agent 一侧（9zl）
-- [ ] 报告局限写上：Python 工具没有文件隔离，但日志显示没有一次读仓库或 gold（9y）
+- [x] 报告局限写上：Python 工具没有文件隔离，但日志显示没有一次读仓库或 gold（9y）
 
 ---
 

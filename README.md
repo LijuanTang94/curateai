@@ -19,6 +19,7 @@ Research question: on 150 randomly sampled DrugAge entries with open-access pape
 | [DrugAge](https://genomics.senescence.info/drugs/) (Human Ageing Genomic Resources), release 2024-11, 3,423 entries | the gold values | `scripts/fetch_data.py` downloads `dataset.zip` and warns if the row count is not 3,423 |
 | [PMC Open Access](https://pmc.ncbi.nlm.nih.gov/tools/openftlist/) subset, S3 bucket `pmc-oa-opendata` | article XML and supplementary files for every pilot, dev and test paper | `scripts/fetch_data.py` (PMID to PMCID through the NCBI ID converter, then the S3 bucket) |
 | NCBI ID converter and S3 listing, snapshot of 2026-09-23 | to redraw and check the splits | committed as `data/idconv.json` and `data/s3_listing.json` |
+| NCBI esummary publication years, snapshot of 2026-09-24 | open-access sampling bias (`OA_BIAS.md`) | committed as `data/pub_years.json` |
 
 Papers, supplements, the DrugAge CSV and the preprocessed inputs are not committed; `fetch_data.py` and `preprocess.py` recreate them. What is committed in `data/`: the split files (`pilot10.json`, `dev30.csv`, `sample150.csv`), their strata and probe lists, the snapshots above, and `inputs_sha256.txt`, the hashes of the exact inputs the runs used.
 
@@ -32,7 +33,7 @@ Splits (drawn 2026-09-23 from DrugAge 2024-11; details at the top of `fetch_data
 
 | Path | Contents |
 |---|---|
-| `scripts/` | download, preprocessing, the three conditions, baselines, scoring, analysis, annotation tools |
+| `scripts/` | download, preprocessing, the three conditions, baselines, scoring, analysis, annotation tools; `scripts/pilot/` holds the two September pilot screening scripts (PILOT_SCREEN.md), which no result in the report uses |
 | `runs/` | raw output of every run; `baseline_prior/` and `baseline_regex/` hold the two non-LLM baselines |
 | `analysis/` | scoring output (`test_scores/`), run statistics and figures |
 | `annotation/` | annotation guide, label exports, agreement and discussion records, web annotation bench (`web/`) |
@@ -48,6 +49,7 @@ Python 3.13 on macOS or Linux.
 ```bash
 python3.13 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt     # pinned; includes Docling, which pulls in torch
+                                    # or requirements-lock.txt: all 122 packages of that install, pinned
 python scripts/fetch_data.py        # DrugAge and all pilot, dev and test papers into data/
 python scripts/preprocess.py        # article XML and supplements -> data/inputs/<PMCID>.md
 ```
@@ -70,7 +72,7 @@ python scripts/evaluate.py runs/baseline_regex/sample_v1 data/sample150.csv     
 python scripts/evaluate.py runs/baseline_prior/sample_v1 data/sample150.csv          # prior baseline
 ```
 
-Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. Scoring needs only `data/drugage.csv` and `runs/`.
+Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. `evaluate.py` needs only `data/drugage.csv` and `runs/`. `metrics.py` on the FT and NAV runs, `checker_sensitivity.py` and the tests also read the preprocessed papers in `data/inputs/`, to tell numbers printed in a paper from numbers the agent computed.
 
 ### Where each result in the report comes from
 
@@ -85,9 +87,9 @@ Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. Scoring need
 | First-submission sensitivity | `python scripts/run_stats.py sample --export-first`, then `evaluate.py` and `metrics.py compare` on the `*_firstsub` runs | `analysis/test_scores/compare_firstsub.txt`, `sensitivity_firstsub.md` |
 | Evidence-check thresholds | `python scripts/checker_sensitivity.py sample` | `analysis/test_scores/checker_sensitivity_sample.md` |
 | Annotation: agreement, error categories, fault, failing step | `python scripts/annotation_stats.py` | `annotation/annotation_stats.md`, `annotation/test_*_agreement.md` |
-| Figures (used in the slides) | `python scripts/plot_fields.py sample`, `python scripts/plot_tradeoff.py sample` | `analysis/figures/` |
+| Figures (used in the slides) | `python scripts/plot_fields.py sample`, `python scripts/plot_tradeoff.py sample` | `analysis/figures/`; the `.md` next to each figure lists the plotted numbers, and the image files can differ by a few pixels across matplotlib builds |
 | Exploratory follow-ups to the gap: tolerance curve, outcome split, paper-verified rescoring, scoring symmetry, corrected gold, entry found | `python scripts/exploratory_gap.py --out analysis/exploratory/gap_analyses.md` (reads `annotation/corrected_gold.csv`, the DrugAge cells both annotators checked against the papers) | `analysis/exploratory/gap_analyses.md` |
-| Entry-level labeling (in progress): why an entry was not found in a condition | `python scripts/entry_prefill.py --out annotation/entry_prefill.csv`, then `python scripts/entry_sheets.py make --cond FT0` for one blank sheet per annotator and `python scripts/entry_sheets.py agree --cond FT0` once both are filled; or label on the web bench's guided page (`entry_sheets.py web --cond FT0` writes `annotation/web/entry_ft0.json` for `annotation/web/entry.html`; its export goes to `annotation/labels/entry_ft0_{lijuan,yuemeng}.json`, which `agree` reads first; `web --cond FT` and `--cond NAV` add FT0's agreed paper-side answer to each row, and the page takes `?cond=FT` / `?cond=NAV`); rules in `annotation/ENTRY_GUIDE.md` | `annotation/entry_prefill.csv`, `annotation/entry_ft0_{lijuan,yuemeng}.xlsx`, `annotation/entry_ft0_agreement.md` |
+| Entry-level labeling: why an entry was not found in a condition | `python scripts/entry_prefill.py --out annotation/entry_prefill.csv`, then `python scripts/entry_sheets.py make --cond FT0` for one blank sheet per annotator and `python scripts/entry_sheets.py agree --cond FT0` once both are filled; or label on the web bench's guided page (`entry_sheets.py web --cond FT0` writes `annotation/web/entry_ft0.json` for `annotation/web/entry.html`; its export goes to `annotation/labels/entry_ft0_{lijuan,yuemeng}.json`, which `agree` reads first; `web --cond FT` and `--cond NAV` add FT0's agreed paper-side answer to each row, and the page takes `?cond=FT` / `?cond=NAV`); rules in `annotation/ENTRY_GUIDE.md` | `annotation/entry_prefill.csv`, `annotation/entry_ft0_{lijuan,yuemeng}.xlsx`, `annotation/entry_{ft0,ft,nav}_agreement.md` |
 | Open-access sample vs all of DrugAge | `python scripts/oa_bias.py` | `OA_BIAS.md` |
 
 ### Rerun the model (optional)

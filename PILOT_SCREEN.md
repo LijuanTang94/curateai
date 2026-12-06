@@ -2,7 +2,7 @@
 
 数据：DrugAge 2024-11 版 `data/drugage.csv`（3,423 条 / 664 篇）。PMC 有全文 316 篇（48%），覆盖 2,071 条。
 抽样：限定 PMC 论文，random.seed(7380)，每篇只取 1 条，共 10 条 → `data/pilot10.csv`。
-全文：PMC BioC JSON（正文 + 表格 + 图注，不含补充材料），`data/fulltext/`。脚本：`screen.py`。
+全文：PMC BioC JSON（正文 + 表格 + 图注，不含补充材料），`data/fulltext/`。脚本：`scripts/pilot/screen.py`（在 `data/` 下运行）。
 **这 10 条是 pilot / 调参集，不能进正式样本。**
 
 | PMID | 化合物 | gold 的 avg / max 在哪 | 备注 |

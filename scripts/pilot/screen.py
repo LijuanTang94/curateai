@@ -1,3 +1,4 @@
+"""Pilot only (PROJECT_LOG 2, PILOT_SCREEN.md): where each gold value appears in the BioC text. Run from data/."""
 import json,re,sys
 def load(pmcid):
     d=json.load(open('fulltext/%s.json'%pmcid));d=d[0] if isinstance(d,list) else d

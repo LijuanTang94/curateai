@@ -1,0 +1,167 @@
+{
+ "pmcid": "PMC8216986",
+ "fed_pmcid": "PMC8216986",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 124742,
+ "seconds": 74.6,
+ "prompt_tokens": 264696,
+ "output_tokens": 9305,
+ "cost_usd": 0.41798099999999994,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; control = 10% sucrose in deionized water (Control-DI)",
+   "mean_lifespan_change_percent": "-2.23",
+   "median_lifespan_change_percent": "-3.33",
+   "average_lifespan_evidence": "[Table 1] Caffeine 50 ppm: Median ± SE = 58.00 ± 2.49, Mean ± SE = 54.70 ± 1.79; Control-DI: Median ± SE = 60.00 ± 1.54, Mean ± SE = 55.95 ± 1.81",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; control = 10% sucrose in deionized water (Control-DI)",
+   "mean_lifespan_change_percent": "-6.88",
+   "median_lifespan_change_percent": "-11.67",
+   "average_lifespan_evidence": "[Table 1] Caffeine 100 ppm: Median ± SE = 53.00 ± 3.00, Mean ± SE = 52.10 ± 1.77; Control-DI: Median ± SE = 60.00 ± 1.54, Mean ± SE = 55.95 ± 1.81",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; control = 10% sucrose in deionized water (Control-DI)",
+   "mean_lifespan_change_percent": "-8.61",
+   "median_lifespan_change_percent": "-15.0",
+   "average_lifespan_evidence": "[Table 1] Caffeine 200 ppm: Median ± SE = 51.00 ± 2.73, Mean ± SE = 51.13 ± 1.61; Control-DI: Median ± SE = 60.00 ± 1.54, Mean ± SE = 55.95 ± 1.81",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; compound dissolved in DMSO, control = 10% sucrose with DMSO (Control-DMSO)",
+   "mean_lifespan_change_percent": "12.98",
+   "median_lifespan_change_percent": "20.69",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 50 ppm: Median ± SE = 70.00 ± 1.25, Mean ± SE = 61.73 ± 2.32; Control-DMSO: Median ± SE = 58.00 ± 1.67, Mean ± SE = 54.64 ± 1.93",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; compound dissolved in DMSO, control = 10% sucrose with DMSO (Control-DMSO)",
+   "mean_lifespan_change_percent": "20.39",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 100 ppm: Median ± SE = 74.00 ± 2.50, Mean ± SE = 65.78 ± 2.39; Control-DMSO: Median ± SE = 58.00 ± 1.67, Mean ± SE = 54.64 ± 1.93",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; compound dissolved in DMSO, control = 10% sucrose with DMSO (Control-DMSO)",
+   "mean_lifespan_change_percent": "23.26",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 200 ppm: Median ± SE = 74.00 ± 2.86, Mean ± SE = 67.35 ± 2.42; Control-DMSO: Median ± SE = 58.00 ± 1.67, Mean ± SE = 54.64 ± 1.93",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; compound dissolved in DMSO, control = 10% sucrose with DMSO (Control-DMSO)",
+   "mean_lifespan_change_percent": "19.02",
+   "median_lifespan_change_percent": "24.14",
+   "average_lifespan_evidence": "[Table 1] Quercetin 100 ppm: Median ± SE = 72.00 ± 2.73, Mean ± SE = 65.03 ± 2.35; Control-DMSO: Median ± SE = 58.00 ± 1.67, Mean ± SE = 54.64 ± 1.93",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; compound dissolved in DMSO, control = 10% sucrose with DMSO (Control-DMSO)",
+   "mean_lifespan_change_percent": "20.88",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] Quercetin 200 ppm: Median ± SE = 69.00 ± 2.69, Mean ± SE = 66.05 ± 2.37; Control-DMSO: Median ± SE = 58.00 ± 1.67, Mean ± SE = 54.64 ± 1.93",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Colony originally collected from Jacksonville, Florida",
+   "dosage": "400 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet ad libitum, adults 1-3 days old at start, 28°C, 80% RH, 16:8 LD; survival censored at day 100; compound dissolved in DMSO, control = 10% sucrose with DMSO (Control-DMSO)",
+   "mean_lifespan_change_percent": "20.53",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] Quercetin 400 ppm: Median ± SE = 69.00 ± 4.50, Mean ± SE = 65.86 ± 2.43; Control-DMSO: Median ± SE = 58.00 ± 1.67, Mean ± SE = 54.64 ± 1.93",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "Caffeine 50 median% -3.33 mean% -2.23\nCaffeine 100 median% -11.67 mean% -6.88\nCaffeine 200 median% -15.0 mean% -8.61\nPC 50 median% 20.69 mean% 12.98\nPC 100 median% 27.59 mean% 20.39\nPC 200 median% 27.59 mean% 23.26\nQC 100 median% 24.14 mean% 19.02\nQC 200 median% 18.97 mean% 20.88\nQC 400 median% 18.97 mean% 20.53"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

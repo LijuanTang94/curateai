@@ -1,0 +1,93 @@
+{
+ "pmcid": "PMC3082008",
+ "fed_pmcid": "PMC3082008",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 120685,
+ "seconds": 198.0,
+ "prompt_tokens": 295354,
+ "output_tokens": 17282,
+ "cost_usd": 0.39686899999999997,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 3,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Eicosapentaenoic acid (EPA, C20:5(omega-3))",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (N2DRM wild-type)",
+   "dosage": "40 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Adults fed standard OP50 E. coli diet on agar plates supplemented with 40 μM EPA, transferred to fresh plates daily; compared to unsupplemented control plates",
+   "mean_lifespan_change_percent": "-20",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 6 caption] \"Survival in the presence of 40 μM EPA was reduced 20% relative to unaugmented controls (P<0.0005 by Gehans Wilcoxon log-rank test)\" -- i.e. a change of -20%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not specify whether the 20% reduction refers to mean or median lifespan (no qualifier given); value entered under mean by default."
+  },
+  {
+   "compound": "Eicosapentaenoic acid (EPA, C20:5(omega-3))",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (N2DRM wild-type)",
+   "dosage": "40 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Adults fed standard OP50 E. coli diet on agar plates supplemented with 40 μM EPA, transferred to fresh plates daily; compared to worms supplemented with an isocaloric amount of palmitic acid (PA) instead of unsupplemented control",
+   "mean_lifespan_change_percent": "-16",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 6 caption] \"...and by 16% relative to worms supplemented with PA approximately isocaloric to the added EPA (P<0.007)\" -- i.e. a change of -16%.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not specify whether the 16% reduction refers to mean or median lifespan; this row uses a different control group (PA-supplemented) than the unsupplemented-control comparison for EPA."
+  },
+  {
+   "compound": "Palmitic acid (PA, C16:0)",
+   "species": "Caenorhabditis elegans",
+   "strain": "Bristol N2 (N2DRM wild-type)",
+   "dosage": "isocaloric to 40 μM EPA (exact molar concentration not stated)",
+   "sex": "Hermaphrodite",
+   "condition": "Adults fed standard OP50 E. coli diet on agar plates supplemented with an isocaloric amount of palmitic acid, transferred to fresh plates daily; compared to unsupplemented control plates",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "The paper only reports PA-supplemented worms as a comparator for the EPA group (EPA reduced lifespan 16% relative to PA); no direct percent change of PA vs. the unsupplemented control is given."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 10,
+   "search": 14
+  },
+  "n_tool_calls": 25,
+  "items_opened": [
+   "f04",
+   "f06",
+   "s13",
+   "s14",
+   "s15",
+   "s19",
+   "t01",
+   "t04",
+   "x01"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 28,
+  "timed_out": false
+ }
+}

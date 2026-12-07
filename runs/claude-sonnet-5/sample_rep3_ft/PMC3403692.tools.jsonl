@@ -1,0 +1,2 @@
+{"i": 1, "t": 15.07, "ms": 39, "tool": "python", "args": {"code": "\ncontrol = 25.5\nvals = {10: 29.4, 20: 30.0, 30: 28.4}\nfor d, v in vals.items():\n    pct = (v - control) / control * 100\n    print(d, round(pct, 2))\n"}, "result_chars": 26, "limited": false, "result": "10 15.29\n20 17.65\n30 11.37"}
+{"i": 1, "t": 55.37, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 15}, "result_chars": 9, "limited": false, "result_head": "submitted"}

@@ -1,0 +1,189 @@
+{
+ "pmcid": "PMC5061323",
+ "fed_pmcid": "PMC5061323",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 40659,
+ "seconds": 53.1,
+ "prompt_tokens": 44184,
+ "output_tokens": 6098,
+ "cost_usd": 0.1165822,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 10,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Resveratrol (Rv)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "52.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"In males fed a sugar solution containing Rv, the average lifespan increased by 52.9%, from 15.1 days (± 2.60) to 23.2 days (± 2.94)\"; [Table 1] Mean Survival Days Male: Ctrl 15.17 ± 2.60, Rv 23.21 ± 2.94",
+   "maximum_lifespan_change_percent": "3.40",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Male: Ctrl 36.75 ± 2.66, Rv 38.00 ± 0.58; computed (38.00-36.75)/36.75*100=3.40",
+   "uncertainty": "Text states 52.9% but table values (15.17 to 23.21) compute to 53.00%; small rounding discrepancy between text and table."
+  },
+  {
+   "compound": "Resveratrol (Rv)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "49.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"that of females increased by 49.6%, from 20.0 (± 0.50) to 29.9 (± 2.18)\"; [Table 1] Mean Survival Days Female: Ctrl 20.00 ± 0.50, Rv 29.92 ± 2.18",
+   "maximum_lifespan_change_percent": "2.01",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Female: Ctrl 37.25 ± 3.09, Rv 38.00 ± 2.85; computed (38.00-37.25)/37.25*100=2.01",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epigallocatechin gallate (Epi)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "64.80",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Mean Survival Days Male: Ctrl 15.17 ± 2.60, Epi 25.00 ± 1.00; computed (25.00-15.17)/15.17*100=64.80",
+   "maximum_lifespan_change_percent": "-2.04",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Male: Ctrl 36.75 ± 2.66, Epi 36.00 ± 1.00; computed (36.00-36.75)/36.75*100=-2.04",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epigallocatechin gallate (Epi)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "40.00",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Mean Survival Days Female: Ctrl 20.00 ± 0.50, Epi 28.00 ± 3.50; computed (28.00-20.00)/20.00*100=40.00",
+   "maximum_lifespan_change_percent": "3.36",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Female: Ctrl 37.25 ± 3.09, Epi 38.50 ± 5.50; computed (38.50-37.25)/37.25*100=3.36",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Genistein (Gen)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "61.50",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Mean Survival Days Male: Ctrl 15.17 ± 2.60, Gen 24.50 ± 1.50; computed (24.50-15.17)/15.17*100=61.50",
+   "maximum_lifespan_change_percent": "-15.65",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Male: Ctrl 36.75 ± 2.66, Gen 31.00 ± 2.00; computed (31.00-36.75)/36.75*100=-15.65",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Genistein (Gen)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "10.00",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Mean Survival Days Female: Ctrl 20.00 ± 0.50, Gen 22.00 ± 1.50; computed (22.00-20.00)/20.00*100=10.00",
+   "maximum_lifespan_change_percent": "-15.44",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Female: Ctrl 37.25 ± 3.09, Gen 31.50 ± 1.50; computed (31.50-37.25)/37.25*100=-15.44",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin (Que)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "59.85",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Mean Survival Days Male: Ctrl 15.17 ± 2.60, Que 24.25 ± 1.25; computed (24.25-15.17)/15.17*100=59.85",
+   "maximum_lifespan_change_percent": "4.76",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Male: Ctrl 36.75 ± 2.66, Que 38.50 ± 5.50; computed (38.50-36.75)/36.75*100=4.76",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin (Que)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "30.00",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Mean Survival Days Female: Ctrl 20.00 ± 0.50, Que 26.00 ± 3.00; computed (26.00-20.00)/20.00*100=30.00",
+   "maximum_lifespan_change_percent": "7.38",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Female: Ctrl 37.25 ± 3.09, Que 40.00 ± 7.00; computed (40.00-37.25)/37.25*100=7.38",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Antibiotic mixture (AbMix: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin, 15 U/mL gentamicin",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "33.49",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Mean Survival Days Male: Ctrl 15.17 ± 2.60, AbMix 20.25 ± 2.25; computed (20.25-15.17)/15.17*100=33.49",
+   "maximum_lifespan_change_percent": "8.84",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Male: Ctrl 36.75 ± 2.66, AbMix 40.00 ± 4.00; computed (40.00-36.75)/36.75*100=8.84",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Antibiotic mixture (AbMix: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin, 15 U/mL gentamicin",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "8.75",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Mean Survival Days Female: Ctrl 20.00 ± 0.50, AbMix 21.75 ± 3.25; computed (21.75-20.00)/20.00*100=8.75",
+   "maximum_lifespan_change_percent": "4.70",
+   "maximum_lifespan_evidence": "[Table 1] Maximum Survival Days Female: Ctrl 37.25 ± 3.09, AbMix 39.00 ± 1.00; computed (39.00-37.25)/37.25*100=4.70",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 5,
+   "python": 1
+  },
+  "n_tool_calls": 7,
+  "items_opened": [
+   "f01",
+   "s07",
+   "s08",
+   "s19",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "Rv mean_m53.00 mean_f49.60 max_m3.40 max_f2.01\nEpi mean_m64.80 mean_f40.00 max_m-2.04 max_f3.36\nGen mean_m61.50 mean_f10.00 max_m-15.65 max_f-15.44\nQue mean_m59.85 mean_f30.00 max_m4.76 max_f7.38\nAbMix mean_m33.49 mean_f8.75 max_m8.84 max_f4.70"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 9,
+  "timed_out": false
+ }
+}

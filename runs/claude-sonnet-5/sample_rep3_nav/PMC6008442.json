@@ -1,0 +1,90 @@
+{
+ "pmcid": "PMC6008442",
+ "fed_pmcid": "PMC6008442",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 74395,
+ "seconds": 45.2,
+ "prompt_tokens": 105031,
+ "output_tokens": 3801,
+ "cost_usd": 0.14513399999999999,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 3,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "L2-Cmu (anti-IGF-1R monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg, once per week, i.p.",
+   "sex": "Female",
+   "condition": "Longevity study: lifelong weekly i.p. injections beginning at 18 months (78 weeks) of age until natural death, n=45 per group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"Importantly, late-life L2-Cmu treatment improved mean lifespan (P = 0.023) and increased median lifespan by 9% (P = 0.03) in females (Fig. 6d)\" - exact mean percent change value not given, only P-value; median percent change of 9% stated directly",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"However, despite improved survival and less cancers with mAb treatment, no significant effect was observed on maximum lifespan (P = 0.971).\" - no percent value given",
+   "uncertainty": "Mean lifespan change is stated as significantly improved (P=0.023) but no percent value or control/treated mean lifespan numbers are given in text, figure, or supplementary tables, so percent change cannot be calculated."
+  },
+  {
+   "compound": "L2-Cmu (anti-IGF-1R monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg, once per week, i.p.",
+   "sex": "Female",
+   "condition": "6-month interim intervention trial beginning at 18 months of age; interim survival assessed to 24 months of age (not natural death), n=24 Control vs n=36 mAb",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"early indications of potentially improved survival to 24 mo was observed in female mice treated with L2-Cmu (Supplementary Fig. 6c; P = 0.41)\" - only P-value given for interim survival curve, no mean/median/maximum lifespan numbers or percentages",
+   "uncertainty": "Only a survival curve and P-value are reported for this interim (censored at 24 mo) cohort; no mean, median, or maximum lifespan values or percentages are given."
+  },
+  {
+   "compound": "L2-Cmu (anti-IGF-1R monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg, once per week, i.p.",
+   "sex": "Male",
+   "condition": "6-month interim intervention trial beginning at 18 months of age; interim survival assessed to 24 months of age (not natural death), n=36 Control vs n=38 mAb",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > L2-Cmu reduces cancer and improves survival in females] \"male interim survival with L2-Cmu was indistinguishable from Controls (Supplementary Fig. 6d; P = 0.77)\" - only P-value given for interim survival curve, no mean/median/maximum lifespan numbers or percentages",
+   "uncertainty": "Only a survival curve and P-value are reported for this interim (censored at 24 mo) cohort; no mean, median, or maximum lifespan values or percentages are given."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 2
+  },
+  "n_tool_calls": 11,
+  "items_opened": [
+   "f06",
+   "s07",
+   "s14",
+   "s18",
+   "t01",
+   "x01"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 13,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,2 @@
+{"i": 1, "t": 23.28, "ms": 32, "tool": "python", "args": {"code": "\nwt0=16.1; wt_eth4=19.5\ncca0=15.2; cca_eth4=20.8\nprint((wt_eth4-wt0)/wt0*100)\nprint((cca_eth4-cca0)/cca0*100)\n"}, "result_chars": 37, "limited": false, "result": "21.118012422360238\n36.842105263157904"}
+{"i": 1, "t": 48.43, "ms": 1, "tool": "submit_experiments", "args": {"n_rows": 6}, "result_chars": 9, "limited": false, "result_head": "submitted"}

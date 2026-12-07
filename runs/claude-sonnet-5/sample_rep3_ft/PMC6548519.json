@@ -1,0 +1,51 @@
+{
+ "pmcid": "PMC6548519",
+ "fed_pmcid": "PMC6548519",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 339998,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 17
+  },
+  "n_tool_calls": 17,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "50 n= 10 avg%= 47.1 [55, 60, 43, 30, 57, 32, 46, 31, 58, 59]\n25 n= 8 avg%= 46.2 [54, 44, 50, 25, 62, 40, 50, 45]\n10 n= 11 avg%= 38.7 [32, 42, 54, 22, 39, 39, 44, 40, 42, 40, 32]\n5 n= 6 avg%= 21.5 [22, 25, 20, 16, 31, 15]\n2.5 n= 5 avg%= 12.0 [5, 18, 8, 12, 17]\n1 n= 5 avg%= 9.8 [4, 3, 10, 14, 18]\n0.5 n= 6 avg%= 6.7 [12, 0, 2, 7, 10, 9]\n0.1 n= 4 avg%= -1.2 [1, -3, -2, -1]\n0.01 n= 5 avg%= 2.8 [5, 2, -1, 3, 5]\n0.001 n= 3 avg%= 2.3 [4, 1, 2]",
+   "L1 avg= 54.3 n= 3 [86, 36, 41]\nL2/3 avg= 62.0 n= 3 [71, 52, 63]\nL4 avg= 60.0 n= 3 [62, 63, 55]\nDay1 avg= 50.0 n= 6 [76, 75, 52, 14, 24, 59]\nDay2 avg= 8.3 n= 3 [1, 7, 17]\nDay3 avg= -12.0 n= 3 [-19, -8, -9]\nDay4 avg= -6.3 n= 3 [-13, -14, 8]\nDay5 avg= -3.2 n= 5 [-2, 1, -7, -7, -1]",
+   "hsf-1(sy441) avg= 7.67 n= 3 [14, -2, 11]\neat-2(ad1113) avg= 1.0 n= 3 [2, -4, 5]\nxbp-1(zc-12) avg= 1.33 n= 3 [8, -9, 5]\ndaf-16(mu86) avg= 28.67 n= 3 [32, 28, 26]\nhif-1(ia4) avg= 33.0 n= 3 [39, 35, 25]\nglp-1(e2144) without FUDR avg= -2.5 n= 2 [-7, 2]\nglp-1(e2144) avg= 2.0 n= 2 [-1, 5]",
+   "ALC1 avg= -5.29 n= 7 [-13, 3, -14, 7, 8, -8, -20]\nALC3 avg= -5.33 n= 6 [-11, 4, 11, -2, -31, -3]\nALC6 avg= 0.75 n= 4 [-9, -12, 0, 24]\nWWL154 avg= 26.4 n= 5 [21, 21, 21, 35, 34]\nURB597_analogsheet avg= 5.5 n= 4 [2, 12, 13, -5]\nCL-01 avg= 38.5 n= 4",
+   "faah4_del_vs_N2 avg= 19.65 n= 23\ny53_del_vs_N2 avg= 20.33 n= 3\ndouble_del_vs_N2 avg= 20.33 n= 3\njzl_in_N2 avg= 47.95 n= 20\njzl_in_faah4del avg= 33.25 n= 20\njzl_in_y53del avg= 37.0 n= 3\njzl_in_double avg= 20.33 n= 3",
+   "JZL184_50uM_primary_screen_series avg= 39.0 n= 1 [39]\nABC23 avg= 21.33 n= 3 [35, 24, 5]\nABC28 avg= 22.0 n= 3 [29, 21, 16]\nABC63 avg= 26.67 n= 3 [28, 31, 21]",
+   "95",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 3, in <module>\n    for name,conc,mean,n,pct,pval,exp in rows:\n                                         ^^^^\nNameError: name 'rows' is not defined",
+   "95\nsaved",
+   "after screen: 95",
+   "after dose+timecourse: 112",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 14, in <module>\n    entries.append({\n    ^^^^^^^\nNameError: name 'entries' is not defined",
+   "running total: 119",
+   "FINAL total entries: 129\nsaved",
+   "129\n{'compound': 'JZL184 (monoacylglycerol lipase/MAGL inhibitor)', 'species': 'Caenorhabditis elegans', 'strain': 'N2 (wild type)', 'dosage': '50 uM', 'sex': 'Hermaphrodite', 'condition': 'liquid culture, 20 C, irradiated Op50 bacteria, FUDR added at L4, treatment from day 1 of adulthood; primary serine-hydrolase-inhibitor lifespan screen (single experiment, Fig. 2a)', 'mean_lifespan_change_percent': '39', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': '[Supplementary Dataset 2, Inhibitor screen results] N2+DMSO mean lifespan 18.56 days (n=80); N2+JZL184 50 uM mean lifespan 25.88 days (n=97); % change in lifespan = 39; log-rank P=1.64e-10 (Exp 1)', 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'none'}",
+   "100771",
+   "[{\"compound\": \"JZL184 (monoacylglycerol lipase/MAGL inhibitor)\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"50 uM\", \"sex\": \"Hermaphrodite\", \"condition\": \"liquid culture, 20 C, irradiated Op50 bacteria, FUDR added at L4, treatment from day 1 of adulthood; primary serine-hydrolase-inhibitor lifespan screen (single experiment, Fig. 2a)\", \"mean_lifespan_change_percent\": \"39\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Dataset 2, Inhibitor screen results] N2+DMSO mean lifespan 18.56 days (n=80); N2+JZL184 50 uM mean lifespan 25.88 days (n=97); % change in lifespan = 39; log-rank P=1.64e-10 (Exp 1)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"ABC23\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"50 uM\", \"sex\": \"Hermaphrodite\", \"condition\": \"liquid culture, 20 C, irradiated Op50 bacteria, FUDR added at L4, treatment from day 1 of adulthood; primary serine-hydrolase-inhibitor lifespan screen (single experiment, Fig. 2a)\", \"mean_lifespan_change_percent\": \"35\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary Dataset 2, Inhibitor screen results] N2+DMSO mean lifespan 15.95 days (n=58); N2+ABC23 50 uM mean lifespan 21.54 days (n=68); % change in lifespan = 35; log-rank P=0.0002007 (Exp 5)\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"ABC28\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2 (wild type)\", \"dosage\": \"50 uM\", \"sex\": \"Hermaphrodite\", \"condition\": \"liquid culture, 20 C, irradiated Op50 bacteria, FUDR added at L4, treatment from day 1 of adulthood; primary serine-hydrolase-inhibitor lifespan screen (single experiment, Fig. 2a)\", \"mean_lifespan_change_percent\": \"29\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \""
+  ],
+  "submit_attempts": 0,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

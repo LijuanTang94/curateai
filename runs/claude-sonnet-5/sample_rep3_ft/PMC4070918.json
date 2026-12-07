@@ -1,0 +1,100 @@
+{
+ "pmcid": "PMC4070918",
+ "fed_pmcid": "PMC4070918",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 40356,
+ "seconds": 60.4,
+ "prompt_tokens": 88839,
+ "output_tokens": 6609,
+ "cost_usd": 0.1794878,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 1
+ },
+ "experiments": [
+  {
+   "compound": "Caffeic Acid Phenethylester (CAPE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard; treatment started at day 3, survival assayed at 25°C, OP50 food source",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "[Results > CAPE prolongs C. elegans lifespan] \"Incubation of C. elegans with this hydroxycinnamic acid derivative resulted in a significant prolongation of the median and maximum lifespan by 9% and 17%, respectively compared to the vehicle-treated control group.\" Also [Discussion]: \"median lifespan was prolonged from 23 to 25 days and the maximum lifespan from 42 to 49 days.\"",
+   "maximum_lifespan_change_percent": "17",
+   "maximum_lifespan_evidence": "[Results > CAPE prolongs C. elegans lifespan] \"Incubation of C. elegans with this hydroxycinnamic acid derivative resulted in a significant prolongation of the median and maximum lifespan by 9% and 17%, respectively compared to the vehicle-treated control group.\" Also [Discussion]: \"median lifespan was prolonged from 23 to 25 days and the maximum lifespan from 42 to 49 days.\"",
+   "uncertainty": "Computing (25-23)/23*100=8.7% and (49-42)/42*100=16.7% from the day values given in the Discussion differs slightly (by rounding) from the 9% and 17% stated explicitly in the text; the paper's own stated percentages (9%, 17%) were used."
+  },
+  {
+   "compound": "Caffeic Acid Phenethylester (CAPE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "SKN-1 RNAi (HT115 bacteria feeding); treatment started at day 3, survival assayed at 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states lifespan was 'significantly increased by CAPE in this group too' (Fig. 7B) but gives no numeric percent change for mean, median, or maximum lifespan."
+  },
+  {
+   "compound": "Caffeic Acid Phenethylester (CAPE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86) I.)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (no RNAi); treatment started at day 3, survival assayed at 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-11",
+   "average_lifespan_evidence": "[Results > CAPE prolongs C. elegans lifespan] \"In this strain, an incubation with CAPE led to a significant reduction of the median lifespan by 11% compared to the corresponding control showing a correlation between functionality of DAF-16 and prolongation of lifespan by CAPE.\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Caffeic Acid Phenethylester (CAPE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (daf-16(mu86) I.)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "SKN-1 RNAi (HT115 bacteria feeding); treatment started at day 3, survival assayed at 25°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states (Fig. 7C) that 'the additional loss of SKN-1 did not have any further influence compared to the effect of the DAF-16 loss of function transgenic strain alone' but gives no numeric percent change."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "8.695652173913043 16.666666666666664"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

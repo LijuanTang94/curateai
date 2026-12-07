@@ -1,0 +1,115 @@
+{
+ "pmcid": "PMC8688144",
+ "fed_pmcid": "PMC8688144",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 274869,
+ "seconds": 133.6,
+ "prompt_tokens": 649486,
+ "output_tokens": 11177,
+ "cost_usd": 0.4536542,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "PCC1 (Procyanidin C1, a polyphenolic component of grape seed extract)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg",
+   "sex": "Male",
+   "condition": "Whole-body irradiation (5 Gy)-induced senescence model; PCC1 or vehicle given by i.p. injection once per week starting 8 weeks after WBI; survival (disease-free interval) followed until death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "61.76",
+   "average_lifespan_evidence": "[Supplementary file 42255_2021_491_MOESM11_ESM.xlsx > sheet Source Data Fig. 7] 'Median survival ... WBI/Vehicle 136 ... WBI/PCC1 220' (computed (220-136)/136*100=61.76%); corresponds to text 'PCC1 treatment increased the survival rate (Fig. 7k)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Column header in source data reads 'DFI (months)' but values (e.g. 136, 220) appear to be days based on context; units of the 136/220 median-survival values are ambiguous in the source file."
+  },
+  {
+   "compound": "PCC1 (Procyanidin C1, a polyphenolic component of grape seed extract)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg",
+   "sex": "Unknown",
+   "condition": "17-month-old mice subcutaneously implanted with 0.5x10^6 senescent MEF cells; PCC1 or vehicle given by i.p. injection once biweekly; one-year survival measured from implantation (day 528 of age) to day 890 of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.98",
+   "average_lifespan_evidence": "[Supplementary file 42255_2021_491_MOESM10_ESM.xlsx > sheet Source Data Fig. 2] 'Median survival ... SEN-Vehicle 802 ... SEN-PCC1 882' (computed (882-802)/802*100=9.98%); text: 'survival of animals carrying senescent cells and receiving vehicle treatment ... was significantly lower than that of counterparts receiving PCC1 treatment, with a 2.4-fold higher risk of death (Fig. 6k)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Sex of the 17-month-old mid-age cohort used for the implantation/survival study (Fig. 6k) is not explicitly stated in the text or methods; the paper's general methods statement 'Both sexes were used throughout the study' may or may not apply to this specific cohort."
+  },
+  {
+   "compound": "PCC1 (Procyanidin C1, a polyphenolic component of grape seed extract)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg",
+   "sex": "Mixed",
+   "condition": "Natural ageing; PCC1 or vehicle given by oral gavage once every 2 weeks (biweekly) for three consecutive days, starting at 24-27 months of age; post-treatment lifespan (survival measured from start of treatment)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "64.2",
+   "average_lifespan_evidence": "[Main text, Results] 'Mice receiving PCC1 administration (once every 2 weeks or biweekly) starting at 24-27 months of age ... had a 64.2% longer median post-treatment lifespan (or 9.4% longer overall lifespan) and lower mortality hazard (65.0%, P < 0.0001) than the vehicle-treated group (Fig. 8l,m).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "PCC1 (Procyanidin C1, a polyphenolic component of grape seed extract)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "20 mg per kg",
+   "sex": "Mixed",
+   "condition": "Natural ageing; PCC1 or vehicle given by oral gavage once every 2 weeks (biweekly) for three consecutive days, starting at 24-27 months of age; whole-life (overall) lifespan measured from birth",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.4",
+   "average_lifespan_evidence": "[Main text, Results] 'Mice receiving PCC1 administration (once every 2 weeks or biweekly) starting at 24-27 months of age ... had a 64.2% longer median post-treatment lifespan (or 9.4% longer overall lifespan) and lower mortality hazard (65.0%, P < 0.0001) than the vehicle-treated group (Fig. 8l,m).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "The text does not explicitly state whether the 9.4% 'overall lifespan' figure refers to median or mean lifespan; it is reported alongside the median post-treatment figure so is assumed to also be a median value."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 16,
+   "search": 12,
+   "python": 1
+  },
+  "n_tool_calls": 30,
+  "items_opened": [
+   "f06",
+   "f07",
+   "f08",
+   "f17",
+   "s16",
+   "s17",
+   "s18",
+   "s19",
+   "s20",
+   "s26",
+   "s28",
+   "x02",
+   "x04",
+   "x37"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "61.76470588235294\n9.975062344139651"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 32,
+  "timed_out": false
+ }
+}

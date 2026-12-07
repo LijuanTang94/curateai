@@ -1,0 +1,283 @@
+{
+ "pmcid": "PMC5519035",
+ "fed_pmcid": "PMC5519035",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 57561,
+ "seconds": 227.2,
+ "prompt_tokens": 157776,
+ "output_tokens": 25036,
+ "cost_usd": 0.471029,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 16,
+  "rows_still_failing": 6
+ },
+ "experiments": [
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "10 μg/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C, AUC-based survival",
+   "mean_lifespan_change_percent": "33.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'mean lifespan is extended from 5.61±0.10 days ... for the vehicle control, to 7.48±0.07 days ... and 8.44±0.04 days ... respectively' (10μg/ml and 1μg/ml values listed in that order); computed (7.48-5.61)/5.61*100=33.3%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "[Table 1] row '10μg/ml | No Significant Change | No Significant Difference | No Significant Change | No Significant Difference' gives no numeric median value for this dose, so median is not reported."
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "1 μg/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C, AUC-based survival; described in text as optimal concentration",
+   "mean_lifespan_change_percent": "50.4",
+   "median_lifespan_change_percent": "15",
+   "average_lifespan_evidence": "[Results] 'mean lifespan is extended from 5.61±0.10 days ... to ... 8.44±0.04 days ... respectively' (1μg/ml value); computed (8.44-5.61)/5.61*100=50.4%",
+   "maximum_lifespan_change_percent": "41",
+   "maximum_lifespan_evidence": "[Table 1] row '2 | 1μg/ml | +15% | No SignificantDifference | +12% | No SignificantDifference'; [Results] 'Thus, at optimal concentration, the saccharide extract leads to a statistically significant extension of mean lifespan by 34% and overall lifespan by 41%.'",
+   "uncertainty": "Median value of +15% is taken from Table 1 row '1μg/ml | +15%'. The text states mean lifespan extension of 34% and 'overall lifespan' extension of 41% at the 'optimal concentration' (stated elsewhere to be 1μg/ml), but the mean computed directly from the day values given for 1μg/ml (8.44 vs control 5.61) is 50.4%, not 34%; it is also unclear whether 'overall lifespan' refers to maximum lifespan or to AUC (Table 1 lists AUC change at 1μg/ml as +12%, not 41%). These inconsistencies could not be resolved from the text.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "100 ng/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "37",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none; median value from [Table 1] row '3 | 100ng/ml | +37% | 1.8 Fold Increase | +32% | 1.4 Fold Increase'",
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "10 ng/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "55",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median value from [Table 1] row '4 | 10ng/ml | +55% | 2.7 Fold Increase | +40% | 1.7 Fold Increase'. This dose shows the largest median lifespan increase (+55%) in Table 1, yet the text names 1μg/ml (not 10ng/ml) as the 'optimal' concentration; the discrepancy is not explained in the paper.",
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "1 ng/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "23",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none; median value from [Table 1] row '5 | 1ng/ml | +23% | No SignificantDifference | +26% | No SignificantDifference'",
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "100 pg/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "[Table 1] row '6 | 100pg/ml | No SignificantChange | No SignificantDifference | No SignificantChange | No SignificantDifference' gives no numeric value at this dose."
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "10 pg/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "[Table 1] row '7 | 10pg/ml | No SignificantChange | No SignificantDifference | No SignificantChange | No SignificantDifference' gives no numeric value at this dose."
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "1 pg/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "[Table 1] row '8 | 1pg/ml | No SignificantChange | No SignificantDifference | No SignificantChange | No SignificantDifference' gives no numeric value at this dose."
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "FY631",
+   "dosage": "10 μg/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SCM medium, 30°C; positive control",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "20",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none; median value from [Table 1] row '9 | Resveratrol 10μg/ml | +20% | NA | +24% | NA'",
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 (wild type)",
+   "dosage": "10 ng/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay used to test pathway dependence of lifespan extension (Fig 6B); baseline wild-type background for comparison with deletion strains",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Fig 6B shows AUC histograms for this condition but no numeric percent values are given in the text for WT BY4741 with polysaccharide treatment."
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 tor1Δ",
+   "dosage": "10 ng/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, TORC1 pathway deletion strain, used to test pathway dependence (Fig 6B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "[Results] 'extension of chronological lifespan by the polysaccharide extract requires a functional TORC1 signaling pathway, as lifespan is reduced to levels similar to those in the untreated WT strain.' No numeric percent given, only qualitative description."
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 snf1Δ",
+   "dosage": "10 ng/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, AMPK pathway deletion strain, used to test pathway dependence (Fig 6B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "[Results] 'the polysacharide extract further reduces lifespan in strains lacking either Sir2 or Snf1.' No numeric percent given, only qualitative description."
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 gcn5Δ",
+   "dosage": "10 ng/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, Gcn5 acetyltransferase deletion strain, used to test pathway dependence (Fig 6B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "[Results] 'Gcn5 is NOT required for the polysaccharide extract to extend lifespan.' No numeric percent given, only qualitative description."
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 sir2Δ",
+   "dosage": "10 ng/ml",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, sirtuin (Sir2) deletion strain, used to test pathway dependence (Fig 6B)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "[Results] 'the polysacharide extract further reduces lifespan in strains lacking either Sir2 or Snf1.' No numeric percent given, only qualitative description."
+  },
+  {
+   "compound": "C. borivilianum polysaccharide extract (saccharide extract)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CB5586 (GFP-tagged)",
+   "dosage": "10 μg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "ChronoscreenTM lifespan assay, 20°C, OP50-fed, FUDR added at L4 (standard)",
+   "mean_lifespan_change_percent": "10.05",
+   "median_lifespan_change_percent": "22.7",
+   "average_lifespan_evidence": "[Results] 'Treatment extended mean lifespan from 19.01±0.45 to 20.92±0.44 days ... Thus the saccharide extract leads to a significant 10% increase in mean lifespan (p = 0.0014)'; computed (20.92-19.01)/19.01*100=10.05%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median (50% survival) value taken from [Results] 'a 22.7% increase in 50% survival (Fisher-Exact test, p = 0.0045)'.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Caenorhabditis elegans",
+   "strain": "CB5586 (GFP-tagged)",
+   "dosage": "10 μg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "ChronoscreenTM lifespan assay, 20°C, OP50-fed, FUDR added at L4 (standard); positive control",
+   "mean_lifespan_change_percent": "5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'In the same experiment, resveratrol extends mean lifespan by 5% (p = 0.0484).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "10ug/ml mean %: 33.33333333333333\n1ug/ml mean %: 50.44563279857396\nC.elegans mean %: 10.047343503419253"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

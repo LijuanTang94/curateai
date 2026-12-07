@@ -48,7 +48,7 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 
 **Exploratory checks after the frozen scoring shrink the gap but do not remove it.** For FT0, a 10-point tolerance gives −16.9 (−23.6 to −10.7); counting the numeric cells traced to DrugAge's recording or our scorer, −19.2 (−27.0 to −12.1; −15.5 if any replicate counts, both one-sided); scoring both sides as leniently as the categorical rule, −16.7 (−24.3 to −10.0). The categorical score mostly measures finding the experiment (a found entry's species is right by design); found entries' numbers were ~80% right. Misses with output (FT0 33, FT 32, NAV 34) failed only matching, bar 5 each lacking input and a NAV omission.
 
-**Limitations.** We measure agreement with DrugAge, not correctness. Some numbers were never in the input (missing or truncated supplements, tables garbled in PDF conversion, values only in figures). The evidence check ignores sign and cannot detect omissions. The Python tool was not isolated, though none of its 527 calls touched the repository, the gold data or the network. One model; FT0 ran once. Rerunning FT and NAV changed 1.8% of field outcomes (95% CI 0.9–3.0%), 8.3% counting timeouts.
+**Limitations.** We measure agreement with DrugAge, not correctness. Some numbers were never in the input (missing or truncated supplements, tables garbled in PDF conversion, values only in figures). The evidence check ignores sign and cannot detect omissions. The Python tool was not isolated, though none of its 527 calls touched the repository, the gold data or the network. One model; FT0 ran once. Across three runs of FT and NAV, 3.1% of field outcomes differed at least once (95% CI 1.7–4.8%), 9.5% counting timeouts.
 
 ## Significance
 

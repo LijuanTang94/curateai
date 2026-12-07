@@ -1,0 +1,63 @@
+{
+ "pmcid": "PMC6925072",
+ "fed_pmcid": "PMC6925072",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 207064,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 20,
+   "python": 6,
+   "search": 4
+  },
+  "n_tool_calls": 31,
+  "items_opened": [
+   "f03",
+   "f04",
+   "f05",
+   "s04",
+   "s07",
+   "s08",
+   "s09",
+   "s18",
+   "s19",
+   "s20",
+   "s22",
+   "s28",
+   "s30",
+   "t01",
+   "t02",
+   "x09",
+   "x15",
+   "x16",
+   "x17"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "|             | JU775    | AKG       | filter               | 184                | 0                 | 184          | 24.2                  | 0.45        | 24.2              | 22.9           | 25.3                    |                            | -31                                  |\n|             | JU775    | AKG       | nofilter             | 297                | 0                 | 297          | 18.2                  | 0.28        | 17.2              | 16.7           | 18.1                    | 25                         | -31                                  |\n|             | JU775    |           | pH adjusted          | 550                | 0                 | 550          | 17.3                  | 0.20        | 16.9              | 16.5           | 17.2                    |                            | -31                                  |\n|             | JU775    |           | filter               | 554                | 5                 | 559          | 19.4                  | 0.35        | 16.0              | 15.6           | 16.4                    |                            | -31                                  |\n|             | JU775    | CTRL -H2O | nofilter             | 447                | 0                 | 447          | 16.8                  | 0.23        | 15.9              | 15.4           | 16.6                    | 21                         | -24                                  |\n|             | JU775    |           | pH adjusted          | 514                | 0                 | 514          | 18.8                  | 0.29        | 17.0              | 16.5           | 17.4                    | 21                         | -24                                  |\n|             | JU775    | Th T      | filter               | 250                | 0                 | 250          | 29.0                  | 0.46        | 29.1              | 28.4           | 29.8                    | 21                         | -24                           ",
+   "JU775 NP1: mean% = 28.6  (ctrl 16.8 -> 21.6), median% = 34.3 (ctrl 16.6 -> 22.3)\nJU775 PG: mean% = 16.1  (ctrl 16.8 -> 19.5), median% = 20.5 (ctrl 16.6 -> 20.0)\nJU775 RVL: mean% = 18.5  (ctrl 16.8 -> 19.9), median% = 19.3 (ctrl 16.6 -> 19.8)\nMY16 NP1: mean% = 8.1  (ctrl 17.2 -> 18.6), median% = 12.1 (ctrl 17.3 -> 19.4)\nMY16 PG: mean% = 11.0  (ctrl 17.2 -> 19.1), median% = 12.1 (ctrl 17.3 -> 19.4)\nMY16 RVL: mean% = 13.4  (ctrl 17.2 -> 19.5), median% = 16.2 (ctrl 17.3 -> 20.1)\nN2 NP1: mean% = 21.3  (ctrl 16.4 -> 19.9), median% = 22.6 (ctrl 16.8 -> 20.6)\nN2 PG: mean% = 6.1  (ctrl 16.4 -> 17.4), median% = 4.2 (ctrl 16.8 -> 17.5)\nN2 RVL: mean% = 7.3  (ctrl 16.4 -> 17.6), median% = 5.4 (ctrl 16.8 -> 17.7)\nAF16 NP1: mean% = 1.5  (ctrl 19.4 -> 19.7), median% = 4.3 (ctrl 18.7 -> 19.5)\nAF16 PG: mean% = 12.9  (ctrl 19.4 -> 21.9), median% = 16.6 (ctrl 18.7 -> 21.8)\nAF16 RVL: mean% = 6.7  (ctrl 19.4 -> 20.7), median% = 10.7 (ctrl 18.7 -> 20.7)\nHK104 NP1: mean% = -17.0  (ctrl 28.9 -> 24.0), median% = -18.3 (ctrl 30.1 -> 24.6)\nHK104 PG: mean% = 2.8  (ctrl 28.9 -> 29.7), median% = 1.0 (ctrl 30.1 -> 30.4)\nHK104 RVL: mean% = 3.8  (ctrl 28.9 -> 30.0), median% = 3.0 (ctrl 30.1 -> 31.0)\nJU1348 NP1: mean% = 2.6  (ctrl 19.2 -> 19.7), median% = 4.9 (ctrl 18.5 -> 19.4)\nJU1348 PG: mean% = 4.7  (ctrl 19.2 -> 20.1), median% = 6.5 (ctrl 18.5 -> 19.7)\nJU1348 RVL: mean% = 8.3  (ctrl 19.2 -> 20.8), median% = 8.6 (ctrl 18.5 -> 20.1)",
+   "JU775 NP1: manual median% = 23.5 (ctrl 17 -> 21)\nJU775 PG: manual median% = 35.3 (ctrl 17 -> 23)\nJU775 RVL: manual median% = 41.2 (ctrl 17 -> 24)\nMY16 NP1: manual median% = 40.0 (ctrl 15 -> 21)\nMY16 PG: manual median% = 20.0 (ctrl 15 -> 18)\nMY16 RVL: manual median% = 20.0 (ctrl 15 -> 18)\nN2 NP1: manual median% = 23.5 (ctrl 17 -> 21)\nN2 PG: manual median% = 11.8 (ctrl 17 -> 19)\nN2 RVL: manual median% = 11.8 (ctrl 17 -> 19)\nAF16 NP1: manual median% = 0.0 (ctrl 26 -> 26)\nAF16 PG: manual median% = -7.7 (ctrl 26 -> 24)\nAF16 RVL: manual median% = -7.7 (ctrl 26 -> 24)\nHK104 NP1: manual median% = 16.7 (ctrl 24 -> 28)\nHK104 PG: manual median% = 45.8 (ctrl 24 -> 35)\nHK104 RVL: manual median% = 45.8 (ctrl 24 -> 35)\nJU1348 NP1: manual median% = 12.0 (ctrl 25 -> 28)\nJU1348 PG: manual median% = 0.0 (ctrl 25 -> 25)\nJU1348 RVL: manual median% = 4.0 (ctrl 25 -> 26)",
+   "36\n[\n  {\n    \"compound\": \"NP1 (NP1, Chembridge Labs custom compound)\",\n    \"species\": \"Caenorhabditis elegans\",\n    \"strain\": \"JU775\",\n    \"dosage\": \"50 \\u03bcM\",\n    \"sex\": \"Hermaphrodite\",\n    \"condition\": \"Automated Lifespan Machine (ALM), standard unfiltered light, adult exposure starting day 1 of adulthood\",\n    \"mean_lifespan_change_percent\": \"28.6\",\n    \"median_lifespan_change_percent\": \"34.3\",\n    \"average_lifespan_evidence\": \"[Supplementary file 11357_2019_108_MOESM10_ESM.pdf, Online Resource 10] Row for JU775: CTRL-DMSO Mean lifespan 16.8, Median lifespan 16.6; NP1 Mean lifespan 21.6, Median lifespan 22.3\",\n    \"maximum_lifespan_change_percent\": \"not reported\",\n    \"maximum_lifespan_evidence\": \"none\",\n    \"uncertainty\": \"none\"\n  },\n  {\n    \"compound\": \"Propyl gallate\",\n    \"species\": \"Caenorhabditis elegans\",\n    \"strain\": \"JU775\",\n    \"dosage\": \"200 \\u03bcM\",\n    \"sex\": \"Hermaphrodite\",\n    \"condition\": \"Automated Lifespan Machine (ALM), standard unfiltered light, adult exposure starting day 1 of adulthood\",\n    \"mean_lifespan_change_percent\": \"16.1\",\n    \"median_lifespan_change_percent\": \"20.5\",\n    \"average_lifespan_evidence\": \"[Supplementary file 11357_2019_108_MOESM10_ESM.pdf, Online Resource 10] Row for JU775: CTRL-DMSO Mean lifespan 16.8, Median lifespan 16.6; Propyl gallate Mean lifespan 19.5, Median lifespan 20.0\",\n    \"maximum_lifespan_change_percent\": \"not reported\",\n    \"maximum_lifespan_evidence\": \"none\",\n    \"uncertainty\": \"none\"\n  }\n]",
+   "30\n{\n  \"compound\": \"Thioflavin T (ThT)\",\n  \"species\": \"Caenorhabditis elegans\",\n  \"strain\": \"JU775\",\n  \"dosage\": \"50 \\u03bcM\",\n  \"sex\": \"Hermaphrodite\",\n  \"condition\": \"Automated Lifespan Machine (ALM), standard unfiltered light, adult exposure\",\n  \"mean_lifespan_change_percent\": \"not reported\",\n  \"median_lifespan_change_percent\": \"not reported\",\n  \"average_lifespan_evidence\": \"none\",\n  \"maximum_lifespan_change_percent\": \"not reported\",\n  \"maximum_lifespan_evidence\": \"none\",\n  \"uncertainty\": \"Strain-specific numeric lifespan values for this condition are given in Online Resource 13 (Supplementary MOESM13), but the extracted table text has misaligned/duplicated rows and condition labels for this compound (e.g., two different medians both labeled 'AKG filter' for the same strain), so no strain-specific number could be reliably assigned; paper states qualitatively that ThT shortened median lifespan in the unfiltered ALM in all strains except MY16 (no effect), and that filtering the light restored lifespan extension, especially in C. elegans strains.\"\n}\n{\n  \"compound\": \"alpha-Ketoglutaric acid / alpha-Ketoglutarate (AKG)\",\n  \"species\": \"Caenorhabditis elegans\",\n  \"strain\": \"JU775\",\n  \"dosage\": \"8 mM\",\n  \"sex\": \"Hermaphrodite\",\n  \"condition\": \"Automated Lifespan Machine (ALM), standard unfiltered light, adult exposure\",\n  \"mean_lifespan_change_percent\": \"not reported\",\n  \"median_lifespan_change_percent\": \"not reported\",\n  \"average_lifespan_evidence\": \"none\",\n  \"maximum_lifespan_change_percent\": \"not reported\",\n  \"maximum_lifespan_evidence\": \"none\",\n  \"uncertainty\": \"Strain-specific numeric lifespan values for this condition are given in Online Resource 13 (Supplementary MOESM13), but the extracted table text has misaligned/duplicated rows and condition labels for this compound (e.g., two different medians both labeled 'AKG filter' for the same strain), so no strain-specific number could be reliably assigned; paper states qualitatively that AKG shortened median lifespan i",
+   "66\nsaved"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

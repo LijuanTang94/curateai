@@ -1,0 +1,55 @@
+{
+ "pmcid": "PMC3651519",
+ "fed_pmcid": "PMC3651519",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 12778,
+ "seconds": 114.7,
+ "prompt_tokens": 70737,
+ "output_tokens": 14847,
+ "cost_usd": 0.2538394,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 1,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Clofibrate",
+   "species": "Caenorhabditis elegans",
+   "strain": "nhr-49(gk405), VC870",
+   "dosage": "10 μM",
+   "sex": "Hermaphrodite",
+   "condition": "heat-inactivated OP50 food, average of 3 replicate assays (n=3)",
+   "mean_lifespan_change_percent": "0.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] treated: 'clofibrate 10 μM | 17.5 ± 3.4 | 11.0 ± 0.3 | 3 | n. s. | 0.8962'; control: 'gk405 0.1 % DMSO control | 16.7 ± 3.6 | 11.0 ± 0.4 | 3'; computed (11.0-11.0)/11.0*100 = 0.0",
+   "maximum_lifespan_change_percent": "4.79",
+   "maximum_lifespan_evidence": "[Table 1] treated: 'clofibrate 10 μM | 17.5 ± 3.4 | 11.0 ± 0.3 | 3'; control: 'gk405 0.1 % DMSO control | 16.7 ± 3.6 | 11.0 ± 0.4 | 3'; computed (17.5-16.7)/16.7*100",
+   "uncertainty": "Sex not explicitly stated; assumed hermaphrodite. Not statistically significant per paper (n.s., p=0.8962). Mean values of treated (11.0) and control (11.0) are identical in the table, giving 0% change."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "clofibrate_0.1_n1 mean%: 1.85 max%: -7.83\nclofibrate_1_n1 mean%: 4.63 max%: -3.2\nclofibrate_10_n1 mean%: 16.2 max%: 20.28\nclofibrate_10_n3 mean%: 6.48 max%: 21.71\nbezafibrate_0.1_n1 mean%: 7.87 max%: 13.88\nbezafibrate_1_n1 mean%: 5.56 max%: 17.79\nbezafibrate_10_n1 mean%: 6.02 max%: 22.42\nbezafibrate_10_n3 mean%: 12.96 max%: 15.66\nfenofibrate_0.1_n1 mean%: 4.17 max%: 23.13\nfenofibrate_1_n1 mean%: 3.24 max%: 2.49\nfenofibrate_10_n1 mean%: 18.52 max%: 16.73\nfenofibrate_10_n3 mean%: 9.72 max%: 7.47\n\nbezafibrate_10 mean%: -5.74 max%: 2.91\nclofibrate_10 mean%: -9.84 max%: -8.72\nfenofibrate_10 mean%: -22.13 max%: -21.51\n\nbezafibrate_10 mean%: 3.64 max%: 5.99\nclofibrate_10 mean%: 0.0 max%: 4.79\nfenofibrate_10 mean%: -1.82 max%: -13.17"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

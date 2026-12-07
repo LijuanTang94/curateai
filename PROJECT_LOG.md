@@ -816,6 +816,38 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 固定写法：test 上重复一次，1.8% 的字段答案有变化（95% CI 0.9–3.0%，不算超时；算上超时 8.3%，4.1–13.1%）
 - 12-06 Lijuan 决定写进报告：Limitations 的 "Each condition ran once with one model" 改为 "One model; FT0 ran once. Rerunning FT and NAV changed 1.8% of field outcomes (95% CI 0.9–3.0%), 8.3% counting timeouts."；Next steps 删掉 "repeat runs"；为保持 2 页，表 1 标题缩短一处。PDF 重新编译，仍是 2 页
 
+## 9zs. test 上第三次运行（2026-12-06 17:13 开跑前记录，12-07 结果）
+
+- 9zr 的结果写进报告并推送（f7d5ee4）后，Lijuan 决定 FT 和 NAV 在 test 上再各跑第三次。范围、报告方式、环境失败怎么处理都在开跑前写进 ANALYSIS_PLAN 7b
+- `run_test_batch.py` 加 `test_rep3_ft`、`test_rep3_nav` 两条线。命令行仍是 2.1.311
+- 预计约 7 小时（第二次 10:19–17:07，其中等额度约 45 分钟），会跑过夜，全程开盖、接电源
+- 17:14 第一次开跑失败：我把两条线放在 Claude Code 的沙箱里启动，沙箱的网络代理拒绝连到 API（`ERR_PROXY_TUNNEL`），每篇都在约 3 分钟后报错，0 步、$0。17:59 发现时两条线各写了 14 条这样的记录。按 7b 的环境失败处理：停掉两条线，删掉这 28 条记录（模型没跑，没有可保留的结果），在沙箱外重新开跑。`run_test_batch.py` 只把额度失败当成环境失败，这种连接失败它会当作"非额度错误"重试两次后保留，所以要手动处理
+
+### 运行（12-06 17:59 – 12-07 01:57）
+
+- 两条线同时跑，FT 01:53、NAV 01:57 跑完，各 97/97 篇，没有出错的记录，模型都是 claude-sonnet-5。额度限制两次：18:37（等 34 分钟）和 22:47（等 84 分钟），脚本自己等完接着跑
+- 全程开盖。`pmset -g log` 最后一次睡眠仍是 12-06 09:35–09:50，开跑后没有睡眠，不用按 7b 重跑
+- NAV 的 PMC4789167 在 600 秒上限前交了答案（60 行），随后进程被杀掉，所以没有费用和 `model_ids`。之前 5 次 test 运行都没出现过这种情况。冻结的规则按"有没有交答案"判定，算作提交，不算超时
+- 折合费用 FT $40.91、NAV $34.34（不含 PMC4789167）
+
+### 结果
+
+脚本 `scripts/repeat_runs.py test`（已改成自动纳入第三次，并加了两两比较），输出 `analysis/exploratory/repeat_runs_test.md`。
+
+| | 第三次超时 | 任一次超时的论文 | 3 次中任一次不同（全部） | 3 次中任一次不同（不算超时） |
+|---|---|---|---|---|
+| NAV | 8 篇 | 14 篇 | 105/943 = 11.1%（5.0–18.6%） | 19/731 = 2.6%（0.9–4.9%） |
+| FT | 10 篇 | 13 篇 | 74/943 = 7.8%（3.7–13.2%） | 27/752 = 3.6%（1.4–6.4%） |
+| 合并 | | | 179/1886 = 9.5%（5.2–14.4%） | 46/1483 = 3.1%（1.7–4.8%） |
+
+- 两两比较（不算超时，合并 FT 和 NAV）：第一次和第二次 27/1497 = 1.8%（9zr 报的数），第一次和第三次 33/1496 = 2.2%，第二次和第三次 63/1574 = 4.0%。三对合起来约 2.7%。所以 9zr 写进报告的 1.8% 是三对里最低的一对
+- 超时：3 次都超时 FT 7 篇、NAV 6 篇（PMC3135594、PMC4328591、PMC5242296、PMC5770640、PMC6171454、PMC6548519，FT 另有 PMC6925072）；3 次中 2 次 FT 2 篇、NAV 2 篇；只有 1 次 FT 4 篇、NAV 6 篇
+- 不算超时时变了的 46 格里，25 格来自 5 篇论文整条翻了（这次找到、那次没找到）：FT 的 PMC3651519、PMC3955372、PMC5519035，NAV 的 PMC3449239、PMC4070918。其余多是单个字段，集中在 strain 和 avg
+- 第三次的准确率：NAV compound 81%、species 63%、avg 48%、max 57%；FT 78%、61%、44%、55%。三次里 FT 和 NAV 谁高谁低来回换，差距都在几个百分点以内，和报告 "NAV and FT did not differ" 一致
+- 对照 dev：dev 3 次任一次不同不算超时 4.0%（1.2–8.0%），test 3.1%（1.7–4.8%），相符
+- 固定写法：Across three runs of FT and NAV, 3.1% of field outcomes differed at least once (95% CI 1.7–4.8%), 9.5% counting timeouts
+- 12-07 Lijuan 决定写进报告：Limitations 里 9zr 的那句 "Rerunning FT and NAV changed 1.8% ... 8.3% counting timeouts." 换成上面的固定写法，其余不动。PDF 重新编译，仍是 2 页。主结果（表 1 等）仍是冻结的第一次，不换成三次平均
+
 ## 9zq. 预处理的版本锁定（2026-12-05）
 
 - 起因：从公开仓库干净克隆、按 9zm 的 `requirements-lock.txt` 装环境、重新下载并预处理，135 篇输入有 42 篇和 `inputs_sha256.txt` 不符。9zm 的锁文件是按 `requirements.txt` 新装出来的，PDF 相关的间接依赖（docling-core、docling-parse、torch 等）都比 9 月跑实验时新
@@ -837,6 +869,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 | test FT0 / FT / NAV | $63.31（其中重试 $13.53）/ $40.65 / $33.31 |
 | test 遮数字 / 换错文章 / 探针 FT + NAV | $50.17 / $63.00（含重试）/ $3.60 + $3.03 |
 | test 重复运行 FT + NAV（9zr） | $42.97 + $34.52 |
+| test 第三次运行 FT + NAV（9zs） | $40.91 + $34.34 |
 
 ## 11. 我犯过、已经更正的错误
 - **dev 的 FT 没设 `CURATEAI_MODEL`，7/28 篇被截断在 8 万字符**（9za，Yuemeng 11-28 发现）。test 用批量脚本跑，设了变量，没有截断。600 秒上限是在截断后的 dev FT 上定的。
@@ -879,7 +912,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - [x] 朴素 baseline：prior + regex，dev 上已跑通（第 9b 节），test 上也跑了（9z）
 - [x] "遮掉数字"的记忆对照：dev 上通过（第 9d 节），test 上用冻结版本跑了（9z）
 - [x] 换成干净的系统提示：dev 结果不变，已设为默认
-- [ ] 可选扩展：每篇跑 3 次取多数（可复现性）；给 agent 看图，测"只在生存曲线上的数字"——没做（重复运行 12-06 补做了，只看变化、不取多数：dev FT、NAV 各再跑 2 次，见 9zp；test FT、NAV 各再跑 1 次，见 9zr）。报告 Limitations 写了 "Each condition ran once with one model"，Next steps 写了 "Give the agent the survival-curve figures … repeat runs"
+- [ ] 可选扩展：每篇跑 3 次取多数（可复现性）；给 agent 看图，测"只在生存曲线上的数字"——没做（重复运行 12-06 补做了，只看变化、不取多数：dev FT、NAV 各再跑 2 次，见 9zp；test FT、NAV 各再跑 2 次，见 9zr、9zs）。报告 Limitations 写了 "Each condition ran once with one model"，Next steps 写了 "Give the agent the survival-curve figures … repeat runs"
 - [ ] 把 Qwen3 8B 作为预先说明的对照维度，用在 test 上——没做（Qwen 只在 pilot 试过，README 的 AI 声明里有说明）。报告 Limitations 写了 "Each condition ran once with one model"
 - [x] 锁定依赖（`requirements.txt`、`requirements-lock.txt`），写 README（目标、复现步骤、分工、AI 使用声明；9zm）
 - [x] 核对所有引用：报告加了 DrugAge 原始论文 [1]（作者、卷页、DOI 按 PubMed 核对过）。HAGR 2024 那篇也核对过，但两篇放不进 2 页，只留 [1]；为此 `pdf_header.tex` 段距 0.4em → 0.3em（12-05）

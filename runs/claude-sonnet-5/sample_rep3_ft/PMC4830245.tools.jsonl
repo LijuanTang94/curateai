@@ -1,0 +1,2 @@
+{"i": 1, "t": 9.15, "ms": 23, "tool": "python", "args": {"code": "\ndata = [\n (16.18,14.25),\n (17.58,14.25),\n (17.95,14.25),\n (16.23,14.25),\n (15.82,14.25),\n (12.33,12.50),\n]\nfor t,c in data:\n    print(round((t-c)/c*100,2))\n"}, "result_chars": 35, "limited": false, "result": "13.54\n23.37\n25.96\n13.89\n11.02\n-1.36"}
+{"i": 1, "t": 23.61, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 6}, "result_chars": 9, "limited": false, "result_head": "submitted"}

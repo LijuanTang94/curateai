@@ -1,0 +1,69 @@
+{
+ "pmcid": "PMC4761713",
+ "fed_pmcid": "PMC4761713",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 31208,
+ "seconds": 327.9,
+ "prompt_tokens": 164653,
+ "output_tokens": 41319,
+ "cost_usd": 0.6672494000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 2,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "D-glucose (dietary glucose enrichment, GE); background: empty vector (EV) RNAi, NGM+IPTG",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "condition": "empty vector (EV) RNAi control background, NGM+1mM IPTG, lifelong glucose exposure from hatch",
+   "mean_lifespan_change_percent": "0.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file aging-08-050-s001.pdf, Table 1] control 'EV Mean lifespan 17'; treated 'EV + 2% GE Mean lifespan 17, n.s. 0.3862'. Computed as (17-17)/17*100 = 0.0%",
+   "maximum_lifespan_change_percent": "0.0",
+   "maximum_lifespan_evidence": "[Supplementary file aging-08-050-s001.pdf, Table 1] control 'EV maximum lifespan 29'; treated 'EV + 2% GE maximum lifespan 29'. Computed as (29-29)/29*100 = 0.0%",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "D-glucose (dietary glucose enrichment, GE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "2%",
+   "sex": "Hermaphrodite",
+   "condition": "L4-only glucose treatment, no RNAi; cohort used for comparison with cco-1(RNAi) lifespan experiment (Fig. 4 bottom panel)",
+   "mean_lifespan_change_percent": "0.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file aging-08-050-s001.pdf, Table 1] control 'N2 no GE Mean lifespan 19'; treated 'N2 2% GE L4 Mean lifespan 19, n.s. 0.0612'. Computed as (19-19)/19*100 = 0.0%",
+   "maximum_lifespan_change_percent": "14.81",
+   "maximum_lifespan_evidence": "[Supplementary file aging-08-050-s001.pdf, Table 1] control 'N2 no GE maximum lifespan 27'; treated 'N2 2% GE L4 maximum lifespan 31'. Computed as (31-27)/27*100 = 14.81%",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "EV_2% mean%= 0.0 max%= 0.0\nEV_4% mean%= -23.53 max%= -17.24\nATFS1_2% mean%= -7.14 max%= 0.0\nATFS1_4% mean%= -21.43 max%= -16.0\nDVE1_2% mean%= -15.38 max%= -33.33\nDVE1_4% mean%= 0.0 max%= -37.5\nUBL5_2% mean%= -14.29 max%= -24.0\nUBL5_4% mean%= -7.14 max%= -40.0\n---B FL---\n1% mean%= -5.88 max%= 12.5\n2% mean%= -5.88 max%= 12.5\n4% mean%= -17.65 max%= -8.33\n---C L4---\n1% mean%= 12.5 max%= 0.0\n2% mean%= 31.25 max%= 14.29\n4% mean%= 37.5 max%= 7.14\n---D Adult-onset---\nAd1 mean%= -30.0 max%= -25.81\nAd3 mean%= -25.0 max%= -19.35\nAd5 mean%= -20.0 max%= -25.81\nAd9 mean%= -20.0 max%= -12.9\n---E atfs-1(et15) L4---\n1% mean%= -15.38 max%= -14.29\n2% mean%= -30.77 max%= -14.29\n4% mean%= -30.77 max%= -28.57\n---F atfs-1(gk3094) L4---\n1% mean%= 0.0 max%= 0.0\n2% mean%= 0.0 max%= 0.0\n4% mean%= -5.88 max%= 4.0\n---G NAC cohort---\n2% mean%= 21.43 max%= 18.52\nNAC_2% mean%= -7.14 max%= 11.11\n---H cco-1 combos---\n1%_Ad1 mean%= 0.0 max%= 13.79\n1%_Ad3 mean%= 0.0 max%= 0.0\n1%_Ad5 mean%= -10.53 max%= 0.0\n1%_Ad9 mean%= -10.53 max%= 6.9\n2%_Ad1 mean%= -10.53 max%= 0.0\n2%_Ad3 mean%= 0.0 max%= -6.45\n2%_Ad5 mean%= 0.0 max%= -6.45\n2%_Ad9 mean%= -10.53 max%= 0.0\n4%_Ad1 mean%= -10.53 max%= -24.24\n4%_Ad3 mean%= 10.53 max%= -6.06\n4%_Ad5 mean%= 10.53 max%= 0.0\n4%_Ad9 mean%= 10.53 max%= 0.0\n---I L4 cohort for cco-1 exp---\n1% mean%= 0.0 max%= 7.41\n2% mean%= 0.0 max%= 14.81\n4% mean%= 0.0 max%= 22.22\n---J isp-1 L4---\n1% mean%= 19.05 max%= -5.41\n2% mean%= 0.0 max%= -5.41\n4% mean%= 9.52 max%= -5.41\n---K mev-1 L4---\n1% mean%= -33.33 max%= 0.0\n2% mean%= -16.67 max%= 0.0\n4% mean%= -25.0 max%= -5.0"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

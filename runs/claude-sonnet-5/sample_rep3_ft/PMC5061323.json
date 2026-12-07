@@ -1,0 +1,182 @@
+{
+ "pmcid": "PMC5061323",
+ "fed_pmcid": "PMC5061323",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 40659,
+ "seconds": 52.3,
+ "prompt_tokens": 85497,
+ "output_tokens": 6102,
+ "cost_usd": 0.17365440000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 10,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Resveratrol (Rv)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "52.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"In males fed a sugar solution containing Rv, the average lifespan increased by 52.9%, from 15.1 days (± 2.60) to 23.2 days (± 2.94)\"",
+   "maximum_lifespan_change_percent": "3.4",
+   "maximum_lifespan_evidence": "[Table 1] Male Maximum Survival Days: Ctrl 36.75 ± 2.66, Rv 38.00 ± 0.58; computed (38.00-36.75)/36.75*100",
+   "uncertainty": "Text-stated mean percent (52.9%) does not exactly match recomputation from the rounded values given in the same sentence (15.1→23.2 = 53.64%) or from Table 1 (15.17→23.21 = 53.0%); used the text-stated value."
+  },
+  {
+   "compound": "Resveratrol (Rv)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "49.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"that of females increased by 49.6%, from 20.0 (± 0.50) to 29.9 (± 2.18)\"",
+   "maximum_lifespan_change_percent": "2.01",
+   "maximum_lifespan_evidence": "[Table 1] Female Maximum Survival Days: Ctrl 37.25 ± 3.09, Rv 38.00 ± 2.85; computed (38.00-37.25)/37.25*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epi-gallo-catechin-gallate (Epi, EGCG)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "64.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Male Mean Survival Days: Ctrl 15.17 ± 2.60, Epi 25.00 ± 1.00; computed (25.00-15.17)/15.17*100",
+   "maximum_lifespan_change_percent": "-2.04",
+   "maximum_lifespan_evidence": "[Table 1] Male Maximum Survival Days: Ctrl 36.75 ± 2.66, Epi 36.00 ± 1.00; computed (36.00-36.75)/36.75*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epi-gallo-catechin-gallate (Epi, EGCG)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "40.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Female Mean Survival Days: Ctrl 20.00 ± 0.50, Epi 28.00 ± 3.50; computed (28.00-20.00)/20.00*100",
+   "maximum_lifespan_change_percent": "3.36",
+   "maximum_lifespan_evidence": "[Table 1] Female Maximum Survival Days: Ctrl 37.25 ± 3.09, Epi 38.50 ± 5.50; computed (38.50-37.25)/37.25*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Genistein (Gen)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "61.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Male Mean Survival Days: Ctrl 15.17 ± 2.60, Gen 24.50 ± 1.50; computed (24.50-15.17)/15.17*100",
+   "maximum_lifespan_change_percent": "-15.65",
+   "maximum_lifespan_evidence": "[Table 1] Male Maximum Survival Days: Ctrl 36.75 ± 2.66, Gen 31.00 ± 2.00; computed (31.00-36.75)/36.75*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Genistein (Gen)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "10.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Female Mean Survival Days: Ctrl 20.00 ± 0.50, Gen 22.00 ± 1.50; computed (22.00-20.00)/20.00*100",
+   "maximum_lifespan_change_percent": "-15.44",
+   "maximum_lifespan_evidence": "[Table 1] Female Maximum Survival Days: Ctrl 37.25 ± 3.09, Gen 31.50 ± 1.50; computed (31.50-37.25)/37.25*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin (Que)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "59.85",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Male Mean Survival Days: Ctrl 15.17 ± 2.60, Que 24.25 ± 1.25; computed (24.25-15.17)/15.17*100",
+   "maximum_lifespan_change_percent": "4.76",
+   "maximum_lifespan_evidence": "[Table 1] Male Maximum Survival Days: Ctrl 36.75 ± 2.66, Que 38.50 ± 5.50; computed (38.50-36.75)/36.75*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin (Que)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "30.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Female Mean Survival Days: Ctrl 20.00 ± 0.50, Que 26.00 ± 3.00; computed (26.00-20.00)/20.00*100",
+   "maximum_lifespan_change_percent": "7.38",
+   "maximum_lifespan_evidence": "[Table 1] Female Maximum Survival Days: Ctrl 37.25 ± 3.09, Que 40.00 ± 7.00; computed (40.00-37.25)/37.25*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Antibiotic mix (AbMix: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin, 15 U/mL gentamicin",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "33.49",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Male Mean Survival Days: Ctrl 15.17 ± 2.60, AbMix 20.25 ± 2.25; computed (20.25-15.17)/15.17*100",
+   "maximum_lifespan_change_percent": "8.84",
+   "maximum_lifespan_evidence": "[Table 1] Male Maximum Survival Days: Ctrl 36.75 ± 2.66, AbMix 40.00 ± 4.00; computed (40.00-36.75)/36.75*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Antibiotic mix (AbMix: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin, 15 U/mL gentamicin",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution diet, 0.05% ethanol vehicle, 10% sucrose base)",
+   "mean_lifespan_change_percent": "8.75",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Female Mean Survival Days: Ctrl 20.00 ± 0.50, AbMix 21.75 ± 3.25; computed (21.75-20.00)/20.00*100",
+   "maximum_lifespan_change_percent": "4.7",
+   "maximum_lifespan_evidence": "[Table 1] Female Maximum Survival Days: Ctrl 37.25 ± 3.09, AbMix 39.00 ± 1.00; computed (39.00-37.25)/37.25*100",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 2
+  },
+  "n_tool_calls": 2,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "Rv male_mean% 53.0 female_mean% 49.6 male_max% 3.4 female_max% 2.01\nEpi male_mean% 64.8 female_mean% 40.0 male_max% -2.04 female_max% 3.36\nGen male_mean% 61.5 female_mean% 10.0 male_max% -15.65 female_max% -15.44\nQue male_mean% 59.85 female_mean% 30.0 male_max% 4.76 female_max% 7.38\nAbMix male_mean% 33.49 female_mean% 8.75 male_max% 8.84 female_max% 4.7",
+   "53.64\n49.5"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

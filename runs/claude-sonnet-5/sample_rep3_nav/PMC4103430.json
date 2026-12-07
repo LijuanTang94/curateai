@@ -1,0 +1,213 @@
+{
+ "pmcid": "PMC4103430",
+ "fed_pmcid": "PMC4103430",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 27740,
+ "seconds": 94.3,
+ "prompt_tokens": 126830,
+ "output_tokens": 10575,
+ "cost_usd": 0.22425599999999998,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 11,
+  "rows_still_failing": 1
+ },
+ "experiments": [
+  {
+   "compound": "Resveratrol",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "0.3 μM",
+   "sex": "Female",
+   "condition": "12,000 cells mL-1 A. falcatus food level",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.45",
+   "average_lifespan_evidence": "[RESULTS > Resveratrol Experiment] 'Median lifespan of animals in 0.3 μM resveratrol treatment (12K, median lifespan = 29 days...) was similar to controls at both 12K (median lifespan = 31 days...)'. Computed as (29-31)/31*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not give mean or maximum lifespan, only median."
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "0.3 μM",
+   "sex": "Female",
+   "condition": "20,000 cells mL-1 A. falcatus food level",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0.0",
+   "average_lifespan_evidence": "[RESULTS > Resveratrol Experiment] '(20K, median lifespan = 29 days, 95% CI = (27, 31))' compared to control '20K (median lifespan = 29 days, 95% CI = (27, 31)...)'. Computed as (29-29)/29*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not give mean or maximum lifespan, only median.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "3 μM",
+   "sex": "Female",
+   "condition": "12,000 cells mL-1 A. falcatus food level",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-32.26",
+   "average_lifespan_evidence": "[RESULTS > Resveratrol Experiment] 'the highest dose of resveratrol (3 μM) decreased survival significantly at 12K (median lifespan = 21 days...)' compared to control 12K median lifespan = 31 days. Computed as (21-31)/31*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not give mean or maximum lifespan, only median."
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "3 μM",
+   "sex": "Female",
+   "condition": "20,000 cells mL-1 A. falcatus food level",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-3.45",
+   "average_lifespan_evidence": "[RESULTS > Resveratrol Experiment] 'no such effect was found at 20K (median lifespan = 28, 95% CI = (25, 33)...)' compared to control 20K median lifespan = 29 days. Computed as (28-29)/29*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not give mean or maximum lifespan, only median."
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "0.1 μM",
+   "sex": "Female",
+   "condition": "Preliminary life table trials (3 separate trials of 30-40 individuals), 12,000 cells mL-1 A. falcatus food level; one trial showed effect",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "18",
+   "average_lifespan_evidence": "[MATERIALS AND METHODS > Experimental Design] 'resveratrol did not affect lifespan except in one trial in which the median lifespan increased by 18% at 12K cells mL−1 of A. falcatus food level.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "This 18% increase occurred in only one of three preliminary trials at 12K food level; the other trials at 12K and all trials at 20K showed no effect but no specific numeric values were reported for those."
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "0.1 μM",
+   "sex": "Female",
+   "condition": "Preliminary life table trials (3 separate trials of 30-40 individuals), 20,000 cells mL-1 A. falcatus food level",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states resveratrol did not affect lifespan at this food level in the preliminary trials, but no numeric values were given."
+  },
+  {
+   "compound": "Dietary restriction (reduced Ankistrodesmus falcatus food level)",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "4,000 cells mL-1 A. falcatus",
+   "sex": "Female",
+   "condition": "Food experiment, food applied from birth, 3 pooled starting-date cohorts",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports only chi-square test statistics and qualitative statement ('shorter median lifespan') for low food levels; no numeric lifespan values given."
+  },
+  {
+   "compound": "Dietary restriction (reduced Ankistrodesmus falcatus food level)",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "8,000 cells mL-1 A. falcatus",
+   "sex": "Female",
+   "condition": "Food experiment, food applied from birth, 3 pooled starting-date cohorts",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports only chi-square test statistics and qualitative statement for this food level; no numeric lifespan values given."
+  },
+  {
+   "compound": "Dietary restriction (reduced Ankistrodesmus falcatus food level)",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "12,000 cells mL-1 A. falcatus",
+   "sex": "Female",
+   "condition": "Food experiment, food applied from birth, 3 pooled starting-date cohorts",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "No numeric lifespan values reported for this food level in the food experiment; only overall chi-square statistics given."
+  },
+  {
+   "compound": "Dietary restriction (reduced Ankistrodesmus falcatus food level)",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "16,000 cells mL-1 A. falcatus",
+   "sex": "Female",
+   "condition": "Food experiment, food applied from birth, 3 pooled starting-date cohorts",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "No numeric lifespan values reported for this food level in the food experiment; only overall chi-square statistics given."
+  },
+  {
+   "compound": "Dietary restriction (reduced Ankistrodesmus falcatus food level)",
+   "species": "Daphnia pulex",
+   "strain": "TCO clone",
+   "dosage": "20,000 cells mL-1 A. falcatus",
+   "sex": "Female",
+   "condition": "Food experiment, food applied from birth, 3 pooled starting-date cohorts",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "No numeric lifespan values reported for this food level in the food experiment; only overall chi-square statistics given."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 11,
+   "search": 3,
+   "python": 1
+  },
+  "n_tool_calls": 16,
+  "items_opened": [
+   "f01",
+   "f03",
+   "s04",
+   "s05",
+   "s06",
+   "s07",
+   "s08",
+   "s09",
+   "s10",
+   "s11",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "-6.45\n0.0\n-32.26\n-3.45"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 19,
+  "timed_out": false
+ }
+}

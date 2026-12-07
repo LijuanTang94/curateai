@@ -1,0 +1,83 @@
+{
+ "pmcid": "PMC3832670",
+ "fed_pmcid": "PMC3832670",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 44946,
+ "seconds": 179.8,
+ "prompt_tokens": 131554,
+ "output_tokens": 19852,
+ "cost_usd": 0.3846352,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 3,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Metal stress (Cadmium 100 µM applied at day 6 post-hatch for 48h), Trial 1",
+   "mean_lifespan_change_percent": "-2.74",
+   "median_lifespan_change_percent": "0.0",
+   "average_lifespan_evidence": "[Table 1] N2 Metal stress Trial 1 +Cd: Mean -GYY4137 7.3 ± 0.2, +GYY4137 7.1 ± 0.2, computed (7.1-7.3)/7.3*100=-2.74%. Median -GYY4137 7, +GYY4137 7, computed (7-7)/7*100=0.0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Log-rank p=0.6725, difference not statistically significant"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Metal stress (Cadmium 100 µM applied at day 6 post-hatch for 48h), Trial 2",
+   "mean_lifespan_change_percent": "2.67",
+   "median_lifespan_change_percent": "0.0",
+   "average_lifespan_evidence": "[Table 1] N2 Metal stress Trial 2 +Cd: Mean -GYY4137 7.5 ± 0.2, +GYY4137 7.7 ± 0.2, computed (7.7-7.5)/7.5*100=2.67%. Median -GYY4137 7, +GYY4137 7, computed (7-7)/7*100=0.0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Log-rank p=0.4097, difference not statistically significant"
+  },
+  {
+   "compound": "GYY4137",
+   "species": "Caenorhabditis elegans",
+   "strain": "cysl-2(ok3516)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Normal condition (no stress), Trial 2, exposed from L1 larval stage until death",
+   "mean_lifespan_change_percent": "14.29",
+   "median_lifespan_change_percent": "9.09",
+   "average_lifespan_evidence": "[Table 1] cysl-2(ok3516) Trial 2: Mean -GYY4137 11.2 ± 0.2, +GYY4137 12.8 ± 0.2, computed (12.8-11.2)/11.2*100=14.29%. Median -GYY4137 11, +GYY4137 12, computed (12-11)/11*100=9.09%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "Trial 1 mean% 16.3 median% 15.38\nTrial 2 mean% 28.24 median% 23.08\nTrial 3 mean% 25.86 median% 33.33\nTrial 4 mean% 13.22 median% 16.67\n\nTrial 1 mean% 16.67 median% 14.29\nTrial 2 mean% 35.85 median% 33.33\nTrial 3 mean% 26.36 median% 18.18\nTrial 4 mean% 33.96 median% 30.0\n\nTrial 1 mean% 20.83 median% 27.27\nTrial 2 mean% 11.48 median% 18.18\nTrial 3 mean% 19.67 median% 16.67\n\nTrial 1 mean% -2.74 median% 0.0\nTrial 2 mean% 2.67 median% 0.0\nTrial 3 mean% -3.95 median% 0.0\nTrial 4 mean% -4.05 median% -6.67\n\nTrial 1 mean% 18.35 median% 9.09\nTrial 2 mean% 14.29 median% 9.09\n\ndaf-16(mgDf50) mean% -4.62 median% 0.0\nsir-2.1(ok434) mean% -8.22 median% -7.69\nskn-1(zu67) mean% -9.69 median% -7.69\njnk-1(gk7) mean% 1.23 median% 6.67"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC4830245",
+ "fed_pmcid": "PMC4830245",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 42088,
+ "seconds": 28.9,
+ "prompt_tokens": 60917,
+ "output_tokens": 3151,
+ "cost_usd": 0.1272586,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (NGM plates, 20°C, E. coli OP50, treatment from L4 stage)",
+   "mean_lifespan_change_percent": "13.54",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Wild type Control 0 182 14.25 ± 0.22; Plus chlorophyll 1 180 16.18 ± 0.08 13.54 <0.05'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "10 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (NGM plates, 20°C, E. coli OP50, treatment from L4 stage)",
+   "mean_lifespan_change_percent": "23.37",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Wild type Control 0 182 14.25 ± 0.22; Plus chlorophyll 10 183 17.58 ± 0.09 23.37 <0.0001'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "40 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (NGM plates, 20°C, E. coli OP50, treatment from L4 stage)",
+   "mean_lifespan_change_percent": "25.96",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Wild type Control 0 182 14.25 ± 0.22; Plus chlorophyll 40 60 17.95 ± 0.64 25.96 <0.0001'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "80 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (NGM plates, 20°C, E. coli OP50, treatment from L4 stage)",
+   "mean_lifespan_change_percent": "13.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Wild type Control 0 182 14.25 ± 0.22; Plus chlorophyll 80 60 16.23 ± 0.64 13.9 <0.05'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (NGM plates, 20°C, E. coli OP50, treatment from L4 stage)",
+   "mean_lifespan_change_percent": "11.18",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Wild type Control 0 182 14.25 ± 0.22; Plus chlorophyll 100 182 15.82 ±0.26 11.18 <0.05'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Table's own computed percentage (11.18) differs slightly from (15.82-14.25)/14.25*100 = 11.02 computed from the stated mean values; reporting the table's stated percentage."
+  },
+  {
+   "compound": "Chlorophyll",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16 (mgDf50) [GR1307]",
+   "dosage": "10 µg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (NGM plates, 20°C, E. coli OP50, treatment from L4 stage)",
+   "mean_lifespan_change_percent": "-1.36",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'daf-16 (mgDf50) Control 0 80 12.50 ± 0.20; Plus chlorophyll 10 80 12.33 ± 0.19 −1.36 0.4727'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "13.54\n23.37\n25.96\n13.89\n11.02\n-1.36"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

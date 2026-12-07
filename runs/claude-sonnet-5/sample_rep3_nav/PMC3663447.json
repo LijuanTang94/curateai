@@ -1,0 +1,387 @@
+{
+ "pmcid": "PMC3663447",
+ "fed_pmcid": "PMC3663447",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 61171,
+ "seconds": 305.9,
+ "prompt_tokens": 290832,
+ "output_tokens": 35966,
+ "cost_usd": 0.6642088,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 21,
+  "rows_still_failing": 13
+ },
+ "experiments": [
+  {
+   "compound": "Carbenicillin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "30 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment with heat-killed/HT115 bacteria; serves as antibiotic control (not targeting mitochondrial translation) in main doxycycline experiment (Fig. 5a)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Carbenicillin is used as the reference control in this table; the paper gives its mean lifespan (15.9±0.43 days, N=130(2)) but no % change value since it is itself the baseline."
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "30 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment with heat-killed/HT115 bacteria, main experiment (Fig. 5a), compared to carbenicillin 30 µg/mL control",
+   "mean_lifespan_change_percent": "36.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] carbenicillin 30µg/ml control mean lifespan 15.9±0.43 days (N=130(2)); doxycycline 30µg/ml mean lifespan 21.7±0.68 days, \"+ 36.5\" % variation compared to control, p<10-3, N=78(2). (21.7-15.9)/15.9*100=36.5",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Carbenicillin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "30 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment, dose-response experiment (Fig. 5b) control for doxycycline doses",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Carbenicillin is the reference control for this dose-response set; mean lifespan 18.1±0.78 days (N=38(1)) given but no % change value for itself."
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "6 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment, dose-response experiment (Fig. 5b), compared to carbenicillin 30 µg/mL control",
+   "mean_lifespan_change_percent": "12.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] carbenicillin 30µg/ml control mean lifespan 18.1±0.78 days (N=38(1)); doxycycline 6µg/ml mean lifespan 20.3±0.81 days, \"+ 12.1\" % variation compared to control, p=0.03, N=42(1). (20.3-18.1)/18.1*100=12.2≈12.1",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "30 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment, dose-response experiment (Fig. 5b), compared to carbenicillin 30 µg/mL control",
+   "mean_lifespan_change_percent": "25.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] carbenicillin 30µg/ml control mean lifespan 18.1±0.78 days (N=38(1)); doxycycline 30µg/ml mean lifespan 22.7±0.72 days, \"+ 25.4\" % variation compared to control, p=0.005, N=28(1). (22.7-18.1)/18.1*100=25.4",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "60 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Full-life treatment, dose-response experiment (Fig. 5b), compared to carbenicillin 30 µg/mL control",
+   "mean_lifespan_change_percent": "23.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] carbenicillin 30µg/ml control mean lifespan 18.1±0.78 days (N=38(1)); doxycycline 60µg/ml mean lifespan 22.4±1.09 days, \"+ 23.7\" % variation compared to control, p=0.0002, N=29(1). (22.4-18.1)/18.1*100=23.8≈23.7",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Carbenicillin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "6 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Development-only treatment (larval stage), control for doxycycline 6 µg/mL (Fig. 5f) and chloramphenicol 100 µg/mL (Fig. 5i)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Carbenicillin is the reference control; mean lifespan 22.7±0.94 days (N=31(1)) given but no % change value for itself."
+  },
+  {
+   "compound": "Doxycycline",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "6 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Treated only during larval development (Fig. 5f), compared to carbenicillin 6 µg/mL control",
+   "mean_lifespan_change_percent": "17.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] carbenicillin 6µg/ml control mean lifespan 22.7±0.94 days (N=31(1)); doxycycline 6µg/ml mean lifespan 26.7±1.22 days, \"+ 17.6\" % variation compared to control, p=0.01, N=27(1). (26.7-22.7)/22.7*100=17.6",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Chloramphenicol",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Treated only during larval development (Fig. 5i), compared to carbenicillin 6 µg/mL control",
+   "mean_lifespan_change_percent": "15.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] carbenicillin 6µg/ml control mean lifespan 22.7±0.94 days (N=31(1)); chloramphenicol 100µg/ml mean lifespan 26.3±0.95 days, \"+ 15.8\" % variation compared to control, p=0.008, N=37(1). (26.3-22.7)/22.7*100=15.9≈15.8",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Ethidium bromide",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 µg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Standard treatment, low concentration (Supplementary Fig. 8d-h), compared to water control",
+   "mean_lifespan_change_percent": "30.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] water control mean lifespan 16.6±0.79 days (N=45(1)); ethidium bromide 5µg/ml mean lifespan 21.6±0.92 days, \"+ 30.1\" % variation compared to control, p<10-3, N=36(1). (21.6-16.6)/16.6*100=30.1",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard full-life treatment (Fig. 6a), compared to water control",
+   "mean_lifespan_change_percent": "16.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] water control mean lifespan 21.9±0.49 days (N=136(2)); rapamycin 1nM mean lifespan 25.3±0.46 days, \"+16.2\" % variation compared to control, p<10-3, N=109(2). (25.3-21.9)/21.9*100=15.5 (paper states 16.2)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard treatment (Supplementary Fig. 9b-f), compared to DMSO control",
+   "mean_lifespan_change_percent": "11.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] DMSO control mean lifespan 22.9±0.70 days (N=56(1)); resveratrol 100µM mean lifespan 25.5±0.71 days, \"+11.3\" % variation compared to control, p=0.0001, N=47(1). (25.5-22.9)/22.9*100=11.4≈11.3",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2; empty vector (control RNAi) background",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "ubl-5 epistasis experiment, empty-vector (control) RNAi background, compared to water/empty-vector control",
+   "mean_lifespan_change_percent": "15.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] water/empty-vector control mean lifespan 19.4±0.58 days (N=67(1)); rapamycin 1nM/empty-vector mean lifespan 22.4±0.63 days, \"+15.5\" % variation compared to control, p<10-3, N=48(1). (22.4-19.4)/19.4*100=15.5",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2; ubl-5(RNAi)",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "ubl-5 epistasis experiment testing ubl-5-dependence of rapamycin effect; % change computed by paper vs water/empty-vector control baseline (19.4 days)",
+   "mean_lifespan_change_percent": "-10.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] rapamycin 1nM/ubl-5(RNAi) mean lifespan 17.3±0.44 days, \"-10.8\" % variation compared to control, p=0.0009, p<10-3 vs rapamycin/empty-vector (footnote e), N=64(1). (17.3-19.4)/19.4*100=-10.8",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Percent change is vs the water/empty-vector baseline (19.4 days) per the table column, while the listed p-value (<10-3, footnote e) compares this group specifically to the rapamycin/empty-vector group.",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2; empty vector (control RNAi) background",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "ubl-5 epistasis experiment, empty-vector (control) RNAi background, compared to DMSO/empty-vector control",
+   "mean_lifespan_change_percent": "11.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] DMSO/empty-vector control mean lifespan 21.1±0.75 days (N=49(1)); resveratrol 100µM/empty-vector mean lifespan 23.6±0.72 days, \"+11.8\" % variation compared to control, p=0.008, N=33(1). (23.6-21.1)/21.1*100=11.8",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2; ubl-5(RNAi)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "ubl-5 epistasis experiment testing ubl-5-dependence of resveratrol effect; % change computed by paper vs DMSO/empty-vector control baseline (21.1 days)",
+   "mean_lifespan_change_percent": "-2.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] resveratrol 100µM/ubl-5(RNAi) mean lifespan 20.5±0.46 days, \"-2.8\" % variation compared to control, p=0.07, p<10-3 vs resveratrol/empty-vector (footnote f), N=56(1). (20.5-21.1)/21.1*100=-2.8",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Percent change is vs the DMSO/empty-vector baseline (21.1 days) per the table column, while the listed p-value (<10-3, footnote f) compares this group specifically to the resveratrol/empty-vector group."
+  },
+  {
+   "compound": "N-acetylcysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2; empty vector (control RNAi) background",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "NAC/ROS-scavenger experiment, empty-vector RNAi background, compared to empty-vector/vehicle control",
+   "mean_lifespan_change_percent": "-7.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] empty vector/vehicle control mean lifespan 24.7±0.54 days (N=57(1)); empty vector/NAC mean lifespan 22.8±0.65 days, \"-7.7\" % variation compared to control, p=0.1, N=71(1). (22.8-24.7)/24.7*100=-7.7",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "N-acetylcysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2; mrps-5(RNAi)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "NAC/ROS-scavenger experiment testing whether NAC suppresses mrps-5 RNAi-induced longevity; % change vs empty-vector/vehicle control baseline (24.7 days)",
+   "mean_lifespan_change_percent": "34.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] mrps-5(RNAi)/NAC mean lifespan 33.1±0.79 days, \"+34.0\" % variation compared to control, p<10-3, p<10-3 vs empty-vector+NAC (footnote g), N=55(1). (33.1-24.7)/24.7*100=34.0",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Percent change is vs empty-vector/vehicle baseline (24.7 days) per the table column, while the listed p-value (<10-3, footnote g) compares this group specifically to empty-vector+NAC."
+  },
+  {
+   "compound": "N-acetylcysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "NAC/ROS-scavenger experiment, replicate cohort paired with rapamycin+NAC test, compared to water/vehicle control",
+   "mean_lifespan_change_percent": "-5.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] water/vehicle control mean lifespan 17.9±0.86 days (N=57(1)); water/NAC mean lifespan 16.9±0.63 days, \"-5.6\" % variation compared to control, p=0.1, N=54(1). (16.9-17.9)/17.9*100=-5.6",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "Standard treatment, replicate cohort paired with NAC co-treatment test (vehicle arm), compared to water/vehicle control",
+   "mean_lifespan_change_percent": "20.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] water/vehicle control mean lifespan 17.9±0.86 days (N=57(1)); rapamycin 1nM/vehicle mean lifespan 21.6±0.78 days, \"+20.6\" % variation compared to control, p=0.01, N=51(1). (21.6-17.9)/17.9*100=20.7≈20.6",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "1 nM",
+   "sex": "Hermaphrodite",
+   "condition": "Co-treated with 5 mM N-acetylcysteine (NAC), testing whether NAC suppresses rapamycin-induced longevity; % change vs water/vehicle control baseline (17.9 days)",
+   "mean_lifespan_change_percent": "16.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file NIHMS468357-supplement-2.docx > table 3] rapamycin 1nM/NAC mean lifespan 20.8±0.84 days, \"+16.2\" % variation compared to control, p=0.05, p<10-3 vs rapamycin/vehicle (footnote h), N=50(1). (20.8-17.9)/17.9*100=16.2",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Percent change is vs water/vehicle baseline (17.9 days) per the table column, while the listed p-value (<10-3, footnote h) compares this group specifically to rapamycin+vehicle."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 13,
+   "search": 6
+  },
+  "n_tool_calls": 20,
+  "items_opened": [
+   "f05",
+   "f06",
+   "s07",
+   "s10",
+   "s11",
+   "x01",
+   "x02",
+   "x03",
+   "x04",
+   "x05",
+   "x06",
+   "x07"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 23,
+  "timed_out": false
+ }
+}

@@ -1,6 +1,6 @@
 """Run a queue of test-set jobs to completion, waiting out subscription rate limits.
 
-Usage: python scripts/run_test_batch.py <lane>   (lane = ft0 | tools | controls | probes | rep_ft | rep_nav | test_rep_ft | test_rep_nav)
+Usage: python scripts/run_test_batch.py <lane>   (lane = ft0 | tools | controls | probes | rep_ft | rep_nav | test_rep_ft | test_rep_nav | test_rep3_ft | test_rep3_nav)
 Only runs the agents; scoring happens separately, after EVAL_RULES is frozen.
 Tool-agent records that failed because of a rate limit are deleted and rerun; real outcomes
 (timeouts, no submission) are kept. Logs go to data/run_logs/ (not committed).
@@ -27,6 +27,9 @@ LANES = {
     # test repeat run (ANALYSIS_PLAN 7a), added 2026-12-06
     "test_rep_ft": [("run_tool_agent.py", ["ft", "sample_rep2"])],
     "test_rep_nav": [("run_tool_agent.py", ["nav", "sample_rep2"])],
+    # third test run (ANALYSIS_PLAN 7b), added 2026-12-06
+    "test_rep3_ft": [("run_tool_agent.py", ["ft", "sample_rep3"])],
+    "test_rep3_nav": [("run_tool_agent.py", ["nav", "sample_rep3"])],
 }
 FALLBACK_WAIT = 20 * 60
 MAX_OTHER_RETRIES = 2

@@ -1,0 +1,229 @@
+{
+ "pmcid": "PMC3082008",
+ "fed_pmcid": "PMC3082008",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 120685,
+ "seconds": 260.7,
+ "prompt_tokens": 230232,
+ "output_tokens": 29678,
+ "cost_usd": 0.6112917999999999,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 13,
+  "rows_still_failing": 2
+ },
+ "experiments": [
+  {
+   "compound": "elo-1 RNAi (fatty-acid elongase ELO-1 knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (wild-type)",
+   "dosage": "continuous RNAi feeding (Ahringer library clone, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "11.2",
+   "median_lifespan_change_percent": "17.65",
+   "average_lifespan_evidence": "[Table 4] \"elo-1: ↑11% (0.02)\"; [Supplemental Table S2] Feeding Vector mean 19.6±0.7 d vs elo-1 mean 21.8±0.6 d (relative 1.11); computed (21.8-19.6)/19.6*100=11.2%; median computed from [Supplemental Table S2] Feeding Vector median 18.7 d vs elo-1 median 22.0 d: (22.0-18.7)/18.7*100=17.65%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "elo-2 RNAi (fatty-acid elongase ELO-2 knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (wild-type)",
+   "dosage": "continuous RNAi feeding (Ahringer library clone, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "8.67",
+   "median_lifespan_change_percent": "7.49",
+   "average_lifespan_evidence": "[Table 4] \"elo-2: ↑8% (0.04)\"; [Supplemental Table S2] Feeding Vector mean 19.6±0.7 d vs elo-2 mean 21.3±0.8 d; computed (21.3-19.6)/19.6*100=8.67%; median computed from [Supplemental Table S2] Feeding Vector median 18.7 d vs elo-2 median 20.1 d: (20.1-18.7)/18.7*100=7.49%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "elo-5 RNAi (branched-chain fatty-acid elongase ELO-5 knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (wild-type)",
+   "dosage": "continuous RNAi feeding (Ahringer library clone, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "3.06",
+   "median_lifespan_change_percent": "-1.07",
+   "average_lifespan_evidence": "[Table 4] \"elo-5: NC (NS)\"; [Supplemental Table S2] Feeding Vector mean 19.6±0.7 d vs elo-5 mean 20.2±0.6 d; computed (20.2-19.6)/19.6*100=3.06%; median computed from [Supplemental Table S2] Feeding Vector median 18.7 d vs elo-5 median 18.5 d: (18.5-18.7)/18.7*100=-1.07%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Table 4 labels this effect 'NC' (no change) while Supplemental Table S2 numbers give a nominal +3% mean / -1% median; effect is not statistically significant per the paper"
+  },
+  {
+   "compound": "fat-4 RNAi (Δ5 desaturase FAT-4 knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (wild-type)",
+   "dosage": "continuous RNAi feeding (Ahringer library clone, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "25.0",
+   "median_lifespan_change_percent": "31.55",
+   "average_lifespan_evidence": "[Table 4] \"fat-4, ↑ 25% (4E-5)\"; [Supplemental Table S2] Feeding Vector mean 19.6±0.7 d vs fat-4 mean 24.5±0.7 d; computed (24.5-19.6)/19.6*100=25.0%; median computed from [Supplemental Table S2] Feeding Vector median 18.7 d vs fat-4 median 24.6 d: (24.6-18.7)/18.7*100=31.55%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "elo-1 + elo-2 RNAi (combined fatty-acid elongase knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (wild-type)",
+   "dosage": "continuous RNAi feeding, combined constructs (Ahringer library clones, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi (paired-RNAi protocol) vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "14.8",
+   "median_lifespan_change_percent": "14.97",
+   "average_lifespan_evidence": "[Table 4] \"elo-1 + elo-2: ↑15% (0.004)\"; [Supplemental Table S2] Feeding Vector mean 19.6±0.7 d vs elo-1+elo-2 mean 22.5±0.9 d; computed (22.5-19.6)/19.6*100=14.8%; median computed from [Supplemental Table S2] Feeding Vector median 18.7 d vs elo-1+elo-2 median 21.5 d: (21.5-18.7)/18.7*100=14.97%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "elo-1 + fat-4 RNAi (combined elongase ELO-1 and Δ5 desaturase FAT-4 knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (wild-type)",
+   "dosage": "continuous RNAi feeding, combined constructs (Ahringer library clones, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi (paired-RNAi protocol) vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "11.73",
+   "median_lifespan_change_percent": "18.72",
+   "average_lifespan_evidence": "[Table 4] \"elo-1 + fat-4: ↑12% (differs from FV or fat-4, P≈0.01)\"; [Supplemental Table S2] Feeding Vector mean 19.6±0.7 d vs 'elo-1 + elo-4' mean 21.9±0.7 d; computed (21.9-19.6)/19.6*100=11.73%; median computed from Feeding Vector median 18.7 d vs 'elo-1 + elo-4' median 22.2 d: (22.2-18.7)/18.7*100=18.72%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Supplemental Table S2 labels this combination 'elo-1 + elo-4', apparently a typo for fat-4 as named in Table 4 and the main text; matched by its mean relative-lifespan value of 1.12"
+  },
+  {
+   "compound": "fat-6 + fat-7 RNAi (combined Δ9 desaturase knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (wild-type)",
+   "dosage": "continuous RNAi feeding, combined constructs (Ahringer library clones, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi (paired-RNAi protocol) vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "18.37",
+   "median_lifespan_change_percent": "19.79",
+   "average_lifespan_evidence": "[Supplemental Table S2] Feeding Vector mean 19.6±0.7 d vs fat-6+fat-7 mean 23.2±0.9 d (relative 1.18, P<0.001); computed (23.2-19.6)/19.6*100=18.37%; median computed from Feeding Vector median 18.7 d vs fat-6+fat-7 median 22.4 d: (22.4-18.7)/18.7*100=19.79%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "fat-6 RNAi (Δ9 desaturase FAT-6 knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "continuous RNAi feeding (Ahringer library clone, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "-9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 4] fat-6 RNAi effect on longevity listed as a decrease of 9%, not significant (NS)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Effect not statistically significant (NS) per the paper; raw lifespan numbers for this single RNAi not given separately (only combined fat-6+fat-7 data appear in Table S2)",
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "fat-7 RNAi (Δ9 desaturase FAT-7 knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "continuous RNAi feeding (Ahringer library clone, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "-8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 4] fat-7 RNAi effect on longevity listed as a decrease of 8%, not significant (NS)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Effect not statistically significant (NS) per the paper; raw lifespan numbers for this single RNAi not given separately (only combined fat-6+fat-7 data appear in Table S2)",
+   "_failed_check": [
+    "mean_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "fat-5 RNAi (Δ9 desaturase FAT-5 knockdown, bacterial feeding)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "continuous RNAi feeding (Ahringer library clone, from L4/adult molt)",
+   "sex": "Hermaphrodite",
+   "condition": "continuous feeding RNAi vs Feeding Vector (FV) control, standard NGM/OP50 culture, 20°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states only 'NC' (no change, not significant) in Table 4 without giving a specific percentage"
+  },
+  {
+   "compound": "eicosapentaenoic acid (EPA, C20:5 omega-3)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (Bristol-N2, wild-type)",
+   "dosage": "40 uM (dietary supplement on OP50 lawn)",
+   "sex": "Hermaphrodite",
+   "condition": "adult dietary supplementation, daily transfer to fresh plates, standard OP50 diet; compared to unsupplemented control",
+   "mean_lifespan_change_percent": "-20",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 6 caption] \"Survival in the presence of 40 uM EPA was reduced 20% relative to unaugmented controls (P<0.0005 by Gehans Wilcoxon log-rank test)\" i.e. a change of -20% relative to the unsupplemented control group",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "The paper does not specify whether the stated 20% reduction refers to mean, median, or overall survival-curve shift (assessed by Gehan's Wilcoxon test); value entered under mean as the closest available category"
+  },
+  {
+   "compound": "eicosapentaenoic acid (EPA, C20:5 omega-3)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (Bristol-N2, wild-type)",
+   "dosage": "40 uM (dietary supplement on OP50 lawn)",
+   "sex": "Hermaphrodite",
+   "condition": "adult dietary supplementation, daily transfer to fresh plates, standard OP50 diet; compared to isocaloric palmitic-acid (PA, 16:0)-supplemented control",
+   "mean_lifespan_change_percent": "-16",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 6 caption] \"...and by 16% relative to worms supplemented with PA approximately isocaloric to the added EPA (P<0.007)\" i.e. a change of -16% relative to the PA-supplemented control group",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "The paper does not specify whether the stated 16% reduction refers to mean, median, or overall survival-curve shift; value entered under mean as the closest available category"
+  },
+  {
+   "compound": "palmitic acid (PA, C16:0)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2DRM (Bristol-N2, wild-type)",
+   "dosage": "approximately isocaloric to 40 uM EPA (exact concentration not reported)",
+   "sex": "Hermaphrodite",
+   "condition": "adult dietary supplementation, daily transfer to fresh plates, standard OP50 diet; compared to unsupplemented control",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper gives PA's exact concentration only as 'isocaloric' to 40 uM EPA, and reports PA-vs-EPA and EPA-vs-unsupplemented percentages but never states a PA-vs-unsupplemented-control percent change directly"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "elo-1 median17.65 mean11.22\nelo-2 median7.49 mean8.67\nelo-5 median-1.07 mean3.06\nfat-4 median31.55 mean25.00\nelo-1+elo-2 median14.97 mean14.80\nfat-6+fat-7 median19.79 mean18.37\nelo-1+fat-4 median18.72 mean11.73\nPA relative to control (implied): 0.9523809523809524 -4.761904761904756"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

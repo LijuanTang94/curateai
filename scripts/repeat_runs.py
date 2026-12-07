@@ -2,7 +2,7 @@
 
 dev: NAV = dev_nav, dev_rep2_nav, dev_rep3_nav. FT = dev_ft, dev_rep2_ft, dev_rep3_ft, except that the 7 papers
 the original dev_ft truncated (PROJECT_LOG 9za) are compared on rep2 and rep3 only.
-test: the frozen sample_ft / sample_nav against sample_rep2_ft / sample_rep2_nav.
+test: the frozen sample_ft / sample_nav against sample_rep2_* (7a) and, once it is complete, sample_rep3_* (7b).
 Per run: frozen-rule accuracy (evaluate.py, primary) and timeouts. Per scored entry x field, the answer "changed"
 if its frozen-rule outcome differs between runs (avg/max: primary correct vs wrong vs no number vs not found); for
 avg/max also whether the primary row's number differs. Reported with and without papers that timed out in any run,
@@ -76,9 +76,13 @@ def setup(split):
     if split == "test":
         gold = list(csv.DictReader(open(os.path.join(ROOT, "data", "sample150.csv"))))
         papers = sorted({g["pmcid"] for g in gold})
-        return gold, "Test repeat run (ANALYSIS_PLAN 7a)", "", (
-            ("NAV", ["sample_nav", "sample_rep2_nav"], [(papers, [0, 1], "all %d" % len(papers), True)]),
-            ("FT", ["sample_ft", "sample_rep2_ft"], [(papers, [0, 1], "all %d" % len(papers), True)]))
+        conds = []
+        for c in ("NAV", "FT"):
+            runs = ["sample_" + c.lower(), "sample_rep2_" + c.lower()]
+            if all(os.path.exists(os.path.join(RUNS, "sample_rep3_" + c.lower(), p + ".json")) for p in papers):
+                runs.append("sample_rep3_" + c.lower())
+            conds.append((c, runs, [(papers, list(range(len(runs))), "all %d" % len(papers), True)]))
+        return gold, "Test repeat runs (ANALYSIS_PLAN 7a, 7b)", "", conds
     gold = list(csv.DictReader(open(os.path.join(ROOT, "data", "dev30.csv"))))
     papers = sorted({g["pmcid"] for g in gold})
     return gold, "Dev repeat runs (ANALYSIS_PLAN 7)", (
@@ -99,6 +103,7 @@ def main(split, out):
                  "|---|---|---|---|---|---|---|"]
     pooled = {"all": [], "nt": []}
     cell_lines = ["| condition | paper | compound | field | outcome per run |", "|---|---|---|---|---|"]
+    pair_lines = ["| condition | runs | papers | outcome changed (all) | outcome changed (no timeouts) |", "|---|---|---|---|---|"]
     field_lines = ["| condition | papers | " + " | ".join(E.FIELDS) + " |", "|---|---|" + "---|" * len(E.FIELDS)]
     for cond, runs, groups in conds:
         data = [load(r, gold) for r in runs]
@@ -152,6 +157,26 @@ def main(split, out):
                 pooled["all"] += all_cells
                 pooled["nt"] += nt_cells
             field_lines.append("| %s | %s | %s |" % (cond, label, " | ".join(pct(*per_field[f]) for f in E.FIELDS)))
+        for a in range(len(runs)):
+            for b in range(a + 1, len(runs)):
+                ps = sorted({g["pmcid"] for g in gold})
+                if cond == "FT" and split == "dev" and a == 0:
+                    ps = [p for p in ps if p not in TRUNCATED]
+                to = data[a].get("timeout", set()) | data[b].get("timeout", set())
+                al, nt = [], []
+                for gi, g in enumerate(gold):
+                    if g["pmcid"] not in ps:
+                        continue
+                    for f in E.FIELDS:
+                        ra, rb = scored[a][gi][f], scored[b][gi][f]
+                        if not ra.get("scored"):
+                            continue
+                        ch = outcome(f, ra) != outcome(f, rb)
+                        al.append((g["pmcid"], ch))
+                        if g["pmcid"] not in to:
+                            nt.append((g["pmcid"], ch))
+                pair_lines.append("| %s | %s vs %s | %d | %s | %s |" % (cond, runs[a], runs[b], len(ps),
+                                                                     cluster_ci(al), cluster_ci(nt)))
     lines += ["## Accuracy per run", "", "Primary for avg/max, lower bound for the categorical fields (as in the "
               "frozen results); n scored in brackets." + acc_note, ""] + acc_lines
     lines += ["", "## Answers that changed between runs", "",
@@ -159,6 +184,8 @@ def main(split, out):
               "compared (avg/max: primary correct, wrong, no number, not found). CIs: bootstrap over papers.", ""] + dis_lines
     lines += ["", "Pooled over the groups compared in every run (a paper and its cells in both conditions resampled "
               "together): no timeouts %s; all %s." % (cluster_ci(pooled["nt"]), cluster_ci(pooled["all"]))]
+    lines += ["", "### Two runs at a time", "", "Each pair of runs compared on its own (comparable across splits and "
+              "with a two-run comparison); timeouts = papers that timed out in either run of the pair.", ""] + pair_lines
     lines += ["", "### By field (no timeouts)", ""] + field_lines
     lines += ["", "### Cells that changed (no timeouts)", "", "Runs in the order of the table above.", ""] + cell_lines
     text = "\n".join(lines) + "\n"

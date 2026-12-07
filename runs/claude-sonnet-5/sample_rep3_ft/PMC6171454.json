@@ -1,0 +1,46 @@
+{
+ "pmcid": "PMC6171454",
+ "fed_pmcid": "PMC6171454",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 144587,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 12
+  },
+  "n_tool_calls": 12,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "6-OHDA vs control: -35.0\n6-OHDA/EISO vs 6-OHDA: 92.31\n6-OHDA/alpha vs 6-OHDA: 69.23\n6-OHDA/beta vs 6-OHDA: 100.0\n\ndaf-16 OHDA: -14.29 EISO: 33.33 alpha: 33.33 beta: 38.89\ndaf-2 OHDA: -13.04 EISO: 25.0 alpha: 17.5 beta: 35.0\nakt-1 OHDA: -15.62 EISO: 7.41 alpha: 3.7 beta: 7.41\nmev-1 OHDA: -28.57 EISO: 70.0 alpha: 60.0 beta: 80.0\nisp-1 OHDA: -31.25 EISO: 59.09 alpha: 59.09 beta: 63.64\nclk-1 OHDA: -21.43 EISO: -4.55 alpha: -9.09 beta: -4.55\nlin-45 OHDA: -11.76 EISO: 0.0 alpha: 0.0 beta: -6.67\nmek-2 OHDA: -25.0 EISO: 11.11 alpha: 11.11 beta: 0.0\nmpk-1 OHDA: -18.18 EISO: 5.56 alpha: 0.0 beta: 5.56\nskn-1 OHDA: -15.79 EISO: -6.25 alpha: -6.25 beta: 0.0\nwdr-23 OHDA: 0.0 EISO: -3.12 alpha: -3.12 beta: 0.0",
+   "EISO 3 4.35\nEISO 6 8.7\nEISO 12 21.74\nEISO 24 34.78\nEISO 48 4.35\n\nalpha 4 -4.17\nalpha 8 -4.17\nalpha 16 0.0\nalpha 32 8.33\nalpha 64 0.0\n\nbeta 4 0.0\nbeta 8 8.33\nbeta 16 25.0\nbeta 32 8.33\nbeta 64 8.33\n\nEISO embryo 30.43\nalpha embryo 13.04\nbeta embryo 30.43\n\nNL5901 EISO 3 0.0\nNL5901 EISO 6 7.14\nNL5901 EISO 12 21.43\nNL5901 EISO 24 28.57\nNL5901 EISO 48 0.0\n\nNL5901 alpha 2 0.0\nNL5901 alpha 4 0.0\nNL5901 alpha 8 7.14\nNL5901 alpha 16 7.14\nNL5901 alpha 32 35.71\nNL5901 alpha 64 7.14\n\nNL5901 beta 2 0.0\nNL5901 beta 4 0.0\nNL5901 beta 8 20.0\nNL5901 beta 16 33.33\nNL5901 beta 32 13.33\nNL5901 beta 64 6.67",
+   "15",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 4, in <module>\n    add(EISO,\"N2 (wild-type)\",\"24 µg/mL\",cond2,\n    ^^^\nNameError: name 'add' is not defined",
+   "15",
+   "18",
+   "35",
+   "39",
+   "83\nsaved",
+   "83\n[\n  {\n    \"compound\": \"East Indian Sandalwood Oil (EISO; Santalum album L. oil)\",\n    \"species\": \"Caenorhabditis elegans\",\n    \"strain\": \"N2 (wild-type)\",\n    \"dosage\": \"3 \\u00b5g/mL\",\n    \"sex\": \"Hermaphrodite\",\n    \"condition\": \"wild-type N2, treated from late L4 stage, standard NGM/OP50 culture, 20\\u00b0C, no 6-OHDA\",\n    \"mean_lifespan_change_percent\": \"0.94\",\n    \"median_lifespan_change_percent\": \"not reported\",\n    \"average_lifespan_evidence\": \"[ESI Table 5] Control 15.305\\u00b10.423 (max 23d); 3 \\u00b5g/mL 15.449\\u00b10.454 (max 24d), % change (+) 0.94\",\n    \"maximum_lifespan_change_percent\": \"4.35\",\n    \"maximum_lifespan_evidence\": \"[ESI Table 5] computed from Maximum lifespan column: control 23d vs 3 \\u00b5g/mL 24d\",\n    \"uncertainty\": \"none\"\n  },\n  {\n    \"compound\": \"East Indian Sandalwood Oil (EISO; Santalum album L. oil)\",\n    \"species\": \"Caenorhabditis elegans\",\n    \"strain\": \"N2 (wild-type)\",\n    \"dosage\": \"6 \\u00b5g/mL\",\n    \"sex\": \"Hermaphrodite\",\n    \"condition\": \"wild-type N2, treated from late L4 stage, standard NGM/OP50 culture, 20\\u00b0C, no 6-OHDA\",\n    \"mean_lifespan_change_percent\": \"8.59\",\n    \"median_lifespan_change_percent\": \"not reported\",\n    \"average_lifespan_evidence\": \"[ESI Table 5] Control 15.305\\u00b10.423 (max 23d); 6 \\u00b5g/mL 16.620\\u00b10.502 (max 25d), % change (+) 8.59\",\n    \"maximum_lifespan_change_percent\": \"8.7\",\n    \"maximum_lifespan_evidence\": \"[ESI Table 5] computed from Maximum lifespan column: control 23d vs 6 \\u00b5g/mL 25d\",\n    \"uncertainty\": \"none\"\n  }\n]",
+   "1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\ndone 83",
+   "61124"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

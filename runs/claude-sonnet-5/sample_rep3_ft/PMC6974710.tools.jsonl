@@ -1,0 +1,3 @@
+{"i": 1, "t": 64.96, "ms": 29, "tool": "python", "args": {"code": "print((154-85.5)/85.5*100)"}, "result_chars": 17, "limited": false, "result": "80.11695906432749"}
+{"i": 1, "t": 86.95, "ms": 0, "tool": "submit_experiments", "args": {"n_rows": 10}, "result_chars": 532, "limited": false, "result_head": "Some numbers could not be matched to their quoted evidence. Re-read the paper, fix these rows (copy the evidence verbatim; write \"not reported\" if the paper does not state the value) and submit the whole list again:\nrow 4 (Berberine (BBR), 100 mg/kg): median_lifespan_change_percent: no evidence\nrow "}
+{"i": 1, "t": 107.36, "ms": 1, "tool": "submit_experiments", "args": {"n_rows": 10}, "result_chars": 9, "limited": false, "result_head": "submitted"}

@@ -1,0 +1,179 @@
+{
+ "pmcid": "PMC8216986",
+ "fed_pmcid": "PMC8216986",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 124742,
+ "seconds": 40.4,
+ "prompt_tokens": 56342,
+ "output_tokens": 4391,
+ "cost_usd": 0.10803900000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, deionized water solvent control (Control-DI)",
+   "mean_lifespan_change_percent": "-2.23",
+   "median_lifespan_change_percent": "-3.33",
+   "average_lifespan_evidence": "[Table 1] Caffeine 50 ppm: Median 58.00 (SE 2.49), Mean 54.70 (SE 1.79); Control-DI: Median 60.00, Mean 55.95. Computed: (54.70-55.95)/55.95*100=-2.23 (mean), (58-60)/60*100=-3.33 (median)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "No significant difference vs Control-DI (p=0.48, Table S2)"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, deionized water solvent control (Control-DI)",
+   "mean_lifespan_change_percent": "-6.88",
+   "median_lifespan_change_percent": "-11.67",
+   "average_lifespan_evidence": "[Table 1] Caffeine 100 ppm: Median 53.00, Mean 52.10; Control-DI: Median 60.00, Mean 55.95. Computed percent changes.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Significant vs Control-DI (p=0.025, Table S2)"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, deionized water solvent control (Control-DI)",
+   "mean_lifespan_change_percent": "-8.61",
+   "median_lifespan_change_percent": "-15.0",
+   "average_lifespan_evidence": "[Table 1] Caffeine 200 ppm: Median 51.00, Mean 51.13; Control-DI: Median 60.00, Mean 55.95. Computed percent changes.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Significant vs Control-DI (p=0.001, Table S2)"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, DMSO solvent control (Control-DMSO)",
+   "mean_lifespan_change_percent": "12.98",
+   "median_lifespan_change_percent": "20.69",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 50 ppm: Median 70.00, Mean 61.73; Control-DMSO: Median 58.00, Mean 54.64. Computed percent changes.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, DMSO solvent control (Control-DMSO)",
+   "mean_lifespan_change_percent": "20.39",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 100 ppm: Median 74.00, Mean 65.78; Control-DMSO: Median 58.00, Mean 54.64. Computed percent changes. Text: 'mosquitoes survived the longest on sucrose diets containing either 100 and 200 ppm p-coumaric acid (median = 74 days)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, DMSO solvent control (Control-DMSO)",
+   "mean_lifespan_change_percent": "23.26",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 200 ppm: Median 74.00, Mean 67.35; Control-DMSO: Median 58.00, Mean 54.64. Computed percent changes.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, DMSO solvent control (Control-DMSO)",
+   "mean_lifespan_change_percent": "19.02",
+   "median_lifespan_change_percent": "24.14",
+   "average_lifespan_evidence": "[Table 1] Quercetin 100 ppm: Median 72.00, Mean 65.03; Control-DMSO: Median 58.00, Mean 54.64. Computed percent changes.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, DMSO solvent control (Control-DMSO)",
+   "mean_lifespan_change_percent": "20.88",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] Quercetin 200 ppm: Median 69.00, Mean 66.05; Control-DMSO: Median 58.00, Mean 54.64. Computed percent changes.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "400 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, DMSO solvent control (Control-DMSO)",
+   "mean_lifespan_change_percent": "20.53",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] Quercetin 400 ppm: Median 69.00, Mean 65.86; Control-DMSO: Median 58.00, Mean 54.64. Computed percent changes.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 1,
+   "python": 1
+  },
+  "n_tool_calls": 11,
+  "items_opened": [
+   "f02",
+   "s07",
+   "s08",
+   "s09",
+   "s19",
+   "s20",
+   "x03",
+   "x04"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "CAF-50 median% -3.33 mean% -2.23\nCAF-100 median% -11.67 mean% -6.88\nCAF-200 median% -15.0 mean% -8.61\nPC-50 median% 20.69 mean% 12.98\nPC-100 median% 27.59 mean% 20.39\nPC-200 median% 27.59 mean% 23.26\nQC-100 median% 24.14 mean% 19.02\nQC-200 median% 18.97 mean% 20.88\nQC-400 median% 18.97 mean% 20.53"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 13,
+  "timed_out": false
+ }
+}

@@ -29,6 +29,19 @@ A cell is one scored entry x field. Changed = the frozen-rule outcome is not the
 
 Pooled over the groups compared in every run (a paper and its cells in both conditions resampled together): no timeouts 13/325 = 4.0% (95% CI 1.2–8.0%); all 19/331 = 5.7% (95% CI 1.7–10.9%).
 
+### Two runs at a time
+
+Each pair of runs compared on its own (comparable across splits and with a two-run comparison); timeouts = papers that timed out in either run of the pair.
+
+| condition | runs | papers | outcome changed (all) | outcome changed (no timeouts) |
+|---|---|---|---|---|
+| NAV | dev_nav vs dev_rep2_nav | 28 | 3/186 = 1.6% (95% CI 0.0–3.5%) | 3/186 = 1.6% (95% CI 0.0–3.5%) |
+| NAV | dev_nav vs dev_rep3_nav | 28 | 4/186 = 2.2% (95% CI 0.5–4.1%) | 4/186 = 2.2% (95% CI 0.5–4.1%) |
+| NAV | dev_rep2_nav vs dev_rep3_nav | 28 | 3/186 = 1.6% (95% CI 0.0–3.3%) | 3/186 = 1.6% (95% CI 0.0–3.3%) |
+| FT | dev_ft vs dev_rep2_ft | 21 | 12/145 = 8.3% (95% CI 0.0–19.9%) | 6/139 = 4.3% (95% CI 0.0–12.6%) |
+| FT | dev_ft vs dev_rep3_ft | 21 | 2/145 = 1.4% (95% CI 0.0–3.6%) | 2/145 = 1.4% (95% CI 0.0–3.6%) |
+| FT | dev_rep2_ft vs dev_rep3_ft | 28 | 22/186 = 11.8% (95% CI 3.2–23.0%) | 10/174 = 5.7% (95% CI 1.1–13.0%) |
+
 ### By field (no timeouts)
 
 | condition | papers | compound | species | dosage | sex | strain | avg | max |

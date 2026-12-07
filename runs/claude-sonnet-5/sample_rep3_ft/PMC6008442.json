@@ -1,0 +1,99 @@
+{
+ "pmcid": "PMC6008442",
+ "fed_pmcid": "PMC6008442",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 74395,
+ "seconds": 48.9,
+ "prompt_tokens": 108658,
+ "output_tokens": 5304,
+ "cost_usd": 0.22092279999999997,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 2
+ },
+ "experiments": [
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg",
+   "sex": "Female",
+   "condition": "weekly i.p. injection beginning at 18 mo (78 wks) of age until natural death, longevity cohort (n=45/group)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "[Results] \"late-life L2-Cmu treatment improved mean lifespan (P = 0.023)\" - no numeric percent change for mean lifespan is given, only the P-value.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"no significant effect was observed on maximum lifespan (P = 0.971)\" - no numeric percent change given.",
+   "uncertainty": "Mean and maximum lifespan percent changes are not numerically reported in the paper, only P-values (P=0.023 for mean, P=0.971 for maximum); median percent (9%) is explicitly stated in the text.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg",
+   "sex": "Female",
+   "condition": "weekly i.p. injection beginning at 18 mo (78 wks) of age until natural death, longevity cohort (n=45/group) - median lifespan",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none",
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg",
+   "sex": "Female",
+   "condition": "weekly i.p. injection for 6 mo interim intervention trial beginning at 18 mo of age, interim survival assessed to 24 mo of age (Supplementary Fig. 6c; n=24 Control, n=36 mAb)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results / Supplementary Fig. 6c] \"early indications of potentially improved survival to 24 mo was observed in female mice treated with L2-Cmu (Supplementary Fig. 6c; P = 0.41)\" - no mean/median lifespan values given, only survival curve P-value.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Only a survival curve comparison P-value (P=0.41) is given for this interim cohort; no mean, median, or maximum lifespan numeric values are reported."
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg",
+   "sex": "Male",
+   "condition": "weekly i.p. injection for 6 mo interim intervention trial beginning at 18 mo of age, interim survival assessed to 24 mo of age (Supplementary Fig. 6d; n=36 Control, n=38 mAb)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results / Supplementary Fig. 6d] \"male interim survival with L2-Cmu was indistinguishable from Controls (Supplementary Fig. 6d; P = 0.77)\" - no mean/median lifespan values given, only survival curve P-value.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Only a survival curve comparison P-value (P=0.77) is given for this interim cohort; no mean, median, or maximum lifespan numeric values are reported."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {},
+  "n_tool_calls": 0,
+  "items_opened": [],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

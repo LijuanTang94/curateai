@@ -1,0 +1,50 @@
+{
+ "pmcid": "PMC4328591",
+ "fed_pmcid": "PMC4328591",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 108446,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 16
+  },
+  "n_tool_calls": 16,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "alanine_1 8\nalanine_5 4\nalanine_10 11\narginine_1 8\narginine_5 11\narginine_10 15\nasparagine_1 1\nasparagine_5 5\nasparagine_10 -25\naspartate_1 3\naspartate_5 0\naspartate_10 -6\ncysteine_1 9\ncysteine_5 16\ncysteine_10 2\nglutamate_1 14\nglutamate_5 11\nglutamate_10 -8\nglutamine_1 15\nglutamine_5 16\nglutamine_10 -6\nglycine_1 10\nglycine_5 3\nglycine_10 -4\nhistidine_1 4\nhistidine_5 9\nhistidine_10 12\nisoleucine_1 3\nisoleucine_5 3\nisoleucine_10 3\nleucine_1 16\nleucine_5 6\nleucine_10 7\nlysine_1 7\nlysine_5 8\nlysine_10 6\nmethionine_1 4\nmethionine_5 8\nmethionine_10 14\nphenylalanine_1 -3\nphenylalanine_5 -8\nphenylalanine_10 -12\nproline_1 17\nproline_5 19\nproline_10 18\nserine_1 8\nserine_5 18\nserine_10 22\nthreonine_1 0\nthreonine_5 3\nthreonine_10 8\ntryptophan_1 14\ntryptophan_5 6\ntryptophan_10 1\ntyrosine_1 10\ntyrosine_5 5\ntyrosine_10 2\nvaline_1 13\nvaline_5 8\nvaline_10 -1",
+   "60",
+   "79\nsaved",
+   "97\nsaved",
+   "129\nsaved",
+   "147\nsaved",
+   "161\nsaved",
+   "195\nsaved",
+   "236\nsaved",
+   "250\nsaved",
+   "250\nbad field sets: 0\nall mean values parse fine\n{'compound': 'alanine', 'species': 'Caenorhabditis elegans', 'strain': 'N2', 'dosage': '1 mM', 'sex': 'Hermaphrodite', 'condition': 'standard (heat-killed E. coli, liquid S-medium)', 'mean_lifespan_change_percent': '8', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': '[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \"N2 | 1 mM | alanine | 108 | 3 | 264 | 0.015\"', 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'none'}\n{'compound': 'glucose', 'species': 'Caenorhabditis elegans', 'strain': 'N2', 'dosage': '50 mM', 'sex': 'Hermaphrodite', 'condition': 'standard (heat-killed E. coli, liquid S-medium); high glucose diabetes model vs. no-glucose control', 'mean_lifespan_change_percent': '-30', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': '[Results > Serine and tryptophan partially block lifespan reduction in high glucose culture media] \"We found glucose addition decreased lifespan by 30 percent and that serine ... or tryptophan ... supplementation partially blocked lifespan reduction.\"', 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'Exact control/treated raw values not given; only the 30% decrease stated in text.'}",
+   "132312",
+   "[{\"compound\": \"alanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 1 mM | alanine | 108 | 3 | 264 | 0.015\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"alanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"4\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 5 mM | alanine | 104 | 3 | 277 | 0.305\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"alanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"11\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 10 mM | alanine | 111 | 3 | 274 | 0.003\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"arginine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 1 mM | arginine | 108 | 4 | 428 | 0.007\\\"\", \"maximum_lifes",
+   "132312\n7\ndone",
+   "[{\"compound\": \"alanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 1 mM | alanine | 108 | 3 | 264 | 0.015\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"alanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"4\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 5 mM | alanine | 104 | 3 | 277 | 0.305\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"alanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"11\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 10 mM | alanine | 111 | 3 | 274 | 0.003\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"arginine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 1 mM | arginine | 108 | 4 | 428 | 0.007\\\"\", \"maximum_lifes",
+   "certainty\": \"none\"}, {\"compound\": \"methionine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"14\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 10 mM | methionine | 114 | 2 | 148 | <0.001\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"phenylalanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"1 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"-3\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 1 mM | phenylalanine | 97 | 2 | 167 | 0.491\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"phenylalanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"5 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"-8\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 | 5 mM | phenylalanine | 92 | 2 | 165 | <0.001\\\"\", \"maximum_lifespan_change_percent\": \"not reported\", \"maximum_lifespan_evidence\": \"none\", \"uncertainty\": \"none\"}, {\"compound\": \"phenylalanine\", \"species\": \"Caenorhabditis elegans\", \"strain\": \"N2\", \"dosage\": \"10 mM\", \"sex\": \"Hermaphrodite\", \"condition\": \"standard (heat-killed E. coli, liquid S-medium)\", \"mean_lifespan_change_percent\": \"-12\", \"median_lifespan_change_percent\": \"not reported\", \"average_lifespan_evidence\": \"[Supplementary file 12863_2015_167_MOESM1_ESM.pdf, Table S1] \\\"N2 "
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

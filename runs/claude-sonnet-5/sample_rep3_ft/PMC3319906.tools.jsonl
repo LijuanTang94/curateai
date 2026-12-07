@@ -1,0 +1,2 @@
+{"i": 1, "t": 27.19, "ms": 21, "tool": "python", "args": {"code": "\n# just verifying percent calc consistency, no computation needed since values are given directly\nprint(\"ok\")\n"}, "result_chars": 2, "limited": false, "result": "ok"}
+{"i": 1, "t": 44.38, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 7}, "result_chars": 9, "limited": false, "result_head": "submitted"}

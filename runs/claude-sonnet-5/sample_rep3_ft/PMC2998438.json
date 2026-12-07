@@ -1,0 +1,36 @@
+{
+ "pmcid": "PMC2998438",
+ "fed_pmcid": "PMC2998438",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 71700,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 2
+  },
+  "n_tool_calls": 2,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "N2_PQ_std mean%: 57.6 max%: 48.3\nN2_NAC_std mean%: 9.8 max%: 3.4\nnuo6_PQ_std mean%: 8.1 max%: 10.2\nnuo6_NAC_std mean%: -38.0 max%: -42.9\nisp1_PQ_std mean%: 3.2 max%: -5.7\nisp1_NAC_std mean%: -24.5 max%: -28.3\nclk1_PQ_std mean%: 77.8 max%: 81.2\nclk1_NAC_std mean%: 11.1 max%: -6.2\ndaf2_PQ_std mean%: 9.4 max%: 10.4\ndaf2_NAC_std mean%: -14.8 max%: -19.4\neat2_PQ_std mean%: 34.0 max%: 31.8\ndaf16_PQ_std mean%: 35.3 max%: 33.3\naak2_PQ_std mean%: 29.5 max%: 30.4\njnk1_PQ_std mean%: 60.2 max%: 56.0\nwwp1_PQ_adult mean%: 33.8 max%: 32.1\nskn1_PQ_adult mean%: 29.5 max%: 13.6\nhsf1_PQ_std mean%: 51.0 max%: 68.2\nhif1_PQ_std mean%: 22.6 max%: 35.5\nN2_PQ_0.05 mean%: 46.7 max%: 36.4\nN2_PQ_0.2 mean%: 40.7 max%: 22.7\nN2_PQ_larvalDev mean%: 28.7 max%: 28.0\nN2_BV mean%: 38.1 max%: 22.9\nWT_dead_PQ mean%: 32.2 max%: 23.3\nclk1_dead_PQ mean%: 44.0 max%: 10.0\nisp1_dead_PQ mean%: 1.7 max%: -10.9\nnuo6_dead_PQ mean%: -1.3 max%: 0.0\ndaf2_dead_PQ mean%: 46.0 max%: 40.7\ndaf16_dead_PQ mean%: 12.6 max%: 14.8\nnuo6RNAi_PQ mean%: 29.4 max%: 23.3\nisp1RNAi_PQ mean%: 8.9 max%: 7.6\nemptyvec_PQ mean%: -4.7 max%: 6.5\nN2_NAC1 mean%: -2.7 max%: 0.0\nN2_NAC15 mean%: 6.4 max%: 14.8\nN2_NAC8 mean%: -5.7 max%: -4.5\nN2_VitC1 mean%: 3.4 max%: 3.7\nnuo6_NAC1 mean%: -6.6 max%: -13.5\nnuo6_PQ0.2 mean%: -15.2 max%: -17.0\nnuo6_VitC1 mean%: -19.5 max%: -17.0\nclk1_NAC15 mean%: -0.7 max%: -23.9\nisp1_NAC1 mean%: -2.6 max%: -1.0\nisp1_NAC8 mean%: -15.8 max%: -31.2\nisp1_PQ0.2 mean%: -13.7 max%: -10.4\nisp1_VitC1 mean%: -23.4 max%: -24.0\nsod2_PQ_std mean%: 29.7 max%: 5.6\nsod2_NAC_std mean%: -15.3 max%: -28.0",
+   "33.8 32.1\n29.5 13.6\n39.5"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

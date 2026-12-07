@@ -1,0 +1,174 @@
+{
+ "pmcid": "PMC5579318",
+ "fed_pmcid": "PMC5579318",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 26589,
+ "seconds": 47.2,
+ "prompt_tokens": 39891,
+ "output_tokens": 5572,
+ "cost_usd": 0.10322460000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (replicate 1), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "27.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 day; 1 mM mean lifespan 20.9 day, % effect 27.6",
+   "maximum_lifespan_change_percent": "8.33",
+   "maximum_lifespan_evidence": "[Table 1] 1st experiment: 0 mM maximum lifespan 24 day; 1 mM maximum lifespan 26 day; computed (26-24)/24*100=8.33",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (replicate 1), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "25.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 day; 2.5 mM mean lifespan 20.6 day, % effect 25.9",
+   "maximum_lifespan_change_percent": "4.17",
+   "maximum_lifespan_evidence": "[Table 1] 1st experiment: 0 mM maximum lifespan 24 day; 2.5 mM maximum lifespan 25 day; computed (25-24)/24*100=4.17",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment (replicate 1), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "35.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st experiment: 0 mM mean lifespan 16.3 day; 5 mM mean lifespan 22.2 day, % effect 35.9; text: 'mean lifespan was increased from 16.3 days in the untreated control group to ... 22.2 days (35.9% increase) with 5 mM selenocysteine'",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Table 1]/text 'The maximum lifespan was also increased from 24 days to 27 days with 5 mM selenocysteine'; computed (27-24)/24*100=12.5",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (replicate 2), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "33.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 day; 1 mM mean lifespan 23.9 day, % effect 33.3",
+   "maximum_lifespan_change_percent": "3.57",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 day; 1 mM maximum lifespan 29 day; computed (29-28)/28*100=3.57",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (replicate 2), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "21.7",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 day; 2.5 mM mean lifespan 21.9 day, % effect 21.7",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 day; 2.5 mM maximum lifespan 28 day; computed (28-28)/28*100=0",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (replicate 2), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "25.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM mean lifespan 17.0 day; 5 mM mean lifespan 22.6 day, % effect 25.8",
+   "maximum_lifespan_change_percent": "0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd experiment: 0 mM maximum lifespan 28 day; 5 mM maximum lifespan 28 day; computed (28-28)/28*100=0",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd experiment (replicate 3), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "7.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 day; 1 mM mean lifespan 21.5 day, % effect 7.0",
+   "maximum_lifespan_change_percent": "12.5",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 day; 1 mM maximum lifespan 27 day; computed (27-24)/24*100=12.5",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2.5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd experiment (replicate 3), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "10.3",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 day; 2.5 mM mean lifespan 22.2 day, % effect 10.3",
+   "maximum_lifespan_change_percent": "20.83",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 day; 2.5 mM maximum lifespan 29 day; computed (29-24)/24*100=20.83",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenocysteine",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "3rd experiment (replicate 3), NGM plates, 20°C, E. coli OP50 diet",
+   "mean_lifespan_change_percent": "7.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM mean lifespan 20.1 day; 5 mM mean lifespan 21.6 day, % effect 7.2",
+   "maximum_lifespan_change_percent": "20.83",
+   "maximum_lifespan_evidence": "[Table 1] 3rd experiment: 0 mM maximum lifespan 24 day; 5 mM maximum lifespan 29 day; computed (29-24)/24*100=20.83",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 4,
+   "python": 1
+  },
+  "n_tool_calls": 6,
+  "items_opened": [
+   "s06",
+   "s09",
+   "s14",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "1st 1 mean% 28.22 max% 8.33\n1st 2.5 mean% 26.38 max% 4.17\n1st 5 mean% 36.2 max% 12.5\n2nd 1 mean% 40.59 max% 3.57\n2nd 2.5 mean% 28.82 max% 0.0\n2nd 5 mean% 32.94 max% 0.0\n3rd 1 mean% 6.97 max% 12.5\n3rd 2.5 mean% 10.45 max% 20.83\n3rd 5 mean% 7.46 max% 20.83"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 8,
+  "timed_out": false
+ }
+}

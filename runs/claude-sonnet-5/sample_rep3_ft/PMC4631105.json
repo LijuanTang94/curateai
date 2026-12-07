@@ -1,0 +1,153 @@
+{
+ "pmcid": "PMC4631105",
+ "fed_pmcid": "PMC4631105",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 39338,
+ "seconds": 92.6,
+ "prompt_tokens": 101869,
+ "output_tokens": 10571,
+ "cost_usd": 0.2422186,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 8,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Nordihydroguaiaretic Acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "B6C3F1",
+   "dosage": "1.5 g NDGA/kg diet (~160 mg/kg bw/d per Results; abstract states ~1.59 mg/kg bw/day)",
+   "sex": "Male",
+   "condition": "AIN-93M diet, treatment started at 12 months (365 days) of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-1.42",
+   "average_lifespan_evidence": "[Figure 1 caption] \"mice consuming AIN-93M diet without additions (filled circles; median survival 983 days); mice consuming 1.5g of NDGA/kg AIN-93M diet (open circles; median survival 969 days...)\"; computed (969-983)/983*100=-1.42%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "mg/kg bw/d value differs 100-fold between Abstract (1.59 mg/kg) and Results (160 mg/kg) for the same dose group."
+  },
+  {
+   "compound": "Nordihydroguaiaretic Acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "B6C3F1",
+   "dosage": "2.5 g NDGA/kg diet (~267 mg/kg bw/d per Results; abstract states ~2.65 mg/kg bw/day)",
+   "sex": "Male",
+   "condition": "AIN-93M diet, treatment started at 12 months (365 days) of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "7.73",
+   "average_lifespan_evidence": "[Figure 1 caption] \"mice consuming AIN-93M diet without additions (filled circles; median survival 983 days); ... mice consuming 2.5g of NDGA/kg diet (open squares; median survival 1059 days...)\"; computed (1059-983)/983*100=7.73%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "mg/kg bw/d value differs 100-fold between Abstract (2.65 mg/kg) and Results (267 mg/kg) for the same dose group."
+  },
+  {
+   "compound": "Nordihydroguaiaretic Acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "B6C3F1",
+   "dosage": "3.5 g NDGA/kg diet (~373 mg/kg bw/d per Results; abstract states ~3.71 mg/kg bw/day)",
+   "sex": "Male",
+   "condition": "AIN-93M diet, treatment started at 12 months (365 days) of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "11.8",
+   "average_lifespan_evidence": "[Figure 1 caption] \"mice consuming AIN-93M diet without additions (filled circles; median survival 983 days); ... mice consuming 3.5g of NDGA/kg diet (open upward pointing triangles; median survival 1099 days; Mantel-Cox p = .008; Gehan–Breslow–Wilcoxon p = .009)\"; computed (1099-983)/983*100=11.8%, consistent with [Results] \"Median lifespan was extended by 12% at 373mg/kg bw/d\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] \"we found no effect of 373mg of NDGA/kg bw/d (3.5g/kg diet) on maximum lifespan... The resulting Mann–Whitney U test had a p-value of .8932.\" No numeric maximum lifespan values given.",
+   "uncertainty": "mg/kg bw/d value differs 100-fold between Abstract (3.71 mg/kg) and Results (373 mg/kg) for the same dose group."
+  },
+  {
+   "compound": "Nordihydroguaiaretic Acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "B6C3F1",
+   "dosage": "4.5 g NDGA/kg diet (~480 mg/kg bw/d per Results; abstract states ~4.77 mg/kg bw/day)",
+   "sex": "Male",
+   "condition": "AIN-93M diet, treatment started at 12 months (365 days) of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "1.22",
+   "average_lifespan_evidence": "[Figure 1 caption] \"mice consuming AIN-93M diet without additions (filled circles; median survival 983 days); ... mice consuming 4.5g of NDGA/kg diet (open downward pointing triangles; median survival 995 days...)\"; computed (995-983)/983*100=1.22%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "mg/kg bw/d value differs 100-fold between Abstract (4.77 mg/kg) and Results (480 mg/kg) for the same dose group."
+  },
+  {
+   "compound": "Nordihydroguaiaretic Acid (NDGA)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-R-C (wild-type)",
+   "dosage": "1.0 mg/mL NDGA in food",
+   "sex": "Male",
+   "condition": "standard (large flybottles, male flies only, mildly elevated incubation temperature, high-protein food)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Figure 3 shows a survival curve for the 1.0 mg/mL group but no numeric median/mean/max survival value is given for this dose in text or figure caption."
+  },
+  {
+   "compound": "Nordihydroguaiaretic Acid (NDGA)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-R-C (wild-type)",
+   "dosage": "3.0 mg/mL NDGA in food",
+   "sex": "Male",
+   "condition": "standard (large flybottles, male flies only, mildly elevated incubation temperature, high-protein food); trial 1",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "23 (approximately, as stated in text)",
+   "average_lifespan_evidence": "[Results] \"Optimum oral treatment with NDGA at 3.0mg/mL medium increased the median lifespan of the flies by approximately 23%\"; [Figure 3 caption] \"vehicle alone (closed circles; median survival 20 days)... vehicle containing 3.0mg/ml NDGA (downward pointing triangles; median survival 26 days...)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states ~23% increase, but Figure 3 caption numbers (20 vs 26 days) compute to (26-20)/20*100=30%, not 23%; discrepancy between stated and computed values."
+  },
+  {
+   "compound": "Nordihydroguaiaretic Acid (NDGA)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-R-C (wild-type)",
+   "dosage": "3.0 mg/mL NDGA in food",
+   "sex": "Male",
+   "condition": "standard; replicate trial 2 (of two additional replicate trials mentioned)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'Similar results were replicated in two additional trials' but gives no numeric data for these replicate trials."
+  },
+  {
+   "compound": "Nordihydroguaiaretic Acid (NDGA)",
+   "species": "Drosophila melanogaster",
+   "strain": "Oregon-R-C (wild-type)",
+   "dosage": "3.0 mg/mL NDGA in food",
+   "sex": "Male",
+   "condition": "standard; replicate trial 3 (of two additional replicate trials mentioned)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'Similar results were replicated in two additional trials' but gives no numeric data for these replicate trials."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "1.5g/kg -1.42\n2.5g/kg 7.73\n3.5g/kg 11.8\n4.5g/kg 1.22\nfly 3mg/mL median pct computed: 30.0"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

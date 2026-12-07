@@ -1,0 +1,108 @@
+{
+ "pmcid": "PMC8508957",
+ "fed_pmcid": "PMC8508957",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 50596,
+ "seconds": 47.4,
+ "prompt_tokens": 141340,
+ "output_tokens": 4536,
+ "cost_usd": 0.1547142,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Calcium alpha-ketoglutarate (CaAKG; alpha-ketoglutarate calcium salt)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) in diet",
+   "sex": "Female",
+   "condition": "Cohort 1; treatment started at 18 months of age, lifelong dietary supplementation",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "16.6",
+   "average_lifespan_evidence": "[RESULTS] \"In the first cohort of females, median lifespan and survival (age at 90th percentile mortality) were significantly extended by 16.6% and 19.7% from inception of CaAKG feeding.\"",
+   "maximum_lifespan_change_percent": "19.7",
+   "maximum_lifespan_evidence": "[RESULTS] \"In the first cohort of females, median lifespan and survival (age at 90th percentile mortality) were significantly extended by 16.6% and 19.7% from inception of CaAKG feeding.\"",
+   "uncertainty": "The paper reports 'mean' is not given; only median lifespan and survival at 90th percentile mortality (treated here as maximum lifespan) are stated."
+  },
+  {
+   "compound": "Calcium alpha-ketoglutarate (CaAKG; alpha-ketoglutarate calcium salt)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) in diet",
+   "sex": "Female",
+   "condition": "Cohort 2; treatment started at 18 months of age, lifelong dietary supplementation",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10.5",
+   "average_lifespan_evidence": "[RESULTS] \"In the second cohort of mice, lifespan and survival were significantly extended by 10.5% and 8% (Figures 1A and 1B; Table S1).\"",
+   "maximum_lifespan_change_percent": "8",
+   "maximum_lifespan_evidence": "[RESULTS] \"In the second cohort of mice, lifespan and survival were significantly extended by 10.5% and 8% (Figures 1A and 1B; Table S1).\"",
+   "uncertainty": "Mean lifespan not given; survival (90th percentile mortality) used as maximum lifespan value."
+  },
+  {
+   "compound": "Calcium alpha-ketoglutarate (CaAKG; alpha-ketoglutarate calcium salt)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) in diet",
+   "sex": "Male",
+   "condition": "Cohort 1; treatment started at 18 months of age, lifelong dietary supplementation",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.6",
+   "average_lifespan_evidence": "[RESULTS] \"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for 9.6% and 12.8% from inception of treatment (Table S1).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Survival/maximum lifespan extension for males was stated as not statistically significant, but no numeric percent value was given in the text."
+  },
+  {
+   "compound": "Calcium alpha-ketoglutarate (CaAKG; alpha-ketoglutarate calcium salt)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) in diet",
+   "sex": "Male",
+   "condition": "Cohort 2; treatment started at 18 months of age, lifelong dietary supplementation",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12.8",
+   "average_lifespan_evidence": "[RESULTS] \"Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for 9.6% and 12.8% from inception of treatment (Table S1).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Survival/maximum lifespan extension for males was stated as not statistically significant, but no numeric percent value was given in the text."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 8,
+   "python": 1
+  },
+  "n_tool_calls": 18,
+  "items_opened": [
+   "f01",
+   "s03",
+   "s04",
+   "s06",
+   "s12",
+   "s14",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "ok"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 20,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "pmcid": "PMC2998438",
+ "fed_pmcid": "PMC2998438",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 71700,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 2
+  },
+  "n_tool_calls": 2,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "WT_PQ 48.28\nnuo6_PQ 10.2\nisp1_PQ -5.66\nclk1_PQ 81.25\ndaf2_PQ 10.45\neat2_PQ 31.82\ndaf16_PQ 33.33\naak2_PQ 30.43\njnk1_PQ 56.0\nwwp1_PQ 32.14\nskn1_PQ 13.64\nhsf1_PQ 68.18\nhif1_PQ 35.48\nWT_NAC 3.45\nnuo6_NAC -42.86\nisp1_NAC -28.3\nclk1_NAC -6.25\ndaf2_NAC -19.4",
+   "WT_PQ_0.05 (46.67, 36.36)\nWT_PQ_0.2 (40.67, 22.73)\nWT_PQ_larvalonly (28.65, 28.0)\nWT_PQ_adultonly_cohortA (52.25, 60.0)\nWT_PQ_adultonly_cohortB_mean 33.95\nWT_PQ_adultonly_cohortB_max 22.92\nisp1_PQ_0.2 (-13.66, -10.42)\nnuo6_PQ_0.2 (-15.24, -17.02)\nWT_VitC (3.45, 3.7)\nnuo6_VitC (-19.51, -17.02)\nisp1_VitC (-23.45, -23.96)\nWT_BV (38.08, 22.92)\nWT_deadbact_PQ (32.17, 23.33)\nclk1_deadbact_PQ (44.02, 10.0)\nisp1_deadbact_PQ (1.66, -10.91)\nnuo6_deadbact_PQ (-1.3, 0.0)\ndaf2_deadbact_PQ (46.04, 40.68)\ndaf16_deadbact_PQ (12.55, 14.81)\nWT_NAC_1mM (-2.65, -1.82)\nWT_NAC_8mM (-5.68, -4.55)\nWT_NAC_15mM (6.4, 14.81)\nclk1_NAC_15mM (-0.67, -23.94)\nisp1_NAC_1mM (-2.64, -1.04)\nisp1_NAC_8mM (-15.84, -31.25)\nnuo6_NAC_1mM (-6.59, -13.46)\nsod2_NAC_10mM (-15.3, -28.05)\nsod2_PQ_0.1 (29.73, 5.63)\nWT_emptyvec_PQ (14.07, 15.09)\nWT_nuo6RNAi_PQ (29.4, 23.33)\nWT_isp1RNAi_PQ (8.93, 7.58)"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

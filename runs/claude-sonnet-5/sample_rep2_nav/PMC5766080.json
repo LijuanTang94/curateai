@@ -1,0 +1,183 @@
+{
+ "pmcid": "PMC5766080",
+ "fed_pmcid": "PMC5766080",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 132386,
+ "seconds": 162.1,
+ "prompt_tokens": 546682,
+ "output_tokens": 17375,
+ "cost_usd": 0.47123239999999994,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 7,
+  "rows_still_failing": 7
+ },
+ "experiments": [
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.5 μM",
+   "sex": "Female",
+   "condition": "once-mated females, fed live yeast paste with Torin1 in agar vials, 25°C",
+   "mean_lifespan_change_percent": "27.27",
+   "median_lifespan_change_percent": "46.34",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival] \"Females held on the carrier (dimethyl sulfoxide, DMSO) control diet had a mean lifespan of 22 days. This increased with the amount of Torin1 added to the diet to a mean of 28 days (0.5 μM Torin1)...\" Control mean=22, treated mean=28. (28-22)/22*100=27.27%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median not stated in text; computed by me from [Supplementary file pone.0190105.s005.xls > sheet Longevity_once-mated females]: control median=20.5, 0.5μM median=30.0. (30.0-20.5)/20.5*100=46.34%",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 μM",
+   "sex": "Female",
+   "condition": "once-mated females, fed live yeast paste with Torin1 in agar vials, 25°C (first/dose-response experiment)",
+   "mean_lifespan_change_percent": "36.36",
+   "median_lifespan_change_percent": "46.34",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival] \"...to a mean of 28 days (0.5 μM Torin1), 30 days (1 μM Torin1), 33 days (5 μM Torin1) and 35 days (10 μM Torin1).\" Control mean=22, treated mean=30. (30-22)/22*100=36.36%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median not stated in text; computed by me from [Supplementary file pone.0190105.s005.xls > sheet Longevity_once-mated females]: control median=20.5, 1μM median=30.0. (30.0-20.5)/20.5*100=46.34%",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "5 μM",
+   "sex": "Female",
+   "condition": "once-mated females, fed live yeast paste with Torin1 in agar vials, 25°C",
+   "mean_lifespan_change_percent": "50.0",
+   "median_lifespan_change_percent": "56.1",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival] \"...33 days (5 μM Torin1)...\" Control mean=22, treated mean=33. (33-22)/22*100=50.0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median not stated in text; computed by me from [Supplementary file pone.0190105.s005.xls > sheet Longevity_once-mated females]: control median=20.5, 5μM median=32.0. (32.0-20.5)/20.5*100=56.1%",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "10 μM",
+   "sex": "Female",
+   "condition": "once-mated females, fed live yeast paste with Torin1 in agar vials, 25°C",
+   "mean_lifespan_change_percent": "59.09",
+   "median_lifespan_change_percent": "75.61",
+   "average_lifespan_evidence": "[Results > Effect of Torin1 (0–10μM) on once-mated female survival] \"...35 days (10 μM Torin1). Hence the greatest extension of lifespan (of 13 days, ~60% extension over the control) was observed between the control females and those held on the 10 μM Torin1 diet.\" Control mean=22, treated mean=35. (35-22)/22*100=59.09%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median not stated in text; computed by me from [Supplementary file pone.0190105.s005.xls > sheet Longevity_once-mated females]: control median=20.5, 10μM median=36.0. (36.0-20.5)/20.5*100=75.61%",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 μM",
+   "sex": "Female",
+   "condition": "once-mated females, second experiment comparing once-mated vs continually-mated females and once-mated males",
+   "mean_lifespan_change_percent": "0.5",
+   "median_lifespan_change_percent": "0.0",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls > sheet Longevity_females&males] Individual longevity values for 'Once-mated female': Control mean=19.85 (n=40), 1µM torin1 mean=19.95 (n=40). (19.95-19.85)/19.85*100=0.5%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states this effect was 'inconsistent in the 1μM Torin1 once-mated females across both experiments' and gives no specific mean/median values for this group; both values were computed by me from raw supplementary longevity data (control median=20.0, 1µM median=20.0, giving 0.0% median change).",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 μM",
+   "sex": "Female",
+   "condition": "continually mated females (males replaced weekly), second experiment",
+   "mean_lifespan_change_percent": "7.99",
+   "median_lifespan_change_percent": "5.56",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls > sheet Longevity_females&males] Individual longevity values for 'Continually mated female': Control mean=17.825 (n=40), 1µM torin1 mean=19.25 (n=40). (19.25-17.825)/17.825*100=7.99%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports only a significant overall effect ('significant overall lifespan extension following 1 μM Torin1 treatment... derived from lifespan extension in continually-mated females') without giving mean/median numbers; values computed by me from raw supplementary data (control median=18.0, treated median=19.0, (19.0-18.0)/18.0*100=5.56%).",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 μM",
+   "sex": "Male",
+   "condition": "once-mated males, second experiment, survival only recorded",
+   "mean_lifespan_change_percent": "5.16",
+   "median_lifespan_change_percent": "4.76",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls > sheet Longevity_females&males] Individual longevity values for 'Once-mated male': Control mean=21.3 (n=40), 1µM torin1 mean=22.4 (n=40). (22.4-21.3)/21.3*100=5.16%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports only a significant overall effect ('...and in once-mated males') without giving mean/median numbers; values computed by me from raw supplementary data (control median=21.0, treated median=22.0, (22.0-21.0)/21.0*100=4.76%).",
+   "_failed_check": [
+    "mean_lifespan_change_percent: quoted numbers not found in paper",
+    "median_lifespan_change_percent: quoted numbers not found in paper"
+   ]
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 13,
+   "search": 3,
+   "python": 7
+  },
+  "n_tool_calls": 24,
+  "items_opened": [
+   "f01",
+   "f04",
+   "s03",
+   "s08",
+   "s09",
+   "s12",
+   "s15",
+   "s19",
+   "x06",
+   "x08"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "40 22.05",
+   "C 40 19.85 20.0\nT 40 19.95 20.0\nE 40 17.825 18.0\nX 40 19.25 19.0\nM 40 21.3 21.0\nL 40 22.4 22.0",
+   "once-mated female mean 0.5037783375314754\nonce-mated female median 0.0\ncont-mated female mean 7.994389901823286\ncont-mated female median 5.555555555555555\nonce-mated male mean 5.164319248826281\nonce-mated male median 4.761904761904762",
+   "Ctrl 40 22.05 20.5\nA(0.5uM) 40 28.3 30.0\nB(1uM) 40 29.975 30.0\nD(5uM) 39 32.82051282051282 32\nE(10uM) 40 34.5 36.0",
+   "40 32.725 [16, 22, 29, 29, 29, 29, 29, 30, 30, 30, 30, 30, 30, 31, 31, 31, 32, 32, 32, 32, 32, 33, 33, 33, 33, 33, 36, 36, 36, 36, 36, 36, 36, 36, 38, 39, 39, 40, 42, 42]\n32.0",
+   "0.5uM 27.27272727272727\n1uM 36.36363636363637\n5uM 50.0\n10uM 59.09090909090909\n0.5uM median pct 46.34146341463415\n1uM median pct 46.34146341463415\n5uM median pct 56.09756097560976\n10uM median pct 75.60975609756098",
+   "46.34 56.1 75.61\n0.5 0.0\n7.99 5.56\n5.16 4.76"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 27,
+  "timed_out": false
+ }
+}

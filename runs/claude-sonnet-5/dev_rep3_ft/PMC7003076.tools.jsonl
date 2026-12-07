@@ -1,0 +1,2 @@
+{"i": 1, "t": 147.23, "ms": 37, "tool": "python", "args": {"code": "\nvals = [\n (31.9,21.2),# Gr-4D liquid\n (28.1,21.2),# O13 liquid\n (22.5,18.4),# Gr-4D plate\n (23.4,18.4),# O13 plate\n]\nfor t,c in vals:\n    print(t,c, round((t-c)/c*100,2))\n"}, "result_chars": 63, "limited": false, "result": "31.9 21.2 50.47\n28.1 21.2 32.55\n22.5 18.4 22.28\n23.4 18.4 27.17"}
+{"i": 1, "t": 225.54, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 42}, "result_chars": 9, "limited": false, "result_head": "submitted"}

@@ -1,0 +1,121 @@
+{
+ "pmcid": "PMC5728442",
+ "fed_pmcid": "PMC5728442",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 31710,
+ "seconds": 54.7,
+ "prompt_tokens": 88205,
+ "output_tokens": 5487,
+ "cost_usd": 0.1439836,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 5,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Ibuprofen",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741, Mother Enrichment Program (MEP) background",
+   "dosage": "100 μM",
+   "sex": "Unknown",
+   "condition": "High-Life flow-cytometry assay, 24 hours in culture with β-estradiol induction of MEP, CSM 2% glucose, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states ibuprofen produced 'an increase in replicative lifespan' detected by High-Life (Fig. 3a-b) and was used as positive control in screen, but no numeric percent change in mean, median, or maximum lifespan is given in text or tables."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741, Mother Enrichment Program (MEP) background",
+   "dosage": "10 μM",
+   "sex": "Unknown",
+   "condition": "High-Life flow-cytometry screen, 24 hours in culture, identified as one of 12 hit compounds whose average readings fell above control",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states rapamycin was one of 12 hits whose 'average readings... fell at least slightly above controls (Fig. 4b)' and cites prior literature for lifespan extension, but no numeric percent change is given in this paper for rapamycin itself."
+  },
+  {
+   "compound": "8-hydroxy-5-nitroquinoline",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "wild-type haploid",
+   "dosage": "10 μM",
+   "sex": "Unknown",
+   "condition": "Secondary validation on single-cell Replicator device, CSM 2% glucose",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states this compound 'was toxic and caused most cells to arrest immediately (data not shown)' with no quantitative lifespan values reported."
+  },
+  {
+   "compound": "Terreic acid",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "wild-type haploid",
+   "dosage": "10 μM",
+   "sex": "Unknown",
+   "condition": "Secondary validation on single-cell Replicator device, CSM 2% glucose, pooled data from two independent experiments, compared to untreated cells",
+   "mean_lifespan_change_percent": "15",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[RESULTS > A High-Life Screen Identifies Lifespan Extending Compounds] \"terreic acid and mycophenolic acid exhibited 15% and 20% extension of mean replicative lifespan, respectively, compared to untreated cells (Fig. 5).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Mycophenolic acid (MPA)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "wild-type haploid",
+   "dosage": "10 μM",
+   "sex": "Unknown",
+   "condition": "Secondary validation on single-cell Replicator device, CSM 2% glucose, pooled data from two independent experiments, compared to untreated cells",
+   "mean_lifespan_change_percent": "20",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[RESULTS > A High-Life Screen Identifies Lifespan Extending Compounds] \"terreic acid and mycophenolic acid exhibited 15% and 20% extension of mean replicative lifespan, respectively, compared to untreated cells (Fig. 5).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 9,
+   "search": 7
+  },
+  "n_tool_calls": 17,
+  "items_opened": [
+   "f03",
+   "f04",
+   "f05",
+   "s06",
+   "s07",
+   "s08",
+   "s11",
+   "s14",
+   "s15"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 19,
+  "timed_out": false
+ }
+}

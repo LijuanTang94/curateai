@@ -1,0 +1,62 @@
+{
+ "pmcid": "PMC6548519",
+ "fed_pmcid": "PMC6548519",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 339998,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 15,
+   "python": 10,
+   "search": 3
+  },
+  "n_tool_calls": 29,
+  "items_opened": [
+   "f02",
+   "f03",
+   "f06",
+   "s06",
+   "s09",
+   "s17",
+   "x03",
+   "x04",
+   "x05",
+   "x06",
+   "x07",
+   "x08",
+   "x09",
+   "x10"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "23 23 23\navg pct faah4 vs N2 (reported): 19.652173913043477\navg N2 DMSO mean lifespan: 15.704347826086957\navg faah4 DMSO mean lifespan: 18.875652173913043\ncomputed pct from averages: 20.193798449612395\ny53f4b.18 vs N2 avg pct: 20.333333333333332\ndouble mutant vs N2 avg pct: 20.333333333333332\n20 20 20\navg pct N2 JZL184 (reported): 47.95\navg N2 DMSO (b): 16.376 avg N2 JZL: 24.0955\ncomputed pct from averages: 47.139106008793355\n20 20 20\navg pct faah4 JZL184 (reported): 33.25\navg faah4 DMSO (b): 19.5495 avg faah4 JZL: 25.8965\ncomputed pct from averages: 32.46630348602267\ny53f4b.18 JZL184 avg pct: 37\ndouble mutant JZL184 avg pct: 20.333333333333332",
+   "L1 avg pct reported: 54.33 n reps: 3\nL2/3 avg pct reported: 62 n reps: 3\nL4 avg pct reported: 60 n reps: 3\nDay 1 avg pct reported: 50 n reps: 6\nDay 2 avg pct reported: 8.33 n reps: 3\nDay 3 avg pct reported: -12 n reps: 3\nDay 4 avg pct reported: -6.33 n reps: 3\nDay 5 avg pct reported: -3.2 n reps: 5\nhsf-1(sy441) avg pct reported: 7.67\neat-2(ad1113) avg pct reported: 1\nxbp-1(zc12) avg pct reported: 1.33\ndaf-16(mu86) avg pct reported: 28.67\nhif-1(ia4) avg pct reported: 33\nglp-1(e2144) without FUDR avg pct reported: -2.5\nglp-1(e2144) with FUDR avg pct reported: 2\n50 uM avg pct: 47.1 n= 10\n25 uM avg pct: 46.25 n= 8\n10 uM avg pct: 38.73 n= 11\n5 uM avg pct: 21.5 n= 6\n2.5 uM avg pct: 12 n= 5\n1 uM avg pct: 9.8 n= 5\n0.5 uM avg pct: 6.67 n= 6\n0.1 uM avg pct: -1.25 n= 4\n0.01 uM avg pct: 2.8 n= 5\n0.001 uM avg pct: 2.33 n= 3\nJZL184 avg pct: 47.33\nABC23 avg pct: 21.33\nABC28 avg pct: 22\nABC63 avg pct: 26.67\nALC1 avg pct: -5.29 n= 7\nALC3 avg pct: -5.33 n= 6\nALC6 avg pct: 0.75 n= 4\nWWL154 avg pct: 26.4 n= 5\nURB597_analogsheet avg pct: 5.5 n= 4\nCL-01 avg pct: 38.5\nfaah4_vs_N2 avg: 19.65\ny53_vs_N2 avg: 20.33\ndouble_vs_N2 avg: 20.33\nN2_JZL_20reps avg: 47.95\nfaah4_JZL_20reps avg: 33.25\ny53_JZL avg: 37\ndouble_JZL avg: 20.33",
+   "95",
+   "22\nsaved",
+   "13\nsaved",
+   "4\nsaved",
+   "(no output; use print())",
+   "95 22 13 4 total: 134\nbad field entries: 0",
+   "101889",
+   "134\n{'compound': 'JZL184', 'species': 'Caenorhabditis elegans', 'strain': 'N2 (wild type)', 'dosage': '50 µM', 'sex': 'Hermaphrodite', 'condition': 'primary SH-inhibitor lifespan screen, treatment from day 1 of adulthood, single trial (experiment 1)', 'mean_lifespan_change_percent': '39', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': '[Supplementary Dataset 2.xlsx, sheet \"Inhibitor screen results\"] N2 + JZL184 50 µM: Mean lifespan 25.88 days (n=97), % change in lifespan 39, log-rank P=1.64e-10, experiment 1 (DMSO control experiment 1: mean lifespan 18.56 days, n=80).', 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'none'}\n{'compound': 'JZL184', 'species': 'Caenorhabditis elegans', 'strain': 'faah-4;y53f4b.18 double deletion', 'dosage': '50 µM', 'sex': 'Hermaphrodite', 'condition': 'paired comparison for Fig. 6b / Supplementary Fig. 11 (FAAH-4 and Y53F4B.18 epistasis), treatment from day 1 of adulthood, average of 3 independent experiments', 'mean_lifespan_change_percent': '20.33', 'median_lifespan_change_percent': 'not reported', 'average_lifespan_evidence': '[Supplementary Dataset 2.xlsx, sheet \"Deletion strains\"] faah-4;y53f4b.18 double deletion + JZL184 50 µM vs DMSO, % change in mean lifespan across 3 independent experiments: [24, 11, 26] (mean = 20.33%).', 'maximum_lifespan_change_percent': 'not reported', 'maximum_lifespan_evidence': 'none', 'uncertainty': 'the reported mean-lifespan values for the JZL184 condition in the sheet are identical to the DMSO control values for this genotype, suggesting a possible data-entry duplication error in the source table; % changes used are as listed in the sheet.'}"
+  ],
+  "submit_attempts": 0,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

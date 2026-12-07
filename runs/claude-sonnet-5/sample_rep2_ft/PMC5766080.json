@@ -1,0 +1,188 @@
+{
+ "pmcid": "PMC5766080",
+ "fed_pmcid": "PMC5766080",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 132386,
+ "seconds": 210.4,
+ "prompt_tokens": 673489,
+ "output_tokens": 23646,
+ "cost_usd": 0.7853222,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 6
+ },
+ "experiments": [
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.5 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, dose-response experiment, fed live yeast paste droplet (with Torin1 or DMSO carrier) on agar base, SYA-reared larvae, 25°C",
+   "mean_lifespan_change_percent": "27.27",
+   "median_lifespan_change_percent": "36.36",
+   "average_lifespan_evidence": "[Results text] 'Females held on the carrier (dimethyl sulfoxide, DMSO) control diet had a mean lifespan of 22 days. This increased with the amount of Torin1 added to the diet to a mean of 28 days (0.5 μM Torin1)...' Computed as (28-22)/22*100.",
+   "maximum_lifespan_change_percent": "8.11",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_once-mated females'] Longevity (days) column values, control group C1-C40: 19,37,16,22,30,16,19,11,17,18,12,22,18,16,30,36,15,22,29,16,23,17,33,22,25,22,30,15,16,19,15,26,23,33,19,23,19,32,30,30 (max=37); 0.5µM group A1-A40: 30,30,33,30,36,36,30,30,30,24,33,31,30,17,24,30,30,19,32,29,29,31,30,30,30,22,29,36,16,18,26,26,17,31,30,29,36,26,40,16 (max=40). Computed as (40-37)/37*100.",
+   "uncertainty": "Median and maximum computed by curator from the raw per-fly longevity values in the supplementary spreadsheet (not explicitly labelled 'median'/'maximum lifespan' in the paper); some entries are censored individuals whose last-observed day may not equal true death day.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, dose-response experiment (experiment 1), fed live yeast paste droplet (with Torin1 or DMSO carrier) on agar base, SYA-reared larvae, 25°C",
+   "mean_lifespan_change_percent": "36.36",
+   "median_lifespan_change_percent": "36.36",
+   "average_lifespan_evidence": "[Results text] '...30 days (1 μM Torin1), 33 days (5 μM Torin1) and 35 days (10 μM Torin1).' Control mean=22 days, 1µM mean=30 days. Computed as (30-22)/22*100.",
+   "maximum_lifespan_change_percent": "16.22",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_once-mated females'] Control group C1-C40 Longevity values: 19,37,16,22,30,16,19,11,17,18,12,22,18,16,30,36,15,22,29,16,23,17,33,22,25,22,30,15,16,19,15,26,23,33,19,23,19,32,30,30 (max=37); 1µM group B1-B40 values: 36,36,30,29,32,30,30,30,30,10,32,43,30,30,32,30,26,29,32,30,30,32,30,15,42,26,31,36,17,36,30,31,15,30,33,30,36,30,33,29 (max=43). Computed as (43-37)/37*100.",
+   "uncertainty": "Median and maximum computed by curator from raw survival table, not explicitly labelled as median/maximum lifespan in the paper; some entries are censored."
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "5 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, dose-response experiment (experiment 1), fed live yeast paste droplet (with Torin1 or DMSO carrier) on agar base, SYA-reared larvae, 25°C",
+   "mean_lifespan_change_percent": "50.0",
+   "median_lifespan_change_percent": "45.45",
+   "average_lifespan_evidence": "[Results text] '...30 days (1 μM Torin1), 33 days (5 μM Torin1) and 35 days (10 μM Torin1).' Control mean=22 days, 5µM mean=33 days. Computed as (33-22)/22*100.",
+   "maximum_lifespan_change_percent": "13.51",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_once-mated females'] Control group C1-C40 Longevity values: 19,37,16,22,30,16,19,11,17,18,12,22,18,16,30,36,15,22,29,16,23,17,33,22,25,22,30,15,16,19,15,26,23,33,19,23,19,32,30,30 (max=37); 5µM group D1-D40 values: 33,36,39,30,38,36,32,42,32,32,30,31,32,40,22,36,30,29,30,29,36,36,31,33,30,33,29,33,30,31,16,36,39,42,36,36,33,29,29,32 (max=42). Computed as (42-37)/37*100.",
+   "uncertainty": "Median and maximum computed by curator from raw survival table, not explicitly labelled as median/maximum lifespan in the paper; some entries are censored.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "10 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, dose-response experiment (experiment 1), fed live yeast paste droplet (with Torin1 or DMSO carrier) on agar base, SYA-reared larvae, 25°C",
+   "mean_lifespan_change_percent": "59.09",
+   "median_lifespan_change_percent": "63.64",
+   "average_lifespan_evidence": "[Results text] 'Hence the greatest extension of lifespan (of 13 days, ~60% extension over the control) was observed between the control females and those held on the 10 μM Torin1 diet.' Control mean=22, treated mean=35 days. Computed as (35-22)/22*100.",
+   "maximum_lifespan_change_percent": "13.51",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_once-mated females'] Control group C1-C40 Longevity values: 19,37,16,22,30,16,19,11,17,18,12,22,18,16,30,36,15,22,29,16,23,17,33,22,25,22,30,15,16,19,15,26,23,33,19,23,19,32,30,30 (max=37); 10µM group E1-E40 values: 36,36,40,36,30,36,36,16,36,37,32,30,31,33,38,37,36,40,37,36,30,36,38,39,30,36,36,36,37,30,42,36,36,30,36,33,19,36,38,37 (max=42). Computed as (42-37)/37*100.",
+   "uncertainty": "Median and maximum computed by curator from raw survival table, not explicitly labelled as median/maximum lifespan in the paper; some entries are censored.",
+   "_failed_check": [
+    "median_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Female",
+   "condition": "Once-mated females, second experiment (experiment 2) comparing once-mated females, continually-mated females, and once-mated males, fed live yeast paste droplet on agar base",
+   "mean_lifespan_change_percent": "0.5",
+   "median_lifespan_change_percent": "0.0",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_females&males'] Once-mated female Control (C1-C40) Longevity values: 19,22,22,17,19,27,22,9,21,14,17,27,18,14,20,18,17,24,14,18,22,18,21,19,23,24,16,24,20,20,22,21,24,15,21,21,23,19,22,20 (mean=19.85, median=20); 1µM Torin1 (T1-T40) values: 18,27,19,24,27,20,22,27,10,7,22,22,17,21,22,17,18,14,19,20,20,23,22,21,27,14,24,19,19,20,17,21,16,17,20,21,21,23,21,19 (mean=19.95, median=20). Computed mean % as (19.95-19.85)/19.85*100; median % as (20-20)/20*100.",
+   "maximum_lifespan_change_percent": "0.0",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_females&males'] Both groups' maximum listed longevity value = 27 days (several censored at this value, apparent experiment end).",
+   "uncertainty": "Paper does not give explicit numeric mean/median/max lifespan values for this experiment in the text (only F/p statistics); values were computed by the curator from raw per-fly longevity data in the supplementary spreadsheet, including censored individuals (several censored at day 27, the apparent experiment end). Text states no significant lifespan extension was observed in once-mated females in this experiment, consistent with the near-zero computed change.",
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Female",
+   "condition": "Continually-mated females (males replaced with fresh 4-day-old males every 7 days), second experiment (experiment 2), fed live yeast paste droplet on agar base",
+   "mean_lifespan_change_percent": "7.99",
+   "median_lifespan_change_percent": "5.56",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_females&males'] Continually-mated female Control (E1-E40) Longevity values: 27,7,15,18,14,18,19,9,24,21,16,21,19,22,14,14,14,27,20,15,20,14,16,17,20,17,21,15,22,21,14,19,17,7,14,20,19,27,17,22 (mean=17.825, median=18); 1µM Torin1 (X1-X40) values: 14,16,9,25,24,16,19,21,17,17,18,20,17,18,9,21,19,16,24,16,20,27,23,17,18,21,22,20,25,18,22,23,17,20,17,24,17,21,23,19 (mean=19.25, median=19). Computed mean % as (19.25-17.825)/17.825*100; median % as (19-18)/18*100.",
+   "maximum_lifespan_change_percent": "0.0",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_females&males'] Both groups' maximum listed longevity value = 27 days (censored at this value, apparent experiment end).",
+   "uncertainty": "Paper does not give explicit numeric mean/median/max lifespan values for this experiment in the text (only F/p statistics); values were computed by the curator from raw per-fly longevity data in the supplementary spreadsheet, including censored individuals. Text reports a significant overall lifespan extension with Torin1 attributable partly to this group.",
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Torin1",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Male",
+   "condition": "Once-mated males, second experiment (experiment 2), fed live yeast paste droplet on agar base",
+   "mean_lifespan_change_percent": "5.16",
+   "median_lifespan_change_percent": "4.76",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_females&males'] Once-mated male Control (M1-M40) Longevity values: 20,19,21,25,25,17,25,17,21,19,18,20,25,20,20,19,8,20,23,21,25,24,26,22,21,19,24,25,22,27,18,23,24,21,21,21,23,19,22,22 (mean=21.3, median=21); 1µM Torin1 (L1-L40) values: 27,21,22,21,19,25,27,20,27,21,20,26,18,22,20,22,26,22,21,19,22,21,26,22,22,22,27,25,23,23,24,19,20,18,25,20,24,27,21,19 (mean=22.4, median=22). Computed mean % as (22.4-21.3)/21.3*100; median % as (22-21)/21*100.",
+   "maximum_lifespan_change_percent": "0.0",
+   "maximum_lifespan_evidence": "[Supplementary file pone.0190105.s005.xls, sheet 'Longevity_females&males'] Both groups' maximum listed longevity value = 27 days (censored at this value, apparent experiment end).",
+   "uncertainty": "Paper does not give explicit numeric mean/median/max lifespan values for this experiment in the text (only F/p statistics); values were computed by the curator from raw per-fly longevity data in the supplementary spreadsheet, including censored individuals. Text reports a significant overall lifespan extension with Torin1 attributable partly to this group.",
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Dimethyl sulfoxide (DMSO) carrier control",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-type (as used in main experiments, not further specified in S3 Methods)",
+   "dosage": "1 µL DMSO",
+   "sex": "Female",
+   "condition": "Pilot experiment testing carrier toxicity; once-mated females, agar vial with yeast paste droplet containing DMSO, transferred twice weekly (S3 Methods/S3 Fig)",
+   "mean_lifespan_change_percent": "11.14",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s003.pdf, S3 Methods] 'There were no significant differences in once mated female survivorship in the 0, 1 and 5 µL treatments (mean survival 36.8, 40.9, 33.7, respectively; Log Rank tests, all pairwise comparisons p > 0.05...)'. Computed as (40.9-36.8)/36.8*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Differences explicitly stated as not statistically significant (p>0.05, all pairwise comparisons)."
+  },
+  {
+   "compound": "Dimethyl sulfoxide (DMSO) carrier control",
+   "species": "Drosophila melanogaster",
+   "strain": "wild-type (as used in main experiments, not further specified in S3 Methods)",
+   "dosage": "5 µL DMSO",
+   "sex": "Female",
+   "condition": "Pilot experiment testing carrier toxicity; once-mated females, agar vial with yeast paste droplet containing DMSO (same dose as used in main Torin1 experiments), transferred twice weekly (S3 Methods/S3 Fig)",
+   "mean_lifespan_change_percent": "-8.42",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pone.0190105.s003.pdf, S3 Methods] 'There were no significant differences in once mated female survivorship in the 0, 1 and 5 µL treatments (mean survival 36.8, 40.9, 33.7, respectively; Log Rank tests, all pairwise comparisons p > 0.05...)'. Computed as (33.7-36.8)/36.8*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Differences explicitly stated as not statistically significant (p>0.05, all pairwise comparisons)."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 4
+  },
+  "n_tool_calls": 4,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "omf_c 40 19.85 20.0 27\nomf_t 40 19.95 20.0 27\ncmf_c 40 17.825 18.0 27\ncmf_t 40 19.25 19.0 27\nomm_c 40 21.3 21.0 27\nomm_t 40 22.4 22.0 27\nOMF % mean change 0.5\nOMF % median change 0.0\nOMF % max change 0.0\nCMF % mean change 7.99\nCMF % median change 5.56\nCMF % max change 0.0\nOMM % mean change 5.16\nOMM % median change 4.76\nOMM % max change 0.0",
+   "C 40 mean= 22.325 median= 22.0 max= 37\nA 40 mean= 28.3 median= 30.0 max= 40\nB 40 mean= 29.975 median= 30.0 max= 43\nD 40 mean= 32.725 median= 32.0 max= 42\nE 40 mean= 34.5 median= 36.0 max= 42\nA(0.5uM) mean% 26.76 median% 36.36 max% 8.11\nB(1uM) mean% 34.27 median% 36.36 max% 16.22\nD(5uM) mean% 46.58 median% 45.45 max% 13.51\nE(10uM) mean% 54.54 median% 63.64 max% 13.51",
+   "DMSO 1uL 11.14\nDMSO 5uL -8.42\nexp1 0.5uM mean 27.27\nexp1 1uM mean 36.36\nexp1 5uM mean 50.0\nexp1 10uM mean 59.09",
+   "C median= 22.0\nA median= 30.0\nB median= 30.0\nD median= 32.0\nE median= 36.0\nmedian pct A vs C 36.36363636363637\nmedian pct B vs C 36.36363636363637\nmedian pct D vs C 45.45454545454545\nmedian pct E vs C 63.63636363636363"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 7,
+  "timed_out": false
+ }
+}

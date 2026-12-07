@@ -1,0 +1,2 @@
+{"i": 1, "t": 33.35, "ms": 32, "tool": "python", "args": {"code": "\n# quick sanity check calcs\nprint((21-19)/19*100)\nprint((28-24)/24*100)\nprint((20-19)/19*100)\nprint((23-20)/20*100)\nprint((23-20)/20*100)\nprint((24-21)/21*100)\n"}, "result_chars": 84, "limited": false, "result": "10.526315789473683\n16.666666666666664\n5.263157894736842\n15.0\n15.0\n14.285714285714285"}
+{"i": 1, "t": 48.26, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 6}, "result_chars": 9, "limited": false, "result_head": "submitted"}

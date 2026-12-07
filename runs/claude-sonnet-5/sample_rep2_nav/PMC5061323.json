@@ -1,0 +1,188 @@
+{
+ "pmcid": "PMC5061323",
+ "fed_pmcid": "PMC5061323",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 40659,
+ "seconds": 42.3,
+ "prompt_tokens": 41927,
+ "output_tokens": 4618,
+ "cost_usd": 0.0953724,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 10,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Rv (Resveratrol)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "52.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'In males fed a sugar solution containing Rv, the average lifespan increased by 52.9%, from 15.1 days (± 2.60) to 23.2 days (± 2.94)'",
+   "maximum_lifespan_change_percent": "3.4",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Male 36.75 ± 2.66; Rv Male 38.00 ± 0.58' (computed (38.00-36.75)/36.75*100)",
+   "uncertainty": "Table 1 gives ctrl mean male 15.17 vs text 15.1; minor rounding difference not significant"
+  },
+  {
+   "compound": "Rv (Resveratrol)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "49.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'that of females increased by 49.6%, from 20.0 (± 0.50) to 29.9 (± 2.18)'",
+   "maximum_lifespan_change_percent": "2.01",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Female 37.25 ± 3.09; Rv Female 38.00 ± 2.85' (computed (38.00-37.25)/37.25*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epi (Epigallocatechin gallate)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "64.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Ctrl Male 15.17 ± 2.60; Epi Male 25.00 ± 1.00' (computed (25.00-15.17)/15.17*100)",
+   "maximum_lifespan_change_percent": "-2.04",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Male 36.75 ± 2.66; Epi Male 36.00 ± 1.00' (computed (36.00-36.75)/36.75*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epi (Epigallocatechin gallate)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "40.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Ctrl Female 20.00 ± 0.50; Epi Female 28.00 ± 3.50' (computed (28.00-20.00)/20.00*100)",
+   "maximum_lifespan_change_percent": "3.36",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Female 37.25 ± 3.09; Epi Female 38.50 ± 5.50' (computed (38.50-37.25)/37.25*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Gen (Genistein)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "61.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Ctrl Male 15.17 ± 2.60; Gen Male 24.50 ± 1.50' (computed (24.50-15.17)/15.17*100)",
+   "maximum_lifespan_change_percent": "-15.65",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Male 36.75 ± 2.66; Gen Male 31.00 ± 2.00' (computed (31.00-36.75)/36.75*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Gen (Genistein)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "10.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Ctrl Female 20.00 ± 0.50; Gen Female 22.00 ± 1.50' (computed (22.00-20.00)/20.00*100)",
+   "maximum_lifespan_change_percent": "-15.44",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Female 37.25 ± 3.09; Gen Female 31.50 ± 1.50' (computed (31.50-37.25)/37.25*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Que (Quercetin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "59.85",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Ctrl Male 15.17 ± 2.60; Que Male 24.25 ± 1.25' (computed (24.25-15.17)/15.17*100)",
+   "maximum_lifespan_change_percent": "4.76",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Male 36.75 ± 2.66; Que Male 38.50 ± 5.50' (computed (38.50-36.75)/36.75*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Que (Quercetin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "30.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Ctrl Female 20.00 ± 0.50; Que Female 26.00 ± 3.00' (computed (26.00-20.00)/20.00*100)",
+   "maximum_lifespan_change_percent": "7.38",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Female 37.25 ± 3.09; Que Female 40.00 ± 7.00' (computed (40.00-37.25)/37.25*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "AbMix (antibiotic mixture: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin, 15 U/mL gentamicin",
+   "sex": "Male",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "33.49",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Ctrl Male 15.17 ± 2.60; AbMix Male 20.25 ± 2.25' (computed (20.25-15.17)/15.17*100)",
+   "maximum_lifespan_change_percent": "8.84",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Male 36.75 ± 2.66; AbMix Male 40.00 ± 4.00' (computed (40.00-36.75)/36.75*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "AbMix (antibiotic mixture: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool strain",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin, 15 U/mL gentamicin",
+   "sex": "Female",
+   "condition": "standard (ad libitum sugar solution with 0.05% ethanol vehicle)",
+   "mean_lifespan_change_percent": "8.75",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'Ctrl Female 20.00 ± 0.50; AbMix Female 21.75 ± 3.25' (computed (21.75-20.00)/20.00*100)",
+   "maximum_lifespan_change_percent": "4.7",
+   "maximum_lifespan_evidence": "[Table 1] 'Ctrl Female 37.25 ± 3.09; AbMix Female 39.00 ± 1.00' (computed (39.00-37.25)/37.25*100)",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 4,
+   "python": 1
+  },
+  "n_tool_calls": 6,
+  "items_opened": [
+   "s07",
+   "s08",
+   "s19",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "Rv male_mean 53.0 female_mean 49.6 male_max 3.4 female_max 2.01\nEpi male_mean 64.8 female_mean 40.0 male_max -2.04 female_max 3.36\nGen male_mean 61.5 female_mean 10.0 male_max -15.65 female_max -15.44\nQue male_mean 59.85 female_mean 30.0 male_max 4.76 female_max 7.38\nAbMix male_mean 33.49 female_mean 8.75 male_max 8.84 female_max 4.7"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 8,
+  "timed_out": false
+ }
+}

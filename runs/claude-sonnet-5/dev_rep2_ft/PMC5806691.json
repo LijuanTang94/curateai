@@ -1,0 +1,93 @@
+{
+ "pmcid": "PMC5806691",
+ "fed_pmcid": "PMC5806691",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 88757,
+ "seconds": 51.5,
+ "prompt_tokens": 78037,
+ "output_tokens": 5523,
+ "cost_usd": 0.22869279999999997,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J (C57BL/6J:Crl)",
+   "dosage": "0.3 mM in drinking water",
+   "sex": "Female",
+   "condition": "life-long supplementation starting at age 4 months, until natural death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Main text] \"Strikingly, spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice (Fig. 1b, c and Supplementary Tables 1 and 2).\" No numeric percent change given in main text (N=40/41 control/spermidine, Fig.1b).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states the median lifespan extension is statistically significant but does not give the numeric value in the main text; exact figures may be in Supplementary Tables 1-2, which were not provided for extraction."
+  },
+  {
+   "compound": "Spermine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J (C57BL/6J:Crl)",
+   "dosage": "3 mM in drinking water",
+   "sex": "Female",
+   "condition": "life-long supplementation starting at age 4 months, until natural death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Main text] \"Strikingly, spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice (Fig. 1b, c and Supplementary Tables 1 and 2).\" (N=40/20/17 control/putrescine/spermine, Fig.1c).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states the median lifespan extension is statistically significant but does not give the numeric value in the main text; exact figures may be in Supplementary Tables 1-2, which were not provided for extraction."
+  },
+  {
+   "compound": "Putrescine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J (C57BL/6J:Crl)",
+   "dosage": "3 mM in drinking water",
+   "sex": "Female",
+   "condition": "life-long supplementation starting at age 4 months, until natural death",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Main text] \"Strikingly, spermidine- or spermine-supplemented mice had a significantly extended median lifespan as compared to control (receiving normal drinking water) or putrescine-supplemented mice (Fig. 1b, c and Supplementary Tables 1 and 2).\" This phrasing implies putrescine did not significantly extend lifespan relative to control (N=40/20/17 control/putrescine/spermine, Fig.1c).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "No numeric lifespan value given for putrescine group in main text; direction (no significant extension) is inferred from the comparative sentence, not an explicit number."
+  },
+  {
+   "compound": "Spermidine",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J (in-house bred, backcrossed ≥5 generations to C57BL/6J)",
+   "dosage": "3 mM in drinking water",
+   "sex": "Mixed",
+   "condition": "late-in-life supplementation starting at age 18 months (pre-aged mice), combined male and female cohort",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10",
+   "average_lifespan_evidence": "[Main text] \"Again, we found that spermidine feeding significantly prolonged median lifespan by ~10% (Fig. 1d and Supplementary Fig. 1).\" (N=91/86 control/spermidine, Fig.1d).",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper reports the median lifespan increase only as an approximate value (\"~10%\"), not an exact figure; exact numeric values may be in Supplementary Tables 1-2, which were not provided for extraction."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {},
+  "n_tool_calls": 0,
+  "items_opened": [],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 2,
+  "timed_out": false
+ }
+}

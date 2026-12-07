@@ -1,0 +1,2 @@
+{"i": 1, "t": 278.59, "ms": 20, "tool": "python", "args": {"code": "\n# quick check: primary screen dilution math\nstock_mM = 5.0\nstock_uM = stock_mM*1000\nvol_compound_ul = 1\nvol_culture_ul = 3\nvol_medium_ul = 96\ntotal_ul = vol_compound_ul+vol_culture_ul+vol_medium_ul\nfinal_uM = stock_uM*vol_compound_ul/total_ul\nprint(total_ul, final_uM)\n"}, "result_chars": 8, "limited": false, "result": "100 50.0"}
+{"i": 1, "t": 337.77, "ms": 4, "tool": "submit_experiments", "args": {"n_rows": 24}, "result_chars": 9, "limited": false, "result_head": "submitted"}

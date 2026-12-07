@@ -1,0 +1,87 @@
+{
+ "pmcid": "PMC6342327",
+ "fed_pmcid": "PMC6342327",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 88892,
+ "seconds": 62.1,
+ "prompt_tokens": 129060,
+ "output_tokens": 6050,
+ "cost_usd": 0.1670108,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 2,
+  "rows_still_failing": 2
+ },
+ "experiments": [
+  {
+   "compound": "Tanespimycin (17-AAG, 17-N-allylamino-17-demethoxygeldanamycin)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "exposed from first day of adulthood onward on empty vector (L4440) RNAi control bacteria, 20°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "23.53",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results > The HSP-90 inhibitor tanespimycin as a novel pro-longevity drug] 'Tanespimycin treatment significantly extended median and maximal lifespan compared to vehicle-treated controls (Fig 3C).' No numeric value for maximal lifespan is given.",
+   "uncertainty": "Median computed from Fig 3 caption values: 0.1% DMSO median=17 days (n=102) vs 100 μM tanespimycin median=21 days (n=107); maximal lifespan said to be significantly extended but no numeric value is reported anywhere in the paper.",
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  },
+  {
+   "compound": "Tanespimycin (17-AAG, 17-N-allylamino-17-demethoxygeldanamycin)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "exposed from first day of adulthood onward in the presence of hsp-90(RNAi), 20°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median computed from Fig 3 caption values: 0.1% DMSO + hsp-90(RNAi) median=15 days (n=69) vs 100 μM tanespimycin + hsp-90(RNAi) median=15 days (n=92); text states 'upon depletion of HSP-90, tanespimycin treatment no longer increased lifespan compared to vehicle controls' consistent with 0% change; no mean or maximum values reported.",
+   "_failed_check": [
+    "median_lifespan_change_percent: no evidence"
+   ]
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 5,
+   "python": 1
+  },
+  "n_tool_calls": 15,
+  "items_opened": [
+   "f03",
+   "s12",
+   "s13",
+   "s23",
+   "s24",
+   "t01",
+   "t02",
+   "x01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "23.52941176470588 0.0"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 18,
+  "timed_out": false
+ }
+}

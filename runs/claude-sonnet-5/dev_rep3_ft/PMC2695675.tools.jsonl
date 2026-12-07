@@ -1,0 +1,2 @@
+{"i": 1, "t": 34.17, "ms": 26, "tool": "python", "args": {"code": "\nndga_median = (881-786)/786*100\naspirin_median = (849-786)/786*100\nndga_max = (13.1-8.6)/8.6*100\naspirin_max = (13.1-8.9)/8.9*100\nprint(ndga_median, aspirin_median, ndga_max, aspirin_max)\n"}, "result_chars": 73, "limited": false, "result": "12.086513994910941 8.015267175572518 52.32558139534884 47.191011235955045"}
+{"i": 1, "t": 65.52, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 14}, "result_chars": 9, "limited": false, "result_head": "submitted"}

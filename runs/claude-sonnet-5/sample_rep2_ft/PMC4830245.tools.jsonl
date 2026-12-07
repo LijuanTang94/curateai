@@ -1,0 +1,2 @@
+{"i": 1, "t": 8.44, "ms": 37, "tool": "python", "args": {"code": "\nvals = [\n    (1, 14.25, 16.18),\n    (10, 14.25, 17.58),\n    (40, 14.25, 17.95),\n    (80, 14.25, 16.23),\n    (100, 14.25, 15.82),\n    ('daf16-10', 12.50, 12.33),\n]\nfor d, c, t in vals:\n    print(d, round((t-c)/c*100, 2))\n"}, "result_chars": 59, "limited": false, "result": "1 13.54\n10 23.37\n40 25.96\n80 13.89\n100 11.02\ndaf16-10 -1.36"}
+{"i": 1, "t": 23.52, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 6}, "result_chars": 9, "limited": false, "result_head": "submitted"}

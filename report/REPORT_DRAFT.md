@@ -38,7 +38,7 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 | Avg lifespan (n = 149) | 58% (47–68) | 46% (36–57) | 45% (35–56) | 2% |
 | Max lifespan (n = 65) | 65% (49–79) | 55% (39–72) | 48% (31–65) | 0% |
 
-: Agreement with DrugAge on 150 test entries (primary scoring; 95% CI by paper bootstrap).
+: Agreement with DrugAge, 150 test entries (primary scoring; paper-bootstrap 95% CI).
 
 **Controls behave as they should.** Given the wrong paper, agreement was 0% on every field. With every number masked, 1 of 4,390 rows gave a lifespan number. With the paper's gold number edited, the original never reappeared (0/9) and the edit did in 15/16 completed runs.
 
@@ -48,7 +48,7 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 
 **Exploratory checks after the frozen scoring shrink the gap but do not remove it.** For FT0, a 10-point tolerance gives −16.9 (−23.6 to −10.7); counting the numeric cells traced to DrugAge's recording or our scorer, −19.2 (−27.0 to −12.1; −15.5 if any replicate counts, both one-sided); scoring both sides as leniently as the categorical rule, −16.7 (−24.3 to −10.0). The categorical score mostly measures finding the experiment (a found entry's species is right by design); found entries' numbers were ~80% right. Misses with output (FT0 33, FT 32, NAV 34) failed only matching, bar 5 each lacking input and a NAV omission.
 
-**Limitations.** We measure agreement with DrugAge, not correctness. Some numbers were never in the input (missing or truncated supplements, tables garbled in PDF conversion, values only in figures). The evidence check ignores sign and cannot detect omissions. The Python tool was not isolated, though none of its 527 calls touched the repository, the gold data or the network. Each condition ran once with one model.
+**Limitations.** We measure agreement with DrugAge, not correctness. Some numbers were never in the input (missing or truncated supplements, tables garbled in PDF conversion, values only in figures). The evidence check ignores sign and cannot detect omissions. The Python tool was not isolated, though none of its 527 calls touched the repository, the gold data or the network. One model; FT0 ran once. Rerunning FT and NAV changed 1.8% of field outcomes (95% CI 0.9–3.0%), 8.3% counting timeouts.
 
 ## Significance
 
@@ -57,7 +57,7 @@ For automated curation, the field that matters most is the one an agent gets wro
 ## Next steps
 
 - Sandbox the Python tool, and replace the heuristic check with one that matches each row to its experiment and checks sign and full dose.
-- Give the agent the survival-curve figures and a richer search, repeat runs, and go beyond the open-access subset (more *C. elegans* than DrugAge, 58% vs 46%).
+- Give the agent the survival-curve figures and a richer search, and go beyond the open-access subset (more *C. elegans* than DrugAge, 58% vs 46%).
 
 ```{=latex}
 \footnotesize

@@ -1,0 +1,2 @@
+{"i": 1, "t": 21.58, "ms": 32, "tool": "python", "args": {"code": "print(\"plan\")"}, "result_chars": 4, "limited": false, "result": "plan"}
+{"i": 1, "t": 38.25, "ms": 1, "tool": "submit_experiments", "args": {"n_rows": 7}, "result_chars": 9, "limited": false, "result_head": "submitted"}

@@ -1,0 +1,69 @@
+{
+ "pmcid": "PMC3032517",
+ "fed_pmcid": "PMC3032517",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 35631,
+ "seconds": 36.1,
+ "prompt_tokens": 59456,
+ "output_tokens": 3635,
+ "cost_usd": 0.1291806,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 2,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Resveratrol (Resv)",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild type (N2 Bristol)",
+   "dosage": "100 μg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard (grown on resveratrol-supplemented NGM plates vs untreated WT control)",
+   "mean_lifespan_change_percent": "10.96",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"(c) Bec-1 deficiency suppresses longevity conferred by treatment with 100 μg/ml resveratrol (Resv) (lifespan values: WT control mean 14.6±0.7, max 26.0; WT grown on Resv mean 16.2±1.0, max 29.0...)\" computed as (16.2-14.6)/14.6*100",
+   "maximum_lifespan_change_percent": "11.54",
+   "maximum_lifespan_evidence": "[Figure 5 caption] \"WT control ... max 26.0; WT grown on Resv mean 16.2±1.0, max 29.0\" computed as (29.0-26.0)/26.0*100",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Resveratrol (Resv)",
+   "species": "Caenorhabditis elegans",
+   "strain": "bec-1(RNAi) knockdown in N2 background",
+   "dosage": "100 μg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "bec-1 (beclin-1 ortholog) knocked down by RNAi; compared to bec-1(RNAi) without resveratrol",
+   "mean_lifespan_change_percent": "-1.53",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 5 caption] \"bec-1(RNAi) mean 13.1±1.2, max 22.0; bec-1(RNAi) grown on Resv mean 12.9±1.2, max 24.0\" computed as (12.9-13.1)/13.1*100",
+   "maximum_lifespan_change_percent": "9.09",
+   "maximum_lifespan_evidence": "[Figure 5 caption] \"bec-1(RNAi) mean 13.1±1.2, max 22.0; bec-1(RNAi) grown on Resv mean 12.9±1.2, max 24.0\" computed as (24.0-22.0)/22.0*100",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "10.96 11.54 -1.53 9.09"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "pmcid": "PMC3288696",
+ "fed_pmcid": "PMC3288696",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 35025,
+ "seconds": 40.6,
+ "prompt_tokens": 68086,
+ "output_tokens": 4273,
+ "cost_usd": 0.10237120000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "B (outbred, derived from South Amherst, MA population)",
+   "dosage": "5 mg/mL",
+   "sex": "Male",
+   "condition": "25°C, constant illumination, standard banana-molasses food",
+   "mean_lifespan_change_percent": "22.36",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] B ♂ control mean 23.7 ± 0.8 days, P<0.001; B ♂ Rosa mean 29.0 ± 0.8 days; computed (29.0-23.7)/23.7*100",
+   "maximum_lifespan_change_percent": "12.68",
+   "maximum_lifespan_evidence": "[Table 1] B ♂ control 90% mortality (mean lifespan of longest-lived 10%) 41.8 ± 0.7 days; B ♂ Rosa 47.1 ± 1.2 days, P<0.001; computed (47.1-41.8)/41.8*100",
+   "uncertainty": "The '90%' value is defined by the paper as the mean age of death of the longest-lived 10%, not a true maximum lifespan, so this is used as the closest reported proxy for maximum lifespan."
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "B (outbred, derived from South Amherst, MA population)",
+   "dosage": "5 mg/mL",
+   "sex": "Female",
+   "condition": "25°C, constant illumination, standard banana-molasses food",
+   "mean_lifespan_change_percent": "31.68",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] B ♀ control mean 26.2 ± 0.9 days; B ♀ Rosa mean 34.5 ± 1.0 days, P<0.001; computed (34.5-26.2)/26.2*100",
+   "maximum_lifespan_change_percent": "12.97",
+   "maximum_lifespan_evidence": "[Table 1] B ♀ control 90% mortality 47.8 ± 1.0 days; B ♀ Rosa 54.0 ± 1.2 days, P<0.001; computed (54.0-47.8)/47.8*100",
+   "uncertainty": "The '90%' value is defined by the paper as the mean age of death of the longest-lived 10%, not a true maximum lifespan, so this is used as the closest reported proxy for maximum lifespan."
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "w1118",
+   "dosage": "5 mg/mL",
+   "sex": "Male",
+   "condition": "25°C, constant illumination, standard banana-molasses food",
+   "mean_lifespan_change_percent": "14.45",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] w1118 ♂ control mean 51.2 ± 1.3 days; w1118 ♂ Rosa mean 58.6 ± 1.2 days, P<0.001; computed (58.6-51.2)/51.2*100",
+   "maximum_lifespan_change_percent": "6.43",
+   "maximum_lifespan_evidence": "[Table 1] w1118 ♂ control 90% mortality 79.3 ± 0.5 days; w1118 ♂ Rosa 84.4 ± 0.4 days, P<0.001; computed (84.4-79.3)/79.3*100",
+   "uncertainty": "The '90%' value is defined by the paper as the mean age of death of the longest-lived 10%, not a true maximum lifespan, so this is used as the closest reported proxy for maximum lifespan."
+  },
+  {
+   "compound": "Rosa damascena extract",
+   "species": "Drosophila melanogaster",
+   "strain": "w1118",
+   "dosage": "5 mg/mL",
+   "sex": "Female",
+   "condition": "25°C, constant illumination, standard banana-molasses food",
+   "mean_lifespan_change_percent": "4.53",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] w1118 ♀ control mean 48.6 ± 1.2 days; w1118 ♀ Rosa mean 50.8 ± 1.3 days, P > 0.05 (not significant); computed (50.8-48.6)/48.6*100",
+   "maximum_lifespan_change_percent": "7.42",
+   "maximum_lifespan_evidence": "[Table 1] w1118 ♀ control 90% mortality 76.8 ± 1.2 days; w1118 ♀ Rosa 82.5 ± 0.6 days, P<0.001; computed (82.5-76.8)/76.8*100",
+   "uncertainty": "Mean lifespan change was not statistically significant (P>0.05) per Table 1; the '90%' value is the mean age of death of longest-lived 10%, used as proxy for maximum lifespan."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 2,
+   "python": 1
+  },
+  "n_tool_calls": 12,
+  "items_opened": [
+   "f01",
+   "f02",
+   "s07",
+   "s14",
+   "s15",
+   "s17",
+   "t01",
+   "t02"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "B male mean 22.36\nB male 90% 12.68\nB female mean 31.68\nB female 90% 12.97\nw1118 male mean 14.45\nw1118 male 90% 6.43\nw1118 female mean 4.53\nw1118 female 90% 7.42"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 14,
+  "timed_out": false
+ }
+}

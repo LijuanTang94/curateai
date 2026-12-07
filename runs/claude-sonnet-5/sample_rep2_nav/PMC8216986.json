@@ -1,0 +1,177 @@
+{
+ "pmcid": "PMC8216986",
+ "fed_pmcid": "PMC8216986",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 124742,
+ "seconds": 43.1,
+ "prompt_tokens": 78857,
+ "output_tokens": 4522,
+ "cost_usd": 0.12196080000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = deionized water",
+   "mean_lifespan_change_percent": "-2.23",
+   "median_lifespan_change_percent": "-3.33",
+   "average_lifespan_evidence": "[Table 1] Caffeine 50 ppm: Median 58.00, Mean 54.70; Control-DI: Median 60.00, Mean 55.95. (58.00-60.00)/60.00*100=-3.33; (54.70-55.95)/55.95*100=-2.23",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = deionized water",
+   "mean_lifespan_change_percent": "-6.88",
+   "median_lifespan_change_percent": "-11.67",
+   "average_lifespan_evidence": "[Table 1] Caffeine 100 ppm: Median 53.00, Mean 52.10; Control-DI: Median 60.00, Mean 55.95. (53.00-60.00)/60.00*100=-11.67; (52.10-55.95)/55.95*100=-6.88",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Caffeine",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = deionized water",
+   "mean_lifespan_change_percent": "-8.61",
+   "median_lifespan_change_percent": "-15.0",
+   "average_lifespan_evidence": "[Table 1] Caffeine 200 ppm: Median 51.00, Mean 51.13; Control-DI: Median 60.00, Mean 55.95. (51.00-60.00)/60.00*100=-15.0; (51.13-55.95)/55.95*100=-8.61",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "50 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = DMSO",
+   "mean_lifespan_change_percent": "12.98",
+   "median_lifespan_change_percent": "20.69",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 50 ppm: Median 70.00, Mean 61.73; Control-DMSO: Median 58.00, Mean 54.64. (70.00-58.00)/58.00*100=20.69; (61.73-54.64)/54.64*100=12.98",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = DMSO",
+   "mean_lifespan_change_percent": "20.39",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 100 ppm: Median 74.00, Mean 65.78; Control-DMSO: Median 58.00, Mean 54.64. (74.00-58.00)/58.00*100=27.59; (65.78-54.64)/54.64*100=20.39",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "p-Coumaric acid",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = DMSO",
+   "mean_lifespan_change_percent": "23.26",
+   "median_lifespan_change_percent": "27.59",
+   "average_lifespan_evidence": "[Table 1] p-Coumaric acid 200 ppm: Median 74.00, Mean 67.35; Control-DMSO: Median 58.00, Mean 54.64. (74.00-58.00)/58.00*100=27.59; (67.35-54.64)/54.64*100=23.26",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "100 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = DMSO",
+   "mean_lifespan_change_percent": "19.02",
+   "median_lifespan_change_percent": "24.14",
+   "average_lifespan_evidence": "[Table 1] Quercetin 100 ppm: Median 72.00, Mean 65.03; Control-DMSO: Median 58.00, Mean 54.64. (72.00-58.00)/58.00*100=24.14; (65.03-54.64)/54.64*100=19.02",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "200 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = DMSO",
+   "mean_lifespan_change_percent": "20.88",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] Quercetin 200 ppm: Median 69.00, Mean 66.05; Control-DMSO: Median 58.00, Mean 54.64. (69.00-58.00)/58.00*100=18.97; (66.05-54.64)/54.64*100=20.88",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes albopictus",
+   "strain": "Jacksonville, Florida colony",
+   "dosage": "400 ppm",
+   "sex": "Female",
+   "condition": "10% sucrose diet, solvent control = DMSO",
+   "mean_lifespan_change_percent": "20.53",
+   "median_lifespan_change_percent": "18.97",
+   "average_lifespan_evidence": "[Table 1] Quercetin 400 ppm: Median 69.00, Mean 65.86; Control-DMSO: Median 58.00, Mean 54.64. (69.00-58.00)/58.00*100=18.97; (65.86-54.64)/54.64*100=20.53",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 6,
+   "python": 1,
+   "search": 5
+  },
+  "n_tool_calls": 13,
+  "items_opened": [
+   "s07",
+   "s08",
+   "s09",
+   "s19",
+   "s20",
+   "x04"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "Caffeine 50 median% -3.33 mean% -2.23\nCaffeine 100 median% -11.67 mean% -6.88\nCaffeine 200 median% -15.0 mean% -8.61\np-Coumaric acid 50 median% 20.69 mean% 12.98\np-Coumaric acid 100 median% 27.59 mean% 20.39\np-Coumaric acid 200 median% 27.59 mean% 23.26\nQuercetin 100 median% 24.14 mean% 19.02\nQuercetin 200 median% 18.97 mean% 20.88\nQuercetin 400 median% 18.97 mean% 20.53"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 15,
+  "timed_out": false
+ }
+}

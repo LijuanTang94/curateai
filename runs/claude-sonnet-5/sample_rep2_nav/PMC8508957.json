@@ -1,0 +1,136 @@
+{
+ "pmcid": "PMC8508957",
+ "fed_pmcid": "PMC8508957",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 50596,
+ "seconds": 51.6,
+ "prompt_tokens": 98465,
+ "output_tokens": 5179,
+ "cost_usd": 0.14341160000000003,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) CaAKG in diet",
+   "sex": "Female",
+   "condition": "Cohort 1; dietary treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "16.6",
+   "average_lifespan_evidence": "[RESULTS] 'In the first cohort of females, median lifespan and survival (age at 90th percentile mortality) were significantly extended by 16.6% and 19.7% from inception of CaAKG feeding.'",
+   "maximum_lifespan_change_percent": "19.7",
+   "maximum_lifespan_evidence": "[RESULTS] 'In the first cohort of females, median lifespan and survival (age at 90th percentile mortality) were significantly extended by 16.6% and 19.7% from inception of CaAKG feeding.'",
+   "uncertainty": "The 19.7% value is described as 'survival (age at 90th percentile mortality)', not strictly maximum (100th percentile) lifespan; reported here as the closest available maximum-lifespan-type metric."
+  },
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) CaAKG in diet",
+   "sex": "Female",
+   "condition": "Cohort 2; dietary treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "10.5",
+   "average_lifespan_evidence": "[RESULTS] 'In the second cohort of mice, lifespan and survival were significantly extended by 10.5% and 8% (Figures 1A and 1B; Table S1).'",
+   "maximum_lifespan_change_percent": "8",
+   "maximum_lifespan_evidence": "[RESULTS] 'In the second cohort of mice, lifespan and survival were significantly extended by 10.5% and 8% (Figures 1A and 1B; Table S1).'",
+   "uncertainty": "The 8% value corresponds to 'survival (age at 90th percentile mortality)' as defined in the prior sentence for cohort 1, not strictly maximum (100th percentile) lifespan."
+  },
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) CaAKG in diet",
+   "sex": "Male",
+   "condition": "Cohort 1; dietary treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9.6",
+   "average_lifespan_evidence": "[RESULTS] 'Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for 9.6% and 12.8% from inception of treatment (Table S1).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Survival (90th-percentile mortality) extension for males was reported as not statistically significant and no numeric value was given."
+  },
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) CaAKG in diet",
+   "sex": "Male",
+   "condition": "Cohort 2; dietary treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12.8",
+   "average_lifespan_evidence": "[RESULTS] 'Although improved survival for males was not significant in either cohort (Figures 1D and 1E), median lifespan was extended for 9.6% and 12.8% from inception of treatment (Table S1).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Survival (90th-percentile mortality) extension for males was reported as not statistically significant and no numeric value was given."
+  },
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) CaAKG in diet",
+   "sex": "Female",
+   "condition": "Pooled cohorts 1 and 2; dietary treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Figure 1C shows pooled female survival curves but no numeric percent-change values are given in the text for the pooled dataset."
+  },
+  {
+   "compound": "Alpha-ketoglutarate (calcium salt, CaAKG)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "2% (w/w) CaAKG in diet",
+   "sex": "Male",
+   "condition": "Pooled cohorts 1 and 2; dietary treatment started at 18 months of age",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Figure 1F shows pooled male survival curves but no numeric percent-change values are given in the text for the pooled dataset."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 1,
+   "python": 1
+  },
+  "n_tool_calls": 11,
+  "items_opened": [
+   "f01",
+   "s03",
+   "s04",
+   "s06",
+   "s12",
+   "s14",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "check"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 13,
+  "timed_out": false
+ }
+}

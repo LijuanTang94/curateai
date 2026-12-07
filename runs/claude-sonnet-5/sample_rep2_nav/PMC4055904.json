@@ -1,0 +1,75 @@
+{
+ "pmcid": "PMC4055904",
+ "fed_pmcid": "PMC4055904",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 42692,
+ "seconds": 17.7,
+ "prompt_tokens": 40290,
+ "output_tokens": 1512,
+ "cost_usd": 0.0625108,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 2,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Fluvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "20 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard; exposed from hatching, grown at 20°C, DMSO vehicle control",
+   "mean_lifespan_change_percent": "14",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Impact of statins on metabolism in cultured cells and C. elegans] 'fluvastatin increased worm mean lifespan by 14% at 20 μM and by 13% at 50 μM (Figure 6L)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Fluvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard; exposed from hatching, grown at 20°C, DMSO vehicle control",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > Impact of statins on metabolism in cultured cells and C. elegans] 'fluvastatin increased worm mean lifespan by 14% at 20 μM and by 13% at 50 μM (Figure 6L)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 5,
+   "search": 3
+  },
+  "n_tool_calls": 9,
+  "items_opened": [
+   "f05",
+   "f06",
+   "f07",
+   "s09",
+   "s10"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 11,
+  "timed_out": false
+ }
+}

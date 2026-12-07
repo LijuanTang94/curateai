@@ -1,0 +1,101 @@
+{
+ "pmcid": "PMC4070918",
+ "fed_pmcid": "PMC4070918",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 40356,
+ "seconds": 103.6,
+ "prompt_tokens": 84125,
+ "output_tokens": 11207,
+ "cost_usd": 0.21091279999999998,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "CAPE (Caffeic acid phenethyl ester)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 food, 25°C, treatment started day 3)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "[Results > CAPE prolongs C. elegans lifespan] \"Incubation of C. elegans with this hydroxycinnamic acid derivative resulted in a significant prolongation of the median and maximum lifespan by 9% and 17%, respectively compared to the vehicle-treated control group.\" Confirmed in Discussion: \"median lifespan was prolonged from 23 to 25 days and the maximum lifespan from 42 to 49 days.\"",
+   "maximum_lifespan_change_percent": "17",
+   "maximum_lifespan_evidence": "[Results > CAPE prolongs C. elegans lifespan] \"Incubation of C. elegans with this hydroxycinnamic acid derivative resulted in a significant prolongation of the median and maximum lifespan by 9% and 17%, respectively compared to the vehicle-treated control group.\" Confirmed in Discussion: \"median lifespan was prolonged from 23 to 25 days and the maximum lifespan from 42 to 49 days.\"",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "CAPE (Caffeic acid phenethyl ester)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "SKN-1 RNAi conditions (HT115 SKN-1 RNAi bacteria food, 25°C)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > CAPE prolongs C. elegans lifespan] \"we performed the lifespan analysis under SKN-1 RNAi-conditions (fig. 7B). Since the lifespan of the nematodes was significantly increased by CAPE in this group too, it has to be suggested that CAPE-mediated life prolongation is independent of the functionality of SKN-1.\" No numeric value given, so not reported.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper only states lifespan was 'significantly increased' under SKN-1 RNAi without giving an exact percent change, so numeric fields are not reported."
+  },
+  {
+   "compound": "CAPE (Caffeic acid phenethyl ester)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (DAF-16 loss-of-function mutant)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (25°C), DAF-16 loss-of-function strain alone (not combined with SKN-1 RNAi)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-11",
+   "average_lifespan_evidence": "[Results > CAPE prolongs C. elegans lifespan] \"In this strain, an incubation with CAPE led to a significant reduction of the median lifespan by 11% compared to the corresponding control showing a correlation between functionality of DAF-16 and prolongation of lifespan by CAPE.\" (reduction of 11% reported as -11%)",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "The text does not explicitly link this CF1038-alone experiment to a specific figure panel (Figure 7 only shows A, B and C, with C being CF1038 combined with SKN-1 RNAi), and no maximum lifespan value is given for this condition."
+  },
+  {
+   "compound": "CAPE (Caffeic acid phenethyl ester)",
+   "species": "Caenorhabditis elegans",
+   "strain": "CF1038 (DAF-16 loss-of-function mutant)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "combined SKN-1 RNAi knockdown + DAF-16 loss-of-function (25°C)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > CAPE prolongs C. elegans lifespan] \"we analysed the effect of a combination of SKN-1 knock-down (RNAi) and DAF-16 loss of function on CAPE-mediated lifespan prolongation (fig. 7C). However, the additional loss of SKN-1 did not have any further influence compared to the effect of the DAF-16 loss of function transgenic strain alone.\" No numeric value given, so not reported.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states this combination had an effect equivalent to the DAF-16 loss-of-function strain alone (approx. -11% median, see related entry) but gives no exact numeric value for this specific combined condition."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 3,
+   "search": 5
+  },
+  "n_tool_calls": 9,
+  "items_opened": [
+   "f07",
+   "s16",
+   "s23"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 12,
+  "timed_out": false
+ }
+}

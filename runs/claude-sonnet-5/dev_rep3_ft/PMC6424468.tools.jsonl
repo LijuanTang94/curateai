@@ -1,0 +1,2 @@
+{"i": 1, "t": 178.18, "ms": 36, "tool": "python", "args": {"code": "\ndef pct(t,c): return (t-c)/c*100\nprint(pct(30,25), pct(24,26), pct(26,26), pct(21,21), pct(23,23), pct(28,22), pct(21,21), pct(19,17), pct(22,24))\n"}, "result_chars": 95, "limited": false, "result": "20.0 -7.6923076923076925 0.0 0.0 0.0 27.27272727272727 0.0 11.76470588235294 -8.333333333333332"}
+{"i": 1, "t": 228.0, "ms": 10, "tool": "submit_experiments", "args": {"n_rows": 18}, "result_chars": 9, "limited": false, "result_head": "submitted"}

@@ -1,0 +1,2 @@
+{"i": 1, "t": 55.46, "ms": 30, "tool": "python", "args": {"code": "\nwt = (21-13)/13*100\nrls = 9/30*100  # 9 generations out of presumed baseline 30 (since 9 is 30% of baseline)\nalt1 = (13-11)/11*100\nprint(wt, rls, alt1)\n"}, "result_chars": 41, "limited": false, "result": "61.53846153846154 30.0 18.181818181818183"}
+{"i": 1, "t": 1060.82, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 4}, "result_chars": 9, "limited": false, "result_head": "submitted"}

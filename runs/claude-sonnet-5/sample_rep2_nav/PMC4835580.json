@@ -1,0 +1,178 @@
+{
+ "pmcid": "PMC4835580",
+ "fed_pmcid": "PMC4835580",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 150460,
+ "seconds": 136.3,
+ "prompt_tokens": 230669,
+ "output_tokens": 13451,
+ "cost_usd": 0.3556282,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Rotenone",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.01 µM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Rotenone (Figure S4H), Experiments 1+2: 'Control | 58 | 200' and '0.01 µM | 58 | 200 | 0 | NS'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Rotenone",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.05 µM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Rotenone (Figure S4H), Experiments 1+2: 'Control | 58 | 200' and '0.05 µM | 58 | 156 | 0 | NS'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "n for this dose (156) is lower than other doses (200), likely due to censoring/escapes, reported as-is from table"
+  },
+  {
+   "compound": "Rotenone",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.1 µM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Rotenone (Figure S4H), Experiments 1+2: 'Control | 58 | 200' and '0.1 µM | 58 | 200 | 0 | NS'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Rotenone",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 µM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Rotenone (Figure S4H), Experiments 1+2: 'Control | 58 | 200' and '1 µM | 58 | 200 | 0 | NS'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Rotenone",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "10 µM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Rotenone (Figure S4H), Experiments 1+2: 'Control | 58 | 200' and '10 µM | 58 | 200 | 0 | NS'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Rotenone",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "100 µM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-24.14",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Rotenone (Figure S4H), Experiments 1+2: 'Control | 58 | 200' and '100 µM | 44 | 200 | 24.1 | <0.0001'. Computed as (44-58)/58*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Paraquat",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.01 mM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-3.45",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Paraquat (Figure S4I), Experiments 1+2: 'Control | 58 | 159' and '0.01 mM | 56 | 159 | 3.4 | NS'. Computed as (56-58)/58*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Paraquat",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "0.1 mM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Paraquat (Figure S4I), Experiments 1+2: 'Control | 58 | 159' and '0.1 mM | 58 | 160 | 0 | NS'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Paraquat",
+   "species": "Drosophila melanogaster",
+   "strain": "Dahomey (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Female",
+   "condition": "standard; fed in food from adulthood, pooled data from 2 independent experiments",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-41.38",
+   "average_lifespan_evidence": "[Supplementary file mmc2.xlsx > sheet Sheet1] Paraquat (Figure S4I), Experiments 1+2: 'Control | 58 | 159' and '1 mM | 34 | 160 | 41.4 | <0.0001'. Computed as (34-58)/58*100.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 9,
+   "search": 1,
+   "python": 1
+  },
+  "n_tool_calls": 12,
+  "items_opened": [
+   "s07",
+   "s08",
+   "s09",
+   "s19",
+   "x02",
+   "x05",
+   "x06"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "Rotenone 0.01 uM -> 0.0\nRotenone 0.05 uM -> 0.0\nRotenone 0.1 uM -> 0.0\nRotenone 1 uM -> 0.0\nRotenone 10 uM -> 0.0\nRotenone 100 uM -> -24.14\n\nParaquat 0.01 mM -> -3.45\nParaquat 0.1 mM -> 0.0\nParaquat 1 mM -> -41.38"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 14,
+  "timed_out": false
+ }
+}

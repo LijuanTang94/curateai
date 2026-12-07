@@ -1,0 +1,181 @@
+{
+ "pmcid": "PMC5061323",
+ "fed_pmcid": "PMC5061323",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 40659,
+ "seconds": 48.2,
+ "prompt_tokens": 64079,
+ "output_tokens": 5656,
+ "cost_usd": 0.1629198,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 10,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Resveratrol (Rv)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "53.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl male mean survival 15.17 ± 2.60 days; Rv male mean survival 23.21 ± 2.94 days. Also text: 'the average lifespan increased by 52.9%, from 15.1 days (± 2.60) to 23.2 days (± 2.94)'",
+   "maximum_lifespan_change_percent": "3.4",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl male max survival 36.75 ± 2.66 days; Rv male max survival 38.00 ± 0.58 days",
+   "uncertainty": "Text states 52.9% while table values give 53.0% due to rounding of underlying numbers (15.1 vs 15.17, 23.2 vs 23.21); strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Resveratrol (Rv)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "49.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl female mean survival 20.00 ± 0.50 days; Rv female mean survival 29.92 ± 2.18 days. Also text: 'that of females increased by 49.6%, from 20.0 (± 0.50) to 29.9 (± 2.18)'",
+   "maximum_lifespan_change_percent": "2.01",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl female max survival 37.25 ± 3.09 days; Rv female max survival 38.00 ± 2.85 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Epi-gallo-catechin-gallate (EGCG)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "64.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl male mean survival 15.17 ± 2.60 days; Epi male mean survival 25.00 ± 1.00 days",
+   "maximum_lifespan_change_percent": "-2.04",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl male max survival 36.75 ± 2.66 days; Epi male max survival 36.00 ± 1.00 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Epi-gallo-catechin-gallate (EGCG)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "40.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl female mean survival 20.00 ± 0.50 days; Epi female mean survival 28.00 ± 3.50 days",
+   "maximum_lifespan_change_percent": "3.36",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl female max survival 37.25 ± 3.09 days; Epi female max survival 38.50 ± 5.50 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Genistein",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "61.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl male mean survival 15.17 ± 2.60 days; Gen male mean survival 24.50 ± 1.50 days",
+   "maximum_lifespan_change_percent": "-15.65",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl male max survival 36.75 ± 2.66 days; Gen male max survival 31.00 ± 2.00 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Genistein",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "10.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl female mean survival 20.00 ± 0.50 days; Gen female mean survival 22.00 ± 1.50 days",
+   "maximum_lifespan_change_percent": "-15.44",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl female max survival 37.25 ± 3.09 days; Gen female max survival 31.50 ± 1.50 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "59.85",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl male mean survival 15.17 ± 2.60 days; Que male mean survival 24.25 ± 1.25 days",
+   "maximum_lifespan_change_percent": "4.76",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl male max survival 36.75 ± 2.66 days; Que male max survival 38.50 ± 5.50 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "100 μM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "30.0",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl female mean survival 20.00 ± 0.50 days; Que female mean survival 26.00 ± 3.00 days",
+   "maximum_lifespan_change_percent": "7.38",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl female max survival 37.25 ± 3.09 days; Que female max survival 40.00 ± 7.00 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Antibiotic mix (AbMix: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin, 15 U/mL gentamicin",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "33.49",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl male mean survival 15.17 ± 2.60 days; AbMix male mean survival 20.25 ± 2.25 days",
+   "maximum_lifespan_change_percent": "8.84",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl male max survival 36.75 ± 2.66 days; AbMix male max survival 40.00 ± 4.00 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  },
+  {
+   "compound": "Antibiotic mix (AbMix: penicillin, streptomycin, gentamicin)",
+   "species": "Aedes aegypti",
+   "strain": "Liverpool",
+   "dosage": "10 U/mL penicillin, 10 U/mL streptomycin, 15 U/mL gentamicin",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "8.75",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] Ctrl female mean survival 20.00 ± 0.50 days; AbMix female mean survival 21.75 ± 3.25 days",
+   "maximum_lifespan_change_percent": "4.7",
+   "maximum_lifespan_evidence": "[Table 1] Ctrl female max survival 37.25 ± 3.09 days; AbMix female max survival 39.00 ± 1.00 days",
+   "uncertainty": "Strain not explicitly stated for this lifespan experiment, assumed Liverpool (main colony)."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "Male Rv mean% 53.0 max% 3.4\nMale Epi mean% 64.8 max% -2.04\nMale Gen mean% 61.5 max% -15.65\nMale Que mean% 59.85 max% 4.76\nMale AbMix mean% 33.49 max% 8.84\nFemale Rv mean% 49.6 max% 2.01\nFemale Epi mean% 40.0 max% 3.36\nFemale Gen mean% 10.0 max% -15.44\nFemale Que mean% 30.0 max% 7.38\nFemale AbMix mean% 8.75 max% 4.7"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

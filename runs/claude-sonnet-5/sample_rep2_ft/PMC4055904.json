@@ -1,0 +1,65 @@
+{
+ "pmcid": "PMC4055904",
+ "fed_pmcid": "PMC4055904",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 42692,
+ "seconds": 18.6,
+ "prompt_tokens": 38468,
+ "output_tokens": 1696,
+ "cost_usd": 0.1006114,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 2,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Fluvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "20 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (NGM agar seeded with E. coli HT115, 20°C, treated from hatching, plates changed twice weekly)",
+   "mean_lifespan_change_percent": "14",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"fluvastatin increased worm mean lifespan by 14% at 20 μM and by 13% at 50 μM (Figure 6L)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Fluvastatin",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (NGM agar seeded with E. coli HT115, 20°C, treated from hatching, plates changed twice weekly)",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"fluvastatin increased worm mean lifespan by 14% at 20 μM and by 13% at 50 μM (Figure 6L)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {},
+  "n_tool_calls": 0,
+  "items_opened": [],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 2,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "pmcid": "PMC3348514",
+ "fed_pmcid": "PMC3348514",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 43560,
+ "seconds": 94.9,
+ "prompt_tokens": 149924,
+ "output_tokens": 9681,
+ "cost_usd": 0.2257448,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild type (N2)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Adult-only treatment, standard OP50 food, with FUdR (standard lifespan assay)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition]: \"Exposure of adult C. elegans to rapamycin dramatically increased both stress resistance and lifespan... and increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Numeric lifespan values are only presented in Figure 6A and Tables S1/S5, which are not accessible as text in this record; only the qualitative finding (lifespan increased) could be confirmed."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1(zu67)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Adult-only treatment, standard OP50 food, with FUdR (standard lifespan assay)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition]: \"increased lifespan in a skn-1-dependent manner, as seen with genetic TORC1 inhibition (Figure 6A, Table S1 and S5)\" indicating the rapamycin-induced lifespan extension is abolished/reduced in skn-1(zu67) mutants.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Exact numeric lifespan values for the skn-1 mutant under rapamycin are only in Figure 6A/Table S1/S5, not accessible here; text only states the effect is skn-1-dependent."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf47)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Adult-only treatment, standard lifespan assay",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition]: \"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Numeric values only in Table S5, not accessible; text gives only qualitative description ('robustly increased')."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Adult-only treatment, standard lifespan assay",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition]: \"In contrast, rapamycin robustly increased lifespan in two daf-16 mutants (mgDf47 and mu86).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Numeric values only in Table S5, not accessible; text gives only qualitative description ('robustly increased')."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild type (N2), and tested in daf-16 mutant background per surrounding text",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Without FUdR (no fluorodeoxyuridine added)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition]: \"Similar results were obtained with or without FUdR, and with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Exact strain(s) tested without FUdR and the numeric lifespan values are only in Table S5, which is not accessible; text only states results were 'similar' to the FUdR condition."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild type (N2), and tested in daf-16 mutant background per surrounding text",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "Grown on HT115 feeding RNAi bacterial strain as food (rich food) instead of OP50",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > SKN-1/Nrf but not DAF-16/FoxO is required for longevity from rapamycin or TORC2 inhibition]: \"with growth on either the standard strain OP50 or the feeding RNAi strain HT115 (Table S5)... the longevity and lifespan extensions associated with rapamycin seemed to be more robust on HT115 than OP50 (Table S5).\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Exact strain(s) tested on HT115 and numeric lifespan values are only in Table S5, which is not accessible; text only states extension was 'more robust' on HT115 than OP50 without giving numbers."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "search": 14,
+   "open_item": 6
+  },
+  "n_tool_calls": 21,
+  "items_opened": [
+   "f05",
+   "f06",
+   "s10",
+   "s11",
+   "s13",
+   "s14"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 23,
+  "timed_out": false
+ }
+}

@@ -1,0 +1,2 @@
+{"i": 1, "t": 77.97, "ms": 39, "tool": "python", "args": {"code": "\na = (21-13)/13*100\nd = (13-11)/11*100\nprint(round(a,2), round(d,2))\n"}, "result_chars": 11, "limited": false, "result": "61.54 18.18"}
+{"i": 1, "t": 92.93, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 5}, "result_chars": 9, "limited": false, "result_head": "submitted"}

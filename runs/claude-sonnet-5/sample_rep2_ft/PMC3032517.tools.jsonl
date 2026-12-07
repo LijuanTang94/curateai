@@ -1,0 +1,2 @@
+{"i": 1, "t": 22.19, "ms": 30, "tool": "python", "args": {"code": "\ndef pct(t,c):\n    return round((t-c)/c*100,2)\n\n# WT Resv vs WT control\nwt_mean = pct(16.2,14.6)\nwt_max = pct(29.0,26.0)\n\n# bec-1(RNAi)+Resv vs bec-1(RNAi) control\nbec_mean = pct(12.9,13.1)\nbec_max = pct(24.0,22.0)\n\nprint(wt_mean, wt_max, bec_mean, bec_max)\n"}, "result_chars": 22, "limited": false, "result": "10.96 11.54 -1.53 9.09"}
+{"i": 1, "t": 30.18, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 2}, "result_chars": 9, "limited": false, "result_head": "submitted"}

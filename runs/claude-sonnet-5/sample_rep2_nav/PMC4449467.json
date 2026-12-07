@@ -1,0 +1,135 @@
+{
+ "pmcid": "PMC4449467",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 25214,
+ "seconds": 59.0,
+ "prompt_tokens": 68242,
+ "output_tokens": 6146,
+ "cost_usd": 0.1282574,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment, standard (NGM plates, OP50 E. coli, 20°C, FUdR)",
+   "mean_lifespan_change_percent": "28.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 1 mM mean lifespan 14.2 days, p<0.001, % increase 28.1",
+   "maximum_lifespan_change_percent": "23.5",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control max lifespan 17 days; NAC 1 mM max lifespan 21 days (computed (21-17)/17*100=23.5%)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment, standard (NGM plates, OP50 E. coli, 20°C, FUdR)",
+   "mean_lifespan_change_percent": "27.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 2 mM mean lifespan 14.1 days, p<0.001, % increase 27.1",
+   "maximum_lifespan_change_percent": "17.6",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control max lifespan 17 days; NAC 2 mM max lifespan 20 days (computed (20-17)/17*100=17.6%)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment, standard (NGM plates, OP50 E. coli, 20°C, FUdR)",
+   "mean_lifespan_change_percent": "30.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 5 mM mean lifespan 18.3 days, p<0.001, % increase 30.5; also stated in text: 'The effect of NAC on the longevity calculated using the mean lifespan of untreated and 5 mM NAC-treated worms was 30.5% (p<0.001, Table 1)'",
+   "maximum_lifespan_change_percent": "47.1",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control max lifespan 17 days; NAC 5 mM max lifespan 25 days (computed (25-17)/17*100=47.1%); text states 'maximum lifespan increased by 8 days'",
+   "uncertainty": "The table's stated % increase (30.5) for 5 mM does not match recomputing (18.3-11.1)/11.1*100=64.9%; paper's own numbers are internally inconsistent, so the 30.5% figure (as directly stated by the paper) may not correspond to the 11.1/18.3 day values shown."
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (independent repeat), standard (NGM plates, OP50 E. coli, 20°C, FUdR)",
+   "mean_lifespan_change_percent": "5.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 1 mM mean lifespan 14.9 days, p=0.215, % increase 5.2",
+   "maximum_lifespan_change_percent": "9.5",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control max lifespan 21 days; NAC 1 mM max lifespan 23 days (computed (23-21)/21*100=9.5%)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (independent repeat), standard (NGM plates, OP50 E. coli, 20°C, FUdR)",
+   "mean_lifespan_change_percent": "6.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 2 mM mean lifespan 15.0 days, p=0.211, % increase 6.1",
+   "maximum_lifespan_change_percent": "9.5",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control max lifespan 21 days; NAC 2 mM max lifespan 23 days (computed (23-21)/21*100=9.5%)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "NAC (N-acetyl-L-cysteine)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd experiment (independent repeat), standard (NGM plates, OP50 E. coli, 20°C, FUdR)",
+   "mean_lifespan_change_percent": "14.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 5 mM mean lifespan 16.2 days, p=0.003, % increase 14.6; text: 'An independent repeat experiment also showed a significant lifespan-extending effect following supplementation with 5 mM NAC (Table 1)'",
+   "maximum_lifespan_change_percent": "19.0",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control max lifespan 21 days; NAC 5 mM max lifespan 25 days (computed (25-21)/21*100=19.0%)",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 7,
+   "search": 1,
+   "python": 1
+  },
+  "n_tool_calls": 10,
+  "items_opened": [
+   "f01",
+   "f02",
+   "s06",
+   "s08",
+   "s14",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "1st exp mean: 27.9 27.0 64.9\n1st exp max: 23.5 17.6 47.1\n2nd exp mean: 4.9 5.6 14.1\n2nd exp max: 9.5 9.5 19.0"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 12,
+  "timed_out": false
+ }
+}

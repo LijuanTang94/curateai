@@ -1,0 +1,2 @@
+{"i": 1, "t": 10.41, "ms": 28, "tool": "python", "args": {"code": "\n# No calculation needed, paper gives percentages directly (approximate values)\nprint(\"median: 6%, max: 13%, mean: not reported\")\n"}, "result_chars": 40, "limited": false, "result": "median: 6%, max: 13%, mean: not reported"}
+{"i": 1, "t": 15.15, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 1}, "result_chars": 9, "limited": false, "result_head": "submitted"}

@@ -1,0 +1,153 @@
+{
+ "pmcid": "PMC3437301",
+ "fed_pmcid": "PMC3437301",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 28963,
+ "seconds": 103.1,
+ "prompt_tokens": 124847,
+ "output_tokens": 11446,
+ "cost_usd": 0.232653,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 7,
+  "rows_still_failing": 1
+ },
+ "experiments": [
+  {
+   "compound": "Whole apple extract (raw apple/acetone extract from entire fruit)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "MCY4/Kllsm4Δ1 (MCY4/KlLSM4::kanMX4, premature-aging mutant)",
+   "dosage": "~26 mg/mL (raw extract diluted 10-fold into culture)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in SD medium, control = 7% acetone, 21-day monitoring of viability (CFU)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "110",
+   "maximum_lifespan_evidence": "[2. Results > 2.1] 'in the presence of the whole apple extract viability ceased after twenty-one days, with an extension of more than 100% compared to control cultures' (control complete loss of viability at 10 days, whole apple at 21 days: (21-10)/10*100=110%)",
+   "uncertainty": "Discussion section rounds this to '100%' while the Results text and computed value from the stated day counts (10 vs 21 days) give 110%; also unclear if this day-of-complete-loss metric corresponds to mean, median, or maximum lifespan — treated here as maximum since it reflects the last day of survival."
+  },
+  {
+   "compound": "Apple skin (peel) extract",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "MCY4/Kllsm4Δ1 (MCY4/KlLSM4::kanMX4, premature-aging mutant)",
+   "dosage": "~26 mg/mL (raw extract diluted 10-fold into culture)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in SD medium, control = 7% acetone, 21-day monitoring of viability (CFU)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "40",
+   "maximum_lifespan_evidence": "[2. Results > 2.1] 'cultures containing the extracts from flesh and peel completely lost viability after 11 and 14 days, respectively' (control at 10 days, skin/peel at 14 days: (14-10)/10*100=40%); [3. Discussion] 'skin increased life span by 40%'",
+   "uncertainty": "Unclear if this day-of-complete-loss metric corresponds to mean, median, or maximum lifespan — treated here as maximum since it reflects the last day of survival."
+  },
+  {
+   "compound": "Apple flesh extract",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "MCY4/Kllsm4Δ1 (MCY4/KlLSM4::kanMX4, premature-aging mutant)",
+   "dosage": "~26 mg/mL (raw extract diluted 10-fold into culture)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in SD medium, control = 7% acetone, 21-day monitoring of viability (CFU)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "10",
+   "maximum_lifespan_evidence": "[2. Results > 2.1] 'cultures containing the extracts from flesh and peel completely lost viability after 11 and 14 days, respectively' (control at 10 days, flesh at 11 days: (11-10)/10*100=10%)",
+   "uncertainty": "Discussion only qualitatively describes flesh effect as 'modest' without giving a number; value computed from day counts in Results. Unclear if this metric corresponds to mean, median, or maximum lifespan — treated here as maximum."
+  },
+  {
+   "compound": "Apple polyphenolic fraction (purified polyphenols extract)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "MCY4/Kllsm4Δ1 (MCY4/KlLSM4::kanMX4, premature-aging mutant)",
+   "dosage": "~26 mg/mL (raw extract diluted 10-fold into culture)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in SD medium, control = 7% acetone, 21-day monitoring of viability (CFU)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "60",
+   "maximum_lifespan_evidence": "[2. Results > 2.1] 'Also polyphenols extracts exerted a marked effect in prolonging lifespan, conferring an extension of viability of 60%.' [3. Discussion] '60% increase of viability observed with cultures treated with purified polyphenol fractions'",
+   "uncertainty": "Unclear if this 60% extension corresponds to mean, median, or maximum lifespan metric; paper does not specify."
+  },
+  {
+   "compound": "Whole apple homogenate (cream/ointment formulation)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "MCY4/Kllsm4Δ1 (MCY4/KlLSM4::kanMX4, premature-aging mutant)",
+   "dosage": "1 g formulation (ointment containing whole apple solution) added to 10 mL yeast culture",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in YPD+G418 medium, control = ointment base Essex",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "78.5",
+   "maximum_lifespan_evidence": "[2. Results > 2.1 / Figure 4] 'The most striking result was obtained with the whole apple homogenate that extended cell viability of about 78,5%.'",
+   "uncertainty": "Paper does not specify whether this percentage is mean, median, or maximum lifespan; treated as maximum by analogy with the raw-extract experiments. Decimal written with comma in original (78,5%) corresponds to 78.5%.",
+   "_failed_check": [
+    "maximum_lifespan_change_percent: value not in quote and not computable from it"
+   ]
+  },
+  {
+   "compound": "Apple flesh homogenate (cream/ointment formulation)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "MCY4/Kllsm4Δ1 (MCY4/KlLSM4::kanMX4, premature-aging mutant)",
+   "dosage": "1 g formulation (ointment containing flesh solution) added to 10 mL yeast culture",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in YPD+G418 medium, control = ointment base Essex",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "7",
+   "maximum_lifespan_evidence": "[2. Results > 2.1 / Figure 4] 'compared to the control, flesh and peel creams extended lifespan of about 7% and 28,5%, respectively.'",
+   "uncertainty": "Paper does not specify whether this percentage is mean, median, or maximum lifespan; treated as maximum by analogy with the raw-extract experiments."
+  },
+  {
+   "compound": "Apple skin (peel) homogenate (cream/ointment formulation)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "MCY4/Kllsm4Δ1 (MCY4/KlLSM4::kanMX4, premature-aging mutant)",
+   "dosage": "1 g formulation (ointment containing skin/peel solution) added to 10 mL yeast culture",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay in YPD+G418 medium, control = ointment base Essex",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "28.5",
+   "maximum_lifespan_evidence": "[2. Results > 2.1 / Figure 4] 'compared to the control, flesh and peel creams extended lifespan of about 7% and 28,5%, respectively.' (28,5% = 28.5%)",
+   "uncertainty": "Paper does not specify whether this percentage is mean, median, or maximum lifespan; treated as maximum by analogy with the raw-extract experiments. Decimal written with comma in original (28,5%) corresponds to 28.5%."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 2,
+   "python": 1
+  },
+  "n_tool_calls": 12,
+  "items_opened": [
+   "f01",
+   "f04",
+   "s04",
+   "s06",
+   "s07",
+   "s08",
+   "s12"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "110.0 40.0 10.0"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 15,
+  "timed_out": false
+ }
+}

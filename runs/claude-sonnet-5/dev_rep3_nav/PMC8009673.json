@@ -1,0 +1,110 @@
+{
+ "pmcid": "PMC8009673",
+ "fed_pmcid": "PMC8009673",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 80618,
+ "seconds": 93.0,
+ "prompt_tokens": 151179,
+ "output_tokens": 8601,
+ "cost_usd": 0.201432,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4741 wild-type (his3Δ1, leu2Δ0, ura3Δ0)",
+   "dosage": "0.00045% (w/v) in SC medium (~1:20 selenomethionine:methionine ratio)",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SC medium, 30°C, wild-type",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "62",
+   "maximum_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast...] 'aging wild-type yeast in selenomethionine-containing medium resulted in a 62% extension of maximum CLS (21 days vs 13 days; p=0.0164) as compared with yeast aged in control medium'",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 wild-type (his3Δ1, leu2Δ0, ura3Δ0)",
+   "dosage": "0.00061% (w/v) in SDC medium (~1:20 selenomethionine:methionine ratio)",
+   "sex": "Unknown",
+   "condition": "replicative lifespan assay, SDC agar plates, 30°C day/12°C night, wild-type, virgin mother cells",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "30",
+   "average_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast...] 'selenium supplementation also produced a dramatic extension of RLS, with median survival extended by nine generations (30%; p=0.00008) as compared with controls'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "atg32Δ (BY4741 background, KanMX gene deletion of ATG32)",
+   "dosage": "0.00045% (w/v) in SC medium (~1:20 selenomethionine:methionine ratio)",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SC medium, 30°C, mitophagy-deficient (atg32Δ) strain",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states 'Atg32-deficient cells aged in selenomethionine-containing medium failed to demonstrate the extended longevity... instead producing a lifespan curve nearly identical to that of control cells' (Figure 9C) but gives no numeric values for CLS duration, so change percent cannot be computed."
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "alt1Δ (BY4741 background, KanMX gene deletion of ALT1)",
+   "dosage": "0.00045% (w/v) in SC medium (~1:20 selenomethionine:methionine ratio)",
+   "sex": "Unknown",
+   "condition": "chronological lifespan assay, SC medium, 30°C, Alt1 transaminase-deficient (alt1Δ) strain",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "18.2",
+   "maximum_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast...] 'Alt1-deficient cells aged in selenomethionine-containing media demonstrated only a modest extension of CLS as compared with control cells (13 days vs 11 days; p=0.014)'; computed as (13-11)/11*100",
+   "uncertainty": "Paper describes this only as a 'modest extension' without giving a percent; value computed from the two day-counts stated in the text (13 vs 11 days)."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 9,
+   "search": 5,
+   "python": 1
+  },
+  "n_tool_calls": 16,
+  "items_opened": [
+   "f09",
+   "s15",
+   "s16",
+   "s18",
+   "s22",
+   "s23",
+   "s24",
+   "x01",
+   "x02"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "61.53846153846154\n18.181818181818183"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 18,
+  "timed_out": false
+ }
+}

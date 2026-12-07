@@ -1,0 +1,140 @@
+{
+ "pmcid": "PMC2565500",
+ "fed_pmcid": "PMC2565500",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 71109,
+ "seconds": 45.1,
+ "prompt_tokens": 87570,
+ "output_tokens": 5231,
+ "cost_usd": 0.13979960000000002,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild-type (N2)",
+   "dosage": "2 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death on E. coli OP50 at 20°C (osm-3 lifespan trial cohort)",
+   "mean_lifespan_change_percent": "16",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 6] WT 0 mg/ml: 18.7±3.7 days; WT 2 mg/ml: 21.7±6.7 days, Percent Change +16, p<0.0001. Text: 'Treatment of wild-type hermaphrodites with 2 mg/ml or 4 mg/ml ethosuximide significantly extended the mean lifespan by 16 percent or 13 percent, respectively'",
+   "maximum_lifespan_change_percent": "29.3",
+   "maximum_lifespan_evidence": "[Table 6] WT 0 mg/ml maximum lifespan: 24.9±1.3 days; WT 2 mg/ml: 32.2±2.4 days, Percent Change +29.3, p<0.0001. Text: 'the maximum lifespan by 29 percent or 21 percent, respectively'",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild-type (N2)",
+   "dosage": "4 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death on E. coli OP50 at 20°C (osm-3 lifespan trial cohort)",
+   "mean_lifespan_change_percent": "13.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 6] WT 0 mg/ml: 18.7±3.7 days; WT 4 mg/ml: 21.2±5.6 days, Percent Change +13.4, p<0.0001. Text: 'significantly extended the mean lifespan by 16 percent or 13 percent, respectively'",
+   "maximum_lifespan_change_percent": "21.3",
+   "maximum_lifespan_evidence": "[Table 6] WT 0 mg/ml maximum lifespan: 24.9±1.3 days; WT 4 mg/ml: 30.2±2.0 days, Percent Change +21.3, p<0.0001. Text: 'the maximum lifespan by 29 percent or 21 percent, respectively'",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "osm-3(p802)",
+   "dosage": "2 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death on E. coli OP50 at 20°C",
+   "mean_lifespan_change_percent": "6.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 6] osm-3(p802) 0 mg/ml: 22.5±6.4 days; osm-3(p802) 2 mg/ml: 23.9±7.0 days, Percent Change +6.2, p=0.10 (not statistically significant)",
+   "maximum_lifespan_change_percent": "3.5",
+   "maximum_lifespan_evidence": "[Table 6] osm-3(p802) 0 mg/ml maximum lifespan: 34.4±4.3 days; osm-3(p802) 2 mg/ml: 35.6±3.6 days, Percent Change +3.5, p=0.44 (not statistically significant)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "osm-3(p802)",
+   "dosage": "4 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death on E. coli OP50 at 20°C",
+   "mean_lifespan_change_percent": "-1.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 6] osm-3(p802) 0 mg/ml: 22.5±6.4 days; osm-3(p802) 4 mg/ml: 22.1±6.2 days, Percent Change −1.8, p=0.65 (not statistically significant)",
+   "maximum_lifespan_change_percent": "1.7",
+   "maximum_lifespan_evidence": "[Table 6] osm-3(p802) 0 mg/ml maximum lifespan: 34.4±4.3 days; osm-3(p802) 4 mg/ml: 35.0±4.0 days, Percent Change +1.7, p=0.71 (not statistically significant)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild-type (N2)",
+   "dosage": "4 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death on E. coli OP50 at 20°C (cca-1 lifespan trial cohort, Figure 1A)",
+   "mean_lifespan_change_percent": "21.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 1 caption] 'The mean lifespans in days±SD for WT, WT+ETH 4, cca-1, and cca-1+ETH 4 were 16.1±3.3 (n=110), 19.5±4.8 (n=120), 15.2±4.9 (n=140), and 20.8±6.6 (n=110), respectively. The differences in mean lifespan of WT compared to WT+ETH 4 ... were statistically significant, p<0.0001'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Computed from mean values in Figure 1 caption (16.1 vs 19.5 days); this is a separate cohort/trial from the WT ethosuximide 4 mg/ml data in Table 6, giving a different percent change (13.4% vs 21.1%)."
+  },
+  {
+   "compound": "Ethosuximide",
+   "species": "Caenorhabditis elegans",
+   "strain": "cca-1(gk30)",
+   "dosage": "4 mg/ml",
+   "sex": "Hermaphrodite",
+   "condition": "standard; cultured from conception until death on E. coli OP50 at 20°C",
+   "mean_lifespan_change_percent": "36.8",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Figure 1 caption] 'The mean lifespans in days±SD for WT, WT+ETH 4, cca-1, and cca-1+ETH 4 were 16.1±3.3 (n=110), 19.5±4.8 (n=120), 15.2±4.9 (n=140), and 20.8±6.6 (n=110), respectively... cca-1 compared to cca-1+ETH 4 were statistically significant, p<0.0001'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 11,
+   "search": 1,
+   "python": 1
+  },
+  "n_tool_calls": 14,
+  "items_opened": [
+   "f01",
+   "f07",
+   "s06",
+   "s07",
+   "s21",
+   "s25",
+   "s35",
+   "s36",
+   "t01",
+   "t02",
+   "t06"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "WT mean 2mg 16.04\nWT mean 4mg 13.37\nWT max 2mg 29.32\nWT max 4mg 21.29\nosm-3 mean 2mg 6.22\nosm-3 mean 4mg -1.78\nosm-3 max 2mg 3.49\nosm-3 max 4mg 1.74\nFig1 WT mean 4mg 21.12\nFig1 cca-1 mean 4mg 36.84"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 16,
+  "timed_out": false
+ }
+}

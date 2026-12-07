@@ -1,0 +1,169 @@
+{
+ "pmcid": "PMC2695675",
+ "fed_pmcid": "PMC2695675",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 40252,
+ "seconds": 64.6,
+ "prompt_tokens": 126492,
+ "output_tokens": 6730,
+ "cost_usd": 0.18435520000000002,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 8,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "2500 mg/kg food (estimated 417 mg/kg body weight/day)",
+   "sex": "Male",
+   "condition": "Pooled across three test sites (TJL, UM, UT); diet begun at age 9 months",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12.09",
+   "average_lifespan_evidence": "[RESULTS > Survival analysis] 'Median survival for control mice was 786 days, compared to 881 days (12% increase) for NDGA and 849 days (8% increase) for aspirin.' Computed as (881-786)/786*100 = 12.09%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[RESULTS > Survival analysis] 'For NDGA, 8.6% of control mice (i.e. 30 of 350) were alive at this time point, compared to 13.1% of treated mice (22 of 168); this difference, at p = 0.12, does not meet our significance criterion.'",
+   "uncertainty": "Paper reports proportion of mice alive at the age of 90% population mortality (a surrogate for maximal lifespan: 13.1% NDGA vs 8.6% control, p=0.12), not a percent change in a maximum lifespan value in days, so maximum_lifespan_change_percent is left as not reported rather than computed from this proxy."
+  },
+  {
+   "compound": "Nordihydroguaiaretic acid (NDGA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "2500 mg/kg food (estimated 417 mg/kg body weight/day)",
+   "sex": "Female",
+   "condition": "Pooled across three test sites (TJL, UM, UT); diet begun at age 9 months",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'None of the four test agents had a significant effect on survival of female mice (see Supplementary Figure 1)' but gives no numeric median/mean/maximum values for females; data shown only in a supplementary figure not available as text/table."
+  },
+  {
+   "compound": "Aspirin (acetylsalicylic acid, ASA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "21 mg/kg food (estimated 3.3 mg/kg body weight/day)",
+   "sex": "Male",
+   "condition": "Pooled across three test sites (TJL, UM, UT); diet begun at age 4 months",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "8.02",
+   "average_lifespan_evidence": "[RESULTS > Survival analysis] 'Median survival for control mice was 786 days, compared to 881 days (12% increase) for NDGA and 849 days (8% increase) for aspirin.' Computed as (849-786)/786*100 = 8.02%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[RESULTS > Survival analysis] 'A parallel calculation for aspirin treatment found 8.9% of control males and 13.1% of aspirin-treated males alive at the 90% mortality point, again not significant at p = 0.16.'",
+   "uncertainty": "Paper reports proportion of mice alive at the age of 90% population mortality (a surrogate for maximal lifespan: 13.1% aspirin vs 8.9% control, p=0.16), not a percent change in a maximum lifespan value in days, so maximum_lifespan_change_percent is left as not reported rather than computed from this proxy."
+  },
+  {
+   "compound": "Aspirin (acetylsalicylic acid, ASA)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "21 mg/kg food (estimated 3.3 mg/kg body weight/day)",
+   "sex": "Female",
+   "condition": "Pooled across three test sites (TJL, UM, UT); diet begun at age 4 months",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'None of the four test agents had a significant effect on survival of female mice (see Supplementary Figure 1)' but gives no numeric median/mean/maximum values for females; data shown only in a supplementary figure not available as text/table."
+  },
+  {
+   "compound": "Nitroflurbiprofen (NFP)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "200 mg/kg food (estimated 33 mg/kg body weight/day)",
+   "sex": "Male",
+   "condition": "Pooled across three test sites (TJL, UM, UT); diet begun at age 4 months",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'neither NFP nor 4-OH-PBN altered survival of male mice' with log-rank test shown only in Figure 1; no numeric median/mean/maximum survival values given for NFP in text or tables."
+  },
+  {
+   "compound": "Nitroflurbiprofen (NFP)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "200 mg/kg food (estimated 33 mg/kg body weight/day)",
+   "sex": "Female",
+   "condition": "Pooled across three test sites (TJL, UM, UT); diet begun at age 4 months",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'None of the four test agents had a significant effect on survival of female mice' but gives no numeric values for NFP in females."
+  },
+  {
+   "compound": "4-hydroxy-alpha-phenyl-N-tert-butyl nitrone (4-OH-PBN)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "350 mg/kg food (estimated 53 mg/kg body weight/day)",
+   "sex": "Male",
+   "condition": "Pooled across three test sites (TJL, UM, UT); diet begun at age 4 months",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'neither NFP nor 4-OH-PBN altered survival of male mice' with log-rank test shown only in Figure 1; no numeric median/mean/maximum survival values given for 4-OH-PBN in text or tables."
+  },
+  {
+   "compound": "4-hydroxy-alpha-phenyl-N-tert-butyl nitrone (4-OH-PBN)",
+   "species": "Mus musculus",
+   "strain": "UM-HET3",
+   "dosage": "350 mg/kg food (estimated 53 mg/kg body weight/day)",
+   "sex": "Female",
+   "condition": "Pooled across three test sites (TJL, UM, UT); diet begun at age 4 months",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'None of the four test agents had a significant effect on survival of female mice' but gives no numeric values for 4-OH-PBN in females."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 13,
+   "search": 4,
+   "python": 1
+  },
+  "n_tool_calls": 19,
+  "items_opened": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "f05",
+   "s04",
+   "s09",
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "12.086513994910941 8.015267175572518"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 21,
+  "timed_out": false
+ }
+}

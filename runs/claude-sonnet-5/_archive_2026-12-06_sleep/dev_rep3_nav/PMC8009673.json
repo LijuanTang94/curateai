@@ -1,0 +1,111 @@
+{
+ "pmcid": "PMC8009673",
+ "fed_pmcid": "PMC8009673",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 80618,
+ "seconds": 1946.5,
+ "prompt_tokens": 249744,
+ "output_tokens": 11306,
+ "cost_usd": 0.2720354,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine, organoselenium compound; SM)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Wild-type (BY4741/BY4742 background; his3Δ1, leu2Δ0, ura3Δ0)",
+   "dosage": "0.00045% (final concentration in SC medium; ~1:20 stoichiometric ratio of selenomethionine:methionine)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay, SC medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "61.5",
+   "maximum_lifespan_evidence": "[Results] 'aging wild-type yeast in selenomethionine-containing medium resulted in a 62% extension of maximum CLS (21 days vs 13 days; p=0.0164) as compared with yeast aged in control medium'; computed (21-13)/13*100=61.5, consistent with paper's stated 62%.",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine, organoselenium compound; SM)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 (wild-type)",
+   "dosage": "0.00061% (final concentration on SDC plates; 1:20 selenomethionine:methionine)",
+   "sex": "Unknown",
+   "condition": "Replicative lifespan assay (micromanipulation), SDC plates, 30°C day/12°C night",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "30",
+   "average_lifespan_evidence": "[Results] 'selenium supplementation also produced a dramatic extension of RLS, with median survival extended by nine generations (30%; p=0.00008) as compared with controls' - value reported for median, none for mean.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine, organoselenium compound; SM)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "atg32Δ (mitophagy-deficient; BY4741/BY4742 background)",
+   "dosage": "0.00045% (final concentration in SC medium; ~1:20 stoichiometric ratio of selenomethionine:methionine)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay, SC medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] 'Atg32-deficient cells aged in selenomethionine-containing medium failed to demonstrate the extended longevity associated with this intervention (Figure 9C), instead producing a lifespan curve nearly identical to that of control cells.' No numeric lifespan values given.",
+   "uncertainty": "Paper only describes this result qualitatively ('nearly identical to control'); no numeric lifespan values are reported."
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine, organoselenium compound; SM)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "alt1Δ (Alt1 transaminase-deficient; BY4741/BY4742 background)",
+   "dosage": "0.00045% (final concentration in SC medium; ~1:20 stoichiometric ratio of selenomethionine:methionine)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan assay, SC medium, 30°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "18.2",
+   "maximum_lifespan_evidence": "[Results] 'Alt1-deficient cells aged in selenomethionine-containing media demonstrated only a modest extension of CLS as compared with control cells (13 days vs 11 days; p=0.014)'; computed (13-11)/11*100=18.2.",
+   "uncertainty": "The identity of the 'control cells' in the 13 vs 11 days comparison (e.g., alt1Δ without selenomethionine, or wild-type) is not explicitly specified in the text."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 10,
+   "search": 9,
+   "python": 1
+  },
+  "n_tool_calls": 21,
+  "items_opened": [
+   "f09",
+   "s06",
+   "s15",
+   "s16",
+   "s18",
+   "s22",
+   "s23",
+   "s24",
+   "s25",
+   "x02"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "61.53846153846154\n30.0\n18.181818181818183"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 24,
+  "timed_out": false
+ }
+}

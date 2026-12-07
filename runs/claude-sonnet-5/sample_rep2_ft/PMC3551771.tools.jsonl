@@ -1,0 +1,2 @@
+{"i": 1, "t": 7.11, "ms": 21, "tool": "python", "args": {"code": "\n# just verify percent values stated directly in text, no calc needed\nprint(\"13,23,13 are stated directly as percent increase in mean lifespan\")\n"}, "result_chars": 65, "limited": false, "result": "13,23,13 are stated directly as percent increase in mean lifespan"}
+{"i": 1, "t": 20.03, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 6}, "result_chars": 9, "limited": false, "result_head": "submitted"}

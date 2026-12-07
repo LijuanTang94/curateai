@@ -1,0 +1,63 @@
+{
+ "pmcid": "PMC9095792",
+ "fed_pmcid": "PMC9095792",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 45125,
+ "seconds": 28.8,
+ "prompt_tokens": 102144,
+ "output_tokens": 2529,
+ "cost_usd": 0.12467380000000002,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 1,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Chloroquine (CQ)",
+   "species": "Rattus norvegicus",
+   "strain": "Sprague Dawley (SD)",
+   "dosage": "0.1 mg/kg (twice per week, orally in drinking water)",
+   "sex": "Male",
+   "condition": "Treatment started at 24 months of age, continued for 5 months (survival curve) / until death (lifespan experiment); standard pathogen-free housing at 23-24°C",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "6",
+   "average_lifespan_evidence": "[Dear Editor, main text] \"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\"",
+   "maximum_lifespan_change_percent": "13",
+   "maximum_lifespan_evidence": "[Dear Editor, main text] \"Low-dose CQ administration extended the lifespan of rats by approximately 6% in terms of median longevity and by about 13% in terms of maximum longevity (Fig. 1F).\"",
+   "uncertainty": "Paper gives only approximate rounded percent changes (\"approximately 6%\", \"about 13%\") without the underlying raw median/maximum lifespan values for treated vs control, so exact numbers cannot be independently verified; mean lifespan change is not reported anywhere in text or figures."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 3
+  },
+  "n_tool_calls": 12,
+  "items_opened": [
+   "f01",
+   "f02",
+   "s04",
+   "s05",
+   "s06",
+   "s07",
+   "x01"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 15,
+  "timed_out": false
+ }
+}

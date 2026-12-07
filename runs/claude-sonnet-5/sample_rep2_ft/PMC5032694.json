@@ -1,0 +1,181 @@
+{
+ "pmcid": "PMC5032694",
+ "fed_pmcid": "PMC5032694",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 60015,
+ "seconds": 99.1,
+ "prompt_tokens": 129809,
+ "output_tokens": 11693,
+ "cost_usd": 0.28719599999999995,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 10,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "18",
+   "average_lifespan_evidence": "[Results] \"with 50 μM increasing median lifespan by 18% from 16 days to 19 days\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "32",
+   "average_lifespan_evidence": "[Results] \"100 μM increasing lifespan by 32% from 16 days to 21 days (p < 0.05)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type Bristol)",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "56",
+   "average_lifespan_evidence": "[Results] \"500 μM increasing median lifespan by 56% from 16 days to 25 days (p < 0.01)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434) IV, non-functional SIR-2.1 mutant]",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[Results/Fig 3C] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\"; computed as (15-16)/16*100",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Overall comparison across all doses was not statistically significant (p = 0.70), so this numeric difference likely does not represent a real drug effect."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434) IV, non-functional SIR-2.1 mutant]",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[Results/Fig 3C] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\"; computed as (15-16)/16*100",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Overall comparison across all doses was not statistically significant (p = 0.70), so this numeric difference likely does not represent a real drug effect."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "VC199 [sir-2.1(ok434) IV, non-functional SIR-2.1 mutant]",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[Results/Fig 3C] \"VC199 median lifespan: 16 days, 0 μM SA; 15 days, 50 μM SA; 15 days, 100 μM SA; 15 days, 500 μM SA; p = 0.70\"; computed as (15-16)/16*100",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Overall comparison across all doses was not statistically significant (p = 0.70), so this numeric difference likely does not represent a real drug effect."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "RB981 [F19F10.5/ets-7(ok888) V, ets-7 knockout]",
+   "dosage": "50 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Fig. 6C is described as a 'concentration dependency' survival curve implying this dose was tested, but no numeric lifespan value for this specific dose is given in the text."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "RB981 [F19F10.5/ets-7(ok888) V, ets-7 knockout]",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Fig. 6C is described as a 'concentration dependency' survival curve implying this dose was tested, but no numeric lifespan value for this specific dose is given in the text."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "RB981 [F19F10.5/ets-7(ok888) V, ets-7 knockout]",
+   "dosage": "500 μM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, FUDR, treatment started Day 1 of adulthood, continuous until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "-6.25",
+   "average_lifespan_evidence": "[Results] \"RB981 median lifespan: 16 days, 0 μM SA; 15 days, 500 μM SA, p > 0.05\"; computed as (15-16)/16*100",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Comparison was not statistically significant (p > 0.05)."
+  },
+  {
+   "compound": "Salicylamine (SA)",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 bacteria, 20°C, treatment started Day 1 of adulthood, transferred every 2 days until death)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Supplemental Figure S2 caption states 'SA increased maximum and median lifespan in daf-16 knockout worms' (p<0.01) but does not give the specific dose or numeric lifespan values in the available text."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "VC199 50uM: -6.25\nVC199 100uM: -6.25\nVC199 500uM: -6.25\nRB981 500uM: -6.25"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

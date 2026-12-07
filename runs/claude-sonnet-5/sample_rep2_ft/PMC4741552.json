@@ -1,0 +1,79 @@
+{
+ "pmcid": "PMC4741552",
+ "fed_pmcid": "PMC4741552",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 29412,
+ "seconds": 26.6,
+ "prompt_tokens": 31713,
+ "output_tokens": 2442,
+ "cost_usd": 0.09489479999999999,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 3,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Epigallocatechin gallate (EGCG; green tea extract, >90% EGCG, Teavigo)",
+   "species": "Drosophila melanogaster",
+   "strain": "W1118",
+   "dosage": "10 mg/ml",
+   "sex": "Male",
+   "condition": "standard (25°C, 60% relative humidity, 12-h day/night cycle; medium changed every 2-3 days; n=120 per group; one representative experiment of two shown)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Figure 1a] 'The application of 10 mg/ml EGCG increased the mean lifespan (+ 3.3 days) and the 50% survival (+ 4.3 days) compared to control flies (Figure 1a).' Only the absolute increase in days is given; baseline (control) mean lifespan value in days is not stated, so percent change cannot be computed.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Mean lifespan increase is reported only as +3.3 days with no stated control baseline value, so percent change cannot be calculated from the text."
+  },
+  {
+   "compound": "Epigallocatechin gallate (EGCG; green tea extract, >90% EGCG, Teavigo)",
+   "species": "Drosophila melanogaster",
+   "strain": "W1118",
+   "dosage": "10 mg/ml",
+   "sex": "Male",
+   "condition": "standard (25°C, 60% relative humidity, 12-h day/night cycle; medium changed every 2-3 days; n=120 per group; one representative experiment of two shown)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Epigallocatechin gallate (EGCG; green tea extract, >90% EGCG, Teavigo)",
+   "species": "Drosophila melanogaster",
+   "strain": "W1118",
+   "dosage": "10 mg/ml",
+   "sex": "Female",
+   "condition": "data not shown (qualitative report only, no numeric values given)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Discussion] 'EGCG only extended the lifespan in male but not in female flies (data not shown).' No numeric values provided for female flies.",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Study states female lifespan was not extended by EGCG but provides no quantitative data (data not shown), so exact percent change cannot be determined from the paper."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {},
+  "n_tool_calls": 0,
+  "items_opened": [],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 2,
+  "timed_out": false
+ }
+}

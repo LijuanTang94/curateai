@@ -1,0 +1,51 @@
+{
+ "pmcid": "PMC6197652",
+ "fed_pmcid": "PMC6197652",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 50837,
+ "seconds": 20.9,
+ "prompt_tokens": 47555,
+ "output_tokens": 1631,
+ "cost_usd": 0.11859,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 1,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Fisetin",
+   "species": "Mus musculus",
+   "strain": "WT f1 C57BL/6:FVB mice",
+   "dosage": "500 ppm (500 mg/kg) in diet",
+   "sex": "Mixed",
+   "condition": "Diet containing fisetin begun at 85 weeks of age (>20 months), chronic ad libitum feeding, compared to control diet with no drug; n=8-9 mice per group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states fisetin 'resulted in an extension of median as well as maximal lifespan (Fig. 5A-B)' and describes the result qualitatively via Log rank (Mantel-Cox) test and Student's t-test, but no numeric percent values or underlying lifespan numbers (days/weeks) are given in the text; values could only be obtained from the figure, which we are not permitted to estimate from."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {},
+  "n_tool_calls": 0,
+  "items_opened": [],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 2,
+  "timed_out": false
+ }
+}

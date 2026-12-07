@@ -1,0 +1,2 @@
+{"i": 1, "t": 68.07, "ms": 27, "tool": "python", "args": {"code": "\nmax_cls = (21-13)/13*100\nmedian_rls = 9/30*100  # just checking consistency: paper says nine generations = 30%, so control median ~30 generations\nalt1_max = (13-11)/11*100\nprint(max_cls, median_rls, alt1_max)\n"}, "result_chars": 41, "limited": false, "result": "61.53846153846154 30.0 18.181818181818183"}
+{"i": 1, "t": 82.37, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 4}, "result_chars": 9, "limited": false, "result_head": "submitted"}

@@ -1,0 +1,2 @@
+{"i": 1, "t": 117.38, "ms": 30, "tool": "python", "args": {"code": "\ndmso=17; tane=21\nprint((tane-dmso)/dmso*100)\ndmso_rnai=15; tane_rnai=15\nprint((tane_rnai-dmso_rnai)/dmso_rnai*100)\n"}, "result_chars": 21, "limited": false, "result": "23.52941176470588\n0.0"}
+{"i": 1, "t": 144.75, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 10}, "result_chars": 9, "limited": false, "result_head": "submitted"}

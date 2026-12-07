@@ -1,0 +1,79 @@
+{
+ "pmcid": "PMC6008442",
+ "fed_pmcid": "PMC6008442",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 74395,
+ "seconds": 30.6,
+ "prompt_tokens": 69318,
+ "output_tokens": 2956,
+ "cost_usd": 0.18013959999999998,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 3,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody; IGF-1R mAb)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg (weekly i.p. injection)",
+   "sex": "Female",
+   "condition": "Longevity study: treatment begun at 18 mo (78 wks) of age and continued weekly until natural death, n=45 per group",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "9",
+   "average_lifespan_evidence": "[Results] 'late-life L2-Cmu treatment improved mean lifespan (P = 0.023) and increased median lifespan by 9% (P = 0.03) in females'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "[Results] 'no significant effect was observed on maximum lifespan (P = 0.971)'",
+   "uncertainty": "Mean lifespan was reported as significantly improved (P=0.023) but the paper gives no percent change value for mean lifespan, only for median (9%); maximum lifespan P-value given (0.971) but no percent change value provided either."
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody; IGF-1R mAb)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg (weekly i.p. injection)",
+   "sex": "Female",
+   "condition": "Interim 6-mo intervention trial: treatment begun at 18 mo of age, interim survival assessed to 24 mo of age (Con n=24, mAb n=36)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'early indications of potentially improved survival to 24 mo was observed in female mice treated with L2-Cmu (Supplementary Fig. 6c; P = 0.41)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Only a P-value (0.41) for interim survival to 24 mo is given; no mean, median, or maximum lifespan percent change values are reported for this interim cohort."
+  },
+  {
+   "compound": "L2-Cmu (murinized anti-IGF-1 receptor monoclonal antibody; IGF-1R mAb)",
+   "species": "Mus musculus",
+   "strain": "CB6F1",
+   "dosage": "20 mg/kg (weekly i.p. injection)",
+   "sex": "Male",
+   "condition": "Interim 6-mo intervention trial: treatment begun at 18 mo of age, interim survival assessed to 24 mo of age (Con n=36, mAb n=38)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] 'male interim survival with L2-Cmu was indistinguishable from Controls (Supplementary Fig. 6d; P = 0.77)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Only a P-value (0.77) for interim survival to 24 mo is given; no mean, median, or maximum lifespan percent change values are reported for this interim cohort."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {},
+  "n_tool_calls": 0,
+  "items_opened": [],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 2,
+  "timed_out": false
+ }
+}

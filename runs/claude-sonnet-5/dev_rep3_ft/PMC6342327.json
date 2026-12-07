@@ -1,0 +1,181 @@
+{
+ "pmcid": "PMC6342327",
+ "fed_pmcid": "PMC6342327",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep3",
+ "chars": 88892,
+ "seconds": 153.2,
+ "prompt_tokens": 158000,
+ "output_tokens": 14871,
+ "cost_usd": 0.4029818,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 10,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Tanespimycin (17-AAG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Treated from first day of adulthood onward on NGM plates seeded with E. coli OP50 expressing L4440 empty vector control (RNAi control), 20°C, vs 0.1% DMSO vehicle control",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "23.5",
+   "average_lifespan_evidence": "[Fig 3 caption] \"0.1% DMSO (n = 102, 14 censored, median lifespan = 17 days), 100 μM tanespimycin (n = 107, 9 censored, median lifespan 21 days)\"; [Discussion] \"We found that tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans\" — computed (21-17)/17*100=23.5%, consistent with paper's rounded 23%",
+   "maximum_lifespan_change_percent": "16",
+   "maximum_lifespan_evidence": "[Discussion] \"We found that tanespimycin treatment extended median (23%) and maximum (16%) lifespan in C. elegans, through its target HSP-90\"",
+   "uncertainty": "Maximum lifespan raw treated/control values are not given in the text or figure legend, only the summary percentage in the Discussion is available."
+  },
+  {
+   "compound": "Tanespimycin (17-AAG)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "100 μM",
+   "sex": "Hermaphrodite",
+   "condition": "Treated from first day of adulthood onward on plates seeded with bacteria expressing hsp-90(RNAi), 20°C, vs 0.1% DMSO + hsp-90(RNAi) control",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "0",
+   "average_lifespan_evidence": "[Fig 3 caption] \"0.1% DMSO + hsp-90(RNAi) (n = 69, 30 censored, median lifespan = 15 days), 100 μM tanespimycin + hsp-90(RNAi) (n = 92, 22 censored, median lifespan = 15 days)\" — computed (15-15)/15*100=0%",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states tanespimycin 'no longer increased lifespan' upon hsp-90 depletion, consistent with the 0% median change computed from the reported median values; maximum lifespan values are not given for this condition."
+  },
+  {
+   "compound": "Simvastatin + Ramipril (combination)",
+   "species": "Mus musculus",
+   "strain": "B6C3F1",
+   "dosage": "not reported",
+   "sex": "not reported",
+   "condition": "Long-lived mice, combination therapy of simvastatin and ramipril",
+   "mean_lifespan_change_percent": "9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pcbi.1006639.s002.docx] \"combination therapy of simvastatin and ramipril significantly increased lifespan by 9 % in long-lived B6C3F1 mice, but no effect was detected for simvastatin or ramipril alone\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not specify whether the 9% figure refers to mean, median, or another lifespan statistic; placed under mean by default."
+  },
+  {
+   "compound": "Simvastatin",
+   "species": "Mus musculus",
+   "strain": "B6C3F1",
+   "dosage": "not reported",
+   "sex": "not reported",
+   "condition": "Long-lived mice, simvastatin given alone (no ramipril)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pcbi.1006639.s002.docx] \"combination therapy of simvastatin and ramipril significantly increased lifespan by 9 % in long-lived B6C3F1 mice, but no effect was detected for simvastatin or ramipril alone\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper only states 'no effect' qualitatively, without a numeric value."
+  },
+  {
+   "compound": "Ramipril",
+   "species": "Mus musculus",
+   "strain": "B6C3F1",
+   "dosage": "not reported",
+   "sex": "not reported",
+   "condition": "Long-lived mice, ramipril given alone (no simvastatin)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pcbi.1006639.s002.docx] \"combination therapy of simvastatin and ramipril significantly increased lifespan by 9 % in long-lived B6C3F1 mice, but no effect was detected for simvastatin or ramipril alone\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper only states 'no effect' qualitatively, without a numeric value."
+  },
+  {
+   "compound": "Epigallocatechin gallate (EGCG)",
+   "species": "Rattus norvegicus",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "not reported",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pcbi.1006639.s002.docx] \"In rats, it extends lifespan by 13%, by reducing inflammation and oxidative stress in liver and kidney tissues through inhibition of NF-kB and activation of FOXO3A and SIRT1\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not specify whether the 13% figure refers to mean, median, or another lifespan statistic; placed under mean by default."
+  },
+  {
+   "compound": "Celecoxib",
+   "species": "Caenorhabditis elegans",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "Hermaphrodite",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "20",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pcbi.1006639.s002.docx] \"celecoxib increases the lifespan of C. elegans up to 20% by inhibiting the 3′-phosphoinositide-dependent kinase1 (PDK-1) in the insulin/IGF signalling pathway\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Phrase 'up to 20%' is ambiguous: could represent the best dose's mean/median lifespan extension or a range across doses; paper gives no specific dose or exact statistic type."
+  },
+  {
+   "compound": "Genistein",
+   "species": "Drosophila melanogaster",
+   "strain": "not reported",
+   "dosage": "1 μM to 10 μM",
+   "sex": "not reported",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pcbi.1006639.s002.docx] \"a study published in 2011 reported that genistein shortens the lifespan of D. melanogaster in doses ranging from 1uM to 10uM\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Direction of effect (shortened lifespan) is stated but no numeric percent change is given in the paper."
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Mus musculus",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "not reported",
+   "condition": "Mice fed a lifespan-shortening, high-calorie diet",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pcbi.1006639.s002.docx] \"In mice, resveratrol recovered the longevity of animals on a lifespan-shortening, high-calorie diet, but not of mice on a normal diet, although these mice showed some delayed signs of ageing\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Qualitative statement only ('recovered longevity'), no numeric percent change provided in the paper."
+  },
+  {
+   "compound": "Resveratrol",
+   "species": "Mus musculus",
+   "strain": "not reported",
+   "dosage": "not reported",
+   "sex": "not reported",
+   "condition": "Mice fed a normal diet",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Supplementary file pcbi.1006639.s002.docx] \"In mice, resveratrol recovered the longevity of animals on a lifespan-shortening, high-calorie diet, but not of mice on a normal diet, although these mice showed some delayed signs of ageing\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states no lifespan extension was observed on normal diet, but gives no numeric value."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "23.52941176470588\n0.0"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

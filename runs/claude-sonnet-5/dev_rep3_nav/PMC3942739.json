@@ -1,0 +1,182 @@
+{
+ "pmcid": "PMC3942739",
+ "fed_pmcid": "PMC3942739",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 25002,
+ "seconds": 71.4,
+ "prompt_tokens": 77062,
+ "output_tokens": 7872,
+ "cost_usd": 0.1663804,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 9,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Remaining lifespan assay; early-start intervention (CBE supplementation started before egg hatching) continued for ~2 days after L4 to young adult stage, then CBE withdrawn and remaining lifespan measured from young-adult day 0",
+   "mean_lifespan_change_percent": "11.1",
+   "median_lifespan_change_percent": "10.0",
+   "average_lifespan_evidence": "[Table 1] \"EI to young adult | 11.2 ± 0.2 | 11.0 | 116 | 11.1% | 0.001\" vs \"Young adult control | 10.1 ± 0.3 | 10.0 | 118\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change was computed by us from the rounded median-day values given in the table (11.0 vs 10.0), not stated directly as a percent in the paper."
+  },
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Remaining lifespan assay; late-start intervention (CBE supplementation started at L4 stage) continued for ~2 days after L4 to young adult stage, then CBE withdrawn and remaining lifespan measured from young-adult day 0",
+   "mean_lifespan_change_percent": "8.2",
+   "median_lifespan_change_percent": "10.0",
+   "average_lifespan_evidence": "[Table 1] \"LI to young adult | 10.9 ± 0.2 | 11.0 | 111 | 8.2% | 0.006\" vs \"Young adult control | 10.1 ± 0.3 | 10.0 | 118\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change computed by us from rounded median-day values (11.0 vs 10.0), not stated directly as a percent in the paper."
+  },
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Remaining lifespan assay; early-start intervention (CBE from before egg hatching) continued for ~6 days after L4 to middle-age adult stage, then CBE withdrawn and remaining lifespan measured from middle-age day 0",
+   "mean_lifespan_change_percent": "32.7",
+   "median_lifespan_change_percent": "28.57",
+   "average_lifespan_evidence": "[Table 1] \"EI to middle-age | 9.3 ± 0.3 | 9.0 | 117 | 32.7% | 0.001\" vs \"Middle-age control | 7.0 ± 0.2 | 7.0 | 115\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change computed by us from rounded median-day values (9.0 vs 7.0)."
+  },
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Remaining lifespan assay; late-start intervention (CBE from L4 stage) continued for ~6 days after L4 to middle-age adult stage, then CBE withdrawn and remaining lifespan measured from middle-age day 0",
+   "mean_lifespan_change_percent": "21.2",
+   "median_lifespan_change_percent": "28.57",
+   "average_lifespan_evidence": "[Table 1] \"LI to middle-age | 8.5 ± 0.7 | 9.0 | 103 | 21.2% | 0.001\" vs \"Middle-age control | 7.0 ± 0.2 | 7.0 | 115\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change computed by us from rounded median-day values (9.0 vs 7.0)."
+  },
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Remaining lifespan assay; early-start intervention (CBE from before egg hatching) continued for ~10 days after L4 to aged adult stage, then CBE withdrawn and remaining lifespan measured from aged-adult day 0",
+   "mean_lifespan_change_percent": "80.8",
+   "median_lifespan_change_percent": "100.0",
+   "average_lifespan_evidence": "[Table 1] \"EI to aged adult | 5.6 ± 0.2 | 6.0 | 87 | 80.8% | 0.001\" vs \"Aged adult control | 3.1 ± 0.2 | 3.0 | 89\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change computed by us from rounded median-day values (6.0 vs 3.0); large percent is sensitive to the rounding of the small control median."
+  },
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Remaining lifespan assay; late-start intervention (CBE from L4 stage) continued for ~10 days after L4 to aged adult stage, then CBE withdrawn and remaining lifespan measured from aged-adult day 0",
+   "mean_lifespan_change_percent": "69.7",
+   "median_lifespan_change_percent": "66.67",
+   "average_lifespan_evidence": "[Table 1] \"LI to aged adult | 5.2 ± 0.3 | 5.0 | 84 | 69.7% | 0.001\" vs \"Aged adult control | 3.1 ± 0.2 | 3.0 | 89\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change computed by us from rounded median-day values (5.0 vs 3.0); large percent is sensitive to the rounding of the small control median."
+  },
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Regular (full) lifespan assay starting at L4; early-start intervention (CBE from before egg hatching) continued for ~2 days after L4 (to young adult), then CBE withdrawn for remainder of life",
+   "mean_lifespan_change_percent": "12.8",
+   "median_lifespan_change_percent": "7.69",
+   "average_lifespan_evidence": "[Table 2] \"EI to young adult | 14.1 ± 1.2 | 14.0 | 141 | 0.001\" vs \"N2 control | 12.5 ± 1.0 | 13.0 | 179\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change computed by us from rounded median-day values (14.0 vs 13.0)."
+  },
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Regular (full) lifespan assay starting at L4; early-start intervention (CBE from before egg hatching) continued for ~6 days after L4 (to middle-age adult), then CBE withdrawn for remainder of life",
+   "mean_lifespan_change_percent": "14.4",
+   "median_lifespan_change_percent": "7.69",
+   "average_lifespan_evidence": "[Table 2] \"EI to middle-age adult | 14.3 ± 0.9 | 14.0 | 164 | 0.001\" vs \"N2 control | 12.5 ± 1.0 | 13.0 | 179\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change computed by us from rounded median-day values (14.0 vs 13.0)."
+  },
+  {
+   "compound": "Cranberry extract (CBE)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild type)",
+   "dosage": "2 mg/mL",
+   "sex": "Hermaphrodite",
+   "condition": "Regular (full) lifespan assay starting at L4; early-start intervention (CBE from before egg hatching) continued for ~10 days after L4 (to aged adult), then CBE withdrawn for remainder of life",
+   "mean_lifespan_change_percent": "20.0",
+   "median_lifespan_change_percent": "15.38",
+   "average_lifespan_evidence": "[Table 2] \"EI to aged adult | 15.0 ± 1.2 | 15.0 | 146 | 0.001\" vs \"N2 control | 12.5 ± 1.0 | 13.0 | 179\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Median percent change computed by us from rounded median-day values (15.0 vs 13.0)."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 11,
+   "search": 1,
+   "python": 1
+  },
+  "n_tool_calls": 14,
+  "items_opened": [
+   "s04",
+   "s05",
+   "s06",
+   "s07",
+   "s08",
+   "s12",
+   "s13",
+   "s16",
+   "t01",
+   "t02",
+   "t03"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "EI young mean 10.89\nLI young mean 7.92\nEI mid mean 32.86\nLI mid mean 21.43\nEI aged mean 80.65\nLI aged mean 67.74\nEI young median 10.0\nLI young median 10.0\nEI mid median 28.57\nLI mid median 28.57\nEI aged median 100.0\nLI aged median 66.67\nT2 EI young mean 12.8\nT2 EI mid mean 14.4\nT2 EI aged mean 20.0\nT2 EI young median 7.69\nT2 EI mid median 7.69\nT2 EI aged median 15.38"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 16,
+  "timed_out": false
+ }
+}

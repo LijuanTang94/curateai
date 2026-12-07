@@ -1,0 +1,2 @@
+{"i": 1, "t": 169.07, "ms": 36, "tool": "python", "args": {"code": "\n# Verify the split of the merged 6-hydroxyflavone 50-100 µM row in Table S1\ncontrol = 13.96\nmean_50 = 14.41\nmean_100 = 15.61\nprint((mean_50-control)/control*100)\nprint((mean_100-control)/control*100)\n"}, "result_chars": 37, "limited": false, "result": "3.2234957020057258\n11.819484240687668"}
+{"i": 1, "t": 232.01, "ms": 3, "tool": "submit_experiments", "args": {"n_rows": 29}, "result_chars": 9, "limited": false, "result_head": "submitted"}

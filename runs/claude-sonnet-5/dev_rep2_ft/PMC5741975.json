@@ -1,0 +1,49 @@
+{
+ "pmcid": "PMC5741975",
+ "fed_pmcid": "PMC5741975",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 79696,
+ "seconds": 600.0,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 15
+  },
+  "n_tool_calls": 15,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "131",
+   "183\n0mM 145\n0.5mM 121\n2.5mM 150\n5mM 156\n10mM 183\n20mM 156",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 2, in <module>\n    for i,r in enumerate(rows):\n                         ^^^^\nNameError: name 'rows' is not defined",
+   "total rows 183\n0mM becomes NA at row index 146\n0mM 145\n0.5mM 121\n2.5mM 150\n5mM 156\n10mM 183\n20mM 156",
+   "186\n0mM 147\n0.5mM 123\n2.5mM 152\n5mM 158\n10mM 186\n20mM 158",
+   "[stderr]\nTraceback (most recent call last):\n  File \"<string>\", line 4, in <module>\n    for lab in labels:\n               ^^^^^^\nNameError: name 'labels' is not defined",
+   "n, mean, median, max\n0mM 147 15.912 17.0 22.0\n0.5mM 123 16.309 17.0 22.0\n2.5mM 152 17.355 18.0 22.0\n5mM 158 17.778 18.0 22.0\n10mM 186 14.608 15.0 22.0\n20mM 158 13.804 14.0 21.0\n\npercent changes vs 0mM control\n0.5mM mean%= 2.5 median%= 0.0 max%= 0.0\n2.5mM mean%= 9.07 median%= 5.88 max%= 0.0\n5mM mean%= 11.73 median%= 5.88 max%= 0.0\n10mM mean%= -8.2 median%= -11.76 max%= 0.0\n20mM mean%= -13.25 median%= -17.65 max%= -4.55",
+   "75 47",
+   "heat_0 84\nheat_5 66\njug_0 90\njug_5 90\nuv_0 68\nuv_5 96",
+   "74 46",
+   "heat n0= 84 n5= 66\n  0mM: mean=6.619 median=6.0 max=11.0\n  5mM: mean=7.394 median=7.0 max=11.0\n  pct: mean%=11.71 median%=16.67 max%=0.00\njuglone n0= 90 n5= 90\n  0mM: mean=5.867 median=5.0 max=12.0\n  5mM: mean=7.889 median=8.0 max=13.0\n  pct: mean%=34.47 median%=60.00 max%=8.33\nUV n0= 68 n5= 96\n  0mM: mean=64.235 median=72.0 max=96.0\n  5mM: mean=79.250 median=84.0 max=108.0\n  pct: mean%=23.37 median%=16.67 max%=12.50",
+   "heat n0= 74 n5= 74\n  0mM: mean=5.892 median=6.0 max=8.0\n  5mM: mean=5.446 median=6.0 max=8.0\n  pct: mean%=-7.57 median%=0.00 max%=0.00\njuglone n0= 96 n5= 96\n  0mM: mean=6.292 median=6.0 max=9.0\n  5mM: mean=6.354 median=6.5 max=9.0\n  pct: mean%=0.99 median%=8.33 max%=0.00\nUV n0= 85 n5= 88\n  0mM: mean=67.906 median=72.0 max=120.0\n  5mM: mean=73.227 median=72.0 max=120.0\n  pct: mean%=7.84 median%=0.00 max%=0.00",
+   "{'mean': 15.912, 'median': 17.0, 'max': 22.0, 'n': 147}\n0.5 mM {'mean': 2.5, 'median': 0.0, 'max': 0.0, 'n': 123, 'mean_val': 16.309, 'median_val': 17.0, 'max_val': 22.0}\n2.5 mM {'mean': 9.07, 'median': 5.88, 'max': 0.0, 'n': 152, 'mean_val': 17.355, 'median_val': 18.0, 'max_val': 22.0}\n5 mM {'mean': 11.73, 'median': 5.88, 'max': 0.0, 'n': 158, 'mean_val': 17.778, 'median_val': 18.0, 'max_val': 22.0}\n10 mM {'mean': -8.2, 'median': -11.76, 'max': 0.0, 'n': 186, 'mean_val': 14.608, 'median_val': 15.0, 'max_val': 22.0}\n20 mM {'mean': -13.25, 'median': -17.65, 'max': -4.55, 'n': 158, 'mean_val': 13.804, 'median_val': 14.0, 'max_val': 21.0}",
+   "control: sum=2339 n=147 mean=15.911565 median=17.0000 max=22.0\n0.5mM sum=2006 n=123 mean=16.308943 median=17.0000 max=22.0 | pct mean=2.4974 median=0.0000 max=0.0000\n2.5mM sum=2638 n=152 mean=17.355263 median=18.0000 max=22.0 | pct mean=9.0733 median=5.8824 max=0.0000\n5mM sum=2809 n=158 mean=17.778481 median=18.0000 max=22.0 | pct mean=11.7331 median=5.8824 max=0.0000\n10mM sum=2717 n=186 mean=14.607527 median=15.0000 max=22.0 | pct mean=-8.1955 median=-11.7647 max=0.0000\n20mM sum=2181 n=158 mean=13.803797 median=14.0000 max=21.0 | pct mean=-13.2468 median=-17.6471 max=-4.5455",
+   "2.4949723479135257\n2.514142049025761"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

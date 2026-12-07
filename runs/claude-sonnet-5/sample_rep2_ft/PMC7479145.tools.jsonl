@@ -1,0 +1,2 @@
+{"i": 1, "t": 364.41, "ms": 26, "tool": "python", "args": {"code": "\n# quick sanity check on a couple of percent calcs\nprint((24-24)/24*100)\nprint((28-24)/24*100)\nprint((17-14)/14*100)\n"}, "result_chars": 41, "limited": false, "result": "0.0\n16.666666666666664\n21.428571428571427"}
+{"i": 1, "t": 439.87, "ms": 8, "tool": "submit_experiments", "args": {"n_rows": 31}, "result_chars": 9, "limited": false, "result_head": "submitted"}

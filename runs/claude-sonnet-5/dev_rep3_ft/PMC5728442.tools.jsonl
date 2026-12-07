@@ -1,0 +1,2 @@
+{"i": 1, "t": 84.41, "ms": 31, "tool": "python", "args": {"code": "\nlabeled = 22.9\nunlabeled = 22.4\npct = (labeled - unlabeled) / unlabeled * 100\nprint(round(pct, 2))\n"}, "result_chars": 4, "limited": false, "result": "2.23"}
+{"i": 1, "t": 112.0, "ms": 2, "tool": "submit_experiments", "args": {"n_rows": 11}, "result_chars": 9, "limited": false, "result_head": "submitted"}

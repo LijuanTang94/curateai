@@ -1,0 +1,103 @@
+{
+ "pmcid": "PMC3551771",
+ "fed_pmcid": "PMC3551771",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 29189,
+ "seconds": 31.7,
+ "prompt_tokens": 47005,
+ "output_tokens": 2662,
+ "cost_usd": 0.06907579999999999,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Protocatechuic aldehyde (PA)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "0.3 mM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PA extends the lifespan of Drosophila in vivo] / [Figure 5 caption]: 'The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "1 mM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "23",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PA extends the lifespan of Drosophila in vivo] / [Figure 5 caption]: 'The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "3 mM",
+   "sex": "Female",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "13",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PA extends the lifespan of Drosophila in vivo] / [Figure 5 caption]: 'The mean lifespan of female Drosophila kept on 0.3, 1 and 3 mM PA was increased by 13%, 23% and 13%, respectively (p<0.001; log-rank test).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Protocatechuic aldehyde (PA)",
+   "species": "Drosophila melanogaster",
+   "strain": "yw (y1w67c23)",
+   "dosage": "0.3, 1 and 3 mM",
+   "sex": "Male",
+   "condition": "standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results > PA extends the lifespan of Drosophila in vivo] / [Figure 5 caption]: 'no significant difference in lifespan was observed in male Drosophila (Figure 5B)' / 'The survival curves of males revealed no effects of PA.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states no significant effect in males but gives no numeric mean lifespan values or dose-specific breakdown for the three concentrations tested."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 6,
+   "search": 3
+  },
+  "n_tool_calls": 10,
+  "items_opened": [
+   "f05",
+   "s10",
+   "s11",
+   "s21",
+   "s25"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 12,
+  "timed_out": false
+ }
+}

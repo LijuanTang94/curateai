@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC4449467",
+ "fed_pmcid": "PMC4449467",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 25214,
+ "seconds": 36.5,
+ "prompt_tokens": 44193,
+ "output_tokens": 4209,
+ "cost_usd": 0.11539880000000001,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; age-synchronized 3-day-old worms treated throughout lifespan, 20°C, NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine",
+   "mean_lifespan_change_percent": "28.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 1 mM mean lifespan 14.2 days, p<0.001, % increase 28.1",
+   "maximum_lifespan_change_percent": "23.529",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 1 mM maximum lifespan 21 days (computed (21-17)/17*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; age-synchronized 3-day-old worms treated throughout lifespan, 20°C, NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine",
+   "mean_lifespan_change_percent": "27.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 2 mM mean lifespan 14.1 days, p<0.001, % increase 27.1",
+   "maximum_lifespan_change_percent": "17.647",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 2 mM maximum lifespan 20 days (computed (20-17)/17*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "1st experiment; age-synchronized 3-day-old worms treated throughout lifespan, 20°C, NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine",
+   "mean_lifespan_change_percent": "30.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM mean lifespan 11.1 days; NAC 5 mM mean lifespan 18.3 days, p<0.001, % increase 30.5; also stated in Results: 'The mean lifespan was extended up to 18.3 days with 5 mM NAC treatment... 30.5% (p<0.001, Table 1)'",
+   "maximum_lifespan_change_percent": "47.059",
+   "maximum_lifespan_evidence": "[Table 1] 1st Experiment: Control 0 mM maximum lifespan 17 days; NAC 5 mM maximum lifespan 25 days; Results text: 'maximum lifespan increased by 8 days' (25-17=8, computed (25-17)/17*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "1 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; age-synchronized 3-day-old worms treated throughout lifespan, 20°C, NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine",
+   "mean_lifespan_change_percent": "5.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 1 mM mean lifespan 14.9 days, p=0.215, % increase 5.2",
+   "maximum_lifespan_change_percent": "9.524",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 1 mM maximum lifespan 23 days (computed (23-21)/21*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "2 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; age-synchronized 3-day-old worms treated throughout lifespan, 20°C, NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine",
+   "mean_lifespan_change_percent": "6.1",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 2 mM mean lifespan 15.0 days, p=0.211, % increase 6.1",
+   "maximum_lifespan_change_percent": "9.524",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 2 mM maximum lifespan 23 days (computed (23-21)/21*100)",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "N-acetyl-L-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2",
+   "dosage": "5 mM",
+   "sex": "Hermaphrodite",
+   "condition": "2nd (independent repeat) experiment; age-synchronized 3-day-old worms treated throughout lifespan, 20°C, NGM plates with 12.5 mg/L 5-fluoro-2'-deoxyuridine",
+   "mean_lifespan_change_percent": "14.6",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM mean lifespan 14.2 days; NAC 5 mM mean lifespan 16.2 days, p=0.003, % increase 14.6; Results: 'An independent repeat experiment also showed a significant lifespan-extending effect following supplementation with 5 mM NAC (Table 1)'",
+   "maximum_lifespan_change_percent": "19.048",
+   "maximum_lifespan_evidence": "[Table 1] 2nd Experiment: Control 0 mM maximum lifespan 21 days; NAC 5 mM maximum lifespan 25 days (computed (25-21)/21*100)",
+   "uncertainty": "none"
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "1st exp max 1mM: 23.529\n1st exp max 2mM: 17.647\n1st exp max 5mM: 47.059\n2nd exp max 1mM: 9.524\n2nd exp max 2mM: 9.524\n2nd exp max 5mM: 19.048"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

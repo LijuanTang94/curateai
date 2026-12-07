@@ -1,0 +1,64 @@
+{
+ "pmcid": "PMC6197652",
+ "fed_pmcid": "PMC6197652",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 50837,
+ "seconds": 44.4,
+ "prompt_tokens": 98963,
+ "output_tokens": 3612,
+ "cost_usd": 0.12216379999999999,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 1,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Fisetin",
+   "species": "Mus musculus",
+   "strain": "f1 C57BL/6:FVB wild-type",
+   "dosage": "500 ppm (500 mg/kg)",
+   "sex": "Mixed",
+   "condition": "diet containing fisetin beginning at 85 weeks of age (late-life intervention), ad libitum, chronic",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states in Results and Discussion that fisetin 'extended median as well as maximal lifespan' (Fig. 5A-B) but gives no numeric percent values in the text or any table; only Kaplan-Meier/scatter plots are shown, and per instructions figure values cannot be estimated."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 8,
+   "search": 7
+  },
+  "n_tool_calls": 16,
+  "items_opened": [
+   "f05",
+   "s03",
+   "s23",
+   "s24",
+   "s25",
+   "s26",
+   "s27",
+   "x01"
+  ],
+  "python_used": false,
+  "python_outputs": [],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 18,
+  "timed_out": false
+ }
+}

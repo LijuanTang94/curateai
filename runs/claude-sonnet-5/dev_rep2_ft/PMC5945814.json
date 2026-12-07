@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC5945814",
+ "fed_pmcid": "PMC5945814",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 52376,
+ "seconds": 52.0,
+ "prompt_tokens": 80689,
+ "output_tokens": 5629,
+ "cost_usd": 0.1843106,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "wild type \"s\"",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium, 27°C, constant light)",
+   "mean_lifespan_change_percent": "10.2",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results/Figure 1 legend] \"Treatment of the P. anserina WT resulted in a mean lifespan increase of 10.2% (21 d vs. 19 d)...\" [Table 1] \"Wild type | +10.2% (21 d vs. 19 d)\"",
+   "maximum_lifespan_change_percent": "16.6",
+   "maximum_lifespan_evidence": "[Results] \"...and a maximal lifespan extension of 16.6% (28 d vs. 24 d) (Figures 1B,C and Supplementary Figure S2A).\"",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "ΔPaMth1 (PaMth1 deletion mutant)",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium, 27°C, constant light)",
+   "mean_lifespan_change_percent": "4.9",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] \"ΔPaMth1 | +4.9% (20 d vs. 19 d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Survival curve comparison not statistically significant (Breslow P=0.13878, Supplementary Table S1), so the small mean increase may not be a real treatment effect."
+  },
+  {
+   "compound": "Quercetin",
+   "species": "Podospora anserina",
+   "strain": "PaMth1_OEx (PaMth1 overexpression mutant)",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium, 27°C, constant light)",
+   "mean_lifespan_change_percent": "13.4",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"the relative mean lifespan is increased by 13.4% (23 d vs. 20 d) (Figure 5E, Table 1...)\" [Table 1] \"PaMth1_OEx | +13.4% (23 d vs. 20 d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Isorhamnetin",
+   "species": "Podospora anserina",
+   "strain": "wild type \"s\"",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium, 27°C, constant light)",
+   "mean_lifespan_change_percent": "17.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"Compared to the DMSO control, the mean lifespan is significantly increased by 17.5% (23 d vs. 20 d; Figure 7D and Supplementary Figure S5A).\" [Table 1] \"Wild type | +17.5% (23 d vs. 20 d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Isorhamnetin",
+   "species": "Podospora anserina",
+   "strain": "ΔPaMth1 (PaMth1 deletion mutant)",
+   "dosage": "300 μM",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium, 27°C, constant light)",
+   "mean_lifespan_change_percent": "13.5",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Results] \"Compared to the DMSO control, the mean lifespan is increased by 13.5% (24 d vs. 21 d) (Figure 7F, Table 1...)\" [Table 1] \"ΔPaMth1 | +13.5% (24 d vs. 21 d)\"",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Dimethylsulfoxide (DMSO)",
+   "species": "Podospora anserina",
+   "strain": "wild type \"s\"",
+   "dosage": "0.15%",
+   "sex": "Unknown",
+   "condition": "standard (M2 medium, 27°C, constant light); compared to untreated cultures",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states only qualitatively that 'DMSO does neither influence lifespan nor the growth rate' (Supplementary Figures S1A–C) without giving numeric percent values."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "10.526315789473683\n16.666666666666664\n5.263157894736842\n15.0\n15.0\n14.285714285714285"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

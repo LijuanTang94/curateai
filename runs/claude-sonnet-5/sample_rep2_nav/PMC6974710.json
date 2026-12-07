@@ -1,0 +1,167 @@
+{
+ "pmcid": "PMC6974710",
+ "fed_pmcid": "PMC6974710",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 36792,
+ "seconds": 86.2,
+ "prompt_tokens": 98019,
+ "output_tokens": 8983,
+ "cost_usd": 0.18846079999999998,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 8,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Berberine (BBR)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "wild-type (strain not specified)",
+   "dosage": "20 μg/ml",
+   "sex": "Unknown",
+   "condition": "SD medium, replicative lifespan assay via microfluidic chip",
+   "mean_lifespan_change_percent": "28",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[RESULT > Effects of berberine on yeast lifespan] 'It was found that BBR at 20μg/ml (≈ 59.46 μm) extends the lifespan of yeast by 28% (Figure 1a).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not specify whether the 28% figure refers to mean or median lifespan; reported here as mean based on Figure 1 caption noting mean lifespan is displayed."
+  },
+  {
+   "compound": "Berberine (BBR)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "wild-type (strain not specified)",
+   "dosage": "5 μg/ml",
+   "sex": "Unknown",
+   "condition": "SD medium, replicative lifespan assay via microfluidic chip",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Tested (n=80 cells per Figure 1 caption) but only shown graphically in supplementary Figure S1a; no numeric value given in text."
+  },
+  {
+   "compound": "Berberine (BBR)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "wild-type (strain not specified)",
+   "dosage": "80 μg/ml",
+   "sex": "Unknown",
+   "condition": "SD medium, replicative lifespan assay via microfluidic chip",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Tested (n=80 cells per Figure 1 caption) but only shown graphically in supplementary Figure S1a; no numeric value given in text."
+  },
+  {
+   "compound": "Berberine (BBR)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "50 mg/kg",
+   "sex": "Male",
+   "condition": "18-month-old naturally aged mice, oral gavage once daily for 4 consecutive months; residual lifespan measured from start of treatment",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "80.1",
+   "average_lifespan_evidence": "[RESULT > Berberine prolongs the lifespan of naturally aged mice] 'Administration of BBR extended the median residual lifespan from 85.5 days to 154 days (68.5 days, ~80% extension) as shown in Figure 5c.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Berberine (BBR)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "50 mg/kg",
+   "sex": "Male",
+   "condition": "18-month-old naturally aged mice, oral gavage once daily for 4 consecutive months; entire lifespan (measured from birth) shown in Figure 5d",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "16.49",
+   "average_lifespan_evidence": "[RESULT > Berberine prolongs the lifespan of naturally aged mice] 'The entire lifespan was extended by ~ 16.49% as shown in Figure 5d.'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper does not explicitly state whether this 16.49% entire-lifespan extension is a median or mean value; this is a distinct metric from the 'median residual lifespan' reported for the same experiment in Figure 5c."
+  },
+  {
+   "compound": "Berberine (BBR)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "50 mg/kg",
+   "sex": "Male",
+   "condition": "22-month-old naturally aged mice, treated for 1 month; residual lifespan measured from start of treatment",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "12.5",
+   "average_lifespan_evidence": "[RESULT > Berberine prolongs the lifespan of naturally aged mice] 'BBR extended the median residual lifespan by ~ 12.5% (Figure 5f).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Doxorubicin",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "10 mg/kg",
+   "sex": "Male",
+   "condition": "8-week-old mice, intraperitoneal injection twice weekly, accelerated aging model (no BBR treatment)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'Treatment with Dox reduced ... lifespan in 8-week-old mice (Figure 4c-e)' with survival curve p-value <.001, but no numeric percent change in lifespan is given. Methods section states dose as '10 mg/ml' while Results/Figure 4 state '10 mg/kg'; used the mg/kg value as it matches the figure legend and results text."
+  },
+  {
+   "compound": "Berberine (BBR)",
+   "species": "Mus musculus",
+   "strain": "C57BL/6J",
+   "dosage": "100 mg/kg",
+   "sex": "Male",
+   "condition": "8-week-old mice, doxorubicin-induced accelerated aging model (doxorubicin 10 mg/kg i.p. twice weekly), BBR administered first per Figure 4f timeline",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "52",
+   "average_lifespan_evidence": "[RESULT > Berberine counteracts doxorubicin‐induced chemotoxicity in vitro and in vivo] 'Strikingly, the median lifespan of the treatment group was extended by ~52% (Figure 4g)'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Route of BBR administration for this specific combination experiment not explicitly restated (assumed oral as in other BBR experiments, per Methods)."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 10,
+   "search": 6,
+   "python": 1
+  },
+  "n_tool_calls": 18,
+  "items_opened": [
+   "f01",
+   "f04",
+   "f05",
+   "s06",
+   "s07",
+   "s08",
+   "s14",
+   "s18",
+   "s23",
+   "s24"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "80.11695906432749"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 20,
+  "timed_out": false
+ }
+}

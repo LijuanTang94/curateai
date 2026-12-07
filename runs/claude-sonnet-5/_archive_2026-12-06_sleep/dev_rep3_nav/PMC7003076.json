@@ -1,0 +1,44 @@
+{
+ "pmcid": "PMC7003076",
+ "fed_pmcid": "PMC7003076",
+ "model": "claude-sonnet-5",
+ "model_ids": [],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep3",
+ "chars": 65567,
+ "seconds": 7745.6,
+ "prompt_tokens": 0,
+ "output_tokens": null,
+ "cost_usd": null,
+ "is_error": null,
+ "error": null,
+ "submitted": false,
+ "verification": null,
+ "experiments": [],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 5,
+   "search": 7,
+   "python": 1
+  },
+  "n_tool_calls": 14,
+  "items_opened": [
+   "f04",
+   "s10",
+   "s24",
+   "s25",
+   "t01"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "50.5 32.5 22.3 27.2"
+  ],
+  "submit_attempts": 0,
+  "hit_step_limit": false,
+  "num_turns": null,
+  "timed_out": true
+ }
+}

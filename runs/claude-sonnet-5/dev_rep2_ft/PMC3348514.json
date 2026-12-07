@@ -1,0 +1,125 @@
+{
+ "pmcid": "PMC3348514",
+ "fed_pmcid": "PMC3348514",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 43560,
+ "seconds": 91.0,
+ "prompt_tokens": 78068,
+ "output_tokens": 8971,
+ "cost_usd": 0.217404,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 6,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild type (WT)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 food, 20°C, adulthood rapamycin treatment continued throughout life)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states rapamycin 'increased lifespan in a skn-1-dependent manner' (Figure 6A, Table S5) but gives no numeric percent values in the main text; exact values are only in Table S5, which is not available in the provided text."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "skn-1(zu67)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 food, 20°C, adulthood rapamycin treatment continued throughout life)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states rapamycin increases lifespan 'dependent upon skn-1', implying no/reduced lifespan extension in skn-1 mutant, but gives no numeric values (Figure 6A, Table S5 not available)."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mgDf47)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 food, 20°C, adulthood rapamycin treatment continued throughout life)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'rapamycin robustly increased lifespan' in daf-16(mgDf47) mutants (Figure 6A, Table S5) but no numeric values given in main text."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "daf-16(mu86)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "standard (OP50 food, 20°C, adulthood rapamycin treatment continued throughout life)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Text states 'rapamycin robustly increased lifespan' in two daf-16 mutants including mu86 (Figure 6A, Table S5) but no numeric values given in main text."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild type (WT)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "without FUdR (otherwise standard OP50, 20°C)",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states 'Similar results were obtained with or without FUdR...(Table S5)' for rapamycin lifespan experiments, but gives no numeric values in main text."
+  },
+  {
+   "compound": "Rapamycin",
+   "species": "Caenorhabditis elegans",
+   "strain": "Wild type (WT)",
+   "dosage": "100 µM",
+   "sex": "Hermaphrodite",
+   "condition": "grown on HT115 feeding RNAi bacterial strain (rich food) instead of OP50",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper states lifespan extensions from rapamycin 'seemed to be more robust on HT115 than OP50 (Table S5)' but gives no numeric values in main text."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "checking for any numeric percent lifespan values in text - none found, proceeding with qualitative entries"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 3,
+  "timed_out": false
+ }
+}

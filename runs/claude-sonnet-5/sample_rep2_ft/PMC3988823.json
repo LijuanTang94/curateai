@@ -1,0 +1,69 @@
+{
+ "pmcid": "PMC3988823",
+ "fed_pmcid": "PMC3988823",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "ft",
+ "split_suffix": "_rep2",
+ "chars": 129479,
+ "seconds": 164.4,
+ "prompt_tokens": 320803,
+ "output_tokens": 19714,
+ "cost_usd": 0.6007044,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 2,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "D-Glucosamine (GlcN)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "10 mM",
+   "sex": "Hermaphrodite",
+   "condition": "standard NGM plates, OP50, 20°C, second dose-response cohort (n=3 pooled, doses 100 μM/1 mM/10 mM tested together)",
+   "mean_lifespan_change_percent": "11.86",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'N2 H2O 21.50±0.6' vs 'N2 10 mM GlcN 24.05±0.2', P<0.0001",
+   "maximum_lifespan_change_percent": "8.0",
+   "maximum_lifespan_evidence": "[Table 1] row 'N2 H2O' maximum life span (75th percentile) column = 25.00 (±0.0); row 'N2 10 mM GlcN' maximum life span column = 27.00 (±0.0). Computed as (27.00-25.00)/25.00*100 = 8.0",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "D-Glucosamine (GlcN) + N-acetyl-cysteine (NAC)",
+   "species": "Caenorhabditis elegans",
+   "strain": "N2 (wild-type)",
+   "dosage": "100 μM GlcN + NAC (NAC dose not reported)",
+   "sex": "Hermaphrodite",
+   "condition": "co-treatment of GlcN with antioxidant NAC",
+   "mean_lifespan_change_percent": "-1.54",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "[Table 1] 'N2 H2O ... 21.38' vs 'N2 GlcN/NAC ... 21.05', NS; Fig 2d P=0.64",
+   "maximum_lifespan_change_percent": "0.0",
+   "maximum_lifespan_evidence": "[Table 1] row 'N2 H2O' maximum life span (75th percentile) column = 24.33 (±1.2); row 'N2 GlcN/NAC' maximum life span column = 24.33 (±1.2). Computed as (24.33-24.33)/24.33*100 = 0.0",
+   "uncertainty": "GlcN effect was abolished by NAC per text."
+  }
+ ],
+ "agent": {
+  "condition": "ft",
+  "tool_calls": {
+   "python": 1
+  },
+  "n_tool_calls": 1,
+  "items_opened": [],
+  "python_used": true,
+  "python_outputs": [
+   "rep1_100uM mean% 8.22 max% 8.0\nrep2_100uM mean% 9.63 max% 8.0\nrep3_100uM mean% 7.53 max% 8.0\nblinded_100uM mean% 8.29 max% 8.33\nHIT_100uM mean% 9.68 max% 14.29\nsetA_10uM mean% 2.26 max% 0.0\nsetA_100uM mean% 8.43 max% 8.0\nsetA_1mM mean% 7.46 max% 5.32\nsetB_100uM mean% 9.44 max% 8.0\nsetB_1mM mean% 10.79 max% 9.32\nsetB_10mM mean% 11.86 max% 8.0\naak2_100uM mean% -0.17 max% 0.0\nsir21_100uM mean% 3.28 max% 1.46\npmk1_100uM mean% 1.47 max% 0.0\ndaf16_100uM mean% 4.05 max% 0.0\nskn1_100uM mean% -4.04 max% -3.41\nF21D5.1_100uM mean% 15.45 max% 16.67\naat1_100uM mean% -0.87 max% 0.0\nDMSO_ctrl_vs_GlcN mean% 6.98 max% 5.62\nDMSO_ctrl_vs_BHA mean% -0.47 max% -2.83\nDMSO_ctrl_vs_GlcNBHA mean% -1.85 max% -2.83\nH2O_ctrl_vs_GlcN_NAC series mean% 4.86 max% 4.11\nH2O_ctrl_vs_NAC mean% 1.64 max% 1.4\nH2O_ctrl_vs_GlcNNAC mean% -1.54 max% 0.0"
+  ],
+  "submit_attempts": 2,
+  "hit_step_limit": false,
+  "num_turns": 4,
+  "timed_out": false
+ }
+}

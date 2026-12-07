@@ -1,0 +1,110 @@
+{
+ "pmcid": "PMC8009673",
+ "fed_pmcid": "PMC8009673",
+ "model": "claude-sonnet-5",
+ "model_ids": [
+  "claude-sonnet-5"
+ ],
+ "prompt_version": "v3+tools",
+ "condition": "nav",
+ "split_suffix": "_rep2",
+ "chars": 80618,
+ "seconds": 96.8,
+ "prompt_tokens": 146718,
+ "output_tokens": 9543,
+ "cost_usd": 0.2253236,
+ "is_error": false,
+ "error": null,
+ "submitted": true,
+ "verification": {
+  "rows_checked": 4,
+  "rows_still_failing": 0
+ },
+ "experiments": [
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine, SM)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "Wild-type (BY4741/BY4742 background, haploid, his3Δ1 leu2Δ0 ura3Δ0)",
+   "dosage": "0.00045% (final concentration in SC medium; ~1:20 selenomethionine:methionine stoichiometric ratio)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan (CLS) assay, standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "62",
+   "maximum_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast...] 'aging wild-type yeast in selenomethionine-containing medium resulted in a 62% extension of maximum CLS (21 days vs 13 days; p=0.0164) as compared with yeast aged in control medium (Figure 9A).'",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine, SM)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "BY4742 wild-type (MATα his3Δ1 leu2Δ0 ura3Δ0)",
+   "dosage": "0.00061% (final concentration in SDC agar medium; 1:20 selenomethionine:methionine)",
+   "sex": "Unknown",
+   "condition": "Replicative lifespan (RLS) assay by micromanipulation, standard",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "30",
+   "average_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast...] 'selenium supplementation also produced a dramatic extension of RLS, with median survival extended by nine generations (30%; p=0.00008) as compared with controls (Figure 9B).'",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "none"
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine, SM)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "atg32Δ (mitophagy-deficient, BY background YKO collection, KanMX-marked deletion)",
+   "dosage": "0.00045% (assumed same CLS medium formulation as wild-type CLS experiment; concentration not explicitly restated for this panel)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan (CLS) assay, mitophagy-deficient strain",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "not reported",
+   "maximum_lifespan_evidence": "none",
+   "uncertainty": "Paper only describes this result qualitatively ('Atg32-deficient cells aged in selenomethionine-containing medium failed to demonstrate the extended longevity associated with this intervention, instead producing a lifespan curve nearly identical to that of control cells', Figure 9C); no numeric lifespan values given. Selenomethionine concentration assumed identical to the wild-type CLS experiment (0.00045%) but not explicitly restated in the text for this panel."
+  },
+  {
+   "compound": "Selenomethionine (Seleno-L-methionine, SM)",
+   "species": "Saccharomyces cerevisiae",
+   "strain": "alt1Δ (Alt1 transaminase-deficient, BY background YKO collection, KanMX-marked deletion)",
+   "dosage": "0.00045% (assumed same CLS medium formulation as wild-type CLS experiment; concentration not explicitly restated for this panel)",
+   "sex": "Unknown",
+   "condition": "Chronological lifespan (CLS) assay, Alt1 transaminase-deficient strain",
+   "mean_lifespan_change_percent": "not reported",
+   "median_lifespan_change_percent": "not reported",
+   "average_lifespan_evidence": "none",
+   "maximum_lifespan_change_percent": "18.18",
+   "maximum_lifespan_evidence": "[Results > Selenium supplementation extends the lifespan of yeast...] 'transaminase activity was required for the full extension of CLS by selenium supplementation (Figure 9D), as Alt1-deficient cells aged in selenomethionine-containing media demonstrated only a modest extension of CLS as compared with control cells (13 days vs 11 days; p=0.014).' Computed as (13-11)/11*100.",
+   "uncertainty": "The 13 vs 11 days figure is not explicitly labeled 'maximum CLS' in the text (unlike the 21 vs 13 days wild-type value), though the Methods state that lifespan comparisons between strains used the '10% survival' metric, consistent with how the wild-type maximum CLS value was derived; classified here as maximum lifespan by analogy. Selenomethionine concentration assumed identical to the wild-type CLS experiment (0.00045%) but not explicitly restated in the text for this panel."
+  }
+ ],
+ "agent": {
+  "condition": "nav",
+  "tool_calls": {
+   "list_contents": 1,
+   "open_item": 9,
+   "search": 7,
+   "python": 1
+  },
+  "n_tool_calls": 18,
+  "items_opened": [
+   "f09",
+   "s04",
+   "s13",
+   "s15",
+   "s16",
+   "s18",
+   "s22",
+   "s23",
+   "s24"
+  ],
+  "python_used": true,
+  "python_outputs": [
+   "18.181818181818183"
+  ],
+  "submit_attempts": 1,
+  "hit_step_limit": false,
+  "num_turns": 20,
+  "timed_out": false
+ }
+}

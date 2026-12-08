@@ -34,6 +34,10 @@ report/speaker_script.html
 report/qa_prep.html
 report/talk/
 
+# 课堂 demo：生成的页面嵌了论文全文，现场运行的记录不参与分析
+demo/
+runs/claude-sonnet-5/sample_demo_nav/
+
 # personal labeling notes, keep annotators independent
 annotation/entry_suggestions_*.md
 

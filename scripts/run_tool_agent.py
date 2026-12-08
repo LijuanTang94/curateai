@@ -2,7 +2,8 @@
 
 Usage: python scripts/run_tool_agent.py <ft|nav> <split> [PMCID ...]
   split = dev | sample, optionally with a suffix: _wrongpaper, _masked, _probe (edited papers from
-          data/<name>_probe.csv), _rep2 / _rep3 (repeat runs of the frozen setup)
+          data/<name>_probe.csv), _rep2 / _rep3 (repeat runs of the frozen setup),
+          _demo (single live runs for the class demo; not analysed)
   optional PMCIDs restrict the run to those papers (for trying a few dev papers)
 Writes runs/claude-sonnet-5/<split>_<cond>/<PMCID>.json (same format as run_agent.py, plus an `agent` block),
 <PMCID>.stream.jsonl (raw claude output) and <PMCID>.tools.jsonl (one line per tool call).
@@ -49,7 +50,7 @@ def prompt(mode, pmcid, text):
 
 
 def base_split(split):
-    for suf in ("_wrongpaper", "_masked", "_probe", "_rep2", "_rep3"):
+    for suf in ("_wrongpaper", "_masked", "_probe", "_rep2", "_rep3", "_demo"):
         if split.endswith(suf):
             return split[: -len(suf)], suf
     return split, ""
@@ -102,6 +103,8 @@ def run_one(mode, gold_id, fed_id, suf, out_dir):
     if os.path.exists(out):
         return
     text_path = os.path.join(ROOT, "data", "inputs_probe", fed_id + ".md") if suf == "_probe" else None
+    if suf == "_demo" and os.environ.get("CURATEAI_DEMO_TEXT"):
+        text_path = os.environ["CURATEAI_DEMO_TEXT"]  # paper edited live in the class demo (demo_server.py)
     text = open(text_path).read() if text_path else R.paper_text(fed_id)
     masked = suf == "_masked"
     if masked:

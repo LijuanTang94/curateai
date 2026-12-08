@@ -40,7 +40,7 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 
 : Agreement with DrugAge, 150 test entries (primary scoring; paper-bootstrap 95% CI).
 
-**Controls behave as they should.** Given the wrong paper, agreement was 0% on every field. With every number masked, 1 of 4,390 rows gave a lifespan number. With the paper's gold number edited, the original never reappeared (0/9) and the edit did in 15/16 completed runs.
+**Controls behave as they should.** Given the wrong paper, FT0 scored 0% on every field. With every number masked, 1 of 4,390 FT0 rows gave a lifespan number. With the gold number edited, FT and NAV never gave the original (0/9) and followed it in 15/16 completed runs.
 
 **Passing the evidence check is not the same as being right.** About a third of first submissions were sent back, and most fixed rows passed by changing the quote, not the number (FT 83 of 121, NAV 120 of 157). Wrong numbers were close (median error 2–3 points), and half or more stated no uncertainty.
 

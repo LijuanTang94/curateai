@@ -848,6 +848,11 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 固定写法：Across three runs of FT and NAV, 3.1% of field outcomes differed at least once (95% CI 1.7–4.8%), 9.5% counting timeouts
 - 12-07 Lijuan 决定写进报告：Limitations 里 9zr 的那句 "Rerunning FT and NAV changed 1.8% ... 8.3% counting timeouts." 换成上面的固定写法，其余不动。PDF 重新编译，仍是 2 页。主结果（表 1 等）仍是冻结的第一次，不换成三次平均
 
+## 9zt. 报告写清对照跑在哪个条件上（2026-12-07）
+
+- 准备助教 code review 时核对：换错文章和遮数字只用 FT0 跑过（`run_test_batch.py` 的 `controls` 线，`sample_wrongpaper_v3_clean`、`sample_masked_v3_clean`），改数字探针只用 FT 和 NAV 跑过（`probes` 线，第 6 节原计划如此）。报告、讲稿、幻灯片原来都只写 "controls"，读者会以为三个条件都做了
+- 12-07 Lijuan 决定改报告：Controls 那段改为 "Given the wrong paper, FT0 scored 0% on every field. With every number masked, 1 of 4,390 FT0 rows gave a lifespan number. With the gold number edited, FT and NAV never gave the original (0/9) and followed it in 15/16 completed runs." 数字不变。PDF 重新编译，仍是 2 页。讲稿、幻灯片和 Q&A 页转给展示稿那边同步
+
 ## 9zq. 预处理的版本锁定（2026-12-05）
 
 - 起因：从公开仓库干净克隆、按 9zm 的 `requirements-lock.txt` 装环境、重新下载并预处理，135 篇输入有 42 篇和 `inputs_sha256.txt` 不符。9zm 的锁文件是按 `requirements.txt` 新装出来的，PDF 相关的间接依赖（docling-core、docling-parse、torch 等）都比 9 月跑实验时新

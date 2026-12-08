@@ -79,7 +79,8 @@ Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. `evaluate.py
 | Report result | Command | Output in the repository |
 |---|---|---|
 | Table 1: per-field agreement with 95% CIs | `evaluate.py` and `metrics.py` as above, per condition | `analysis/test_scores/eval_*.txt`, `metrics_sample_*.txt` |
-| Numeric vs categorical gap; FT vs FT0, NAV vs FT (paired bootstrap) | `python scripts/metrics.py compare <run A> <run B> data/sample150.csv` | `analysis/test_scores/compare_*.txt` |
+| Numeric vs categorical gap within each condition (paper bootstrap) | `python scripts/exploratory_gap.py --out analysis/exploratory/gap_analyses.md`, section 0 (reproduces the frozen numbers in PROJECT_LOG 9z) | `analysis/exploratory/gap_analyses.md` |
+| FT vs FT0, NAV vs FT (paired bootstrap) | `python scripts/metrics.py compare <run A> <run B> data/sample150.csv` | `analysis/test_scores/compare_*.txt` |
 | Timeouts and the 84 papers all three finished | from the `evaluate.py` output (PROJECT_LOG 9z); no separate script | `analysis/test_scores/timeout_impact.txt` |
 | Wrong-paper and masked-number controls | `evaluate.py` on `runs/claude-sonnet-5/sample_wrongpaper_v3_clean` and `sample_masked_v3_clean` | `analysis/test_scores/eval_*wrongpaper*.txt`, `eval_*masked*.txt` |
 | Edited-gold probe | `python scripts/metrics.py runs/claude-sonnet-5/sample_probe_<ft\|nav> data/sample150.csv --probe data/sample150_probe.csv` | printed; per-probe detail from the scoring session (PROJECT_LOG 9z) in `analysis/test_scores/probe_detail.txt` |
@@ -97,11 +98,11 @@ Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. `evaluate.py
 
 ```bash
 CURATEAI_MODEL=claude-sonnet-5 python scripts/run_agent.py dev     # FT0
-python scripts/run_tool_agent.py ft dev                            # FT
-python scripts/run_tool_agent.py nav dev                           # NAV
+CURATEAI_MODEL=claude-sonnet-5 python scripts/run_tool_agent.py ft dev    # FT
+CURATEAI_MODEL=claude-sonnet-5 python scripts/run_tool_agent.py nav dev   # NAV
 ```
 
-- Set `CURATEAI_MODEL=claude-sonnet-5` for `run_agent.py`; without it the script uses a local Ollama `qwen3:8b`. `run_tool_agent.py` always uses Claude Sonnet 5.
+- Set `CURATEAI_MODEL=claude-sonnet-5` for `run_agent.py`; without it the script uses a local Ollama `qwen3:8b`. `run_tool_agent.py` always runs Claude Sonnet 5 but also needs the variable: without it FT cuts the paper at 80,000 characters, which is what truncated the first dev FT runs (PROJECT_LOG 9za). `run_test_batch.py` sets it.
 - Our runs used Claude Code CLI 2.1.311. Run from a normal terminal: inside a Claude Code sandbox the CLI cannot read its login.
 - Existing outputs are skipped; delete `<PMCID>.json` to rerun one paper.
 - For the test set use `sample` instead of `dev`. Controls and probes are split suffixes: `sample_masked`, `sample_wrongpaper` (`run_agent.py`) and `sample_probe` (`run_tool_agent.py`, after `python scripts/make_probe.py data/sample150.csv`).

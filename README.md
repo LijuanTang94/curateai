@@ -56,7 +56,7 @@ python scripts/preprocess.py        # article XML and supplements -> data/inputs
 
 - `fetch_data.py` never redraws a split that is already in the repository. `python scripts/fetch_data.py --check-splits` redraws all three from the committed snapshots and compares them entry by entry, without writing anything.
 - Preprocessing PDF supplements depends on the PDF and OCR stack. With `requirements-lock.txt`, a clean clone on 2026-12-05 re-created 130 of the 135 inputs byte for byte; of the other 5, three differ only in whitespace, one because the file PMC serves has changed since September (PMC1566629), and one has the same words in a different order (PMC5766080). With `requirements.txt` alone, newer PDF libraries change 42 inputs. To check your inputs against the ones the runs used: `cd data/inputs && shasum -a 256 -c ../inputs_sha256.txt`. Rescoring does not need the inputs.
-- On a Mac, from a fresh clone: installing takes about 30 seconds with a warm pip cache, downloading about 1 minute, preprocessing the 135 papers about 12 minutes.
+- On a Mac, from a fresh clone: installing takes about 30 seconds with a warm pip cache, downloading about 1 minute, preprocessing the 135 papers 12 to 40 minutes (about 12 in one clean run, 39 in another on 2026-12-08), mostly OCR of PDF supplements.
 
 ## Reproduce the results
 
@@ -86,7 +86,7 @@ Use `dev` instead of `sample` and `data/dev30.csv` for the dev set. `evaluate.py
 | Edited-gold probe | `python scripts/metrics.py runs/claude-sonnet-5/sample_probe_<ft\|nav> data/sample150.csv --probe data/sample150_probe.csv` | printed; per-probe detail from the scoring session (PROJECT_LOG 9z) in `analysis/test_scores/probe_detail.txt` |
 | Sent-back rows, uncertainty, code use, run cost and time | `python scripts/run_stats.py sample` | `analysis/run_stats_sample.md`, `.csv` |
 | First-submission sensitivity | `python scripts/run_stats.py sample --export-first`, then `evaluate.py` and `metrics.py compare` on the `*_firstsub` runs | `analysis/test_scores/compare_firstsub.txt`, `sensitivity_firstsub.md` |
-| Evidence-check thresholds | `python scripts/checker_sensitivity.py sample` | `analysis/test_scores/checker_sensitivity_sample.md` |
+| Evidence-check thresholds | `python scripts/checker_sensitivity.py sample` | `analysis/test_scores/checker_sensitivity_sample.md`; it re-checks only papers whose input matches `data/inputs_sha256.txt`, so with re-created inputs it can cover fewer papers (93 of 96 in a clean clone on 2026-12-08) and the counts differ slightly; its frozen row still matches the run records on those papers |
 | Annotation: agreement, error categories, fault, failing step | `python scripts/annotation_stats.py` | `annotation/annotation_stats.md`, `annotation/test_*_agreement.md` |
 | Figures (used in the slides) | `python scripts/plot_fields.py sample`, `python scripts/plot_tradeoff.py sample` | `analysis/figures/`; the `.md` next to each figure lists the plotted numbers, and the image files can differ by a few pixels with another matplotlib version |
 | Exploratory follow-ups to the gap: tolerance curve, outcome split, paper-verified rescoring, scoring symmetry, corrected gold, entry found | `python scripts/exploratory_gap.py --out analysis/exploratory/gap_analyses.md` (reads `annotation/corrected_gold.csv`, the DrugAge cells both annotators checked against the papers) | `analysis/exploratory/gap_analyses.md` |
@@ -141,7 +141,7 @@ The tool calls are the record; the agent's own notes are only a hint, and its re
 | Model runs | FT0 pipeline (`run_agent.py`); tool agent and run scripts (`papers_server.py`, `run_tool_agent.py`, `run_test_batch.py`); all dev and test runs | 32-point review of the agent code; found the truncated dev FT runs and the unsandboxed Python tool (PROJECT_LOG 9y, 9zc) |
 | Scoring and controls | scoring rules and code (`EVAL_RULES.md`, `evaluate.py`, `metrics.py`), baselines, wrong-paper and masked controls, probes; test scoring and condition comparisons | confirmed the scoring changes D1–D4 (PROJECT_LOG 9x) |
 | Run behaviour and cost (ANALYSIS_PLAN 9.4, 9.5) | reruns to check | completion, timeouts, cost, sent-back rows (`run_stats.py`); first-submission sensitivity; accuracy–cost figure (`plot_tradeoff.py`); evidence-check thresholds (`checker_sensitivity.py`); found the FT0 cost that left out retries |
-| Annotation (ANALYSIS_PLAN 9.1–9.3, 9.7) | annotation tool, guide, web bench and tutorial; independent labelling of all 99 + 20 cells and the discussion | independent labelling of all 99 + 20 cells and the discussion; the rules adopted as guide 9b.10–16; the scorer and DrugAge issues found while labelling (PROJECT_LOG 9zi) |
+| Annotation (ANALYSIS_PLAN 9.1–9.3, 9.7) | annotation tool, guide, web bench and tutorial; independent labelling of all 99 cases (44 distinct cells) + 20 audit cells and the discussion | independent labelling of all 99 cases (44 distinct cells) + 20 audit cells and the discussion; the rules adopted as guide 9b.10–16; the scorer and DrugAge issues found while labelling (PROJECT_LOG 9zi) |
 | Report, slides, presentation | report; slides; presents slides 1–8 | Next steps; slides; presents slides 9–15; the README reproduction steps |
 
 ## Use of AI tools

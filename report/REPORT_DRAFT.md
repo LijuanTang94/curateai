@@ -44,7 +44,7 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 
 **Passing the evidence check is not the same as being right.** About a third of first submissions were sent back, and most fixed rows passed by changing the quote, not the number (FT 83 of 121, NAV 120 of 157). Wrong numbers were close (median error 2–3 points), and half or more stated no uncertainty.
 
-**Why the numbers disagree.** Two annotators independently labelled the 99 cells where the agent's number disagreed with DrugAge, agreeing on 70 categories (κ 0.64) and 67 fault assignments (κ 0.56) before discussion. Only 4 were the agent's error (three at reporting, one at computing). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25; the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated in our input. In an audit of 20 cells scored correct, both annotators confirmed all 20 (19/20 before discussion).
+**Why the numbers disagree.** Two annotators independently labelled the 99 cases where the agent's number disagreed with DrugAge (44 distinct cells, counted once per condition), agreeing on 70 categories (κ 0.64) and 67 fault assignments (κ 0.56) before discussion. Only 4 were the agent's error (three at reporting, one at computing). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25; the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated in our input. In an audit of 20 cells scored correct, both annotators confirmed all 20 (19/20 before discussion).
 
 **Exploratory checks after the frozen scoring shrink the gap but do not remove it.** For FT0, a 10-point tolerance gives −16.9 (−23.6 to −10.7); counting the numeric cells traced to DrugAge's recording or our scorer, −19.2 (−27.0 to −12.1; −15.5 if any replicate counts, both one-sided); scoring both sides as leniently as the categorical rule, −16.7 (−24.3 to −10.0). The categorical score mostly measures finding the experiment (a found entry's species is right by design); found entries' numbers were ~80% right. Misses with output (FT0 33, FT 32, NAV 34) failed only matching, bar 5 each lacking input and a NAV omission.
 
@@ -52,7 +52,7 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 
 ## Significance
 
-For automated curation, the field that matters most is the one an agent gets wrong most often, with small, unflagged errors that would pass into a database unnoticed. Tools and navigation did not change that; the binding constraints were time and an evidence check that changing the quote can satisfy. Yet where the agent disagreed with DrugAge, the database's own recording explained 42 of 99 cells and the agent 4; correcting for that still leaves numbers 15 to 19 points behind names, which matters for anyone using DrugAge as ground truth.
+For automated curation, the field that matters most is the one an agent gets wrong most often, with small, unflagged errors that would pass into a database unnoticed. Tools and navigation did not change that; the binding constraints were time and an evidence check that changing the quote can satisfy. Yet where the agent disagreed with DrugAge, the database's own recording explained 42 of 99 cases and the agent 4; correcting for that still leaves numbers 15 to 19 points behind names, which matters for anyone using DrugAge as ground truth.
 
 ## Next steps
 

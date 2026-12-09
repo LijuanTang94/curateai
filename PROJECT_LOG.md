@@ -465,7 +465,7 @@ Lijuan 同意按草案的建议改，**等 Yuemeng 确认后冻结**；在那之
 
 gold 区分不开的 25 条按上限算；只看区分得开的条目：avg FT0 59% / FT 50% / NAV 46%，max 67% / 61% / 49%。
 
-**三个假设（ANALYSIS_PLAN 第 1、4 节；H2、H3 是条件之间的配对 bootstrap，`metrics.py compare`；H1 是同一条件内按论文 bootstrap，`exploratory_gap.py` 第 0 节的 `gap_ci()` 可复现）**
+**三个假设（ANALYSIS_PLAN 第 1、4 节；H2、H3 是条件之间的配对 bootstrap，`metrics.py compare`；H1 是同一条件内按论文配对的 bootstrap（每次重抽同一批论文，数字和名称一起算），`exploratory_gap.py` 第 0 节的 `gap_ci()` 可复现）**
 - **H1 不对称：成立。** 数字字段（avg+max，n 214）减名称字段（化合物+物种，n 300）：FT0 60% vs 85%，−24.9（−33.0 到 −17.4）；FT −21.9（−29.8 到 −14.5）；NAV −21.9（−29.3 到 −14.9）
 - **H2 NAV vs FT：没有发现差别。** 数字 −3.3 点（−11.8 到 +4.5），名称 −3.3（−9.7 到 +2.6）
 - **H3 计算工具在 N 层帮 FT：不成立。** N 层 FT0 57%、FT 44%、NAV 49%。次要对比 FT0 vs FT 反而是 FT 更低：数字 −10.7（−18.8 到 −3.8），名称 −13.7（−22.8 到 −5.8），NAV vs FT0 数字 −14.0（−23.2 到 −5.9）

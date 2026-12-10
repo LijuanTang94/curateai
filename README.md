@@ -38,7 +38,7 @@ Splits (drawn 2026-09-23 from DrugAge 2024-11; details at the top of `fetch_data
 | `analysis/` | scoring output (`test_scores/`), run statistics and figures |
 | `annotation/` | annotation guide, label exports, agreement and discussion records, web annotation bench (`web/`) |
 | `tests/` | unit tests that do not call Claude |
-| `report/` | report draft and PDF, slide outline |
+| `report/` | report draft and PDF |
 | `EVAL_RULES.md`, `ANALYSIS_PLAN.md` | scoring rules and analysis plan, frozen before the test set was scored (in Chinese) |
 | `AGENT_DESIGN.md`, `OA_BIAS.md`, `PROJECT_LOG.md` | agent design, open-access sampling bias, and a dated log of every decision (in Chinese) |
 
@@ -142,11 +142,9 @@ The tool calls are the record; the agent's own notes are only a hint, and its re
 | Scoring and controls | scoring rules and code (`EVAL_RULES.md`, `evaluate.py`, `metrics.py`), baselines, wrong-paper and masked controls, probes; test scoring and condition comparisons | confirmed the scoring changes D1–D4 (PROJECT_LOG 9x) |
 | Run behaviour and cost (ANALYSIS_PLAN 9.4, 9.5) | reruns to check | completion, timeouts, cost, sent-back rows (`run_stats.py`); first-submission sensitivity; accuracy–cost figure (`plot_tradeoff.py`); evidence-check thresholds (`checker_sensitivity.py`); found the FT0 cost that left out retries |
 | Annotation (ANALYSIS_PLAN 9.1–9.3, 9.7) | annotation tool, guide, web bench and tutorial; independent labelling of all 99 cases (44 distinct cells) + 20 audit cells and the discussion | independent labelling of all 99 cases (44 distinct cells) + 20 audit cells and the discussion; the rules adopted as guide 9b.10–16; the scorer and DrugAge issues found while labelling (PROJECT_LOG 9zi) |
-| Report, slides, presentation | report; slides; presents slides 1–8 | Next steps; slides; presents slides 9–15; the README reproduction steps |
+| Report, slides, presentation | report; slides; presents slides 1–8 | Next steps; slides; presents slides 10–17; the README reproduction steps |
 
 ## Use of AI tools
-
-<!-- Draft: each author checks their own paragraph before submission. -->
 
 **Object of study.** Claude Sonnet 5 is the model this project measures, in all three conditions. A local Qwen3 8B was tried only in the pilot. Error labels that Claude produced for its own runs were sealed as a third-party reference and do not enter the results (`annotation/sealed/` is not committed); every label in the report was made by the two authors.
 

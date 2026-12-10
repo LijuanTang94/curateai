@@ -853,6 +853,17 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 准备助教 code review 时核对：换错文章和遮数字只用 FT0 跑过（`run_test_batch.py` 的 `controls` 线，`sample_wrongpaper_v3_clean`、`sample_masked_v3_clean`），改数字探针只用 FT 和 NAV 跑过（`probes` 线，第 6 节原计划如此）。报告、讲稿、幻灯片原来都只写 "controls"，读者会以为三个条件都做了
 - 12-07 Lijuan 决定改报告：Controls 那段改为 "Given the wrong paper, FT0 scored 0% on every field. With every number masked, 1 of 4,390 FT0 rows gave a lifespan number. With the gold number edited, FT and NAV never gave the original (0/9) and followed it in 15/16 completed runs." 数字不变。PDF 重新编译，仍是 2 页。讲稿、幻灯片和 Q&A 页转给展示稿那边同步
 
+## 9zw. 报告分开三种口径：和 DrugAge 一致、对照论文正确、agent 出错（2026-12-09）
+
+- 起因：Significance 原来写 "the field … an agent gets wrong most often"，依据是和 DrugAge 不一致的数量；人工核对后，99 个不一致里明确是 agent 的错只有 4 个。改成"数字字段最难和数据库一致"，并写明这三种口径不同
+- 4/99 写明不是错误率：331 个对上的、224 个没找到的都不在这 99 个里，99 个里还有 25 个无法归因
+- 工具：没有算三种条件之间"差距之差"的区间，所以"NAV and FT did not differ"改为 "showed no clear difference"，并写明没检验差距之差；标题改成 "no clear evidence that tools narrowed it"
+- 超时：标题从 "lost mainly to the time limit, not to reading" 改成 "Timeouts explain much of the tool agents' lower scores"；84 篇是三种都跑完的子集，不是随机子集。写明两边预算（FT0 每次调用 1,800 s，FT、NAV 每次运行 600 s）
+- 对照：标题从 "Controls behave as they should" 改成 "Answers depend strongly on the paper given"
+- 人工核对一段：先说为什么要回到原文（分数分不清 agent、DrugAge 记法和打分器），再写方法（书面指南、dev 上一轮 15 行练习（9zg）、两人独立标注、讨论前 κ）
+- 字段选择：写明比哪几个字段在 test 之前就定了（11-18，503391e）；96/150 写明是 test 上的数
+- 数字都没有新算，取自 9zg、9zh、9zv、gap_analyses.md。为保持 2 页，压了其他几句的措辞，没删内容
+
 ## 9zv. 报告把 99 个标注答案从总数讲起（2026-12-09）
 
 - 原来写 "99 cases … (44 distinct cells, counted once per condition)"，读者看不出 99 是从哪来的。改成从总数讲：三个条件共 642 个寿命数字（每个条件 avg 149 + max 65 = 214），答对 331，没找到实验 224（含超时），剩下 87 个找到了但答案不同（59 个给了另一个数，28 个写 "not reported"），再加 12 个 DrugAge 没有数、agent 给了数的，共 99 个
@@ -863,7 +874,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 
 ## 9zu. 报告写清打了哪些字段、为什么只比 4 个、剂量错了会连带什么（2026-12-09）
 
-- 一共打 7 个字段（`evaluate.py` 的 `FIELDS`：compound、species、dosage、sex、strain、avg、max）。H1 的比较只用化合物 + 物种对平均 + 最大寿命（`metrics.py` 第 161 行）。第 1 节定 H1 时只写了这两组，没写为什么不放另外三个。下面三条理由是 12-09 补的解释，不是当时写下的：
+- 一共打 7 个字段（`evaluate.py` 的 `FIELDS`：compound、species、dosage、sex、strain、avg、max）。H1 的比较只用化合物 + 物种对平均 + 最大寿命（`metrics.py` 第 161 行）。第 1 节定 H1 时只写了这两组，没写为什么不放另外三个。当时就是按下面三点考虑的，只是没写下来。下面是 12-09 的回顾性补记：理由是当时的考虑，具体数字（96/150、14 条留空）来自 test，定 H1 时还不知道：
   - 剂量是数字加单位，放哪边都不纯；有些 gold 剂量解析不出来，按 EVAL_RULES 8B 不计分
   - 性别：test 150 条里 DrugAge 有 96 条记 Unknown，多数时候测的是 agent 是否也说不知道
   - 品系：14 条留空，写法不统一（如 N2 和 Bristol N2），只能模糊匹配

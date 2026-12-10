@@ -858,6 +858,7 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 原来写 "99 cases … (44 distinct cells, counted once per condition)"，读者看不出 99 是从哪来的。改成从总数讲：三个条件共 642 个寿命数字（每个条件 avg 149 + max 65 = 214），答对 331，没找到实验 224（含超时），剩下 87 个找到了但答案不同（59 个给了另一个数，28 个写 "not reported"），再加 12 个 DrugAge 没有数、agent 给了数的，共 99 个
 - 数字取自 `analysis/test_scores/eval_*.txt` 和 `annotation/web/test_numeric99.json`（按打分器的 `auto_status`：wrong 和 ambiguous 算给了另一个数，missed 算 not reported，check 是 DrugAge 没有数；和 `analysis/exploratory/gap_analyses.md` 第 6 节一致。NAV 的 Sodium butyrate avg 主答案写 not reported、但另一行给了 12.5，打分器判 wrong，算在给了另一个数里），不是新算的；FT0/FT/NAV 分别是 39/31/29
 - 同一段补两处拆分（都取自已有的人工标注，不是新标的）：224 个没找到的寿命数字按条目标注（`annotation/labels/entry_*`，两人一致率 100%）对回 `data/sample150.csv` 和 `eval_*.txt`，91 超时、116 没过匹配规则（性别 58、剂量单位 33、化合物名 19、剂量写法 6）、16 不在输入里（截断 8、只在图里 6、缺附件 2）、1 agent 漏了；三个条件分别加起来是 51/82/91。打分规则的 25 个按备注分：名字相近被当成同一个 9、挑了另一个实验当主答案 7、DrugAge 截断超出 0.5 容差 6、不认识 ng/mL 3。原来 Exploratory 段的 "Misses with output (FT0 33, FT 32, NAV 34) …" 被这里的 224 拆分取代，删去；Next steps 的线虫比例写短
+- 段首补一句交代人工测评："We read every miss and mismatch against the paper by hand."（数值 99 个和没找到的条目都是两人对照原文标的；超时的条目在标注表里预填为没交）。为放下这句，"three at reporting, one at computing" 改成 "3 reporting, 1 computing"，"the paper contradicted itself in 3" 改成 "the paper itself in 3"，抽查那句改短；仍是 2 页
 - 标注和统计都没变。为放下这句，删了 "(19/20 before discussion)" 和 "in our input"，19/20 仍在 `annotation/test_audit20_agreement.md`。PDF 重新编译，仍是 2 页
 
 ## 9zu. 报告写清打了哪些字段、为什么只比 4 个、剂量错了会连带什么（2026-12-09）

@@ -22,19 +22,20 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 
 **Setup.** 150 test entries from 97 open-access papers, drawn at random (DrugAge 2024-11, seed 7380, at most 3 per paper), plus 30 dev entries for tuning. The agent sees only the paper and its supplements. All use Claude Sonnet 5: **FT0** reads the full text in one call, **FT** adds Python and a submit tool, and **NAV** gets only the paper ID plus tools to list, open and search sections (FT, NAV: 40 tool calls, 600 s per paper). Every number must quote its evidence; a check returns unmatched numbers once.
 
-**Scoring.** Each field is matched on the entry's other fields, so a wrong dose counts against the dose only; numbers have a tolerance of 0.5 points. When the agent lists several values, its own main experiment is scored, chosen without the answer. 25 entries (17%) share every recorded field with another entry from the same paper, so for these any matching value counts. All rules were frozen before the test set was scored once.
+**Scoring.** Of the seven fields, we compare the clearest of each kind: compound and species (names) against average and maximum lifespan (numbers); dose mixes number and unit, sex is "unknown" in 96 of 150 entries, and strain names vary. Each field is scored on the agent's rows matching the entry's other fields, so a wrong dose scores as wrong and fields needing the dose to find their row as not found. Numbers have a 0.5-point tolerance. When the agent lists several values, its own main experiment is scored, chosen without the answer. 25 entries (17%) match another entry of the same paper on every recorded field, so any matching value counts. Rules (`EVAL_RULES.md`; reasons in `PROJECT_LOG.md`) were frozen before scoring the test set once.
 
 ## Accomplishments
 
 **The asymmetry holds; navigating did not help** (Table 1). In every condition, numeric fields (average and maximum lifespan, n = 214) were 22–25 points below categorical fields (compound and species, n = 300): FT0 60% vs 85%, difference −24.9 points (95% paired bootstrap CI −33.0 to −17.4). NAV and FT did not differ (numeric −3.3, −11.8 to +4.5).
 
-**The tool-using agents lost mainly to the time limit, not to reading.** FT0 scored higher than FT (numeric −10.7, −18.8 to −3.8), but FT and NAV timed out on 10 and 11 papers, whose 25 and 28 entries count as not found. On the 84 papers all three finished, numeric agreement was 62%, 60% and 57%. FT0 had no comparable time limit, so this compares whole pipelines, not the Python tool alone.
+**The tool-using agents lost mainly to the time limit, not to reading.** FT0 scored higher than FT (numeric −10.7, −18.8 to −3.8), but FT and NAV timed out on 10 and 11 papers (25 and 28 entries, all not found). On the 84 papers all three finished, numbers were 62%, 60% and 57%. FT0 had no comparable time limit, so this compares pipelines, not the Python tool.
 
 | Field | FT0 | FT | NAV | regex |
-|------------------------|--------------|--------------|--------------|------|
+|--------------------|--------------|--------------|--------------|----------|
 | Compound | 93% | 80% | 77% | – |
 | Species | 76% | 62% | 59% | 37% |
 | Dosage | 75% | 61% | 58% | 35% |
+| Sex / strain | 76% / 72% | 62% / 58% | 59% / 57% | 37% / 0% |
 | Avg lifespan (n = 149) | 58% (47–68) | 46% (36–57) | 45% (35–56) | 2% |
 | Max lifespan (n = 65) | 65% (49–79) | 55% (39–72) | 48% (31–65) | 0% |
 
@@ -44,7 +45,7 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 
 **Passing the evidence check is not the same as being right.** About a third of first submissions were sent back, and most fixed rows passed by changing the quote, not the number (FT 83 of 121, NAV 120 of 157). Wrong numbers were close (median error 2–3 points), and half or more stated no uncertainty.
 
-**Why the numbers disagree.** Two annotators independently labelled the 99 cases where the agent's number disagreed with DrugAge (44 distinct cells, counted once per condition), agreeing on 70 categories (κ 0.64) and 67 fault assignments (κ 0.56) before discussion. Only 4 were the agent's error (three at reporting, one at computing). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25; the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated in our input. In an audit of 20 cells scored correct, both annotators confirmed all 20 (19/20 before discussion).
+**Why the numbers disagree.** Of 642 lifespan values across conditions, the agent matched 331 and did not find 224. Two annotators independently labelled the other 87 (58 a different number, 29 "not reported") and 12 given where DrugAge has none: 99 answers (κ 0.64 category, 0.56 fault, before discussion). Only 4 were the agent's error (three at reporting, one at computing). The database accounted for 42, 14 of them unstated averages over replicates; our scoring rules for 25; the paper contradicted itself in 3; and 25 could not be assigned, 12 because the supplement was missing or truncated. In an audit of 20 answers scored correct, both confirmed all 20.
 
 **Exploratory checks after the frozen scoring shrink the gap but do not remove it.** For FT0, a 10-point tolerance gives −16.9 (−23.6 to −10.7); counting the numeric cells traced to DrugAge's recording or our scorer, −19.2 (−27.0 to −12.1; −15.5 if any replicate counts, both one-sided); scoring both sides as leniently as the categorical rule, −16.7 (−24.3 to −10.0). The categorical score mostly measures finding the experiment (a found entry's species is right by design); found entries' numbers were ~80% right. Misses with output (FT0 33, FT 32, NAV 34) failed only matching, bar 5 each lacking input and a NAV omission.
 
@@ -54,10 +55,7 @@ DrugAge [1] is a hand-curated database of lifespan-extending compounds: experts 
 
 For automated curation, the field that matters most is the one an agent gets wrong most often, with small, unflagged errors that would pass into a database unnoticed. Tools and navigation did not change that; the binding constraints were time and an evidence check that changing the quote can satisfy. Yet where the agent disagreed with DrugAge, the database's own recording explained 42 of 99 cases and the agent 4; correcting for that still leaves numbers 15 to 19 points behind names, which matters for anyone using DrugAge as ground truth.
 
-## Next steps
-
-- Sandbox the Python tool, and replace the heuristic check with one that matches each row to its experiment and checks sign and full dose.
-- Give the agent the survival-curve figures and a richer search, and go beyond the open-access subset (more *C. elegans* than DrugAge, 58% vs 46%).
+**Next steps.** Sandbox the Python tool, and replace the heuristic check with one that matches each row to its experiment and checks sign and full dose. Give the agent the survival-curve figures and a richer search, and go beyond the open-access subset (more *C. elegans* than DrugAge, 58% vs 46%).
 
 ```{=latex}
 \footnotesize

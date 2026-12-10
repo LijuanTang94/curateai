@@ -853,6 +853,23 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 - 准备助教 code review 时核对：换错文章和遮数字只用 FT0 跑过（`run_test_batch.py` 的 `controls` 线，`sample_wrongpaper_v3_clean`、`sample_masked_v3_clean`），改数字探针只用 FT 和 NAV 跑过（`probes` 线，第 6 节原计划如此）。报告、讲稿、幻灯片原来都只写 "controls"，读者会以为三个条件都做了
 - 12-07 Lijuan 决定改报告：Controls 那段改为 "Given the wrong paper, FT0 scored 0% on every field. With every number masked, 1 of 4,390 FT0 rows gave a lifespan number. With the gold number edited, FT and NAV never gave the original (0/9) and followed it in 15/16 completed runs." 数字不变。PDF 重新编译，仍是 2 页。讲稿、幻灯片和 Q&A 页转给展示稿那边同步
 
+## 9zv. 报告把 99 个标注答案从总数讲起（2026-12-09）
+
+- 原来写 "99 cases … (44 distinct cells, counted once per condition)"，读者看不出 99 是从哪来的。改成从总数讲：三个条件共 642 个寿命数字（每个条件 avg 149 + max 65 = 214），答对 331，没找到实验 224（含超时），剩下 87 个找到了但答案不同（58 个给了另一个数，29 个写 "not reported"），再加 12 个 DrugAge 没有数、agent 给了数的，共 99 个
+- 数字取自 `analysis/test_scores/eval_*.txt` 和 `annotation/web/test_numeric99.json`（`agent_primary` 是不是 "not reported"、`auto_status` 是不是 `check`），不是新算的；FT0/FT/NAV 分别是 39/31/29
+- 标注和统计都没变。为放下这句，删了 "(19/20 before discussion)" 和 "in our input"，19/20 仍在 `annotation/test_audit20_agreement.md`。PDF 重新编译，仍是 2 页
+
+## 9zu. 报告写清打了哪些字段、为什么只比 4 个、剂量错了会连带什么（2026-12-09）
+
+- 一共打 7 个字段（`evaluate.py` 的 `FIELDS`：compound、species、dosage、sex、strain、avg、max）。H1 的比较只用化合物 + 物种对平均 + 最大寿命（`metrics.py` 第 161 行）。第 1 节定 H1 时只写了这两组，没写为什么不放另外三个。下面三条理由是 12-09 补的解释，不是当时写下的：
+  - 剂量是数字加单位，放哪边都不纯；有些 gold 剂量解析不出来，按 EVAL_RULES 8B 不计分
+  - 性别：test 150 条里 DrugAge 有 96 条记 Unknown，多数时候测的是 agent 是否也说不知道
+  - 品系：14 条留空，写法不统一（如 N2 和 Bristol N2），只能模糊匹配
+- 这三个字段在 test 打分时就算了（`analysis/test_scores/eval_*.txt`），报告表 1 原来只放了剂量。现补上性别（FT0 76%、FT 62%、NAV 59%，regex 37%）和品系（72%、58%、57%，regex 0%），数字取自这些文件，不是新算的
+- 对齐的后果：`ALIGN_ON` 里物种靠剂量 + 性别挑行，性别靠物种 + 剂量，avg、max 靠物种 + 剂量 + 性别。所以剂量写错时，剂量记 wrong，物种、性别、avg、max 都记 not_found。用一条假条目跑 `score_field()` 核对过。报告原来写 "a wrong dose counts against the dose only"，说得太绝对，改成剂量本身记错、靠剂量挑行的字段记 not_found
+- 同一原因，test 上三个条件的物种都没有 wrong，只有 correct 和 not_found，物种分基本等于"找到了这个实验"的比例
+- 规则和代码都没改。`EVAL_RULES.md` 第 2 节末尾加了一条标明日期的补充说明，只说明上面这个后果。报告 Scoring 段和表 1 据此改写，PDF 重新编译，仍是 2 页
+
 ## 9zq. 预处理的版本锁定（2026-12-05）
 
 - 起因：从公开仓库干净克隆、按 9zm 的 `requirements-lock.txt` 装环境、重新下载并预处理，135 篇输入有 42 篇和 `inputs_sha256.txt` 不符。9zm 的锁文件是按 `requirements.txt` 新装出来的，PDF 相关的间接依赖（docling-core、docling-parse、torch 等）都比 9 月跑实验时新

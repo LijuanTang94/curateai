@@ -447,6 +447,7 @@ Lijuan 同意按草案的建议改，**等 Yuemeng 确认后冻结**；在那之
 - **处理**：agent 已经冻结、test 已经跑完，**不改代码，也不重跑**。说明和实际不一致这件事写进报告的局限和 Next steps（下一版用真正的沙箱：禁止文件访问和网络，或者至少只允许写临时目录）
 - 答辩时被问"怎么保证 agent 没偷看 gold"：服务器只读 `data/inputs/` 里这一篇；遮数字对照、敏感性探针；再加上这里对 498 次 Python 调用的逐条检查
 - 检查方法：对每个 `runs/claude-sonnet-5/*/*.tools.jsonl` 里 `tool == "python"` 的行，在 `args.code` 里搜上面这些关键词
+- （12-10 补：之后加上 test 探针共 527 次，见 9zx）
 
 ## 9z. test 打分结果（2026-11-28 晚，规则冻结后第一次打分）
 用 11-28 冻结、已推送的规则（commit 438f4cb）打分，只打这一次。原始输出在 `analysis/test_scores/`，每个运行目录里的 `eval.json` 是逐条结果。
@@ -852,6 +853,13 @@ Yuemeng 本地重新生成的输入有 10 篇和 `data/inputs_sha256.txt` 不符
 
 - 准备助教 code review 时核对：换错文章和遮数字只用 FT0 跑过（`run_test_batch.py` 的 `controls` 线，`sample_wrongpaper_v3_clean`、`sample_masked_v3_clean`），改数字探针只用 FT 和 NAV 跑过（`probes` 线，第 6 节原计划如此）。报告、讲稿、幻灯片原来都只写 "controls"，读者会以为三个条件都做了
 - 12-07 Lijuan 决定改报告：Controls 那段改为 "Given the wrong paper, FT0 scored 0% on every field. With every number masked, 1 of 4,390 FT0 rows gave a lifespan number. With the gold number edited, FT and NAV never gave the original (0/9) and followed it in 15/16 completed runs." 数字不变。PDF 重新编译，仍是 2 页。讲稿、幻灯片和 Q&A 页转给展示稿那边同步
+
+## 9zx. 报告里 "527 次 Python 调用" 的来源（2026-12-10）
+
+- 报告 Limitations 写 "none of its 527 calls touched the repository, gold data or network"，备用幻灯片也用了这个数，但之前日志里只记了 9y 的 498 次
+- 527 = 9y 查过的 498 次（dev FT 37、dev NAV 35、dev 探针 20、test FT 197、test NAV 209）+ test 探针 29 次（FT 16、NAV 13）。也就是 12-06 重复运行之前，所有工具 agent 运行里 `tool == "python"` 的调用
+- 12-10 按 9y 的方法重查这 527 次（在 `args` 里搜仓库名、`drugage` / `sample150` / `dev30` / `pilot10`、`/Users/`、`urllib` / `requests` / `socket` / `http`）：0 次命中
+- 12-06、12-07 的重复运行（dev 和 test 的 `_rep2`、`_rep3`）另有 992 次调用，不在 527 里；同样方法查也是 0 次命中。报告的数字不改
 
 ## 9zw. 报告分开三种口径：和 DrugAge 一致、对照论文正确、agent 出错（2026-12-09）
 
